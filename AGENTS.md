@@ -67,6 +67,12 @@ This is a Next.js App Router portfolio built with TypeScript and Tailwind.
 - `content/posts`: blog markdown files (`*.md`) used by `/blog` and `/blog/[slug]`.
 - `public`: static files (images, SVGs, resume PDF).
 
+## Blog Writing Rules
+For all new or edited posts in `content/posts/*.md`:
+- **Zero fluff:** Cut throat-clearing, redundant qualifiers, filler transitions, and padded recaps. Every sentence, table cell, and bullet must carry concrete meaning.
+- **Scannable by default:** Keep table cells, lists, and diagrams tight and direct.
+- **Evidence over guesses:** Label illustrative examples explicitly, and report real command/model outputs verbatim when running live checks.
+
 ## Build, Test, and Development Commands
 - `npm install`: install dependencies.
 - `npm run dev`: start local dev server on Next.js default port.
