@@ -13,7 +13,7 @@ Use [the workflow](../video-production.md); do not copy its rules into this brie
 | Rule | Application / exception | Evidence |
 | --- | --- | --- |
 | [Format, captions and soundtrack](../video-production.md#short-form-defaults) | | |
-| [Voice and actual recording timing](../video-production.md#approved-voice-for-future-videos) | | |
+| [Recorded narration and timing](../video-production.md#recorded-narration) | | |
 | [Sparse causal motion and reactions](../video-production.md#asset-led-motion-graphics) | | |
 | [Meme and B-roll default](../video-production.md#memes-and-b-roll) | | Script beats; preview clip paths and timings. |
 | [Series ending](../video-production.md#ai-engineering-series-ending) | | |
@@ -39,7 +39,7 @@ Use [topic research](../topic-trend-research.md) when selecting an angle and [au
 ## Audio, timing and media
 
 - Canonical script / original reference and accepted narration paths/hashes:
-- Voice profile, synthesis provenance and pronunciation/listening result:
+- Narration recording path/provenance and pronunciation/listening result:
 - Actual duration, authoritative caption/cue/edit map and authorized trims:
 - Renderer/version, entry/composition, dimensions/fps and tested preview command:
 - Required assets, fonts, music, media provenance/rights and current mix:
