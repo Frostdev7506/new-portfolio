@@ -1,0 +1,114 @@
+// Verify causal motion state and fixed audio without rendering a browser or altering source.
+const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+const fs = require('node:fs');
+const path = require('node:path');
+const ts = require('typescript');
+const root = path.resolve(__dirname, '..');
+for (const extension of ['.ts', '.tsx']) {
+  require.extensions[extension] = (module, filename) => {
+    let source = fs.readFileSync(filename, 'utf8');
+    // Inspect the private trace in memory; leave production source unchanged.
+    if (filename.endsWith('/InferenceTradeoff.tsx')) source += '\nexport { ResultTrace };\n';
+    module._compile(ts.transpileModule(source, { compilerOptions: {
+      module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022,
+      jsx: ts.JsxEmit.ReactJSX, esModuleInterop: true,
+    } }).outputText, filename);
+  };
+}
+const { EmailNarration, resultMotion } = require(path.join(root, 'src/EmailNarration.tsx'));
+const { ResultTrace } = require(path.join(root, 'src/InferenceTradeoff.tsx'));
+const { narrationState, narrationCues, decodeSteps } = require(path.join(root, 'src/narration.ts'));
+const manifest = JSON.parse(fs.readFileSync(path.join(root, 'audio-prep/video-sync-v9.json'), 'utf8'));
+const { DURATION_IN_FRAMES, FPS, AUDIO_SECONDS } = require(path.join(root, 'src/timing.ts'));
+assert.equal(DURATION_IN_FRAMES, manifest.durationInFrames);
+assert.equal(FPS, manifest.fps);
+assert.equal(AUDIO_SECONDS, manifest.durationSeconds);
+assert.deepEqual(narrationCues, manifest.cues, 'Narration cues changed from v9');
+assert.deepEqual(decodeSteps, manifest.decodeSteps, 'Decode timing changed from v9');
+const walk = (node, visit) => {
+  if (Array.isArray(node)) return node.forEach((item) => walk(item, visit));
+  if (!node || typeof node !== 'object' || !node.props) return;
+  visit(node);
+  walk(node.props.children, visit);
+};
+const finiteTree = (tree, t) => walk(tree, ({ props }) => {
+  for (const [name, value] of Object.entries(props)) {
+    if (typeof value === 'number') assert(Number.isFinite(value), `${name} nonfinite at ${t}s`);
+    if (typeof value === 'string') assert(!/\b(?:NaN|Infinity)\b/.test(value), `${name} invalid at ${t}s`);
+  }
+});
+let lastCached = null;
+for (let frame = 0; frame < manifest.durationInFrames; frame++) {
+  const t = frame / manifest.fps;
+  const state = narrationState(t);
+  const motion = resultMotion(t);
+  assert.equal(motion.prompt.length, 5, 'Prompt results must not disappear');
+  assert.equal(motion.extra.length, decodeSteps.length);
+  for (const value of [...motion.prompt, ...motion.extra]) {
+    assert(Number.isFinite(value) && value >= 0 && value <= 1, `Result bounds at ${t}s`);
+  }
+  assert(Number.isFinite(motion.saved) && motion.saved >= 5 && motion.saved <= 11);
+  assert(state.replyPieces >= 0 && state.replyPieces <= 7);
+  if (state.cached) {
+    assert(motion.prompt.every((value) => value === 1), `Prompt cache erased at ${t}s`);
+    if (lastCached) {
+      assert(motion.saved + 1e-9 >= lastCached.saved, `Cache enclosure shrank at ${t}s`);
+      motion.extra.forEach((value, index) => assert(value + 1e-9 >= lastCached.extra[index], `Saved result redrawn at ${t}s`));
+    }
+    decodeSteps.forEach((step, index) => {
+      if (t < step.start) assert.equal(motion.extra[index], 0, `Future token calculated at ${t}s`);
+      if (t >= step.emit) assert.equal(motion.extra[index], 1, `Reply emitted before result was complete at ${t}s`);
+    });
+    const complete = decodeSteps.filter((step) => t >= step.emit).length;
+    assert.equal(state.replyPieces, 1 + complete, `Reply emitted too early at ${t}s`);
+    assert(motion.saved + 1e-9 >= 5 + complete, `Reply emitted before append completed at ${t}s`);
+    if (state.activeStep >= 0) assert(state.activeStep < state.replyPieces, `Processing a token not yet predicted at ${t}s`);
+    lastCached = motion;
+  }
+  const tree = EmailNarration({ seconds: t });
+  finiteTree(tree, t);
+  const scan = [];
+  let lastSavedX;
+  walk(tree, (node) => {
+    const p = node.props;
+    if (node.type === 'circle' && p.r === 16 && p.fillOpacity === .22) scan.push(p.cx);
+    if (p['data-result-row'] === 0 && p['data-result-index'] === 4 + state.appendedResults) {
+      walk(p.children, (child) => { if (child.type === 'circle') lastSavedX = child.props.cx; });
+    }
+  });
+  for (const x of scan) assert(x <= lastSavedX + 1e-9, `Reuse scan exits earlier cache at ${t}s: x=${x}, last saved x=${lastSavedX}`);
+}
+for (const [index, step] of decodeSteps.entries()) {
+  assert(step.start < step.read && step.read < step.append && step.append < step.emit, `Decode phase order ${index}`);
+  assert.equal(narrationState(step.emit - 1e-6).replyPieces, index + 1);
+  assert.equal(narrationState(step.emit).replyPieces, index + 2);
+  assert(resultMotion(step.emit).saved >= 6 + index - 1e-9);
+}
+// The no-cache comparison must visibly erase and rebuild the earlier work.
+assert(resultMotion(36.3).prompt.every((value) => value === 0));
+assert(resultMotion(40.2).prompt.every((value) => value === 1));
+// Growing storage reveals new marks without moving or dropping existing ones.
+for (const variation of [[-7, 8, -4, 10, 0], [8, -5, 10, -8, 3]]) {
+  let previous = new Map();
+  for (let width = 300; width <= 570; width += 3) {
+    const points = new Map();
+    const tree = ResultTrace({ x: 255, y: 807, width, color: '#fff', opacity: 1, id: 'verify', variation });
+    finiteTree(tree, width);
+    walk(tree, (node) => {
+      const p = node.props;
+      if (node.type === 'circle' && p.cx + Number(p.r) <= width) points.set(p.cx, p.cy);
+    });
+    for (const [x, y] of previous) assert.equal(points.get(x), y, 'Trace growth erased or moved retained data');
+    assert(points.size >= 5, 'Initial prompt trace lost a point');
+    previous = points;
+  }
+}
+const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(path.join(root, file))).digest('hex');
+assert.equal(sha256(manifest.audio.voice), manifest.audio.voiceSha256, 'Voice differs from v9');
+assert.equal(sha256(manifest.audio.music), manifest.audio.musicSha256, 'Music differs from v9');
+const source = fs.readFileSync(path.join(root, 'src/KVCacheMotion.tsx'), 'utf8');
+const tracks = [...source.matchAll(/<Html5Audio\s+src=\{staticFile\("([^"]+)"\)\}/g)].map((match) => `public/${match[1]}`);
+assert.deepEqual(tracks, [manifest.audio.voice, manifest.audio.music], 'Mounted audio differs from v9');
+assert.equal((source.match(/volume=\{1\} playbackRate=\{1\}/g) || []).length, 2, 'Audio gain or rate changed');
+console.log(`PASS: ${manifest.durationInFrames} frames; retained results, read/append/predict order, finite values, growing trace provenance, and unchanged v9 audio.`);

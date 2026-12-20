@@ -1,0 +1,17 @@
+{
+  "revision": 2,
+  "duration": 55.266666666666666,
+  "fps": 60,
+  "shots": 26,
+  "check_passed": true,
+  "check_findings": 0,
+  "word_count": 129,
+  "pace_wpm": 140.05796541979694,
+  "caption_groups": 43,
+  "human_listening": "pending",
+  "rendered": false,
+  "published": false,
+  "preview_url": "http://localhost:3099/#project/agent-browser-short",
+  "script_sha256": "d865315da4d1f97e9d55ecb05ce1f380b8ebd0e97b59fc6d44442244dec934eb",
+  "index_sha256": "6a52196aa4ae25af553c331f902c4de0f65fdc9e187555cdf009ca73600a19ee"
+}

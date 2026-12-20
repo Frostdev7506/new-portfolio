@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-06",
+  "timezone": "Asia/Calcutta",
+  "videoId": "-8zRKHt9_SI",
+  "oldTitle": "SSHhole: A Long Password Could Bypass SSH on Alpine",
+  "newTitle": "Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login",
+  "characterCount": 58,
+  "comparisons": [
+    {
+      "file": "worldwide-90d.json",
+      "averages": [
+        0,
+        2,
+        12,
+        0,
+        1
+      ]
+    },
+    {
+      "file": "india-90d.json",
+      "averages": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "worldwide-12m.json",
+      "averages": [
+        0,
+        24,
+        65,
+        0,
+        5
+      ]
+    },
+    {
+      "file": "india-12m.json",
+      "averages": [
+        1,
+        0,
+        1,
+        0,
+        4
+      ]
+    }
+  ],
+  "terms": [
+    "SSHhole",
+    "OpenSSH",
+    "Alpine Linux",
+    "SSH vulnerability",
+    "Linux vulnerability"
+  ],
+  "relatedSignal": "Under OpenSSH, worldwide YouTube Search / past 90 days lists openssh vulnerability as Breakout",
+  "channelTrends": {
+    "query": "OpenSSH vulnerability",
+    "url": "https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=OpenSSH%20vulnerability",
+    "topSearches": [
+      "7.2.10 scan for linux vulnerabilities",
+      "integer overflow vulnerability",
+      "openvas vulnerability scanner tutorial"
+    ],
+    "whatPeopleAreWatching": [
+      "this SSH exploit is absolutely wild",
+      "Another Critical OpenSSH Vulnerability",
+      "SSH in 2 minutes"
+    ],
+    "limits": "No quantified audience-interest or Shorts content-gap score displayed. Search terms from actual channel traffic and audience geography were not established. These topic suggestions are adjacent, not proof that SSHhole has high audience demand."
+  },
+  "rationale": "Front-load the familiar platform and component, then the specific long-password payoff. Bug name remains in the existing description/tags. Conditional wording avoids promising every Alpine host or automatic root access.",
+  "confidence": "Provisional editorial choice; recent SSHhole history and India reports are sparse. Relative normalized indices are not search counts or predicted reach. No causal before/after performance claim.",
+  "technicalSource": "https://www.alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/",
+  "titleGuidance": "https://support.google.com/youtube/answer/12340300?hl=en",
+  "alternatives": [
+    {
+      "title": "OpenSSH Vulnerability: Long Passwords Can Bypass Login on Alpine Linux",
+      "reasonDeferred": "Longer; pushes the platform scope toward the end."
+    },
+    {
+      "title": "SSHhole Explained: Alpine Linux SSH Login Bypass",
+      "reasonDeferred": "Leads with the new name that has limited search history."
+    }
+  ],
+  "status": "Saved and verified",
+  "verified_at_utc": "2026-11-06T16:35:33.258605+00:00",
+  "verification": [
+    "YouTube Studio reported All changes saved and Save disabled",
+    "Reloaded Studio title equals new title",
+    "Reloaded description text equals pre-edit description",
+    "Reloaded public Short page title equals new title + YouTube suffix",
+    "Same video ID and public URL retained"
+  ],
+  "screenshot": "youtube-title-saved.jpg"
+}

@@ -1,0 +1,57 @@
+
+> new-portfolio@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.3s
+  Running TypeScript ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/55) ...
+  Generating static pages using 7 workers (13/55) 
+  Generating static pages using 7 workers (27/55) 
+  Generating static pages using 7 workers (41/55) 
+✓ Generating static pages using 7 workers (55/55) in 1394.5ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/dev/blog
+├ ƒ /api/dev/blog/[slug]
+├ ƒ /api/dev/blog/assets
+├ ƒ /api/github-repos
+├ ƒ /api/hello
+├ ○ /blog
+├ ● /blog/[slug]
+│ ├ /blog/production-rag-pipeline
+│ ├ /blog/llm-model-routing
+│ ├ /blog/semantic-caching-explained
+│ └ [+14 more paths]
+├ ● /blog/[slug]/index.md
+│ ├ /blog/production-rag-pipeline/index.md
+│ ├ /blog/llm-model-routing/index.md
+│ ├ /blog/semantic-caching-explained/index.md
+│ └ [+14 more paths]
+├ ○ /contact
+├ ƒ /dev/blog
+├ ○ /editorial-policy
+├ ○ /feed.xml
+├ ○ /llms-full.md
+├ ○ /llms-full.txt
+├ ○ /llms.md
+├ ○ /llms.txt
+├ ○ /manifest.webmanifest
+├ ○ /privacy
+├ ○ /projects
+├ ○ /resume
+├ ○ /robots.txt
+└ ○ /sitemap.xml
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

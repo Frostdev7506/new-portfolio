@@ -1,0 +1,876 @@
+- banner:
+  - button:
+    - generic "Open menu":
+  - link:
+    - /url: /trends?geo=&hl=en-US
+  - link "Home":
+    - /url: /trends/?geo=&hl=en-US
+    - text: Home
+  - link "Explore":
+    - /url: /trends/explore?geo=&hl=en-US
+    - text: Explore
+  - link "Trending Now":
+    - /url: /trends/trendingsearches/daily?geo=&hl=en-US
+    - text: Trending Now
+  - button "Share":
+    - generic: share
+  - button "feedback":
+    - generic: feedback
+  - button "Google apps":
+  - 'button "Google Account: Neeraj Butola (neerajbutola8910@gmail.com), Google membership"':
+  - generic: info
+  - generic: Classic Explore is expiring soon.
+  - generic: Switch to the new Explore page to find search terms and discover trends.
+  - link "Go to new Explore":
+    - /url: /explore
+  - button "Dismiss":
+    - generic: close_24px
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": Claude Code
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": MCP
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": agentic RAG
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": context engineering
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": KV cache
+  - status
+  - button:
+  - generic: Search term
+  - button "India":
+    - generic: India
+    - generic: ▼
+  - 'listbox "Select time period: Past 12 months" [active]':
+    - generic: Past 12 months
+    - generic: ▼
+  - button "All categories":
+    - generic: All categories
+    - generic: ▼
+  - 'listbox "Select stories location: YouTube Search"':
+    - generic: YouTube Search
+    - generic: ▼
+  - generic "Claude Code":
+    - generic: Claude Code
+  - generic "MCP":
+    - generic: MCP
+  - generic "agentic RAG":
+    - generic: agentic RAG
+  - generic "context engineering":
+    - generic: context engineering
+  - generic "KV cache":
+    - generic: KV cache
+  - generic: India, Past 12 months , YouTube Search
+- text: Interest over time
+- button "help_outline":
+  - generic: help_outline
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "A chart.":
+  - img "A chart.":
+    - generic: Average
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x1 Claude Code MCP agentic RAG context engineering KV cache":
+          - columnheader "x1"
+          - columnheader "Claude Code"
+          - columnheader "MCP"
+          - columnheader "agentic RAG"
+          - columnheader "context engineering"
+          - columnheader "KV cache"
+      - rowgroup:
+        - row "Average 47 31 1 1 0":
+          - cell "Average"
+          - cell "47"
+          - cell "31"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+- generic "A chart.":
+  - img "A chart.":
+    - generic: ‪Nov 2, 2025‬
+    - generic: ‪Mar 15, 2026‬
+    - generic: ‪Jul 26, 2026‬
+    - generic: "25"
+    - generic: "50"
+    - generic: "75"
+    - generic: "100"
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x y1 y2 y3 y4 y5":
+          - columnheader "x"
+          - columnheader "y1"
+          - columnheader "y2"
+          - columnheader "y3"
+          - columnheader "y4"
+          - columnheader "y5"
+      - rowgroup:
+        - row "‪Nov 2, 2025‬ 6 25 0 1 0":
+          - cell "‪Nov 2, 2025‬"
+          - cell "6"
+          - cell "25"
+          - cell "0"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 9, 2025‬ 6 26 1 0 0":
+          - cell "‪Nov 9, 2025‬"
+          - cell "6"
+          - cell "26"
+          - cell "1"
+          - cell "0"
+          - cell "0"
+        - row "‪Nov 16, 2025‬ 6 24 1 1 0":
+          - cell "‪Nov 16, 2025‬"
+          - cell "6"
+          - cell "24"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 23, 2025‬ 5 25 1 1 0":
+          - cell "‪Nov 23, 2025‬"
+          - cell "5"
+          - cell "25"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 30, 2025‬ 5 25 1 1 0":
+          - cell "‪Nov 30, 2025‬"
+          - cell "5"
+          - cell "25"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Dec 7, 2025‬ 6 26 1 1 0":
+          - cell "‪Dec 7, 2025‬"
+          - cell "6"
+          - cell "26"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Dec 14, 2025‬ 4 21 1 1 0":
+          - cell "‪Dec 14, 2025‬"
+          - cell "4"
+          - cell "21"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Dec 21, 2025‬ 5 20 1 0 0":
+          - cell "‪Dec 21, 2025‬"
+          - cell "5"
+          - cell "20"
+          - cell "1"
+          - cell "0"
+          - cell "0"
+        - row "‪Dec 28, 2025‬ 6 18 0 1 0":
+          - cell "‪Dec 28, 2025‬"
+          - cell "6"
+          - cell "18"
+          - cell "0"
+          - cell "1"
+          - cell "0"
+        - row "‪Jan 4, 2026‬ 13 22 1 0 0":
+          - cell "‪Jan 4, 2026‬"
+          - cell "13"
+          - cell "22"
+          - cell "1"
+          - cell "0"
+          - cell "0"
+        - row "‪Jan 11, 2026‬ 13 22 1 1 0":
+          - cell "‪Jan 11, 2026‬"
+          - cell "13"
+          - cell "22"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Jan 18, 2026‬ 17 24 1 0 0":
+          - cell "‪Jan 18, 2026‬"
+          - cell "17"
+          - cell "24"
+          - cell "1"
+          - cell "0"
+          - cell "0"
+        - row "‪Jan 25, 2026‬ 20 25 1 0 0":
+          - cell "‪Jan 25, 2026‬"
+          - cell "20"
+          - cell "25"
+          - cell "1"
+          - cell "0"
+          - cell "0"
+        - row "‪Feb 1, 2026‬ 25 27 1 1 0":
+          - cell "‪Feb 1, 2026‬"
+          - cell "25"
+          - cell "27"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Feb 8, 2026‬ 34 29 1 1 0":
+          - cell "‪Feb 8, 2026‬"
+          - cell "34"
+          - cell "29"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Feb 15, 2026‬ 37 35 1 1 0":
+          - cell "‪Feb 15, 2026‬"
+          - cell "37"
+          - cell "35"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Feb 22, 2026‬ 49 39 1 1 0":
+          - cell "‪Feb 22, 2026‬"
+          - cell "49"
+          - cell "39"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Mar 1, 2026‬ 48 35 1 0 0":
+          - cell "‪Mar 1, 2026‬"
+          - cell "48"
+          - cell "35"
+          - cell "1"
+          - cell "0"
+          - cell "0"
+        - row "‪Mar 8, 2026‬ 58 37 1 1 0":
+          - cell "‪Mar 8, 2026‬"
+          - cell "58"
+          - cell "37"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Mar 15, 2026‬ 70 33 1 1 0":
+          - cell "‪Mar 15, 2026‬"
+          - cell "70"
+          - cell "33"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Mar 22, 2026‬ 73 34 1 1 0":
+          - cell "‪Mar 22, 2026‬"
+          - cell "73"
+          - cell "34"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Mar 29, 2026‬ 100 33 1 1 0":
+          - cell "‪Mar 29, 2026‬"
+          - cell "100"
+          - cell "33"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Apr 5, 2026‬ 87 34 1 1 0":
+          - cell "‪Apr 5, 2026‬"
+          - cell "87"
+          - cell "34"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Apr 12, 2026‬ 76 31 1 1 0":
+          - cell "‪Apr 12, 2026‬"
+          - cell "76"
+          - cell "31"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Apr 19, 2026‬ 75 30 1 1 0":
+          - cell "‪Apr 19, 2026‬"
+          - cell "75"
+          - cell "30"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Apr 26, 2026‬ 72 31 1 1 0":
+          - cell "‪Apr 26, 2026‬"
+          - cell "72"
+          - cell "31"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪May 3, 2026‬ 69 29 1 1 0":
+          - cell "‪May 3, 2026‬"
+          - cell "69"
+          - cell "29"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪May 10, 2026‬ 69 34 1 1 0":
+          - cell "‪May 10, 2026‬"
+          - cell "69"
+          - cell "34"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪May 17, 2026‬ 59 34 1 1 0":
+          - cell "‪May 17, 2026‬"
+          - cell "59"
+          - cell "34"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪May 24, 2026‬ 57 34 2 1 0":
+          - cell "‪May 24, 2026‬"
+          - cell "57"
+          - cell "34"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪May 31, 2026‬ 64 33 2 1 0":
+          - cell "‪May 31, 2026‬"
+          - cell "64"
+          - cell "33"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Jun 7, 2026‬ 68 33 1 1 0":
+          - cell "‪Jun 7, 2026‬"
+          - cell "68"
+          - cell "33"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Jun 14, 2026‬ 63 37 2 1 0":
+          - cell "‪Jun 14, 2026‬"
+          - cell "63"
+          - cell "37"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Jun 21, 2026‬ 61 34 2 1 0":
+          - cell "‪Jun 21, 2026‬"
+          - cell "61"
+          - cell "34"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Jun 28, 2026‬ 60 33 2 1 0":
+          - cell "‪Jun 28, 2026‬"
+          - cell "60"
+          - cell "33"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Jul 5, 2026‬ 65 36 2 1 1":
+          - cell "‪Jul 5, 2026‬"
+          - cell "65"
+          - cell "36"
+          - cell "2"
+          - cell "1"
+          - cell "1"
+        - row "‪Jul 12, 2026‬ 56 36 2 1 0":
+          - cell "‪Jul 12, 2026‬"
+          - cell "56"
+          - cell "36"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Jul 19, 2026‬ 55 35 2 1 0":
+          - cell "‪Jul 19, 2026‬"
+          - cell "55"
+          - cell "35"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Jul 26, 2026‬ 57 32 1 1 0":
+          - cell "‪Jul 26, 2026‬"
+          - cell "57"
+          - cell "32"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Aug 2, 2026‬ 58 37 1 1 0":
+          - cell "‪Aug 2, 2026‬"
+          - cell "58"
+          - cell "37"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Aug 9, 2026‬ 55 34 2 0 0":
+          - cell "‪Aug 9, 2026‬"
+          - cell "55"
+          - cell "34"
+          - cell "2"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 16, 2026‬ 53 35 2 1 0":
+          - cell "‪Aug 16, 2026‬"
+          - cell "53"
+          - cell "35"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Aug 23, 2026‬ 53 30 2 1 0":
+          - cell "‪Aug 23, 2026‬"
+          - cell "53"
+          - cell "30"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Aug 30, 2026‬ 48 33 1 1 0":
+          - cell "‪Aug 30, 2026‬"
+          - cell "48"
+          - cell "33"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Sep 6, 2026‬ 51 36 2 2 0":
+          - cell "‪Sep 6, 2026‬"
+          - cell "51"
+          - cell "36"
+          - cell "2"
+          - cell "2"
+          - cell "0"
+        - row "‪Sep 13, 2026‬ 43 30 2 1 0":
+          - cell "‪Sep 13, 2026‬"
+          - cell "43"
+          - cell "30"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Sep 20, 2026‬ 42 31 2 1 1":
+          - cell "‪Sep 20, 2026‬"
+          - cell "42"
+          - cell "31"
+          - cell "2"
+          - cell "1"
+          - cell "1"
+        - row "‪Sep 27, 2026‬ 43 34 2 1 0":
+          - cell "‪Sep 27, 2026‬"
+          - cell "43"
+          - cell "34"
+          - cell "2"
+          - cell "1"
+          - cell "0"
+        - row "‪Oct 4, 2026‬ 47 37 1 1 0":
+          - cell "‪Oct 4, 2026‬"
+          - cell "47"
+          - cell "37"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Oct 11, 2026‬ 53 30 1 1 0":
+          - cell "‪Oct 11, 2026‬"
+          - cell "53"
+          - cell "30"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Oct 18, 2026‬ 59 32 2 2 1":
+          - cell "‪Oct 18, 2026‬"
+          - cell "59"
+          - cell "32"
+          - cell "2"
+          - cell "2"
+          - cell "1"
+        - row "‪Oct 25, 2026‬ 80 35 1 1 0":
+          - cell "‪Oct 25, 2026‬"
+          - cell "80"
+          - cell "35"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 1, 2026‬ 81 32 1 1 0":
+          - cell "‪Nov 1, 2026‬"
+          - cell "81"
+          - cell "32"
+          - cell "1"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 8, 2026‬ 36 16 0 0 0":
+          - cell "‪Nov 8, 2026‬"
+          - cell "36"
+          - cell "16"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+- generic: ‪Nov 23 – 29, 2025‬
+- generic: Claude Code
+- generic: "5"
+- generic: MCP
+- generic: "25"
+- generic: agentic RAG
+- generic: "1"
+- generic: context engineering
+- generic: "1"
+- generic: KV cache
+- generic: "0"
+- generic: Compared breakdown by subregion
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic: Claude Code
+- generic: MCP
+- generic: agentic RAG
+- generic: context engineering
+- generic: KV cache
+- img "A chart."
+- text: Color intensity represents percentage of searches
+- link "LEARN MORE":
+  - /url: https://support.google.com/trends/answer/4355212
+- text: ▼
+- generic: "Sort:"
+- 'listbox "Sort by term: Interest for Claude Code"':
+  - generic: Interest for Claude Code
+  - generic: ▼
+- button "1 Nagaland":
+  - generic: "1"
+  - generic: Nagaland
+- button "2 Mizoram":
+  - generic: "2"
+  - generic: Mizoram
+- button "3 Sikkim":
+  - generic: "3"
+  - generic: Sikkim
+- button "4 Meghalaya":
+  - generic: "4"
+  - generic: Meghalaya
+- button "5 Manipur":
+  - generic: "5"
+  - generic: Manipur
+- button "Previous" [disabled]
+- text: Showing 1-5 of 32 subregions
+- button "Next"
+- generic: Claude Code
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore claude code ollama":
+  - link "1 claude code ollama Breakout":
+    - /url: /trends/explore?q=claude+code+ollama&date=today+12-m&geo=IN
+    - generic: "1"
+    - generic: claude code ollama
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore claude code video":
+  - link "2 claude code video Breakout":
+    - /url: /trends/explore?q=claude+code+video&date=today+12-m&geo=IN
+    - generic: "2"
+    - generic: claude code video
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore claude cowork":
+  - link "3 claude cowork Breakout":
+    - /url: /trends/explore?q=claude+cowork&date=today+12-m&geo=IN
+    - generic: "3"
+    - generic: claude cowork
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore how to get claude code for free":
+  - link "4 how to get claude code for free Breakout":
+    - /url: /trends/explore?q=how+to+get+claude+code+for+free&date=today+12-m&geo=IN
+    - generic: "4"
+    - generic: how to get claude code for free
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore claude code skill":
+  - link "5 claude code skill Breakout":
+    - /url: /trends/explore?q=claude+code+skill&date=today+12-m&geo=IN
+    - generic: "5"
+    - generic: claude code skill
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 25 queries
+- button "Next"
+- generic: MCP
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore antigravity mcp":
+  - link "1 antigravity mcp Breakout":
+    - /url: /trends/explore?q=antigravity+mcp&date=today+12-m&geo=IN
+    - generic: "1"
+    - generic: antigravity mcp
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore higgsfield mcp":
+  - link "2 higgsfield mcp Breakout":
+    - /url: /trends/explore?q=higgsfield+mcp&date=today+12-m&geo=IN
+    - generic: "2"
+    - generic: higgsfield mcp
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore meta mcp":
+  - link "3 meta mcp Breakout":
+    - /url: /trends/explore?q=meta+mcp&date=today+12-m&geo=IN
+    - generic: "3"
+    - generic: meta mcp
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore figma mcp antigravity":
+  - link "4 figma mcp antigravity Breakout":
+    - /url: /trends/explore?q=figma+mcp+antigravity&date=today+12-m&geo=IN
+    - generic: "4"
+    - generic: figma mcp antigravity
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore claude higgsfield mcp":
+  - link "5 claude higgsfield mcp Breakout":
+    - /url: /trends/explore?q=claude+higgsfield+mcp&date=today+12-m&geo=IN
+    - generic: "5"
+    - generic: claude higgsfield mcp
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 25 queries
+- button "Next"
+- generic: agentic RAG
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore nlp":
+  - link "1 nlp Breakout":
+    - /url: /trends/explore?q=nlp&date=today+12-m&geo=IN
+    - generic: "1"
+    - generic: nlp
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore llmops":
+  - link "2 llmops Breakout":
+    - /url: /trends/explore?q=llmops&date=today+12-m&geo=IN
+    - generic: "2"
+    - generic: llmops
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore llm evaluation":
+  - link "3 llm evaluation Breakout":
+    - /url: /trends/explore?q=llm+evaluation&date=today+12-m&geo=IN
+    - generic: "3"
+    - generic: llm evaluation
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore model context protocol":
+  - link "4 model context protocol Breakout":
+    - /url: /trends/explore?q=model+context+protocol&date=today+12-m&geo=IN
+    - generic: "4"
+    - generic: model context protocol
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore langchain and langgraph":
+  - link "5 langchain and langgraph Breakout":
+    - /url: /trends/explore?q=langchain+and+langgraph&date=today+12-m&geo=IN
+    - generic: "5"
+    - generic: langchain and langgraph
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 19 queries
+- button "Next"
+- generic: context engineering
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore agentic ai":
+  - link "1 agentic ai Breakout":
+    - /url: /trends/explore?q=agentic+ai&date=today+12-m&geo=IN
+    - generic: "1"
+    - generic: agentic ai
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore rag":
+  - link "2 rag Breakout":
+    - /url: /trends/explore?q=rag&date=today+12-m&geo=IN
+    - generic: "2"
+    - generic: rag
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore loop engineering":
+  - link "3 loop engineering Breakout":
+    - /url: /trends/explore?q=loop+engineering&date=today+12-m&geo=IN
+    - generic: "3"
+    - generic: loop engineering
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore harness engineering":
+  - link "4 harness engineering Breakout":
+    - /url: /trends/explore?q=harness+engineering&date=today+12-m&geo=IN
+    - generic: "4"
+    - generic: harness engineering
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore ai engineer":
+  - link "5 ai engineer Breakout":
+    - /url: /trends/explore?q=ai+engineer&date=today+12-m&geo=IN
+    - generic: "5"
+    - generic: ai engineer
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 13 queries
+- button "Next"
+- generic: KV cache
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore kv cache explained":
+  - link "1 kv cache explained +40%":
+    - /url: /trends/explore?q=kv+cache+explained&date=today+12-m&geo=IN
+    - generic: "1"
+    - generic: kv cache explained
+    - generic: +40%
+  - button "more_vert":
+    - generic: more_vert

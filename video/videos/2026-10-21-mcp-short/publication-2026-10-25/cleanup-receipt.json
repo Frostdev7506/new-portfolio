@@ -1,0 +1,465 @@
+{
+  "status": "complete",
+  "protected": {
+    "assets/audio/r2/narration.wav": "a1f898bbf98e50d74cc88e875b8f777a4140806b320f5fa4d740ccc54fe7da79",
+    "assets/audio/r3/music.wav": "d97f2b1664ad15d18fe38ad476200ca5bde75052e2bd69bad837f09e1e627d6b",
+    "assets/fonts/DMSans-Variable.ttf": "8cd08d97e89c24d0aa92edd2f0f4c8ee6195eee9b7c9f154865a58b02f0c1c0d",
+    "assets/fonts/JetBrainsMono-Medium.ttf": "3386a05f6ece969e4537de6be894170d20558e82f7d56c8c5d332972ef172160",
+    "assets/fonts/SpaceGrotesk-Variable.ttf": "acad6de1fc93436f5c0f1f4137751ef04f1aea3063e7036535970ffcfbd79f72",
+    "assets/gsap.min.js": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+    "assets/media-manifest.json": "6608416a03002fae08d272e8500158489cfcc415649cbdc1130dfa293b8d53df",
+    "assets/stills/anime-drstone-execute-result-poster.png": "5ec081591ce6a7e30c2143ef613e806b294c54f9314c2e29a4e82e25f3784535",
+    "assets/stills/anime-witch-hat-shared-interface-poster.png": "0978372f8c37414a30561efd247215e82e95d1a737b1312c0349993dc86cde9f",
+    "assets/stills/anime-witch-hat-success-reaction-poster.png": "c79b864a2a9faa2d1e7e7d1fe400947f55684fc1e1e445799985813978117cc0",
+    "assets/stills/jojo-yare-yare-daze-poster.png": "7c16d9f52b4af6f2f5771d7b32e5d699c3165cb21cc8e90a23f2eecad3a6322e",
+    "assets/video/anime-drstone-execute-result.mp4": "fc0a26f00f3446f14e3aef7f937d2fc73815808a7871f4eed7456dcb5bdd47c4",
+    "assets/video/anime-witch-hat-shared-interface.mp4": "05b590e2045e61b12b945f743fa0272b052f883f00a4cda249b959664733e808",
+    "assets/video/anime-witch-hat-success-reaction.mp4": "7783d7344961a0ecaa441f9a6153a77de72249d3c898a5a82bf7f4491cd35a5f",
+    "assets/video/jojo-yare-yare-daze.mp4": "d0714e5e01394b64b3db4e91e75bb56ba9ff1c3fe6fb50c087f22632014199e4",
+    "compositions/captions.html": "3914eb8ec3a811be4a4ae0b70abf478c36ee8a0a1a1f604d5e6872ea89c9c18f",
+    "compositions/cta.html": "1f3f8ccfd7cda47e01cad78962ff166bbff7a5ec942713ad54675e47038a966f",
+    "compositions/decision.html": "8c575928ad20bf2861a36dbe354db668c1688c7f31730132bba7dfd423d2cba7",
+    "compositions/direct.html": "408377299ea3ea728dff9733fa24318a9298d84be184cff5e0abee7da25f4114",
+    "compositions/hook.html": "1cf1f7431f30a1915071cdf1486947cb9d2b2c7a276288d6143a907eb8f10c9a",
+    "compositions/intro.html": "6099e68940205d59174b94f97ab3a898ba6aecc5bcedbf85b7ec5ca6c2e6b7b7",
+    "compositions/jojo.html": "8c215a880a8d02d92726eac82b54ba819ea7dafec867589eb5f9133873bc6baa",
+    "compositions/mcp.html": "a72d84703723272da38439763725970fae9ed0f4861c4c4daa2367318ff9010a",
+    "compositions/reaction-0.html": "a4b39a225794a14cd62360bbfcd5d214991023aabfb22d325ff2e4c29383c7a3",
+    "compositions/reaction-1.html": "31024efb51cff67a7634381b1d2d876a49389230e36606dcfe7d91ab50d9b2bc",
+    "compositions/reaction-2.html": "70fe82b8a3773dbd2f3aecb7a43d97711519a720666aa36b00336d27b59a7d82",
+    "compositions/sandbox.html": "bdbe5d4a93a8c38d1bb2f83b42c2ba0601f09fc58f3bb771a666cfd21d54c911",
+    "data/audio-timeline.json": "45e058388f6ac048ff4f213144250422af4ba050ac4b28ab242ac4989f2cd0da",
+    "data/edit-map.json": "0ddd6cac2894d120a02aaf471d929ab8be455a46deab3114e68fc0b9fdc8744e",
+    "index.html": "e171f0a9db604fbdff4ffcfab164522c78fcad4b6b51ac3a3e7754ba06abe123",
+    "scripts/build.py": "5d332cd683f3033098c2b01e484664f87fed636cbe6635b095b571772d355361",
+    "scripts/build_align_mix_r2.py": "bcb57353a8212e9b58d6a3d97f53deea10bdf73a9ed8dfbd5cb474379fc1bab2",
+    "scripts/build_jojo_music.py": "dcbe7ea389aaae1ce8db86f353d1787c53617edba261004e540d36c54d5e3473"
+  },
+  "candidates": [
+    {
+      "path": "review/first-pass/frame-08-at-144s.png",
+      "bytes": 23540,
+      "sha256": "cccad7d42fe6124bc388f921a3af56c4dc0ada5d6333112e934b259398a82303",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-08-at-144s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-07-at-130.2s.png",
+      "bytes": 115778,
+      "sha256": "ed5f73130ddebca073dbde6341b96d37d502c6c01fe80450280c00956927137d",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-07-at-130.2s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-06-at-117s.png",
+      "bytes": 102747,
+      "sha256": "a049e152754fe9ff60527a9ab9eaaaba25dc4e4baa9bd0749ee3e0c5227c75f2",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-06-at-117s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-03-at-30.8s.png",
+      "bytes": 108954,
+      "sha256": "83e95a5a08a2b23f84cec723426da56507cad893acaddf4d035032dd378099a2",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-03-at-30.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-02-at-8s.png",
+      "bytes": 77798,
+      "sha256": "ca783805747532e1a46db93134cfa910465b59edab0af1ba2a5852b26393b9a6",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-02-at-8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-01-at-4.5s.png",
+      "bytes": 55718,
+      "sha256": "cea80e5cc6e4c9ea10ee3ee9437c88340d5d9c3f4073565523d568f5e88ef628",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-01-at-4.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-05-at-96.5s.png",
+      "bytes": 116300,
+      "sha256": "1c0ac4980c40f04798c366c910211ea5b1be819c0c40f6218042768bcd55bb2c",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-05-at-96.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-00-at-1.5s.png",
+      "bytes": 66966,
+      "sha256": "78ebd5212c54fb9266927fad8c1774a0a9d836145b3fcfc7e9c1638bc7461556",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-00-at-1.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/first-pass/frame-04-at-61s.png",
+      "bytes": 125720,
+      "sha256": "f47b5ae62752f571841c3fabffddd69b5df609a545df6fc2ffb6497ce96d8cba",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/first-pass/frame-04-at-61s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-07-at-118.4s.png",
+      "bytes": 110563,
+      "sha256": "95f75a16de67e53af9f0ebb0c7a882b706331f672b0d47c37ceb99b6c79f9dde",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-07-at-118.4s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-02-at-8.7s.png",
+      "bytes": 73913,
+      "sha256": "547cae1719191cd8d8b4268f48b190fe4b03d182957d826f0a73b1a6569baa5c",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-02-at-8.7s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-08-at-131.5s.png",
+      "bytes": 122589,
+      "sha256": "d71534d339fc117631264501b5027c4ac606ef562b2127cb758382c4d3745db4",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-08-at-131.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-05-at-61s.png",
+      "bytes": 116084,
+      "sha256": "38a69f2c96d9060e0627d3f8e572f77248e7e36308b4aaad486b602da9fb60f3",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-05-at-61s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-06-at-98.8s.png",
+      "bytes": 123430,
+      "sha256": "c877f07f5b351266ab6a933454645d9d5700cadef9935215ccfdfa1a3a26d84c",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-06-at-98.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-04-at-44.5s.png",
+      "bytes": 117063,
+      "sha256": "63d07927e104915bed5472cc995ad17ab093193b76ce6f6c7cb32b85474ce04d",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-04-at-44.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-01-at-4.5s.png",
+      "bytes": 75076,
+      "sha256": "4ff439af115d54d0dc8b082c82b0538e8ef16d224890a9f7358dd4ce8a474844",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-01-at-4.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-10-at-144s.png",
+      "bytes": 23540,
+      "sha256": "cccad7d42fe6124bc388f921a3af56c4dc0ada5d6333112e934b259398a82303",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-10-at-144s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-09-at-139.5s.png",
+      "bytes": 96220,
+      "sha256": "6f720aecb2398f5eab06ad9b9fabcb20bf2b49c65f1d5b18f5cc36f49fc14d58",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-09-at-139.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-00-at-1.5s.png",
+      "bytes": 90767,
+      "sha256": "13e22f1a75048037b5fb967e91f03970ec6b517f6e61b2a9a2d0288f5277ac9e",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-00-at-1.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/current/frame-03-at-32.2s.png",
+      "bytes": 119681,
+      "sha256": "7c8d6b972fc3f72fc537595fd224ccf319d5eb863f678e767660f3ddfa935a16",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/current/frame-03-at-32.2s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-06-at-103.4s.png",
+      "bytes": 462013,
+      "sha256": "234c759bbdca645866c508c798fb6b66bd02fcbaac22dd32e5f5a3a1b0fbac86",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-06-at-103.4s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-05-at-101.5s.png",
+      "bytes": 115933,
+      "sha256": "2256cc9af15c47c8f31047f1955d5f44979a5ef18e8c8f3e717837a1dc056bb2",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-05-at-101.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-02-at-54.5s.png",
+      "bytes": 140356,
+      "sha256": "badd692db0ec546414220cce47e70ccfa54ad9c2d30c33bdb41d9d7f58623ddc",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-02-at-54.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-07-at-124.9s.png",
+      "bytes": 121465,
+      "sha256": "d4d29a957a1134276ae3c6b548bcfd82ed0de68741e4e69527ac80f92ac1d836",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-07-at-124.9s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-00-at-0s.png",
+      "bytes": 17534,
+      "sha256": "3dbff2e2e7d9825acad7ef23eb44c37b51d318f341696a84d28ed6d9b35fff17",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-00-at-0s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-03-at-65.8s.png",
+      "bytes": 150664,
+      "sha256": "af5ebc359f47617d297539643becf7806a429581fdbff6945b3875788c0029de",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-03-at-65.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-01-at-37.8s.png",
+      "bytes": 531981,
+      "sha256": "058c92bb3a223d92385398eb4c0074485ed5d06e2235102b23e219af75992def",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-01-at-37.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-08-at-141.5s.png",
+      "bytes": 116138,
+      "sha256": "f34d008ce345856dd03441554656ae8090ab298e44f3b66b9df7469f480cd9e2",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-08-at-141.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/last-pass/frame-04-at-70.1s.png",
+      "bytes": 725050,
+      "sha256": "65d26192c724eba795de0f6ee76bd72e411c4635f1360470456447b801701cf0",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/last-pass/frame-04-at-70.1s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-08-at-60.5s.png",
+      "bytes": 84051,
+      "sha256": "091f37de483e2ddef05005976ff152f80dbdbe246d673c7180af3b5ff91cbb75",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-08-at-60.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-01-at-9.8s.png",
+      "bytes": 82824,
+      "sha256": "0afe83f657c9e5ae1df9f7c0029ec8c08e2c1061bd9c1c0776fc0604cc31aa86",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-01-at-9.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-04-at-33.8s.png",
+      "bytes": 75433,
+      "sha256": "2d20e0cfa20e6325974d83ac13d695534cae1a2844d155997c2830ade5aeccc2",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-04-at-33.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-05-at-37.8s.png",
+      "bytes": 97621,
+      "sha256": "a60018ac750d0aaec97a561fd95d01a44426dec01038586ab57207ec3ba6114b",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-05-at-37.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-09-at-62.2s.png",
+      "bytes": 72116,
+      "sha256": "6d92a87aefd1007e91d6d703dc87f6affb036c881fa22fc6d7d8ef69b5aa712e",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-09-at-62.2s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-03-at-22.8s.png",
+      "bytes": 86200,
+      "sha256": "03d0e399b69aea94aac619298f4f32319d9e7533283e0b489518c2c6e422830c",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-03-at-22.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-11-at-78s.png",
+      "bytes": 23540,
+      "sha256": "ed5f19fc723b62ba6886e2dcaaad228b194f5c11d8eef5791808655da51d462b",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-11-at-78s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-06-at-48.8s.png",
+      "bytes": 58125,
+      "sha256": "6fab14359231213197357742599a7b728a6f2df4d86ab8a11aaeb550aae572fa",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-06-at-48.8s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-10-at-71s.png",
+      "bytes": 59754,
+      "sha256": "bbd8a7ad380f22b99abc4147a24661a6ec13b01bde5821abe77d82d21112c1d2",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-10-at-71s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-07-at-54.2s.png",
+      "bytes": 620968,
+      "sha256": "d1853427f62f920f5f8144abac8150d38580a2593950efe346964537e7ffa9b9",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-07-at-54.2s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-00-at-1.5s.png",
+      "bytes": 86814,
+      "sha256": "38f2beebe8a76095041c676141ba1ebf67ce0d35cb432915de8d03eda076dd88",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-00-at-1.5s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r2/frame-02-at-18.2s.png",
+      "bytes": 63014,
+      "sha256": "f28bd5c378f64f89a5b1ca5da0bea31f7027c7be8884105d09fad45776f091b8",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r2/frame-02-at-18.2s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r3/frame-06-at-25s.png",
+      "bytes": 86634,
+      "sha256": "f86984e3ec2a40716058c84615abca302e9e3ea6642dc2b8d1a388db474b7c83",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r3/frame-06-at-25s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r3/frame-04-at-9.82s.png",
+      "bytes": 10225,
+      "sha256": "08db657b21710f6afbf62d5bac0d4a843a1c5fd7907068fed7aabdaa9b972cac",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r3/frame-04-at-9.82s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r3/frame-03-at-9.78s.png",
+      "bytes": 544297,
+      "sha256": "62d01ba789b3cb1341a937077096e20d088be6b370cf51a878b9a502ebf7d664",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r3/frame-03-at-9.78s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r3/frame-07-at-75s.png",
+      "bytes": 57983,
+      "sha256": "a1299d14c797f6e67d475f86bd6c460e32bd8f1523fbd4e99d885d42fe855f5c",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r3/frame-07-at-75s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r3/frame-05-at-12s.png",
+      "bytes": 46270,
+      "sha256": "fbc6d1b458318fda4928943d0068f5428bcd47b97fa876064c708499281030f5",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r3/frame-05-at-12s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r3/frame-00-at-6.18s.png",
+      "bytes": 68036,
+      "sha256": "c97a45e1af37d66109c1b8f9a37e18c6c97c8c579aa7cbf8040e351e8ec22449",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r3/frame-00-at-6.18s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/r3/frame-01-at-6.22s.png",
+      "bytes": 518577,
+      "sha256": "7c7256fbc9d90aaf472c1285c5148fe1c380c61e6d8d1a7ff3f4b9bcbd6d6ea8",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/r3/frame-01-at-6.22s.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-36.png",
+      "bytes": 124855,
+      "sha256": "671416c82868e3b3b4e1bc62e5477f640436eca91b236cec34e785c68eb857b7",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-36.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-22.png",
+      "bytes": 92164,
+      "sha256": "a2dad4fcd0de729a5e9ebde3a76848e728be1c4668f2b09635f8ab213411d699",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-22.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-82.png",
+      "bytes": 51122,
+      "sha256": "9f089db87a6cf49c0d4b8771ef5162d72d1ba725c854d14b5d516bfcdcf4d6f2",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-82.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-1.5.png",
+      "bytes": 169736,
+      "sha256": "04b9e685b279a17b94c2b3c2638fc5727fbbc51faed78834b774f13bff05cc5f",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-1.5.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-51.png",
+      "bytes": 112819,
+      "sha256": "560789f7f28e848224f9a8989f5333ae5dcd3b87cd48647a5623e58c1a83a3da",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-51.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-75.png",
+      "bytes": 82257,
+      "sha256": "8ba8bc9727b1840ba5b27744f51d3fd823030954b0479f13878b2557f7e6e08a",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-75.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-66.png",
+      "bytes": 122367,
+      "sha256": "fa325f0750bf2de79872f5f9ba635efda23ef2305a57369a81260917f15617ba",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-66.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-4.8.png",
+      "bytes": 114919,
+      "sha256": "ea1f0306e5249466c25a4b3750f8189c16f107e29c84d39e2cda2595e8c93e52",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-4.8.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-8.png",
+      "bytes": 559046,
+      "sha256": "18e6afd7ad1ce37e8480ec5036c39187c6fb20ec92ab39e67b88feb90c174418",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-8.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "review/export-r3/frame-13.png",
+      "bytes": 132185,
+      "sha256": "2ca04e81d078b9c4e9e998feea4c279adf4b768c6ddbcdabce1aa9693bd63cee",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/review/export-r3/frame-13.png",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    },
+    {
+      "path": "exports/day10-api-sandbox-mcp-r3.mp4",
+      "bytes": 10747964,
+      "sha256": "119b31233a6711bff499f6ddfa8eca3f93591c9eae10e42d64206f71053e7b84",
+      "quarantine": "/private/tmp/day10-upload-cleanup-20261025/exports/day10-api-sandbox-mcp-r3.mp4",
+      "reason": "Uploaded export or generated individual review still; compact contact sheets/current caption proof retained."
+    }
+  ],
+  "bytes": 19295497,
+  "files": 59,
+  "publication": "https://www.youtube.com/shorts/BhYEjyvxyXo",
+  "scope": "Exact render and review files only; all sources, models, original media/history, contactsheets, current caption proof and selected cover retained.",
+  "deletedFiles": 59,
+  "deletedLogicalBytes": 19295497,
+  "freeDiskDeltaMeasured": false,
+  "protectedHashesUnchanged": true,
+  "rebuildPassed": true,
+  "postCleanupCheck": "Zero errors/warnings; browser ran.",
+  "representativeFrameAt8s": "Pixel-identical to protected pre-cleanup PNG.",
+  "removedExportIsHistorical": true
+}

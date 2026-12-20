@@ -1,0 +1,3373 @@
+{
+  "createdAt": "2026-10-11T12:18:48.580401+00:00",
+  "status": "complete",
+  "authorization": "User requested old video asset deletion, retaining latest export and its files; standing cleanup after each verified export.",
+  "project": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion",
+  "retainedPolicy": "Latest v10 MP4, v2 thumbnail, editable source and installed dependencies, current mounted assets/fonts, original recording plus corrected WAV container, current voice/music masters, source music and license evidence, approved script and lightweight processing/verification records.",
+  "excluded": "Unrelated Downloads, other video projects, .git, installed node_modules, credentials and shared caches.",
+  "note": "Historical JSON/settings retain provenance of removed intermediates; rerender uses retained final stems. Cleanup uses unlink, not Trash. Allocated bytes removed do not measure APFS free-space changes or snapshots.",
+  "protectedFiles": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v4/kv-cache-whistle-traffic-reduced-v4.mp3",
+      "bytes": 2223981,
+      "sha256": "c32d0f526d2a1892eba6ba252e281bba16b9ab3d9a106a464e6be57eed0bd811"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v4/kv-cache-whistle-traffic-reduced-v4.wav",
+      "bytes": 13334502,
+      "sha256": "6d9ffd9ae1abc9aafdf91e93b502f1dcb49a66f436eff9b3e757bfd226b58e9c"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v4/noise-band-verification.json",
+      "bytes": 3345,
+      "sha256": "167c0a54ae22918f60aa0e97ed6fb5ea612775826a9ef605d4a40a6ce6382018"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v4/verification.json",
+      "bytes": 8119,
+      "sha256": "5c168358b0ce528b29e75e825440c9d782d545f46398ab1d414ed2598b2fb855"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/bed-verification.log",
+      "bytes": 157551,
+      "sha256": "2eb5c5d2287e9f95c942c167ef2b4c22d7880295984b7896c9089b37f2c755d5"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/build-bed.log",
+      "bytes": 1250,
+      "sha256": "e0426ee9ea13f30595fb2344156ac54956497c166e1b453162d5d81e0d4e7ea5"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/build-bed.sh",
+      "bytes": 775,
+      "sha256": "4ebbf0615de4bd2e757973ab91f24c9cb94f29e5cb7091442289712c6a1093f8"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/combined-measure.log",
+      "bytes": 146733,
+      "sha256": "9548c2e05c2d1b7b59235c596713d2287617a10c05b988fee83e2ca7c374de0d"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/download-page.html",
+      "bytes": 2684,
+      "sha256": "070a988e80085fe6da2c27cd135de608b505f3565bd8aa243946a0f30858b83d"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/license-controller-source.js",
+      "bytes": 302524,
+      "sha256": "d9f45ca0bf011d36f5a76aa7c113af5f12082d8664c70dc61f488c84e84ba4be"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/license-page.html",
+      "bytes": 62314,
+      "sha256": "bec7686fba83604a054737c4be1fcdb5ec952dc6fa8ca29c654ad22793577675"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/music-faq-page.html",
+      "bytes": 255965,
+      "sha256": "de373982b8d02e5a7c5c8aaaf123d0301159e2a08eddd5edb78edb0a799615f7"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/music-free-license.html",
+      "bytes": 2268,
+      "sha256": "723e4bd4673eeb125480d8d44c11eb591a0391332838485783c9e9928d487177"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/music-free-license.txt",
+      "bytes": 1028,
+      "sha256": "182b0a0dc202ca0cf771d489a28b6adb1a0651801c8756646648e925a2e65a53"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/music-measurement.log",
+      "bytes": 1498,
+      "sha256": "4b18e86cc5f5c8960799f58c3edbd493009c67fda299c766b678c59dabc314ea"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/pilates-and-yoga-arulo-source.mp3",
+      "bytes": 3074551,
+      "sha256": "64e6a40e89a30fe78079b0b5b812461aff0e19c04d0506a70ecabc6c7a662ac1"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/provenance.json",
+      "bytes": 3818,
+      "sha256": "0dec7fa72ea7a3c25242f5c2027d71574843142ff4e021f979f08077c38e2a00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/source-page.html",
+      "bytes": 277434,
+      "sha256": "613e9136c76639b9c785141d76875439a012ae06d879f9e3da36880b6c59ea4c"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v9/build-bed.log",
+      "bytes": 1353,
+      "sha256": "cb69b9e21798e0b3aa9b8e309e4949f90d92b7ca00b11b10d21bb8af1f0274de"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v9/build-bed.sh",
+      "bytes": 787,
+      "sha256": "cc1a57e803a231999ffefeb8e57c9e5667a301a368067e4a78ac74734823cc7a"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v9/combined-measure.log",
+      "bytes": 146820,
+      "sha256": "25101408443aae874f39077322ceb5ec6292e590a0153336d42779f6fed66c4e"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v9/kv-cache-bgm-v9-ducked.wav",
+      "bytes": 26668902,
+      "sha256": "731c101944304511b72be9fe22c8a4205744cacfc3e23bc24378ef042acc2284"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v9/provenance.json",
+      "bytes": 1700,
+      "sha256": "7a0d83b63dbdf5958f4163338a01f66d74c9832da83a2bffcc1823397e8dec81"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/source/container-correction.json",
+      "bytes": 661,
+      "sha256": "84e5e059b00f26ea82e9cd69b524e93940d9a7516e60adc1c4b59c8a533283fc"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/source/kv-cache-voice-original.wav",
+      "bytes": 22085676,
+      "sha256": "364714f1648fc00675e84102205c713e3d517e6ced8e9d16dce701f44df1e1ac"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/source/kv-cache-voice-source.wav",
+      "bytes": 22085676,
+      "sha256": "e4d1c4ce403764f58bbe5925954416bf7291a9e3dd0503c0b2097d4d489e0e96"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/source/original-probe.json",
+      "bytes": 1395,
+      "sha256": "90555b1360b3033010a8922515fb0b1cdb51195bd118a83325d4ef18c65d2f55"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/source/provenance.json",
+      "bytes": 365,
+      "sha256": "81a75739d80d228b427ae64c87485cacaef9311c8a1c31ddd790f3d14b90e7e7"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio-prep/video-sync-v9.json",
+      "bytes": 4270,
+      "sha256": "8d372f1baaddcddf4b70c7069713637bf6b054b9fe50578edac152d16b1df037"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/motion-prep/verify-export-v10.py",
+      "bytes": 4086,
+      "sha256": "5b0ad5b53e8388309e74b8661bc7f0e6514fe43a2187fbc850de9c272b6547c8"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/motion-prep/verify-v10.cjs",
+      "bytes": 6714,
+      "sha256": "90bdc76df45429d0c1f38a564e6d8eab2cf52bc27e83974698e8a932acd07997"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/narration-recording-draft.txt",
+      "bytes": 1211,
+      "sha256": "5a38a5c8558325485b0b45a14ea1f2f21693965f356a16af71e6e01bb9013662"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/narration-user-final-2026-10-11.md",
+      "bytes": 1215,
+      "sha256": "de90889c28c1849cd9bc28096aed398ad1b9ac7600e69a0a3bd40787e5579f3b"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/ai-engineering-day-1-kv-caching-v10.mp4",
+      "bytes": 6719410,
+      "sha256": "12456e359a6af6e5b9c8b661ea79fdbd99a56b5d4077446abadc75f2193e05b1"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/kv-caching-thumbnail-v2.png",
+      "bytes": 1883285,
+      "sha256": "72c7ad847ee37c2857fd2a736e8bb3ae9a0289d365dafab4e04722c5856ddf07"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/package-lock.json",
+      "bytes": 191978,
+      "sha256": "0bfbcc70c235ed2d5609314b443792b554a05526f13d188db14dc02c48a7af39"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/package.json",
+      "bytes": 836,
+      "sha256": "0efd8c040b2c182b9bd0f61f5ed1d6df24e367fa71f163102a3c04ac30f0292b"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/assets/email-envelope-v4.png",
+      "bytes": 1312376,
+      "sha256": "ecb959ff7b9af78473393de3af585174b898be7eb43aa964cbcc6b5a9e1eefa6"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/assets/email-envelope-v4.provenance.md",
+      "bytes": 2780,
+      "sha256": "6715d8791eb522e8c7402b978561301e02ddc1c1d3cc2b53a8682fd63d036107"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/audio/kv-cache-bgm-v9-ducked.wav",
+      "bytes": 26668902,
+      "sha256": "731c101944304511b72be9fe22c8a4205744cacfc3e23bc24378ef042acc2284"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+      "bytes": 13334502,
+      "sha256": "6d9ffd9ae1abc9aafdf91e93b502f1dcb49a66f436eff9b3e757bfd226b58e9c"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/fonts/PROVENANCE.md",
+      "bytes": 561,
+      "sha256": "5572da273601197294710ecaf3766742ab5072e642bf21972689213a2e88a156"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/recording/script.json",
+      "bytes": 3867,
+      "sha256": "38052a78286f50fe179c61ababa926df7f3eafa2162738dd5ef39e8e6042b5d8"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/recording/teleprompter.html",
+      "bytes": 13408,
+      "sha256": "379bc1c21864b043ef0477cab8fde4ba7ae411bad9ec96790e620786fbefb277"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/recording/verification.json",
+      "bytes": 683,
+      "sha256": "b3a5675c2597161781659bd915c7119f68d22accbda22856547437b12a0d163f"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/remotion.config.ts",
+      "bytes": 332,
+      "sha256": "680114316c3f433b7ebee0f4badbedd162661ea7f86bfae17a8956dbf13f9629"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/Composition.tsx",
+      "bytes": 338,
+      "sha256": "06ca3d2e3489eb6928cbf2e8e890a548a426f2f9a166de035da196efa1c4de94"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/EmailNarration.tsx",
+      "bytes": 12793,
+      "sha256": "69dc5ba9da0e531ad5927cdb1098050b8abed3e6c321eee75c9b29c8e8cfc3a2"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/InferenceTradeoff.tsx",
+      "bytes": 8580,
+      "sha256": "05b98173b68d3bce3fe95d94159e055015b25c3c26de8ba02607bcdb50490f15"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/IntroMotion.tsx",
+      "bytes": 8118,
+      "sha256": "7089fd5e7da571d9bed433fa4a6b9f3b6155fc01204674c48cada141a895d14a"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/KVCacheMotion.tsx",
+      "bytes": 1625,
+      "sha256": "271f672aa9cbc17ea7f678bfa770901694a18e6680c1c6d97569a560bbf3dc6a"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/Root.tsx",
+      "bytes": 152,
+      "sha256": "7989669de8801ac90f2b40b57bbf4494c775a4fa15e556bcb4949d98fcbd6bbe"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/Stage.tsx",
+      "bytes": 837,
+      "sha256": "aaa874823edd1b890f3de0673952e1baac914ab0a42d103274439e1a3c4d3f1d"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/fonts.ts",
+      "bytes": 330,
+      "sha256": "f4721576fea9896882bf6dfbf7bd93a560951d5dc9874b1f105ee6cd60b4ea76"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/index.ts",
+      "bytes": 109,
+      "sha256": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/narration.ts",
+      "bytes": 1475,
+      "sha256": "acf2396e82f4f78e3fbf180a458ad83219c2ee3f5149c695541fc09e042911fe"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/src/timing.ts",
+      "bytes": 969,
+      "sha256": "605e8aafc673da90eb4edc005069c6d9a60464c04119315865d3648dc85b6025"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/tsconfig.json",
+      "bytes": 368,
+      "sha256": "a6fbcf514dbfd3d116c3f7f78b72949c8c2ff45bdbe17aeff4c97e16bc1327fa"
+    },
+    {
+      "path": "/Users/neeraj/Downloads/ai-engineering-day-1-kv-caching-v10.mp4",
+      "bytes": 6719410,
+      "sha256": "12456e359a6af6e5b9c8b661ea79fdbd99a56b5d4077446abadc75f2193e05b1"
+    },
+    {
+      "path": "/Users/neeraj/Downloads/kv-caching-thumbnail-v2.png",
+      "bytes": 1883285,
+      "sha256": "72c7ad847ee37c2857fd2a736e8bb3ae9a0289d365dafab4e04722c5856ddf07"
+    }
+  ],
+  "files": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/701.bundle.js",
+      "bytes": 721409,
+      "allocatedBytes": 724992,
+      "mtimeNs": 1791717275716796151,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.755359+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/303.bundle.js",
+      "bytes": 693899,
+      "allocatedBytes": 696320,
+      "mtimeNs": 1791717275716462566,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.756008+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/590.bundle.js",
+      "bytes": 159018,
+      "allocatedBytes": 159744,
+      "mtimeNs": 1791717275715980981,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.756555+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/333.bundle.js.map",
+      "bytes": 105986,
+      "allocatedBytes": 106496,
+      "mtimeNs": 1791717275714375642,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.756867+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/444.bundle.js",
+      "bytes": 13587,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791717275714364142,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.757077+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/701.bundle.js.map",
+      "bytes": 755198,
+      "allocatedBytes": 757760,
+      "mtimeNs": 1791717275715024936,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.757353+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/967.bundle.js",
+      "bytes": 30709,
+      "allocatedBytes": 32768,
+      "mtimeNs": 1791717275714399976,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.757654+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/946.bundle.js.map",
+      "bytes": 12120,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791717275715104395,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.757828+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/590.bundle.js.map",
+      "bytes": 177944,
+      "allocatedBytes": 180224,
+      "mtimeNs": 1791717275714396684,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.758086+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/444.bundle.js.map",
+      "bytes": 12119,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791717275716693150,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.758301+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/207.bundle.js",
+      "bytes": 524239,
+      "allocatedBytes": 524288,
+      "mtimeNs": 1791717275716494025,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.758625+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/946.bundle.js",
+      "bytes": 13439,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791717275716078482,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.758688+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/favicon.ico",
+      "bytes": 104640,
+      "allocatedBytes": 131072,
+      "mtimeNs": 1791717276521870449,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.758872+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/881.bundle.js.map",
+      "bytes": 319652,
+      "allocatedBytes": 323584,
+      "mtimeNs": 1791717275716142315,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759057+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/168.bundle.js",
+      "bytes": 7517,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791717275715648688,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759127+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/index.html",
+      "bytes": 5842,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791717276516006512,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759183+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/207.bundle.js.map",
+      "bytes": 616337,
+      "allocatedBytes": 618496,
+      "mtimeNs": 1791717275716144773,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759376+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/bundle.js.map",
+      "bytes": 1498129,
+      "allocatedBytes": 1499136,
+      "mtimeNs": 1791717275715095145,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759443+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/168.bundle.js.map",
+      "bytes": 7160,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791717275714855727,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759711+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/656.bundle.js.map",
+      "bytes": 8120,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791717275715645063,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759766+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/244.bundle.js",
+      "bytes": 190,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275714850894,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759823+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/90.bundle.js.map",
+      "bytes": 1881,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275715641772,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.759878+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/303.bundle.js.map",
+      "bytes": 758565,
+      "allocatedBytes": 761856,
+      "mtimeNs": 1791717275715771856,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.760068+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/700.bundle.js",
+      "bytes": 155169,
+      "allocatedBytes": 155648,
+      "mtimeNs": 1791717275716079857,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.760329+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/244.bundle.js.map",
+      "bytes": 295,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275716214732,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.760391+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/585.bundle.js",
+      "bytes": 494148,
+      "allocatedBytes": 495616,
+      "mtimeNs": 1791717275716455983,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.760584+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/972.bundle.js",
+      "bytes": 6552584,
+      "allocatedBytes": 6553600,
+      "mtimeNs": 1791717275732050286,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.761452+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/972.bundle.js.map",
+      "bytes": 7451518,
+      "allocatedBytes": 7454720,
+      "mtimeNs": 1791717275732318912,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.762461+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/bundle.js",
+      "bytes": 1320912,
+      "allocatedBytes": 1323008,
+      "mtimeNs": 1791717275717098860,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.762735+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/90.bundle.js",
+      "bytes": 1987,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275716280691,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.762812+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/689.bundle.js",
+      "bytes": 999406,
+      "allocatedBytes": 999424,
+      "mtimeNs": 1791717275716612275,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763054+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/881.bundle.js",
+      "bytes": 317316,
+      "allocatedBytes": 319488,
+      "mtimeNs": 1791717275715144895,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763222+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/967.bundle.js.map",
+      "bytes": 26918,
+      "allocatedBytes": 28672,
+      "mtimeNs": 1791717275715145853,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763298+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/889.bundle.js",
+      "bytes": 56920,
+      "allocatedBytes": 57344,
+      "mtimeNs": 1791717275716280816,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763368+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/184.bundle.js",
+      "bytes": 190,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275714998353,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763441+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/92.bundle.js.map",
+      "bytes": 53288,
+      "allocatedBytes": 57344,
+      "mtimeNs": 1791717275715977690,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763519+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/889.bundle.js.map",
+      "bytes": 52769,
+      "allocatedBytes": 53248,
+      "mtimeNs": 1791717275716211649,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763599+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/184.bundle.js.map",
+      "bytes": 294,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275716225815,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763666+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/345.bundle.js",
+      "bytes": 190,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275714894394,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.763723+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/689.bundle.js.map",
+      "bytes": 1917638,
+      "allocatedBytes": 1921024,
+      "mtimeNs": 1791717275716731400,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.764084+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/585.bundle.js.map",
+      "bytes": 535907,
+      "allocatedBytes": 536576,
+      "mtimeNs": 1791717275714898519,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.764442+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/345.bundle.js.map",
+      "bytes": 294,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275714234767,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.764650+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/92.bundle.js",
+      "bytes": 45426,
+      "allocatedBytes": 49152,
+      "mtimeNs": 1791717275714939811,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.764884+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/656.bundle.js",
+      "bytes": 8075,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791717275714851394,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.764952+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/700.bundle.js.map",
+      "bytes": 151366,
+      "allocatedBytes": 151552,
+      "mtimeNs": 1791717275714407059,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.765255+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/275.bundle.js.map",
+      "bytes": 280,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275715137895,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.765323+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/275.bundle.js",
+      "bytes": 190,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717275715946940,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.765384+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/333.bundle.js",
+      "bytes": 98892,
+      "allocatedBytes": 102400,
+      "mtimeNs": 1791717275716211440,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.766395+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/897.bundle.js.map",
+      "bytes": 654243,
+      "allocatedBytes": 655360,
+      "mtimeNs": 1791717275716338399,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.766578+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/897.bundle.js",
+      "bytes": 327312,
+      "allocatedBytes": 327680,
+      "mtimeNs": 1791717275715142853,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.766896+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/audio/kv-cache-bgm-v8-ducked.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 27328512,
+      "mtimeNs": 1791717276216031068,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.771656+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/audio/kv-cache-soft-music-v2.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 27328512,
+      "mtimeNs": 1791717276452930505,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.779723+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/audio/kv-cache-natural-voice-v2.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13697024,
+      "mtimeNs": 1791717276336252897,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.782841+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/audio/kv-cache-background-reduced-v3.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13697024,
+      "mtimeNs": 1791717276042443224,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.785178+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/audio/kv-cache-bgm-v7-ducked.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 27328512,
+      "mtimeNs": 1791717276143323361,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.789534+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/audio/kv-cache-bgm-v9-ducked.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 27328512,
+      "mtimeNs": 1791717276300278774,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.794407+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13697024,
+      "mtimeNs": 1791717276492348931,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.797459+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791717276508107402,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.797556+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/fonts/PROVENANCE.md",
+      "bytes": 561,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717276506746189,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.797627+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "allocatedBytes": 131072,
+      "mtimeNs": 1791717276511205704,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.797906+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/assets/email-envelope-v4.png",
+      "bytes": 1312376,
+      "allocatedBytes": 2162688,
+      "mtimeNs": 1791717276004414719,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798107+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/build/public/assets/email-envelope-v4.provenance.md",
+      "bytes": 2780,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717276006852935,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798181+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v1/README.md",
+      "bytes": 3056,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648269551443512,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798256+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v1/verification.json",
+      "bytes": 2085,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648269547544789,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798315+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v1/KVCacheMotion.tsx",
+      "bytes": 13543,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791648269545439072,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798502+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v1/narration.txt",
+      "bytes": 553,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648269549531671,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798559+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v7-audio-source/KVCacheMotion.tsx.txt",
+      "bytes": 1606,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791715893421185334,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798751+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v7-audio-source/video-sync-v7.json",
+      "bytes": 2844,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791715893424147968,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.798913+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v6-audio-source/video-sync-v6.json",
+      "bytes": 4998,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791715014197065088,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.799108+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v5-silent-source/README.md",
+      "bytes": 260,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791714424452556759,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.800555+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-125-word-draft/narration-recording-draft.txt",
+      "bytes": 755,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791707353630750878,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.800806+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-125-word-draft/recording-guide.md",
+      "bytes": 2174,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791707353631456922,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.800881+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-125-word-draft/voiceover-review.json",
+      "bytes": 1108,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791707353630883670,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.800943+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-237-word-draft/narration-recording-draft.txt",
+      "bytes": 1429,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791709028506202303,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.801110+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-237-word-draft/recording-guide.md",
+      "bytes": 1991,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791709118005375750,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.801275+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-237-word-draft/voiceover-review.json",
+      "bytes": 3921,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791709118004567204,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.801334+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-131-word-draft/narration-recording-draft.txt",
+      "bytes": 802,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791708023989680083,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.801518+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-131-word-draft/recording-guide.md",
+      "bytes": 1762,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791708089974965846,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.801679+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-131-word-draft/voiceover-review.json",
+      "bytes": 2300,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791708089974472760,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.801743+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/audio-plan.json",
+      "bytes": 4557,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791648908359196997,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.801983+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/README.md",
+      "bytes": 5692,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791648908400597870,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802042+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/recording-guide.md",
+      "bytes": 1828,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648883143663933,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802200+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/narration-v2.txt",
+      "bytes": 918,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648361911441484,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802256+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/verification.json",
+      "bytes": 4152,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791648695887340128,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802313+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/narration.txt",
+      "bytes": 918,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648635807997934,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802370+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v8-audio-source/KVCacheMotion.tsx.txt",
+      "bytes": 1611,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791716336255209326,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802441+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v8-audio-source/video-sync-v8.json",
+      "bytes": 4150,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791716336257574916,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802632+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/audio-plan.json",
+      "bytes": 6528,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791650530564068010,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.802949+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/README.md",
+      "bytes": 5086,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791650683973808697,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.803150+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/recording-guide.md",
+      "bytes": 2029,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791650589255689403,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.803332+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/verification.json",
+      "bytes": 5869,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791650657454393995,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.803405+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/narration.txt",
+      "bytes": 546,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649855443758303,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.803486+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/skill-research.md",
+      "bytes": 2433,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791650642414252607,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.803551+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/audio-plan.json",
+      "bytes": 5745,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791649900527549107,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.803907+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/README.md",
+      "bytes": 4975,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791649993827044869,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804089+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/recording-guide.md",
+      "bytes": 1705,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649956723732499,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804158+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/narration-v3.txt",
+      "bytes": 546,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649855443925012,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804222+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/verification.json",
+      "bytes": 4447,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791649984248108609,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804394+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/narration.txt",
+      "bytes": 546,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649855443758303,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804459+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/narration-recording-draft.txt",
+      "bytes": 1057,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791711519198989849,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804530+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/recording-guide.md",
+      "bytes": 1681,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791711554927464598,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804775+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/voiceover-review.json",
+      "bytes": 3043,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791711554925878882,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804840+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/narration-user-final-2026-10-11.md",
+      "bytes": 1061,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791711519198691347,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.804997+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/narration-recording-draft.txt",
+      "bytes": 1548,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791710224178773341,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805064+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/recording-guide.md",
+      "bytes": 1672,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791710297068741174,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805121+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/voiceover-review.json",
+      "bytes": 2936,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791710297067788252,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805177+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/narration-user-final-2026-10-11.md",
+      "bytes": 1563,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791710224178240963,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805235+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-174-word-draft/narration-recording-draft.txt",
+      "bytes": 1084,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791707503796325486,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805298+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-174-word-draft/recording-guide.md",
+      "bytes": 1675,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791707503796945905,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805360+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-174-word-draft/voiceover-review.json",
+      "bytes": 2120,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791707503796511945,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805430+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v9-motion-source/narration.ts.txt",
+      "bytes": 1475,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791717029940392804,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805492+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v9-motion-source/InferenceTradeoff.tsx.txt",
+      "bytes": 8580,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791717029938183880,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805681+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v9-motion-source/EmailNarration.tsx.txt",
+      "bytes": 10373,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791717029935567579,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.805949+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-174-word-draft/audio-prep/audio-plan.json",
+      "bytes": 7897,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791707503796752696,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.806119+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/recording/script.json",
+      "bytes": 5161,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791710224178456214,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.806305+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/recording/teleprompter.html",
+      "bytes": 14330,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791710282234413423,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.806503+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/recording/verification.json",
+      "bytes": 717,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791710303642574864,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.806583+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-248-word-draft/audio-prep/audio-plan.json",
+      "bytes": 13196,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791710297068496673,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.806782+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/recording/script.json",
+      "bytes": 3669,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791711519198924765,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.806850+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/recording/teleprompter.html",
+      "bytes": 13210,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791711519199446185,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.806992+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/recording/verification.json",
+      "bytes": 683,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791711546515854302,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807060+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-173-word-draft/audio-prep/audio-plan.json",
+      "bytes": 10718,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791711554926469135,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807224+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/src/fonts.ts",
+      "bytes": 330,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791647656313266507,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807284+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/src/Composition.tsx",
+      "bytes": 271,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649806595543544,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807345+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/src/Root.tsx",
+      "bytes": 152,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1790687701000000000,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807402+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/src/index.ts",
+      "bytes": 109,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1790687701000000000,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807457+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/src/KVCacheMotion.tsx",
+      "bytes": 8399,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791649806592734197,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807639+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v3/src/Stage.tsx",
+      "bytes": 775,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648416914880167,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807699+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/src/fonts.ts",
+      "bytes": 330,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791647656313266507,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807757+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/src/Composition.tsx",
+      "bytes": 271,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649806595543544,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807814+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/src/Root.tsx",
+      "bytes": 152,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1790687701000000000,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807875+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/src/index.ts",
+      "bytes": 109,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1790687701000000000,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807933+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/src/KVCacheMotion.tsx",
+      "bytes": 9562,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791650529837927775,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.807996+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v4/src/Stage.tsx",
+      "bytes": 837,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791650300972857364,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808069+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/fonts.ts",
+      "bytes": 330,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791647656313266507,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808128+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/Composition.tsx",
+      "bytes": 1239,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648431583756763,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808182+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/Root.tsx",
+      "bytes": 152,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1790687701000000000,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808237+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/GenerationExample.tsx",
+      "bytes": 12343,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791648441124883865,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808466+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/Opening.tsx",
+      "bytes": 1995,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648386736411379,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808522+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/NameTheCache.tsx",
+      "bytes": 2850,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648386736540421,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808581+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/MemoryTradeoff.tsx",
+      "bytes": 2303,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648386736646005,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808638+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/index.ts",
+      "bytes": 109,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1790687701000000000,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808695+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/KVCacheMotion.tsx",
+      "bytes": 1177,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648431581700755,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808868+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v2/src/Stage.tsx",
+      "bytes": 775,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648416914880167,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.808943+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-131-word-draft/recording/script.json",
+      "bytes": 2943,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791708023928237401,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.809009+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-131-word-draft/recording/teleprompter.html",
+      "bytes": 12232,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791708140416120800,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.809202+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-131-word-draft/recording/verification.json",
+      "bytes": 842,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791708202877270005,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.809375+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-131-word-draft/audio-prep/audio-plan.json",
+      "bytes": 9432,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791708089974837054,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.809549+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-237-word-draft/recording/script.json",
+      "bytes": 4300,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791709028505687591,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.809714+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-237-word-draft/recording/teleprompter.html",
+      "bytes": 13649,
+      "allocatedBytes": 16384,
+      "mtimeNs": 1791709028506753722,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.809999+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/voiceover-237-word-draft/audio-prep/audio-plan.json",
+      "bytes": 11883,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791709118005158082,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.810166+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v5-silent-source/src/IntroMotion.tsx.txt",
+      "bytes": 8022,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791714376480529971,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.810231+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v5-silent-source/src/KVCacheMotion.tsx.txt",
+      "bytes": 10118,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791714376479744592,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.810394+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v5-silent-source/src/Composition.tsx.txt",
+      "bytes": 271,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791714376479066797,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.810472+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v6-audio-source/src/KVCacheMotion.tsx.txt",
+      "bytes": 10546,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791715014192229780,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.810633+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/archive/v6-audio-source/src/timing.ts.txt",
+      "bytes": 2971,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791715014194610830,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.810690+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio-prep/candidates/digital-clouds.mp3",
+      "bytes": 3232566,
+      "allocatedBytes": 3235840,
+      "mtimeNs": 1791621108079552121,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.811036+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio-prep/candidates/click-soft.mp3",
+      "bytes": 11702,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791615014547727244,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.811105+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio-prep/candidates/key-press.mp3",
+      "bytes": 3909,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791615014548717788,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.811198+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/motion-prep/__pycache__/verify-export-v10.cpython-314.pyc",
+      "bytes": 8004,
+      "allocatedBytes": 8192,
+      "mtimeNs": 1791717592341377433,
+      "reason": "Regenerable build/cache or superseded draft",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.811523+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-motion-study/hyperframes.json",
+      "bytes": 357,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791647362060944132,
+      "reason": "Superseded initial HyperFrames scaffold",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.811893+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-motion-study/index.html",
+      "bytes": 1405,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791647362058048706,
+      "reason": "Superseded initial HyperFrames scaffold",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.812128+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-motion-study/package.json",
+      "bytes": 310,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791647362061526759,
+      "reason": "Superseded initial HyperFrames scaffold",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.812233+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-motion-study/AGENTS.md",
+      "bytes": 8626,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791647362062255553,
+      "reason": "Superseded initial HyperFrames scaffold",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.812471+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-motion-study/CLAUDE.md",
+      "bytes": 8626,
+      "allocatedBytes": 12288,
+      "mtimeNs": 1791647362062577429,
+      "reason": "Superseded initial HyperFrames scaffold",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.812570+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-motion-study/meta.json",
+      "bytes": 113,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791647362058811542,
+      "reason": "Superseded initial HyperFrames scaffold",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.812672+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/voice-tight-repaired.wav",
+      "bytes": 17779292,
+      "allocatedBytes": 17780736,
+      "mtimeNs": 1791713519272864577,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.813938+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/target-boundary-54.wav",
+      "bytes": 96078,
+      "allocatedBytes": 98304,
+      "mtimeNs": 1791713381032020116,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.814251+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/voice-leveled.wav",
+      "bytes": 17779292,
+      "allocatedBytes": 17780736,
+      "mtimeNs": 1791713519401957442,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.815724+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/donor-with-30_26-30_72.wav",
+      "bytes": 88412,
+      "allocatedBytes": 90112,
+      "mtimeNs": 1791713382209905821,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.815938+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/target-boundary-53_85.wav",
+      "bytes": 96078,
+      "allocatedBytes": 98304,
+      "mtimeNs": 1791713381032058116,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.816004+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/tail-review-108_8.wav",
+      "bytes": 1196124,
+      "allocatedBytes": 1200128,
+      "mtimeNs": 1791713382251893618,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.816170+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/asr-final-voice.wav",
+      "bytes": 2963278,
+      "allocatedBytes": 2965504,
+      "mtimeNs": 1791713540683438461,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.816442+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/target-boundary-53_75.wav",
+      "bytes": 96078,
+      "allocatedBytes": 98304,
+      "mtimeNs": 1791713381032007907,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.816620+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/asr-with-source-check.wav",
+      "bytes": 176078,
+      "allocatedBytes": 176128,
+      "mtimeNs": 1791713338352062691,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.816797+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/asr-tight.wav",
+      "bytes": 2960398,
+      "allocatedBytes": 2961408,
+      "mtimeNs": 1791713412136905441,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.817136+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/voice-tight.wav",
+      "bytes": 17762012,
+      "allocatedBytes": 17764352,
+      "mtimeNs": 1791713392890855202,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.817572+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/repaired-phrase.wav",
+      "bytes": 1382492,
+      "allocatedBytes": 1384448,
+      "mtimeNs": 1791713519298963251,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.817639+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/asr-source.wav",
+      "bytes": 3681016,
+      "allocatedBytes": 3682304,
+      "mtimeNs": 1791713196754880935,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.817934+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/voice-denoised-full.wav",
+      "bytes": 22085852,
+      "allocatedBytes": 22089728,
+      "mtimeNs": 1791713339268720400,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.818449+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/mix-premaster.wav",
+      "bytes": 35558492,
+      "allocatedBytes": 35913728,
+      "mtimeNs": 1791713522789393523,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.822594+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/asr-repaired-phrase.wav",
+      "bytes": 230478,
+      "allocatedBytes": 233472,
+      "mtimeNs": 1791713534221347435,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.822965+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/asr-caching-check.wav",
+      "bytes": 249678,
+      "allocatedBytes": 249856,
+      "mtimeNs": 1791713243927211898,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.823148+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/asr-ending-check.wav",
+      "bytes": 506606,
+      "allocatedBytes": 507904,
+      "mtimeNs": 1791713256127984516,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.823204+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/models/bd.rnnn",
+      "bytes": 299693,
+      "allocatedBytes": 303104,
+      "mtimeNs": 1791713303334030610,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.823468+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v2/voice-ridden.wav",
+      "bytes": 17779292,
+      "allocatedBytes": 18087936,
+      "mtimeNs": 1791713974541060241,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.824769+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v2/voice-light-denoise-full.wav",
+      "bytes": 22085724,
+      "allocatedBytes": 22089728,
+      "mtimeNs": 1791713849106879662,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.824981+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v2/asr-final-voice.wav",
+      "bytes": 2963278,
+      "allocatedBytes": 2965504,
+      "mtimeNs": 1791713991712514646,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.825238+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v2/voice-compressed.wav",
+      "bytes": 17779292,
+      "allocatedBytes": 18087936,
+      "mtimeNs": 1791713974651753533,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.827569+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v2/mix-unmastered.wav",
+      "bytes": 35558492,
+      "allocatedBytes": 35561472,
+      "mtimeNs": 1791713977268071134,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.832827+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v2/voice-edited.wav",
+      "bytes": 17779292,
+      "allocatedBytes": 18087936,
+      "mtimeNs": 1791713974392495055,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.834044+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v2/asr-repaired-phrase.wav",
+      "bytes": 236878,
+      "allocatedBytes": 237568,
+      "mtimeNs": 1791714033166081352,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.834325+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/voice-prelevel.wav",
+      "bytes": 17779292,
+      "allocatedBytes": 17780736,
+      "mtimeNs": 1791716495617107013,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.835024+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v3/voice-prelevel.wav",
+      "bytes": 17779292,
+      "allocatedBytes": 17780736,
+      "mtimeNs": 1791715831591234587,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.835522+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v3/voice-input.wav",
+      "bytes": 17875292,
+      "allocatedBytes": 17879040,
+      "mtimeNs": 1791715715415126396,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.836621+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v3/verify-asr-repaired-phrase.wav",
+      "bytes": 236878,
+      "allocatedBytes": 237568,
+      "mtimeNs": 1791715872266894341,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.837656+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v3/verify-asr-full.wav",
+      "bytes": 2963278,
+      "allocatedBytes": 2965504,
+      "mtimeNs": 1791715864760630196,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.838530+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v3/candidates/voice-input.wav",
+      "bytes": 8934764,
+      "allocatedBytes": 8937472,
+      "mtimeNs": 1791715726079664959,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.845305+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v3/tools/deep-filter",
+      "bytes": 27877081,
+      "allocatedBytes": 28176384,
+      "mtimeNs": 1791715708233803214,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.846600+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/dfn35-postfilter/voice-input.wav",
+      "bytes": 8934764,
+      "allocatedBytes": 8937472,
+      "mtimeNs": 1791716341278957007,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.847970+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/verification/v2-topic-asr.wav",
+      "bytes": 115278,
+      "allocatedBytes": 118784,
+      "mtimeNs": 1791716419242794993,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.848307+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/verification/final-asr.wav",
+      "bytes": 2963278,
+      "allocatedBytes": 2965504,
+      "mtimeNs": 1791716510492854000,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.850067+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/verification/provisional-topic-asr.wav",
+      "bytes": 115278,
+      "allocatedBytes": 118784,
+      "mtimeNs": 1791716419255160782,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.850171+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/verification/provisional-asr.wav",
+      "bytes": 2963278,
+      "allocatedBytes": 2965504,
+      "mtimeNs": 1791716363833412664,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.852561+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/verification/final-topic-asr.wav",
+      "bytes": 115278,
+      "allocatedBytes": 118784,
+      "mtimeNs": 1791716531991235663,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.853315+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/verification/v3-topic-asr.wav",
+      "bytes": 115278,
+      "allocatedBytes": 118784,
+      "mtimeNs": 1791716469773863796,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.853990+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/dfn35/voice-input.wav",
+      "bytes": 8934764,
+      "allocatedBytes": 8937472,
+      "mtimeNs": 1791716341262632832,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.854447+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/dfn35-spectrogram.png",
+      "bytes": 2296916,
+      "allocatedBytes": 2297856,
+      "mtimeNs": 1791716390230075623,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.855610+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/v2-power.npy",
+      "bytes": 75755756,
+      "allocatedBytes": 75759616,
+      "mtimeNs": 1791716356115246831,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.867704+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/dfn20-spectrogram.png",
+      "bytes": 2528942,
+      "allocatedBytes": 2531328,
+      "mtimeNs": 1791716358850479607,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.869729+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/dfn35-power.npy",
+      "bytes": 75755756,
+      "allocatedBytes": 75759616,
+      "mtimeNs": 1791716388984286588,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.885925+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/v2-spectrogram.png",
+      "bytes": 2946545,
+      "allocatedBytes": 2949120,
+      "mtimeNs": 1791716357102452530,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.886246+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/v3-power.npy",
+      "bytes": 75755756,
+      "allocatedBytes": 75759616,
+      "mtimeNs": 1791716357489436177,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.899509+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/v3-spectrogram.png",
+      "bytes": 2715870,
+      "allocatedBytes": 2719744,
+      "mtimeNs": 1791716358025307906,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.900394+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/dfn20-power.npy",
+      "bytes": 75755756,
+      "allocatedBytes": 75759616,
+      "mtimeNs": 1791716358375656441,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.915548+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/dfn35-pf-power.npy",
+      "bytes": 75755756,
+      "allocatedBytes": 75759616,
+      "mtimeNs": 1791716391271870323,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.938256+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/work/v4/diagnosis/dfn35-pf-spectrogram.png",
+      "bytes": 2247932,
+      "allocatedBytes": 2248704,
+      "mtimeNs": 1791716392424747282,
+      "reason": "Temporary audio, diagnostic arrays/images, or downloadable processing tool/model",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.941054+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final/kv-cache-voice-with-music.mp3",
+      "bytes": 2224036,
+      "allocatedBytes": 2359296,
+      "mtimeNs": 1791713526775843152,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.942233+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final/kv-cache-voice-clean.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13893632,
+      "mtimeNs": 1791713522490666793,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.946011+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final/kv-cache-voice-with-music.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 26669056,
+      "mtimeNs": 1791713525917598616,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.953346+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final/kv-cache-voice-clean.mp3",
+      "bytes": 1482713,
+      "allocatedBytes": 2359296,
+      "mtimeNs": 1791713527210488615,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.953840+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v2/kv-cache-soft-music-v2.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 26669056,
+      "mtimeNs": 1791713980023610834,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.961922+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v2/kv-cache-natural-voice-v2.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13336576,
+      "mtimeNs": 1791713976525582999,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.965682+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v2/kv-cache-natural-voice-v2.mp3",
+      "bytes": 2224033,
+      "allocatedBytes": 2224128,
+      "mtimeNs": 1791713976968893795,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.965982+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v2/kv-cache-soft-music-v2.mp3",
+      "bytes": 2224050,
+      "allocatedBytes": 2224128,
+      "mtimeNs": 1791713980865353705,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.966257+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v3/cleaned-voice-preview.mp3",
+      "bytes": 289197,
+      "allocatedBytes": 290816,
+      "mtimeNs": 1791715880304876830,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.966360+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v3/kv-cache-background-reduced-v3.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13336576,
+      "mtimeNs": 1791715852515169868,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.967434+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v3/kv-cache-background-reduced-v3.mp3",
+      "bytes": 2223981,
+      "allocatedBytes": 2224128,
+      "mtimeNs": 1791715852953381048,
+      "reason": "Superseded audio master/preview",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.967770+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v7/kv-cache-bgm-v7-ducked.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 27525120,
+      "mtimeNs": 1791715111182171392,
+      "reason": "Superseded bed or temporary review excerpt",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.969546+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/music-v8/kv-cache-bgm-v8-ducked.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 26669056,
+      "mtimeNs": 1791715894050197850,
+      "reason": "Superseded bed or temporary review excerpt",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.974222+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/audio/final-v4/whistle-sections-cleaned-preview.mp3",
+      "bytes": 378477,
+      "allocatedBytes": 380928,
+      "mtimeNs": 1791716552821245314,
+      "reason": "Superseded bed or temporary review excerpt",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:54.975978+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/audio/kv-cache-bgm-v8-ducked.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 26669056,
+      "mtimeNs": 1791716000034316003,
+      "reason": "Unused public audio from earlier revisions",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.039778+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/audio/kv-cache-soft-music-v2.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 26669056,
+      "mtimeNs": 1791714376513886301,
+      "reason": "Unused public audio from earlier revisions",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.046979+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/audio/kv-cache-natural-voice-v2.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13336576,
+      "mtimeNs": 1791715014214595731,
+      "reason": "Unused public audio from earlier revisions",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.047088+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/audio/kv-cache-background-reduced-v3.wav",
+      "bytes": 13334502,
+      "allocatedBytes": 13336576,
+      "mtimeNs": 1791716000011031723,
+      "reason": "Unused public audio from earlier revisions",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.047175+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/public/audio/kv-cache-bgm-v7-ducked.wav",
+      "bytes": 26668902,
+      "allocatedBytes": 26669056,
+      "mtimeNs": 1791715153845219490,
+      "reason": "Unused public audio from earlier revisions",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.047254+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-preview.jpg",
+      "bytes": 47809,
+      "allocatedBytes": 49152,
+      "mtimeNs": 1791648046133885674,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.055578+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-pixel-checks.json",
+      "bytes": 281,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791650626838624764,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.055878+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-full-series-v5.jpg",
+      "bytes": 22788,
+      "allocatedBytes": 24576,
+      "mtimeNs": 1791651518040915298,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.056262+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/teleprompter-173-word-preview.jpg",
+      "bytes": 45774,
+      "allocatedBytes": 49152,
+      "mtimeNs": 1791711535312686824,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.056491+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/kv-caching-thumbnail-v1.png",
+      "bytes": 1881644,
+      "allocatedBytes": 1884160,
+      "mtimeNs": 1791719945117766628,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.056844+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-pixel-checks.json",
+      "bytes": 530,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791651457188086774,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.057047+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/youtube-metadata-v1.json",
+      "bytes": 808,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791719965008537744,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.057192+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-full-preview-v2.jpg",
+      "bytes": 63113,
+      "allocatedBytes": 65536,
+      "mtimeNs": 1791648684545788156,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.057596+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-audio-v8.png",
+      "bytes": 58290,
+      "allocatedBytes": 61440,
+      "mtimeNs": 1791716075445783394,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.057855+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-audio-v9.png",
+      "bytes": 58744,
+      "allocatedBytes": 61440,
+      "mtimeNs": 1791716643516733715,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.058279+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-full-preview-v3.jpg",
+      "bytes": 47469,
+      "allocatedBytes": 49152,
+      "mtimeNs": 1791649950129204576,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.058487+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-full-preview-v4.jpg",
+      "bytes": 30502,
+      "allocatedBytes": 32768,
+      "mtimeNs": 1791650598148747326,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.058844+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/thumbnail-prompt-v1.txt",
+      "bytes": 2038,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791719964901572766,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.059049+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/reuse.png",
+      "bytes": 150050,
+      "allocatedBytes": 151552,
+      "mtimeNs": 1791647997515287945,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.059158+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-audio-v7.png",
+      "bytes": 64446,
+      "allocatedBytes": 65536,
+      "mtimeNs": 1791715359118243921,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.059464+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/teleprompter-preview.jpg",
+      "bytes": 59311,
+      "allocatedBytes": 61440,
+      "mtimeNs": 1791708191700778081,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.059568+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-audio-v6.png",
+      "bytes": 60737,
+      "allocatedBytes": 61440,
+      "mtimeNs": 1791714587161479885,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.059842+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-preview-v4.jpg",
+      "bytes": 51679,
+      "allocatedBytes": 53248,
+      "mtimeNs": 1791650556446909319,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.060265+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/teleprompter-user-script-preview.jpg",
+      "bytes": 65883,
+      "allocatedBytes": 69632,
+      "mtimeNs": 1791710288323433381,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.060465+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-series-v5.jpg",
+      "bytes": 46740,
+      "allocatedBytes": 49152,
+      "mtimeNs": 1791651484606494136,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.060690+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/closing.png",
+      "bytes": 145495,
+      "allocatedBytes": 147456,
+      "mtimeNs": 1791647960085578536,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.060788+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-preview-v2.jpg",
+      "bytes": 58189,
+      "allocatedBytes": 61440,
+      "mtimeNs": 1791648587400228648,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.060866+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/studio-preview-v3.jpg",
+      "bytes": 48754,
+      "allocatedBytes": 49152,
+      "mtimeNs": 1791649924399120568,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061070+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-0630.png",
+      "bytes": 160223,
+      "allocatedBytes": 163840,
+      "mtimeNs": 1791649841607864235,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061270+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-0720.png",
+      "bytes": 167587,
+      "allocatedBytes": 167936,
+      "mtimeNs": 1791649841454796306,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061453+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-0330.png",
+      "bytes": 147452,
+      "allocatedBytes": 147456,
+      "mtimeNs": 1791649841406022022,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061539+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-1185.png",
+      "bytes": 166898,
+      "allocatedBytes": 167936,
+      "mtimeNs": 1791649841821908510,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061712+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-0510.png",
+      "bytes": 150040,
+      "allocatedBytes": 151552,
+      "mtimeNs": 1791649841349053571,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061788+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-0990.png",
+      "bytes": 164740,
+      "allocatedBytes": 167936,
+      "mtimeNs": 1791649841505608393,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061889+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-1680.png",
+      "bytes": 170550,
+      "allocatedBytes": 172032,
+      "mtimeNs": 1791649841721280217,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.061971+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-1125.png",
+      "bytes": 163215,
+      "allocatedBytes": 163840,
+      "mtimeNs": 1791649841560235290,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.062047+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-2160.png",
+      "bytes": 157507,
+      "allocatedBytes": 159744,
+      "mtimeNs": 1791649841780960514,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.062125+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v3-frames/element-1530.png",
+      "bytes": 179983,
+      "allocatedBytes": 180224,
+      "mtimeNs": 1791649841671698428,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.062200+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-1305.png",
+      "bytes": 543470,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791651407940405872,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.062458+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0192.png",
+      "bytes": 70564,
+      "allocatedBytes": 73728,
+      "mtimeNs": 1791651406926350873,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.062827+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-1110.png",
+      "bytes": 537447,
+      "allocatedBytes": 540672,
+      "mtimeNs": 1791651407701558180,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.063025+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0024.png",
+      "bytes": 57444,
+      "allocatedBytes": 61440,
+      "mtimeNs": 1791651406473651840,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.063106+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0156.png",
+      "bytes": 65115,
+      "allocatedBytes": 65536,
+      "mtimeNs": 1791651407090898169,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.063304+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0630.png",
+      "bytes": 529803,
+      "allocatedBytes": 532480,
+      "mtimeNs": 1791651407553000969,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.063494+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0750.png",
+      "bytes": 537534,
+      "allocatedBytes": 540672,
+      "mtimeNs": 1791651407734767471,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.063682+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-2280.png",
+      "bytes": 62477,
+      "allocatedBytes": 65536,
+      "mtimeNs": 1791651407858553453,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.063909+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0132.png",
+      "bytes": 37845,
+      "allocatedBytes": 40960,
+      "mtimeNs": 1791651406862984948,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.064154+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0084.png",
+      "bytes": 65823,
+      "allocatedBytes": 69632,
+      "mtimeNs": 1791651406862972032,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.064370+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0255.png",
+      "bytes": 515183,
+      "allocatedBytes": 516096,
+      "mtimeNs": 1791651407487241967,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.064507+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0240.png",
+      "bytes": 37845,
+      "allocatedBytes": 40960,
+      "mtimeNs": 1791651407061056368,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.064747+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0450.png",
+      "bytes": 516824,
+      "allocatedBytes": 520192,
+      "mtimeNs": 1791651407240482877,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.064996+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0300.png",
+      "bytes": 514736,
+      "allocatedBytes": 516096,
+      "mtimeNs": 1791651407170103054,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.065085+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0840.png",
+      "bytes": 541392,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791651407625737036,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.065270+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0114.png",
+      "bytes": 63215,
+      "allocatedBytes": 65536,
+      "mtimeNs": 1791651406558403628,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.065365+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0048.png",
+      "bytes": 65823,
+      "allocatedBytes": 69632,
+      "mtimeNs": 1791651406430030074,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.065463+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-0228.png",
+      "bytes": 70748,
+      "allocatedBytes": 73728,
+      "mtimeNs": 1791651406974624169,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.065690+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v5-review-frames/element-1650.png",
+      "bytes": 549171,
+      "allocatedBytes": 552960,
+      "mtimeNs": 1791651407802692009,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.065770+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0609.png",
+      "bytes": 542650,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650491689798394,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.066033+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0630.png",
+      "bytes": 537534,
+      "allocatedBytes": 540672,
+      "mtimeNs": 1791650492008900739,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.066214+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-630.png",
+      "bytes": 537534,
+      "allocatedBytes": 540672,
+      "mtimeNs": 1791650536489475234,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.066422+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0720.png",
+      "bytes": 541392,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650491874201499,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.066934+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0330.png",
+      "bytes": 516824,
+      "allocatedBytes": 520192,
+      "mtimeNs": 1791650491594345754,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067152+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-1980.png",
+      "bytes": 71041,
+      "allocatedBytes": 73728,
+      "mtimeNs": 1791650492279068012,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067259+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-609.png",
+      "bytes": 542595,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650536325129450,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067372+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-1185.png",
+      "bytes": 543470,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650492075434128,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067460+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0510.png",
+      "bytes": 529803,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650491807115026,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067543+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-615.png",
+      "bytes": 540687,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650536262419858,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067645+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0060.png",
+      "bytes": 529142,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650491623121338,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067775+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0615.png",
+      "bytes": 540679,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650491767668051,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.067905+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-0990.png",
+      "bytes": 537447,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650491946235356,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.068015+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-1680.png",
+      "bytes": 539834,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650492440867291,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.068109+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-1125.png",
+      "bytes": 541377,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650492222557886,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.068356+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-2160.png",
+      "bytes": 62477,
+      "allocatedBytes": 65536,
+      "mtimeNs": 1791650492329630461,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.068448+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-frames/element-1530.png",
+      "bytes": 549171,
+      "allocatedBytes": 589824,
+      "mtimeNs": 1791650492141584351,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.068547+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0609.png",
+      "bytes": 542595,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650587427549504,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.068804+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0630.png",
+      "bytes": 537534,
+      "allocatedBytes": 540672,
+      "mtimeNs": 1791650587554955108,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.069219+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0720.png",
+      "bytes": 541392,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650587622437541,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.069311+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0330.png",
+      "bytes": 516824,
+      "allocatedBytes": 520192,
+      "mtimeNs": 1791650587257309420,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.069436+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-1980.png",
+      "bytes": 71041,
+      "allocatedBytes": 73728,
+      "mtimeNs": 1791650588043956411,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.069575+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-1185.png",
+      "bytes": 543470,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650587864661856,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.069815+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0510.png",
+      "bytes": 529803,
+      "allocatedBytes": 532480,
+      "mtimeNs": 1791650587487425425,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.069908+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0060.png",
+      "bytes": 529142,
+      "allocatedBytes": 532480,
+      "mtimeNs": 1791650587320822346,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.070014+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0615.png",
+      "bytes": 540687,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650587690863308,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.070096+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-0990.png",
+      "bytes": 537447,
+      "allocatedBytes": 540672,
+      "mtimeNs": 1791650587920158354,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.070190+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-1680.png",
+      "bytes": 539834,
+      "allocatedBytes": 540672,
+      "mtimeNs": 1791650587986790661,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.070417+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-1125.png",
+      "bytes": 541377,
+      "allocatedBytes": 544768,
+      "mtimeNs": 1791650587754751486,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.070605+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-2160.png",
+      "bytes": 62477,
+      "allocatedBytes": 65536,
+      "mtimeNs": 1791650588097038155,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.070738+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v4-review-frames/element-1530.png",
+      "bytes": 549171,
+      "allocatedBytes": 552960,
+      "mtimeNs": 1791650588138263175,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.070875+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v2-frames/element-1500.png",
+      "bytes": 172894,
+      "allocatedBytes": 176128,
+      "mtimeNs": 1791648484643167961,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071104+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v2-frames/element-0090.png",
+      "bytes": 129364,
+      "allocatedBytes": 131072,
+      "mtimeNs": 1791648484315730283,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071190+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v2-frames/element-2250.png",
+      "bytes": 229989,
+      "allocatedBytes": 233472,
+      "mtimeNs": 1791648484543849399,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071265+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v2-frames/element-2520.png",
+      "bytes": 136356,
+      "allocatedBytes": 139264,
+      "mtimeNs": 1791648484604584182,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071337+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v2-frames/element-1230.png",
+      "bytes": 246128,
+      "allocatedBytes": 249856,
+      "mtimeNs": 1791648484464026039,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071447+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/v2-frames/element-0612.png",
+      "bytes": 201955,
+      "allocatedBytes": 204800,
+      "mtimeNs": 1791648484477683052,
+      "reason": "Superseded render still/preview/thumbnail metadata",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071519+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/narration-user-version.txt",
+      "bytes": 1133,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791707503796230277,
+      "reason": "Superseded narration draft; canonical approved script retained",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071613+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/narration-v2.txt",
+      "bytes": 918,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791648361911441484,
+      "reason": "Superseded narration draft; canonical approved script retained",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071691+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/narration-v3.txt",
+      "bytes": 546,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649855443925012,
+      "reason": "Superseded narration draft; canonical approved script retained",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.071764+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/narration.txt",
+      "bytes": 546,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791649855443758303,
+      "reason": "Superseded narration draft; canonical approved script retained",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.072415+00:00"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-10-kv-cache-short/revision-v10/kv-caching-thumbnail-v1.png",
+      "bytes": 1881644,
+      "allocatedBytes": 1884160,
+      "mtimeNs": 1791719945117766628,
+      "reason": "Superseded thumbnail v1; latest v2 retained",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.072636+00:00"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-10-kv-cache-short/revision-v10/thumbnail-prompt-v1.txt",
+      "bytes": 2038,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791719964901572766,
+      "reason": "Superseded thumbnail v1; latest v2 retained",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.072738+00:00"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-10-kv-cache-short/revision-v10/youtube-metadata-v1.json",
+      "bytes": 808,
+      "allocatedBytes": 4096,
+      "mtimeNs": 1791719965008537744,
+      "reason": "Superseded thumbnail v1; latest v2 retained",
+      "scope": "workspace",
+      "deletedAt": "2026-10-11T12:18:55.073122+00:00"
+    },
+    {
+      "path": "/Users/neeraj/Downloads/kv-caching-thumbnail-v1.png",
+      "bytes": 1881644,
+      "allocatedBytes": 1884160,
+      "mtimeNs": 1791720002223001224,
+      "reason": "Old thumbnail or byte-identical redundant copy; current project master retained",
+      "scope": "external",
+      "sha256": "f20d415f2084c1e7aeaaf55191adfccf5f19fc6ae0672d9eb22921373cfc6b9a",
+      "deletedAt": "2026-10-11T12:19:09.209942+00:00"
+    },
+    {
+      "path": "/Users/neeraj/Downloads/exec-5ae4fc79-51e9-453c-883c-f16ca3678205.png",
+      "bytes": 1883285,
+      "allocatedBytes": 1884160,
+      "mtimeNs": 1791720234908381714,
+      "reason": "Old thumbnail or byte-identical redundant copy; current project master retained",
+      "scope": "external",
+      "sha256": "72c7ad847ee37c2857fd2a736e8bb3ae9a0289d365dafab4e04722c5856ddf07",
+      "deletedAt": "2026-10-11T12:19:09.211756+00:00"
+    },
+    {
+      "path": "/Users/neeraj/Downloads/kv-cache-voice-original.wav",
+      "bytes": 22085676,
+      "allocatedBytes": 22089728,
+      "mtimeNs": 1791713063133302955,
+      "reason": "Old thumbnail or byte-identical redundant copy; current project master retained",
+      "scope": "external",
+      "sha256": "364714f1648fc00675e84102205c713e3d517e6ced8e9d16dce701f44df1e1ac",
+      "deletedAt": "2026-10-11T12:19:09.225620+00:00"
+    },
+    {
+      "path": "/Users/neeraj/.codex/generated_images/01a12670-f183-7291-9b30-fdba8c0caee3/exec-5ae4fc79-51e9-453c-883c-f16ca3678205.png",
+      "bytes": 1883285,
+      "allocatedBytes": 1884160,
+      "mtimeNs": 1791720234908381714,
+      "reason": "Old thumbnail or byte-identical redundant copy; current project master retained",
+      "scope": "external",
+      "sha256": "72c7ad847ee37c2857fd2a736e8bb3ae9a0289d365dafab4e04722c5856ddf07",
+      "deletedAt": "2026-10-11T12:19:09.227620+00:00"
+    }
+  ],
+  "beforeProjectLogicalBytes": 1658116005,
+  "deletedFileCount": 336,
+  "deletedLogicalBytes": 1247807088,
+  "deletedAllocatedBytes": 1257672704,
+  "completedAt": "2026-10-11T12:20:35.274993+00:00",
+  "retainedProtectedFileCount": 62,
+  "verification": {
+    "protectedHashesUnchanged": true,
+    "latestMp4AndThumbnailDownloadsCopiesUnchanged": true,
+    "runtimeAssetReferencesResolved": 5,
+    "lintPassed": true,
+    "buildPassed": true,
+    "motionFramesPassed": 2778,
+    "latestExportUnchangedFromPriorFullDecodeVerification": true,
+    "newRenderRequired": false
+  },
+  "postVerificationBuildCleanup": {
+    "files": 57,
+    "bytes": 69168880,
+    "note": "Fresh validation bundle removed after successful build; not counted again in recovered old-file bytes."
+  },
+  "remainingProjectLogicalBytes": 440104710
+}

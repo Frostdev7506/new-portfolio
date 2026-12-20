@@ -1,0 +1,50 @@
+{
+  "revision": 9,
+  "title": "Pilates and Yoga",
+  "artist": "Arulo",
+  "provider": "Mixkit",
+  "source_file": "audio/music-v7/pilates-and-yoga-arulo-source.mp3",
+  "source_sha256": "64e6a40e89a30fe78079b0b5b812461aff0e19c04d0506a70ecabc6c7a662ac1",
+  "license_name": "Mixkit Stock Music Free License",
+  "license_url": "https://mixkit.co/license/#musicFree",
+  "source_license_evidence": "audio/music-v7/provenance.json",
+  "music_choice_changed": false,
+  "production_bed": {
+    "path": "audio/music-v9/kv-cache-bgm-v9-ducked.wav",
+    "sha256": "731c101944304511b72be9fe22c8a4205744cacfc3e23bc24378ef042acc2284",
+    "duration_seconds": 92.6,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "codec": "pcm_s24le",
+    "samples_per_channel": 4444800,
+    "contains_narration": false,
+    "music_processing": {
+      "source_start_seconds": 0,
+      "fixed_gain_db": -17.35,
+      "highpass_hz": 100,
+      "wide_eq_cut_hz": 2200,
+      "wide_eq_cut_db": -4,
+      "lowpass_hz": 9000,
+      "fade_in_seconds": 1.5,
+      "fade_out_start_seconds": 90.1,
+      "fade_out_duration_seconds": 2.5,
+      "voice_sidechain": {
+        "threshold": 0.025,
+        "ratio": 3,
+        "attack_ms": 30,
+        "release_ms": 300
+      }
+    },
+    "build_script": "audio/music-v9/build-bed.sh"
+  },
+  "voice_sidechain": {
+    "path": "audio/final-v4/kv-cache-whistle-traffic-reduced-v4.wav",
+    "sha256": "6d9ffd9ae1abc9aafdf91e93b502f1dcb49a66f436eff9b3e757bfd226b58e9c",
+    "usage": "Controls music ducking only; no narration mixed into the music stem."
+  },
+  "combined_measurement": {
+    "integrated_lufs": -17.7,
+    "true_peak_dbtp": -1.8,
+    "log": "audio/music-v9/combined-measure.log"
+  }
+}

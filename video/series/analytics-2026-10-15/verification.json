@@ -1,0 +1,21 @@
+{
+  "verifiedAt": "2026-10-15T01:15:21.962362+00:00",
+  "scope": "Days 1\u20134 YouTube analytics and authorized metadata review",
+  "checks": {
+    "studioSaveAndReload": "Days1\u20133 saved; Day4 verified unchanged",
+    "metadataAssertions": "passed exact intended edits and preserved remaining fields",
+    "databaseVerifier": "passed 132 findings, 10 keyword observations, 39 evidence files, SQL restore and constraints",
+    "baselineRows": "original40 findings and5 keyword rows hash-identical using compact JSON with default ASCII escaping",
+    "localEvidenceAndLinks": "passed no undefined captures and narrative links exist",
+    "websiteChanges": "No new changes this review; GitHub PR7 observed MERGED"
+  },
+  "limitations": [
+    "Google Ads Keyword Planner unavailable because no Ads account is configured; no volume or CPC data obtained.",
+    "Small differently aged samples; no causal reach improvement established.",
+    "Day2\u20134 retention curves unavailable; no full-duration video/audio review performed this turn."
+  ],
+  "baselineHashes": {
+    "findings": "b3a5f08d97f7aac52c091f2b443c9cf45e596a9a17041362d12439253c0de1bc",
+    "keyword_observations": "54cf3c384c06591c2a11535b85c0e6b471b5bb6a1bbb9a16438b4a2f21193b04"
+  }
+}

@@ -1,0 +1,444 @@
+URL: https://www.google.com/search?q=prefill+vs+decode
+Observed: 2026-10-14
+
+- link "Skip to main content"
+- link "Accessibility help":
+  - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+- search:
+  - link "Go to Google Home":
+    - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQPHoECAYQBA
+  - combobox "Search": prefill vs decode prefill vs decode
+  - button "Clear":
+  - button "Search by voice":
+  - button "Search by image":
+- button "Share":
+- button "Google apps":
+- navigation:
+  - list:
+    - link "AI Mode":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKEzfJsZm6euHh2bPtNTAJBYD8HI5K-4_bUf9wsDMuQjv_eFSi-5G419ft8iXcLF-hTQQuCUCPCDQ78EfA_qNbE_8WL-Lt8ogmQckdXchlBRumdnVtkhhAMFyt3S-vRNVH488KiGgO4EyACoeLVALOA3P4KQeMCMPynsQssv-aZfsni8_qGg&vsint=&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ2J8OegQIGBAD
+      - generic: AI Mode
+    - link "All" [disabled]:
+      - generic: All
+    - link "Videos":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKEzfJsZm6euHh2bPtNTAJBYD8HI5K-4_bUf9wsDMuQjv_eFSi-5G419ft8iXcLF-hTQQuCUCPCDQ78EfA_qNbE_8WL-Lt8ogmQckdXchlBRumdnVtkhhAMFyt3S-vRNVH488KiGgO4EyACoeLVALOA3P4KQeMCMPynsQssv-aZfsni8_qGg&q=prefill+vs+decode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQtKgLegQIHhAB
+      - generic: Videos
+    - link "Images":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKEzfJsZm6euHh2bPtNTAJBYD8HI5K-4_bUf9wsDMuQjv_eFSi-5G419ft8iXcLF-hTQQuCUCPCDQ78EfA_qNbE_8WL-Lt8ogmQckdXchlBRumdnVtkhhAMFyt3S-vRNVH488KiGgO4EyACoeLVALOA3P4KQeMCMPynsQssv-aZfsni8_qGg&q=prefill+vs+decode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQtKgLegQIGhAB
+      - generic: Images
+    - link "Shopping":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKEzfJsZm6euHh2bPtNTAJBYD8HI5K-4_bUf9wsDMuQjv_eFSi-5G419ft8iXcLF-hTQQuCUCPCDQ78EfA_qNbE_8WL-Lt8ogmQckdXchlBRumdnVtkhhAMFyt3S-vRNVH488KiGgO4EyACoeLVALOA3P4KQeMCMPynsQssv-aZfsni8_qGg&q=prefill+vs+decode&ved=1t:220175&ictx=111
+      - generic: Shopping
+    - link "Short videos":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&udm=short_vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKEzfJsZm6euHh2bPtNTAJBYD8HI5K-4_bUf9wsDMuQjv_eFSi-5G419ft8iXcLF-hTQQuCUCPCDQ78EfA_qNbE_8WL-Lt8ogmQckdXchlBRumdnVtkhhAMFyt3S-vRNVH488KiGgO4EyACoeLVALOA3P4KQeMCMPynsQssv-aZfsni8_qGg&q=prefill+vs+decode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQs6gLegQIHBAB
+      - generic: Short videos
+    - link "News":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=prefill+vs+decode&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8cxpBkeIeqYwoCbfNVc4vKEzfJsZm6euHh2bPtNTAJBYD8HI5K-4_bUf9wsDMuQjv_eFSi-5G419ft8iXcLF-hTQQuCUCPCDQ78EfA_qNbE_8WL-Lt8ogmQckdXchlBRumdnVtkhhAMFyt3S-vRNVH488KiGgO4EyACoeLVALOA3P4KQeMCMPynsQssv-aZfsni8_qGg&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ0pQJegQIHRAB
+      - generic: News
+    - button "More filters":
+      - generic "More filters":
+        - generic: More
+  - button "Tools":
+    - generic: Tools
+- heading "Search Results" [level=1]
+- heading "AI Overview" [level=2]
+- button "Listen":
+- mark: Prefill and decode are the two distinct phases of Large Language Model (LLM) inference that determine how fast a model reads your prompt and writes its response
+- text: .
+- link "Redis":
+  - /url: https://redis.io/blog/prefill-vs-decode/
+- button "Redis (+1) – related results":
+  - generic: Redis
+  - generic: "+1"
+- list:
+  - strong: "Prefill (Reading):"
+  - text: The model processes your entire input prompt at once in a parallel burst. It computes the attention states and builds the Key-Value (KV) cache. This phase is
+  - strong: compute-bound
+  - text: ", meaning it is limited by how fast the GPU can perform math operations. It dictates the"
+  - strong: Time to First Token (TTFT)
+  - text: (the delay before the first word appears).
+  - link "Hugging Face":
+    - /url: https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests
+  - button "Hugging Face (+1) – related results":
+    - generic: Hugging Face
+    - generic: "+1"
+  - strong: "Decode (Writing):"
+  - text: The model generates the response autoregressively, producing one token at a time. Each new token depends on the previous ones and reuses the KV cache created during prefill. This phase is
+  - strong: memory-bandwidth-bound
+  - text: ", meaning it is limited by how fast the GPU can move data from memory rather than how fast it computes"
+  - text: . It dictates the
+  - strong: inter-token latency (ITL)
+  - text: and streaming speed.
+  - link:
+    - /url: https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/
+  - button:
+    - generic: NVIDIA Developer
+    - generic: "+3"
+- heading [level=3]: Key Differences at a Glance
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Feature
+      - columnheader: Prefill Phase
+      - columnheader: Decode Phase
+    - row:
+      - cell:
+        - strong: Action
+      - cell: Reads the input prompt
+      - cell: Generates output tokens
+    - row:
+      - cell:
+        - strong: Processing
+      - cell: Parallel (all prompt tokens at once)
+      - cell: Sequential (one token at a time)
+    - row:
+      - cell:
+        - strong: Primary Bottleneck
+      - cell: Compute (GPU math units)
+      - cell: Memory bandwidth (moving weights/KV cache)
+    - row:
+      - cell:
+        - strong: Key Output Metric
+      - cell: Time to First Token (TTFT)
+      - cell: Time Per Output Token / Inter-token latency
+    - row:
+      - cell:
+        - strong: Role of KV Cache
+      - cell: Builds and initializes the cache
+      - cell: Reads and updates the cache
+- text: Learn more about managing these workloads through resources like
+- link:
+  - /url: https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests
+  - text: Hugging Face LLM Performance Guide
+- text: and
+- link:
+  - /url: https://redis.io/blog/prefill-vs-decode/
+  - text: Redis LLM Inference Guide
+- text: .
+- button:
+- generic: "Watch this video to see how prefill and decode phases impact speed and interact with the KV cache during AI generation:"
+- button:
+  - generic: 4:33
+- link:
+  - /url: https://www.youtube.com/watch?v=hmMgTgQpO38
+- generic: Why LLMs Read Fast but Write Slowly - Prefill vs Decode
+- generic: 1.1K views
+- text: · 2 months ago
+- generic: YouTube · ML Guy
+- button:
+- text: Are you trying to
+- link:
+  - strong: optimize inference speed
+- text: for a specific LLM deployment, or do you want to learn about techniques like
+- link:
+  - strong: continuous batching
+- text: or
+- link:
+  - strong: FlashAttention
+- text: "?"
+- list:
+  - 'link "Prefill vs Decode: LLM Inference Phases Explained. Opens in new tab."':
+    - /url: https://redis.io/blog/prefill-vs-decode/
+  - generic: Redis
+  - button "About this result":
+  - generic: "Prefill vs Decode: LLM Inference Phases Explained"
+  - generic: "Every LLM request runs in two distinct phases: prefill, where the model reads your prompt in one parallel burst, and decode, where..."
+  - link "Prefill and Decode for Concurrent Requests - Optimizing LLM Performance. Opens in new tab.":
+    - /url: https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests
+  - generic: Hugging Face
+  - button "About this result":
+  - generic: Prefill and Decode for Concurrent Requests - Optimizing LLM Performance
+  - generic: "Phases: Prefill (parallel prompt token processing, compute-intensive, high GPU utilization) and Decode (sequential output token ge..."
+  - link:
+    - /url: https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/
+  - generic: NVIDIA Developer
+  - button:
+  - generic: "Mastering LLM Techniques: Inference Optimization | NVIDIA Technical Blog"
+  - generic: "AI-Generated Summary * Large language models require two distinct inference phases: a prefill phase that processes input tokens in..."
+- button:
+  - generic: Show all
+- button "Show more AI Overview":
+  - generic: Show more
+- main:
+  - heading "Web results" [level=2]
+  - 'link "Prefill vs Decode: LLM Inference Phases Explained Redis https://redis.io › blog › prefill-vs-decode"':
+    - /url: https://redis.io/blog/prefill-vs-decode/
+    - 'heading "Prefill vs Decode: LLM Inference Phases Explained" [level=3]'
+    - generic: Redis
+    - generic: https://redis.io › blog › prefill-vs-decode
+  - button "About this result":
+  - generic: 28 Apr 2026 —
+  - text: "Every LLM request runs in two distinct phases:"
+  - emphasis: prefill, where the model reads your prompt in one parallel burst
+  - text: ", and decode, where it generates ..."
+  - link "Prefill and Decode for Concurrent Requests - Hugging Face Hugging Face https://huggingface.co › blog › tngtech › llm-performan...":
+    - /url: https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests
+    - heading "Prefill and Decode for Concurrent Requests - Hugging Face" [level=3]
+    - generic: Hugging Face
+    - generic: https://huggingface.co › blog › tngtech › llm-performan...
+  - button "About this result":
+  - generic: 16 Apr 2025 —
+  - emphasis: Prefill is compute-intensive, while decode is memory-bound
+  - text: . By running both operations in parallel, one can increase the overall throughput ...
+  - link "Read more":
+    - /url: https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests#:~:text=Prefill%20is%20compute%2Dintensive%2C%20while%20decode,being%20limited%20by%20GPU%20resources.
+  - link:
+    - /url: https://huggingface.co/blog/tngtech/llm-performance-prefill-decode-concurrent-requests
+  - link "Understanding the Two Key Stages of LLM Inference Medium · Saiii 210+ likes · 1 year ago":
+    - /url: https://medium.com/@sailakkshmiallada/understanding-the-two-key-stages-of-llm-inference-prefill-and-decode-29ec2b468114
+    - heading "Understanding the Two Key Stages of LLM Inference" [level=3]
+    - generic: Medium · Saiii
+    - generic: 210+ likes · 1 year ago
+  - button "About this result":
+  - emphasis: The decode stage is generally slower than the prefill stage
+  - text: because it processes tokens sequentially, which can lead to underutilization of GPU ...
+  - link:
+    - /url: https://medium.com/@sailakkshmiallada/understanding-the-two-key-stages-of-llm-inference-prefill-and-decode-29ec2b468114
+  - 'link "Prefill vs Decode: LLM Inference Optimization Outcome School https://outcomeschool.com › Blog"':
+    - /url: https://outcomeschool.com/blog/prefill-vs-decode-llm-inference-optimization
+    - 'heading "Prefill vs Decode: LLM Inference Optimization" [level=3]'
+    - generic: Outcome School
+    - generic: https://outcomeschool.com › Blog
+  - button "About this result":
+  - generic: 4 Jul 2026 —
+  - emphasis: Prefill reads the entire prompt in one single pass and produces the first token
+  - text: ", whereas Decode generates the rest of the tokens one at a time, ..."
+  - heading "Videos" [level=2]
+  - button "About this result":
+  - 'link "LLM Inference Explained: Prefill vs Decode and Why Latency ... YouTube Ready Tensor 27 Dec 2025"':
+    - /url: https://www.youtube.com/watch?v=HRKFa8LIAQg&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+    - 'heading "LLM Inference Explained: Prefill vs Decode and Why Latency ... YouTube Ready Tensor 27 Dec 2025" [level=3]':
+      - generic: "LLM Inference Explained: Prefill vs Decode and Why Latency ..."
+      - text: YouTube
+      - generic: · Ready Tensor
+      - generic: 27 Dec 2025
+  - text: YouTube
+  - generic: · Ready Tensor
+  - button "About this result":
+  - 'button "LLM Inference Explained: Prefill vs Decode and Why Latency ... by Ready Tensor on YouTube. Play on Google. 14:32"':
+    - generic: 14:32
+  - button "Prefill processes the entire prompt to predict the first token, while decode generates subsequent tokens using cached computations for faster output.":
+    - generic: Prefill processes the entire prompt to predict the first token, while decode generates subsequent tokens using cached computations for faster output.
+  - link "Prefill vs Decode YouTube SambaNova 1 Jul 2026":
+    - /url: https://www.youtube.com/watch?v=-uSWCo11x0Q&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+    - heading "Prefill vs Decode YouTube SambaNova 1 Jul 2026" [level=3]:
+      - generic: Prefill vs Decode
+      - text: YouTube
+      - generic: · SambaNova
+      - generic: 1 Jul 2026
+  - text: YouTube
+  - generic: · SambaNova
+  - button "About this result":
+  - button "Prefill vs Decode by SambaNova on YouTube. Play on Google. 3:42":
+    - generic: 3:42
+  - button "Prefill processes your entire input at once, building understanding. Decode generates one token at a time, using a KV cache.":
+    - generic: Prefill processes your entire input at once, building understanding. Decode generates one token at a time, using a KV cache.
+  - link "Prefill and decode are two very different phases of LLM ... LinkedIn Daily Papers 2 weeks ago":
+    - /url: https://www.linkedin.com/posts/daily-papers-ab213b360_prefill-and-decode-are-two-very-different-activity-7510430900782878723-QY6d
+    - heading "Prefill and decode are two very different phases of LLM ... LinkedIn Daily Papers 2 weeks ago" [level=3]:
+      - generic: Prefill and decode are two very different phases of LLM ...
+      - text: LinkedIn
+      - generic: · Daily Papers
+      - generic: 2 weeks ago
+  - text: LinkedIn
+  - generic: · Daily Papers
+  - button "About this result":
+  - link "Prefill and decode are two very different phases of LLM ... by Daily Papers on LinkedIn. Play on LinkedIn. 0:17":
+    - /url: https://www.linkedin.com/posts/daily-papers-ab213b360_prefill-and-decode-are-two-very-different-activity-7510430900782878723-QY6d
+    - generic: 0:17
+  - link "View all videos":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&udm=vids&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=prefill+vs+decode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8ccDKAJ6BAhOEAU
+    - separator
+    - generic: View all
+  - heading "Short videos" [level=2]
+  - list:
+    - 'button "Prefill vs Decode explained in 60 seconds #LLM #Tech by Softmaxedd on YouTube. Play on Google. 0:55"':
+      - generic: 0:55
+    - 'link "Prefill vs Decode explained in 60 seconds #LLM #Tech YouTube · Softmaxedd"':
+      - /url: https://www.youtube.com/shorts/HACl5gr7-dE?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - 'heading "Prefill vs Decode explained in 60 seconds #LLM #Tech" [level=3]':
+        - generic: "Prefill vs Decode explained in 60 seconds #LLM #Tech"
+      - generic: YouTube · Softmaxedd
+    - button "About this result":
+    - 'button "LLM Serving: Three Ways to Balance Prefill and Decode by The ML Tech Lead! on YouTube. Play on Google. 1:49"':
+      - generic: 1:49
+    - 'link "LLM Serving: Three Ways to Balance Prefill and Decode YouTube · The ML Tech Lead!"':
+      - /url: https://www.youtube.com/shorts/LJu97_KBILM?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - 'heading "LLM Serving: Three Ways to Balance Prefill and Decode" [level=3]':
+        - generic: "LLM Serving: Three Ways to Balance Prefill and Decode"
+      - generic: YouTube · The ML Tech Lead!
+    - button "About this result":
+    - button "Prefill and decode want opposite things from your router by Red Hat on YouTube. Play on Google. 1:26":
+      - generic: 1:26
+    - link "Prefill and decode want opposite things from your router YouTube · Red Hat":
+      - /url: https://www.youtube.com/shorts/sBZiEMj8O4Q?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - heading "Prefill and decode want opposite things from your router" [level=3]:
+        - generic: Prefill and decode want opposite things from your router
+      - generic: YouTube · Red Hat
+    - button "About this result":
+    - 'link "Two words you need to pay attention to in AI: Prefill and Decode by all-in podcast on Instagram. Play on Instagram. 1:52"':
+      - /url: https://www.instagram.com/reel/DTGlRzkEZBP/?hl=en
+      - generic: 1:52
+    - 'link "Two words you need to pay attention to in AI: Prefill and Decode Instagram · all-in podcast"':
+      - /url: https://www.instagram.com/reel/DTGlRzkEZBP/?hl=en
+      - 'heading "Two words you need to pay attention to in AI: Prefill and Decode" [level=3]':
+        - generic: "Two words you need to pay attention to in AI: Prefill and Decode"
+      - generic: Instagram · all-in podcast
+    - button "About this result":
+    - button "Understanding LLM Prefill & Decode Routing in 90 Seconds by AI Under The Hood on YouTube. Play on Google. 1:41":
+      - generic: 1:41
+    - link "Understanding LLM Prefill & Decode Routing in 90 Seconds YouTube · AI Under The Hood":
+      - /url: https://www.youtube.com/shorts/VbA8sqKRD9g?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - heading "Understanding LLM Prefill & Decode Routing in 90 Seconds" [level=3]:
+        - generic: Understanding LLM Prefill & Decode Routing in 90 Seconds
+      - generic: YouTube · AI Under The Hood
+    - button "About this result":
+    - 'button "Prefill vs decode: the fight ruining your GPU 🥊 #Shorts by Papers by Hand on YouTube. Play on Google. 1:55"':
+      - generic: 1:55
+    - 'link "Prefill vs decode: the fight ruining your GPU #Shorts YouTube · Papers by Hand"':
+      - /url: https://www.youtube.com/shorts/t5aJJzMXzoc?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - 'heading "Prefill vs decode: the fight ruining your GPU #Shorts" [level=3]':
+        - generic: "Prefill vs decode: the fight ruining your GPU #Shorts"
+      - generic: YouTube · Papers by Hand
+    - button "About this result":
+    - button "Why LLM Inference Has 2 Speeds (The AI Kubernetes Show) by Buoyant on YouTube. Play on Google. 2:31":
+      - generic: 2:31
+    - link "Why LLM Inference Has 2 Speeds (The AI Kubernetes Show) YouTube · Buoyant":
+      - /url: https://www.youtube.com/shorts/ArhvINato98?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - heading "Why LLM Inference Has 2 Speeds (The AI Kubernetes Show)" [level=3]:
+        - generic: Why LLM Inference Has 2 Speeds (The AI Kubernetes Show)
+      - generic: YouTube · Buoyant
+    - button "About this result":
+    - link "Ask what an LLM inference server is doing and you will get one ... by Vizuara on Instagram. Play on Instagram. 0:10":
+      - /url: https://www.instagram.com/reel/DeJiD8fgQpP/
+      - generic: 0:10
+    - link "Ask what an LLM inference server is doing and you will get one ... Instagram · Vizuara":
+      - /url: https://www.instagram.com/reel/DeJiD8fgQpP/
+      - heading "Ask what an LLM inference server is doing and you will get one ..." [level=3]:
+        - generic: Ask what an LLM inference server is doing and you will get one ...
+      - generic: Instagram · Vizuara
+    - button "About this result":
+    - 'button "LLM Prefill vs Decode: Two Different Bottlenecks #coding ... by O(Briefs) on YouTube. Play on Google. 0:26"':
+      - generic: 0:26
+    - 'link "LLM Prefill vs Decode: Two Different Bottlenecks #coding ... YouTube · O(Briefs)"':
+      - /url: https://www.youtube.com/shorts/oYHe6IcL7lw?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - 'heading "LLM Prefill vs Decode: Two Different Bottlenecks #coding ..." [level=3]':
+        - generic: "LLM Prefill vs Decode: Two Different Bottlenecks #coding ..."
+      - generic: YouTube · O(Briefs)
+    - button "About this result":
+    - button "When you should NOT use prefill/decode disaggregation by Red Hat on YouTube. Play on Google. 0:53":
+      - generic: 0:53
+    - link "When you should NOT use prefill/decode disaggregation YouTube · Red Hat":
+      - /url: https://www.youtube.com/shorts/ocTqXV5NZMs?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - heading "When you should NOT use prefill/decode disaggregation" [level=3]:
+        - generic: When you should NOT use prefill/decode disaggregation
+      - generic: YouTube · Red Hat
+    - button "About this result":
+  - button:
+  - link "More short videos":
+    - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&udm=short_vids&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ3egMegQIVxAS
+    - separator
+    - generic: More short videos
+  - heading "Web results" [level=2]
+  - 'link "Prefill vs. Decode Bottlenecks: SRAM–Frequency Tradeoffs ... arXiv.org https://arxiv.org › html"':
+    - /url: https://arxiv.org/html/2512.22066v1
+    - 'heading "Prefill vs. Decode Bottlenecks: SRAM–Frequency Tradeoffs ..." [level=3]'
+    - generic: arXiv.org
+    - generic: https://arxiv.org › html
+  - button "About this result":
+  - generic: 26 Dec 2025 —
+  - emphasis: Prefill latency is dominated by compute and improves with higher operating frequency
+  - text: ", while decode spends the majority of time stalled on memory"
+  - 'link "Prefill vs. decoding and local LLM ROI: is prefill underrated? Reddit · r/LocalLLaMA 10+ comments · 3 months ago"':
+    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1up9054/prefill_vs_decoding_and_local_llm_roi_is_prefill/
+    - 'heading "Prefill vs. decoding and local LLM ROI: is prefill underrated?" [level=3]'
+    - generic: Reddit · r/LocalLLaMA
+    - generic: 10+ comments · 3 months ago
+  - button "About this result":
+  - generic: I'm trying to understand why, when people discuss the ROI of running LLMs locally, they almost always focus on output speed (decoding) and rarely on input ...
+  - link "17 answers":
+    - /url: https://www.reddit.com/r/LocalLLaMA/comments/1up9054/prefill_vs_decoding_and_local_llm_roi_is_prefill/ovy9met/
+  - generic: ·
+  - generic: "Top answer:"
+  - generic: Prefill wasn't a major issue back in the days when the maximum context length was 8k. With ...
+  - link "LLM Inference Optimization — Prefill vs Decode Towards AI https://pub.towardsai.net › llm-inference-optimization-p...":
+    - /url: https://pub.towardsai.net/llm-inference-optimization-prefill-vs-decode-6e003d48b2ca
+    - heading "LLM Inference Optimization — Prefill vs Decode" [level=3]
+    - generic: Towards AI
+    - generic: https://pub.towardsai.net › llm-inference-optimization-p...
+  - button "About this result":
+  - generic: 23 Jan 2026 —
+  - emphasis: Prefill and decode are distinct phases
+  - text: — measure them separately Decode usually dominates latency for long outputs and multi-GPU setups
+  - link:
+    - /url: https://pub.towardsai.net/llm-inference-optimization-prefill-vs-decode-6e003d48b2ca
+  - heading "People also ask" [level=2]
+  - button "What is prefill in KV cache?":
+    - generic: What is prefill in KV cache?
+  - button "Is prefill or decode memory-bound?":
+    - generic: Is prefill or decode memory-bound?
+  - button "Is prefill the same as prompt processing?":
+    - generic: Is prefill the same as prompt processing?
+  - button "What does prefill mean in AI?":
+    - generic: What does prefill mean in AI?
+  - heading "People also search for" [level=2]
+  - link "LLM prefill vs decode":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=LLM+prefill+vs+decode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAgsEAE
+    - generic: LLM prefill vs decode
+  - link "Prefill vs decode llm inference":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=Prefill+vs+decode+llm+inference&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAg2EAE
+    - generic: Prefill vs decode llm inference
+  - link "Prefill-decode":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=Prefill-decode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAg1EAE
+    - generic: Prefill-decode
+  - link "Prefill vs encode":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=Prefill+vs+encode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAg0EAE
+    - generic: Prefill vs encode
+  - link "Prefill-decode KV cache":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=Prefill-decode+KV+cache&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAgxEAE
+    - generic: Prefill-decode KV cache
+  - link "Disaggregated prefill and decode":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=Disaggregated+prefill+and+decode&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAgwEAE
+    - generic: Disaggregated prefill and decode
+  - link "What is prefill in AI":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=What+is+prefill+in+AI&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAgvEAE
+    - generic: What is prefill in AI
+  - link "Prefill in LLM":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&q=Prefill+in+LLM&sa=X&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ1QJ6BAguEAE
+    - generic: Prefill in LLM
+  - navigation:
+    - heading "Page navigation" [level=1]
+    - text: "1"
+    - link "Page 2":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=10&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAE
+      - text: "2"
+    - link "Page 3":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=20&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAG
+      - text: "3"
+    - link "Page 4":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=30&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAI
+      - text: "4"
+    - link "Page 5":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=40&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAK
+      - text: "5"
+    - link "Page 6":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=50&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAM
+      - text: "6"
+    - link "Page 7":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=60&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAO
+      - text: "7"
+    - link "Page 8":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=70&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAQ
+      - text: "8"
+    - link "Page 9":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=80&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAS
+      - text: "9"
+    - link "Page 10":
+      - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=90&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8tMDegQIKhAU
+      - text: "10"
+    - heading "Next" [level=2]:
+      - link "Next":
+        - /url: /search?q=prefill+vs+decode&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnu6mvWZ_mwuaI4oeWB1xvaDAQtO6Q:1791972468974&ei=dFTPas-EO6qnhvcP5OOfoAM&start=10&sa=N&sstk=AS6-VmJxyvs0O6lIhSws13RxfMCEPdE0xVegPMRgnFqwKjtH-AtdgxmjFq3OWEUsWOWrJjB8nbwGiF2aqS8V8YVN2kiYtbS21qXfKw&ved=2ahUKEwjPjtfTobmXAxWqk-EIHeTxBzQQ8NMDegQIKhAW
+        - generic: Next
+  - navigation
+- contentinfo:

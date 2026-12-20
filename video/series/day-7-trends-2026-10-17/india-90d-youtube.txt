@@ -1,0 +1,1105 @@
+- banner:
+  - button:
+    - generic "Open menu":
+  - link:
+    - /url: /trends?geo=&hl=en-US
+  - link "Home":
+    - /url: /trends/?geo=&hl=en-US
+    - text: Home
+  - link "Explore":
+    - /url: /trends/explore?geo=&hl=en-US
+    - text: Explore
+  - link "Trending Now":
+    - /url: /trends/trendingsearches/daily?geo=&hl=en-US
+    - text: Trending Now
+  - button "Share":
+    - generic: share
+  - button "feedback":
+    - generic: feedback
+  - button "Google apps":
+  - 'button "Google Account: [redacted]
+  - generic: info
+  - generic: Try the new experience!
+  - generic: Explore search trends with Gemini. A quick and easy way to find search terms and discover trends.
+  - link "Go to new Explore":
+    - /url: /explore
+  - button "Dismiss":
+    - generic: close_24px
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": prompt injection
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": tool calling
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": model context protocol
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": agentic RAG
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": llm evaluation
+  - status
+  - button:
+  - generic: Search term
+  - button "India":
+    - generic: India
+    - generic: ▼
+  - 'listbox "Select time period: Past 90 days"':
+    - generic: Past 90 days
+    - generic: ▼
+  - button "All categories":
+    - generic: All categories
+    - generic: ▼
+  - 'listbox "Select stories location: YouTube Search"':
+    - generic: YouTube Search
+    - generic: ▼
+  - generic "prompt injection":
+    - generic: prompt injection
+  - generic "tool calling":
+    - generic: tool calling
+  - generic "model context protocol":
+    - generic: model context protocol
+  - generic "agentic RAG":
+    - generic: agentic RAG
+  - generic "llm evaluation":
+    - generic: llm evaluation
+  - generic: India, Past 90 days , YouTube Search
+- text: Interest over time
+- button "help_outline":
+  - generic: help_outline
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "A chart.":
+  - img "A chart.":
+    - generic: Average
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x1 prompt injection tool calling model context protocol agentic RAG llm evaluation":
+          - columnheader "x1"
+          - columnheader "prompt injection"
+          - columnheader "tool calling"
+          - columnheader "model context protocol"
+          - columnheader "agentic RAG"
+          - columnheader "llm evaluation"
+      - rowgroup:
+        - row "Average 2 1 2 5 2":
+          - cell "Average"
+          - cell "2"
+          - cell "1"
+          - cell "2"
+          - cell "5"
+          - cell "2"
+- generic "A chart.":
+  - img "A chart.":
+    - generic: ‪Jul 17‬
+    - generic: ‪Aug 15‬
+    - generic: ‪Sep 13‬
+    - generic: ‪Oct 12‬
+    - generic: "25"
+    - generic: "50"
+    - generic: "75"
+    - generic: "100"
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x y1 y2 y3 y4 y5":
+          - columnheader "x"
+          - columnheader "y1"
+          - columnheader "y2"
+          - columnheader "y3"
+          - columnheader "y4"
+          - columnheader "y5"
+      - rowgroup:
+        - row "‪Jul 17‬ 0 0 0 0 0":
+          - cell "‪Jul 17‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 18‬ 0 0 0 0 0":
+          - cell "‪Jul 18‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 19‬ 0 0 0 0 0":
+          - cell "‪Jul 19‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 20‬ 0 0 0 0 0":
+          - cell "‪Jul 20‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 21‬ 0 0 0 0 0":
+          - cell "‪Jul 21‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 22‬ 0 0 0 0 0":
+          - cell "‪Jul 22‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 23‬ 72 0 0 0 0":
+          - cell "‪Jul 23‬"
+          - cell "72"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 24‬ 0 0 0 0 0":
+          - cell "‪Jul 24‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 25‬ 0 0 0 0 0":
+          - cell "‪Jul 25‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 26‬ 0 0 0 0 0":
+          - cell "‪Jul 26‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 27‬ 0 0 100 0 0":
+          - cell "‪Jul 27‬"
+          - cell "0"
+          - cell "0"
+          - cell "100"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 28‬ 0 0 0 0 0":
+          - cell "‪Jul 28‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 29‬ 0 0 0 0 0":
+          - cell "‪Jul 29‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 30‬ 0 0 0 0 0":
+          - cell "‪Jul 30‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Jul 31‬ 0 0 0 0 0":
+          - cell "‪Jul 31‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 1‬ 0 0 0 0 0":
+          - cell "‪Aug 1‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 2‬ 0 0 0 0 0":
+          - cell "‪Aug 2‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 3‬ 0 0 0 0 0":
+          - cell "‪Aug 3‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 4‬ 0 0 0 0 0":
+          - cell "‪Aug 4‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 5‬ 0 0 0 0 0":
+          - cell "‪Aug 5‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 6‬ 0 0 0 0 0":
+          - cell "‪Aug 6‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 7‬ 0 0 0 0 0":
+          - cell "‪Aug 7‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 8‬ 0 0 0 0 0":
+          - cell "‪Aug 8‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 9‬ 0 0 0 0 0":
+          - cell "‪Aug 9‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 10‬ 67 0 0 0 0":
+          - cell "‪Aug 10‬"
+          - cell "67"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 11‬ 0 0 0 0 0":
+          - cell "‪Aug 11‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 12‬ 0 0 0 0 0":
+          - cell "‪Aug 12‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 13‬ 0 0 0 0 0":
+          - cell "‪Aug 13‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 14‬ 0 0 0 0 0":
+          - cell "‪Aug 14‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 15‬ 0 0 0 0 0":
+          - cell "‪Aug 15‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 16‬ 0 0 0 0 0":
+          - cell "‪Aug 16‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 17‬ 0 0 0 0 0":
+          - cell "‪Aug 17‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 18‬ 0 0 0 0 0":
+          - cell "‪Aug 18‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 19‬ 0 0 0 0 0":
+          - cell "‪Aug 19‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 20‬ 0 0 0 66 0":
+          - cell "‪Aug 20‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "66"
+          - cell "0"
+        - row "‪Aug 21‬ 0 0 0 0 0":
+          - cell "‪Aug 21‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 22‬ 0 0 0 0 0":
+          - cell "‪Aug 22‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 23‬ 0 0 0 0 0":
+          - cell "‪Aug 23‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 24‬ 0 0 0 0 0":
+          - cell "‪Aug 24‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 25‬ 0 0 0 0 0":
+          - cell "‪Aug 25‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 26‬ 0 0 0 0 0":
+          - cell "‪Aug 26‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 27‬ 0 0 0 0 0":
+          - cell "‪Aug 27‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 28‬ 0 0 0 0 0":
+          - cell "‪Aug 28‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 29‬ 0 0 0 0 0":
+          - cell "‪Aug 29‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 30‬ 0 0 0 0 0":
+          - cell "‪Aug 30‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 31‬ 0 0 0 0 0":
+          - cell "‪Aug 31‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 1‬ 0 0 0 0 0":
+          - cell "‪Sep 1‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 2‬ 0 0 0 0 0":
+          - cell "‪Sep 2‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 3‬ 0 0 0 0 0":
+          - cell "‪Sep 3‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 4‬ 0 0 0 0 0":
+          - cell "‪Sep 4‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 5‬ 0 0 0 0 0":
+          - cell "‪Sep 5‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 6‬ 0 0 0 0 0":
+          - cell "‪Sep 6‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 7‬ 0 0 0 0 0":
+          - cell "‪Sep 7‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 8‬ 0 0 0 0 0":
+          - cell "‪Sep 8‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 9‬ 0 0 0 0 0":
+          - cell "‪Sep 9‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 10‬ 0 0 0 0 0":
+          - cell "‪Sep 10‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 11‬ 0 0 0 0 0":
+          - cell "‪Sep 11‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 12‬ 0 0 0 0 0":
+          - cell "‪Sep 12‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 13‬ 0 0 0 0 0":
+          - cell "‪Sep 13‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 14‬ 0 0 0 0 0":
+          - cell "‪Sep 14‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 15‬ 0 0 0 0 0":
+          - cell "‪Sep 15‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 16‬ 0 0 0 0 0":
+          - cell "‪Sep 16‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 17‬ 0 0 0 0 0":
+          - cell "‪Sep 17‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 18‬ 0 0 0 0 0":
+          - cell "‪Sep 18‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 19‬ 0 0 0 0 0":
+          - cell "‪Sep 19‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 20‬ 0 0 0 0 0":
+          - cell "‪Sep 20‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 21‬ 0 0 0 0 0":
+          - cell "‪Sep 21‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 22‬ 0 0 0 0 0":
+          - cell "‪Sep 22‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 23‬ 0 0 0 0 0":
+          - cell "‪Sep 23‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 24‬ 0 0 0 0 0":
+          - cell "‪Sep 24‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 25‬ 0 0 0 0 0":
+          - cell "‪Sep 25‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 26‬ 0 0 0 0 0":
+          - cell "‪Sep 26‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 27‬ 0 0 0 0 0":
+          - cell "‪Sep 27‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 28‬ 0 0 0 0 0":
+          - cell "‪Sep 28‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Sep 29‬ 0 0 0 90 0":
+          - cell "‪Sep 29‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "90"
+          - cell "0"
+        - row "‪Sep 30‬ 0 0 0 0 0":
+          - cell "‪Sep 30‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Oct 1‬ 0 0 0 0 0":
+          - cell "‪Oct 1‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Oct 2‬ 0 0 0 0 0":
+          - cell "‪Oct 2‬"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+          - cell "0"
+        - row "‪Oct 3‬ 0 6 8 25 9":
+          - cell "‪Oct 3‬"
+          - cell "0"
+          - cell "6"
+          - cell "8"
+          - cell "25"
+          - cell "9"
+        - row "‪Oct 4‬ 6 4 7 24 12":
+          - cell "‪Oct 4‬"
+          - cell "6"
+          - cell "4"
+          - cell "7"
+          - cell "24"
+          - cell "12"
+        - row "‪Oct 5‬ 4 9 9 25 9":
+          - cell "‪Oct 5‬"
+          - cell "4"
+          - cell "9"
+          - cell "9"
+          - cell "25"
+          - cell "9"
+        - row "‪Oct 6‬ 10 12 6 22 13":
+          - cell "‪Oct 6‬"
+          - cell "10"
+          - cell "12"
+          - cell "6"
+          - cell "22"
+          - cell "13"
+        - row "‪Oct 7‬ 8 8 8 20 8":
+          - cell "‪Oct 7‬"
+          - cell "8"
+          - cell "8"
+          - cell "8"
+          - cell "20"
+          - cell "8"
+        - row "‪Oct 8‬ 0 7 4 19 9":
+          - cell "‪Oct 8‬"
+          - cell "0"
+          - cell "7"
+          - cell "4"
+          - cell "19"
+          - cell "9"
+        - row "‪Oct 9‬ 8 6 7 20 9":
+          - cell "‪Oct 9‬"
+          - cell "8"
+          - cell "6"
+          - cell "7"
+          - cell "20"
+          - cell "9"
+        - row "‪Oct 10‬ 6 6 7 17 7":
+          - cell "‪Oct 10‬"
+          - cell "6"
+          - cell "6"
+          - cell "7"
+          - cell "17"
+          - cell "7"
+        - row "‪Oct 11‬ 4 7 6 16 8":
+          - cell "‪Oct 11‬"
+          - cell "4"
+          - cell "7"
+          - cell "6"
+          - cell "16"
+          - cell "8"
+        - row "‪Oct 12‬ 6 9 9 20 12":
+          - cell "‪Oct 12‬"
+          - cell "6"
+          - cell "9"
+          - cell "9"
+          - cell "20"
+          - cell "12"
+        - row "‪Oct 13‬ 6 10 7 19 20":
+          - cell "‪Oct 13‬"
+          - cell "6"
+          - cell "10"
+          - cell "7"
+          - cell "19"
+          - cell "20"
+        - row "‪Oct 14‬ 4 9 13 20 9":
+          - cell "‪Oct 14‬"
+          - cell "4"
+          - cell "9"
+          - cell "13"
+          - cell "20"
+          - cell "9"
+        - row "‪Oct 15‬ 8 10 4 21 9":
+          - cell "‪Oct 15‬"
+          - cell "8"
+          - cell "10"
+          - cell "4"
+          - cell "21"
+          - cell "9"
+        - row "‪Oct 16‬ 10 8 0 12 14":
+          - cell "‪Oct 16‬"
+          - cell "10"
+          - cell "8"
+          - cell "0"
+          - cell "12"
+          - cell "14"
+        - row "‪Oct 17‬ 6 0 0 17 11":
+          - cell "‪Oct 17‬"
+          - cell "6"
+          - cell "0"
+          - cell "0"
+          - cell "17"
+          - cell "11"
+- generic: Compared breakdown by subregion
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic: prompt injection
+- generic: tool calling
+- generic: model context protocol
+- generic: agentic RAG
+- generic: llm evaluation
+- img "A chart."
+- text: Color intensity represents percentage of searches
+- link "LEARN MORE":
+  - /url: https://support.google.com/trends/answer/4355212
+- text: ▼
+- generic: "Sort:"
+- 'listbox "Sort by term: Interest for prompt injection"':
+  - generic: Interest for prompt injection
+  - generic: ▼
+- button "1 Madhya Pradesh":
+  - generic: "1"
+  - generic: Madhya Pradesh
+- button "2 Tamil Nadu":
+  - generic: "2"
+  - generic: Tamil Nadu
+- button "3 Haryana":
+  - generic: "3"
+  - generic: Haryana
+- button "4 Maharashtra":
+  - generic: "4"
+  - generic: Maharashtra
+- button "5 Karnataka":
+  - generic: "5"
+  - generic: Karnataka
+- button "Previous" [disabled]
+- text: Showing 1-5 of 18 subregions
+- button "Next"
+- generic: prompt injection
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore what is prompt injection":
+  - link "1 what is prompt injection Breakout":
+    - /url: /trends/explore?q=what+is+prompt+injection&date=today+3-m&geo=IN
+    - generic: "1"
+    - generic: what is prompt injection
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic: tool calling
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore mcp":
+  - link "1 mcp +130%":
+    - /url: /trends/explore?q=mcp&date=today+3-m&geo=IN
+    - generic: "1"
+    - generic: mcp
+    - generic: +130%
+  - button "more_vert":
+    - generic: more_vert
+- generic: model context protocol
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore fastapi":
+  - link "1 fastapi Breakout":
+    - /url: /trends/explore?q=fastapi&date=today+3-m&geo=IN
+    - generic: "1"
+    - generic: fastapi
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore what is model context protocol":
+  - link "2 what is model context protocol Breakout":
+    - /url: /trends/explore?q=what+is+model+context+protocol&date=today+3-m&geo=IN
+    - generic: "2"
+    - generic: what is model context protocol
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore agentic ai projects":
+  - link "3 agentic ai projects Breakout":
+    - /url: /trends/explore?q=agentic+ai+projects&date=today+3-m&geo=IN
+    - generic: "3"
+    - generic: agentic ai projects
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore llm evaluation":
+  - link "4 llm evaluation Breakout":
+    - /url: /trends/explore?q=llm+evaluation&date=today+3-m&geo=IN
+    - generic: "4"
+    - generic: llm evaluation
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore llm gateway":
+  - link "5 llm gateway Breakout":
+    - /url: /trends/explore?q=llm+gateway&date=today+3-m&geo=IN
+    - generic: "5"
+    - generic: llm gateway
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 6 queries
+- button "Next"
+- generic: agentic RAG
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore llm evaluation":
+  - link "1 llm evaluation Breakout":
+    - /url: /trends/explore?q=llm+evaluation&date=today+3-m&geo=IN
+    - generic: "1"
+    - generic: llm evaluation
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore langchain":
+  - link "2 langchain +450%":
+    - /url: /trends/explore?q=langchain&date=today+3-m&geo=IN
+    - generic: "2"
+    - generic: langchain
+    - generic: +450%
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore agentic ai projects":
+  - link "3 agentic ai projects +350%":
+    - /url: /trends/explore?q=agentic+ai+projects&date=today+3-m&geo=IN
+    - generic: "3"
+    - generic: agentic ai projects
+    - generic: +350%
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore machine learning":
+  - link "4 machine learning +350%":
+    - /url: /trends/explore?q=machine+learning&date=today+3-m&geo=IN
+    - generic: "4"
+    - generic: machine learning
+    - generic: +350%
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore gen ai":
+  - link "5 gen ai +250%":
+    - /url: /trends/explore?q=gen+ai&date=today+3-m&geo=IN
+    - generic: "5"
+    - generic: gen ai
+    - generic: +250%
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 10 queries
+- button "Next"
+- generic: llm evaluation
+- generic: Interest by subregion
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Subregion"':
+  - generic: Subregion
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore agentic ai":
+  - link "1 agentic ai Breakout":
+    - /url: /trends/explore?q=agentic+ai&date=today+3-m&geo=IN
+    - generic: "1"
+    - generic: agentic ai
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore llm evals":
+  - link "2 llm evals Breakout":
+    - /url: /trends/explore?q=llm+evals&date=today+3-m&geo=IN
+    - generic: "2"
+    - generic: llm evals
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore agent evaluation":
+  - link "3 agent evaluation Breakout":
+    - /url: /trends/explore?q=agent+evaluation&date=today+3-m&geo=IN
+    - generic: "3"
+    - generic: agent evaluation
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore llm ops":
+  - link "4 llm ops Breakout":
+    - /url: /trends/explore?q=llm+ops&date=today+3-m&geo=IN
+    - generic: "4"
+    - generic: llm ops
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore model context protocol":
+  - link "5 model context protocol Breakout":
+    - /url: /trends/explore?q=model+context+protocol&date=today+3-m&geo=IN
+    - generic: "5"
+    - generic: model context protocol
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 12 queries
+- button "Next"
+- generic: Could not connect to the reCAPTCHA service. Please check your internet connection and reload to get a reCAPTCHA challenge.

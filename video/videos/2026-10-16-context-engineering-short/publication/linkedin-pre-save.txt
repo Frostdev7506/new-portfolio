@@ -1,0 +1,39 @@
+- dialog "Ad Options":
+  - button "Dismiss":
+  - figure
+  - button "Neeraj Butola":
+    - generic "Neeraj Butola":
+      - paragraph: Neeraj Butola
+  - button "Post to Anyone":
+    - generic "Post to Anyone":
+      - paragraph: Post to Anyone
+  - 'button "Comments: Anyone"':
+    - 'generic "Comments: Anyone"':
+      - paragraph: "Comments: Anyone"
+  - status
+  - textbox [active]:
+    - paragraph: You type one sentence into ChatGPT or Claude. Is that all the AI sees?
+    - paragraph: The app can add instructions, earlier messages, relevant facts and tools around your message. Choosing what the model receives at each step is context engineering.
+    - paragraph: Day 6 of the AI Engineering Interview Series covers this with a simple customer-support example.
+    - paragraph: "A customer asks: “Can I return it?”"
+    - paragraph: That question alone doesn't identify the order. Your app brings in the earlier message about unopened headphones, the matching order delivered 10 days ago, and the applicable 30-day return policy.
+    - paragraph: Now there is enough information to explain eligibility. Promotions and unrelated orders add no value to that answer.
+    - paragraph: As the conversation grows, summarize older messages while preserving details that still matter. When a fact is missing, a tool can fetch it and the app can include the result in the next model call.
+    - paragraph: A bigger context window gives you more room. You still need to test whether the model uses the information correctly.
+    - paragraph: For an AI engineering interview, explain what you include, what you leave out, and how you check the result.
+    - paragraph: "Watch Day 6: https://youtube.com/shorts/uDV2LcIh6k8"
+    - paragraph: "#AIEngineering #ContextEngineering #LLM"
+  - heading "Feed post" [level=2]:
+    - generic: Feed post
+  - figure
+  - paragraph:
+    - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+    - text: "Context Engineering Explained: What the AI Sees | Day 6"
+  - paragraph: youtube.com
+  - button "Dismiss":
+  - button "Show Emoji Picker":
+  - link "Scheduled":
+    - /url: https://www.linkedin.com/sharing/compose
+  - button "Post":
+    - generic: Post
+  - heading "0 notifications" [level=2]

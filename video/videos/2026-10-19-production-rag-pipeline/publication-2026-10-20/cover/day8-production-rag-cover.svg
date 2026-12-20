@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#101820"/>
+  <g font-family="Arial, sans-serif" fill="#F5F5F0">
+    <text x="956" y="190" text-anchor="end" font-size="45" font-weight="700">DAY 8</text>
+    <text x="100" y="386" font-family="Arial Black, sans-serif" font-size="94">PRODUCTION</text>
+    <text x="91" y="633" font-family="Arial Black, sans-serif" font-size="254" fill="#48D7E8">RAG</text>
+    <text x="101" y="739" font-size="54" font-weight="700">Retrieve. Rank. Cite.</text>
+    <g transform="translate(163 866)">
+      <rect x="43" y="-22" width="677" height="316" rx="18" fill="#26343D"/>
+      <rect x="20" y="-10" width="677" height="316" rx="18" fill="#829199"/>
+      <rect width="677" height="316" rx="18" fill="#F5F5F0"/>
+      <text x="40" y="65" font-size="30" font-weight="700" fill="#101820">runbook.pdf</text>
+      <path d="M41 100H634M41 254H470" stroke="#ACB7BC" stroke-width="10" stroke-linecap="round"/>
+      <rect x="30" y="130" width="617" height="80" rx="8" fill="#48D7E8"/>
+      <text x="57" y="184" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#101820">“ERR_404_NULL”</text>
+    </g>
+    <path d="M540 1223V1301M517 1279L540 1302L563 1279" fill="none" stroke="#48D7E8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="163" y="1352" width="719" height="248" rx="24" fill="#48D7E8"/>
+    <text x="206" y="1420" font-size="30" font-weight="700" fill="#101820">ANSWER + SOURCE</text>
+    <path d="M209 1471H828M209 1511H747" fill="none" stroke="#101820" stroke-width="12" stroke-linecap="round"/>
+    <rect x="207" y="1541" width="97" height="35" rx="8" fill="#101820"/>
+    <text x="255" y="1567" text-anchor="middle" font-size="22" font-weight="700" fill="#F5F5F0">[1]</text>
+  </g>
+</svg>

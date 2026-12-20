@@ -1,0 +1,26 @@
+Reading Puneet Patwari’s post about AI engineering interview concepts made me pause.
+
+I recognised some of the terms, but realised I couldn’t explain several of them clearly.
+
+So I’m starting an AI Engineering Interview Series. I’ll try to learn and share one concept every day, with simple examples and short animated videos.
+
+Day 1: KV caching.
+
+Imagine asking an LLM to reply to: “Can we meet tomorrow?”
+
+It builds its reply one token at a time: “Yes…” then the next piece.
+
+Without KV caching, each step repeats calculations for the prompt and the reply so far.
+
+With KV caching, the model saves the keys and values calculated for earlier tokens, including the prompt. It processes the newest token using those saved results to attend to earlier context, and adds the new token’s keys and values to the cache.
+
+The model still uses the earlier context. It just avoids recalculating its keys and values.
+
+The tradeoff: less repeated computation, more memory.
+
+I made a short animation to explain it:
+https://www.youtube.com/shorts/fdulpDUOA_E
+
+Thanks, Puneet, for the push to understand these concepts better.
+
+#AIEngineering #KVCaching #LearningInPublic

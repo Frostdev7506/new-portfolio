@@ -1,0 +1,22 @@
+{
+  "day6-context-engineering-v3.en.srt": {
+    "bytes": 2354,
+    "sha256": "66e1acfed7d48b1de1f5865d01ec1265cdfa4fcbda1354504d31f915f2629296"
+  },
+  "day6-thumbnail.png": {
+    "bytes": 1282747,
+    "sha256": "0a19855c32a30d8de35bb5871f802c7789e83c7f3eb9971db81976adf82a8b60"
+  },
+  "description.txt": {
+    "bytes": 1192,
+    "sha256": "a5bfdd770b627a547711a9a06ce9111e6ea775daeaaf24695ff672ed7e135ae5"
+  },
+  "tags.txt": {
+    "bytes": 293,
+    "sha256": "f295d8414817f463bb35734a5cf3bf7fd69896e73423bfc0da813c9f8897d869"
+  },
+  "metadata.json": {
+    "bytes": 6294,
+    "sha256": "d9ad0dce63df6d8c96c9dc0036a44350e67f3a4f0eeac181717920c2786ab693"
+  }
+}

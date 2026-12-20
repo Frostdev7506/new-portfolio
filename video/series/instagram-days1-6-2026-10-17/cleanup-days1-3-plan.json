@@ -1,0 +1,659 @@
+{
+  "status": "completed; all66planned files removed after verification; see result",
+  "scope": [
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3",
+    "/var/folders/55/s4vfr3_53_s4cs4bb1c4zgtr0000gn/T/react-motion-rendersWRYC2"
+  ],
+  "candidateFiles": 66,
+  "candidateLogicalBytes": 76977170,
+  "physicalBytesNote": "Logical path bytes; recovered prefix and temp pre-encode are hard links sharing one inode. Actual APFS free-space recovery not measured.",
+  "candidates": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-audio.log",
+      "bytes": 158869,
+      "sha256": "557e4d892ecddc48630734e9bb0d81e97e4c3e06edffd8669fc1f8efb4f2d7c6",
+      "inode": 67202730,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-decode.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "inode": 67202726,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-encoded-sheet.jpg",
+      "bytes": 100500,
+      "sha256": "a4aea6251246b0c920d007207750c4f5deec7c9a3fe3ecaf52ae9e64e3258869",
+      "inode": 67202742,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-00.jpg",
+      "bytes": 4379,
+      "sha256": "c3a33bf23a68bae907f473684778b56f50b75eecf0fef588ec1899076d547d08",
+      "inode": 67202731,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-01.jpg",
+      "bytes": 8125,
+      "sha256": "2b2e466d8b6213cbebd4e826d5b2362bcabca97940e52e486078f5adf32977db",
+      "inode": 67202732,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-02.jpg",
+      "bytes": 6993,
+      "sha256": "db2edc0c0fa39913e2a8fddc2d10e742dbbde981c484a50910b1512eb8dee9f8",
+      "inode": 67202733,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-03.jpg",
+      "bytes": 8401,
+      "sha256": "08bd406039183270cc6baa987c8ff7eee2f3f83783a8b53ce01d5b622fd976d3",
+      "inode": 67202734,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-04.jpg",
+      "bytes": 8924,
+      "sha256": "c913af67cda52be2d71bdccca5c3ca0ddec79ca7faf20e8a43977d285cd28a20",
+      "inode": 67202735,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-05.jpg",
+      "bytes": 8813,
+      "sha256": "a66e4aa7d887da4ef690e0c867c4f2667030df448208d2197297c6fedaf5be4e",
+      "inode": 67202736,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-06.jpg",
+      "bytes": 11175,
+      "sha256": "371d6ce33cfc4af63611517ac918af7a4d0c366de74ccffeca996773f5b5c085",
+      "inode": 67202738,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-07.jpg",
+      "bytes": 10559,
+      "sha256": "2952ca25c48ba6f5fc6165de00cd10d054da476221b2009cfff2f4b4266b9e8c",
+      "inode": 67202739,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-08.jpg",
+      "bytes": 8161,
+      "sha256": "65b8774f655cba75b15c0e2305b35e129a39d76648f899a8f83bad8517bcc977",
+      "inode": 67202740,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-frame-09.jpg",
+      "bytes": 9220,
+      "sha256": "b979bab990c392f48f11ab78e5b58f877f43cc37589599dffc07bc962273bb62",
+      "inode": 67202741,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-lint.log",
+      "bytes": 53,
+      "sha256": "a1cf222ad0701627896439a15fd13ba708e57716c9d042e638498cd98c699f33",
+      "inode": 67199107,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-published-v10.mp4",
+      "bytes": 6718899,
+      "sha256": "e3077e5a83ceb2205c34cd475c536d2143fd3dc814efe55b97d5525813c603ad",
+      "inode": 67202720,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-render.log",
+      "bytes": 138723,
+      "sha256": "5b16b07f530b090d07a5167fa5580d753db4254c6faff4e28dfe14c569643725",
+      "inode": 67199112,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-source-baseline.json",
+      "bytes": 125905,
+      "sha256": "d7478701a2ff48ebb996e6636dce349a076ab5f7afcc900e7430799ad1c9be65",
+      "inode": 67199106,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-visual-review.json",
+      "bytes": 668,
+      "sha256": "f3f79971f56bc68d033ade6ac8adb6c4fc31ccc39191c2182e71eaefccb88544",
+      "inode": 67205278,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-audio.log",
+      "bytes": 218354,
+      "sha256": "e0215f26d10fca44994ccea559a3576376a41dadd5d4a2b5895464cc0df1d448",
+      "inode": 67209952,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-decode.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "inode": 67209950,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-encoded-sheet.jpg",
+      "bytes": 121257,
+      "sha256": "6fa524a0967b9d46b90eee79801278fa4f500ec78d77f3ad22836b8e479fe210",
+      "inode": 67209970,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-00.jpg",
+      "bytes": 5127,
+      "sha256": "9cefd043a97fd0f793b8772c2813a686650f7a9acdd32c22aebe37c8f6dfaefc",
+      "inode": 67209959,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-01.jpg",
+      "bytes": 7954,
+      "sha256": "9047a8cd17dcddf1fd010edd9a56bafcb02f2b3534fc1314754b1bf977c54503",
+      "inode": 67209960,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-02.jpg",
+      "bytes": 8009,
+      "sha256": "d05a2cae34e6c3d5ca07acaa53f377ea7be2f4382ff13ce335bec7d2ca5f934b",
+      "inode": 67209961,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-03.jpg",
+      "bytes": 11913,
+      "sha256": "45f5f9b31f4d719097b19b06480cefcec34b8d20a5584caad966181916320914",
+      "inode": 67209962,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-04.jpg",
+      "bytes": 13733,
+      "sha256": "faa5cc0b8b57827fa4a116143c4b17dd95f395bfc889fc0a6a09865db323481b",
+      "inode": 67209964,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-05.jpg",
+      "bytes": 15058,
+      "sha256": "8aa58ea490072a022d9744df4c2ab6abb4c20813da17523017c036c2f8863ad1",
+      "inode": 67209965,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-06.jpg",
+      "bytes": 10759,
+      "sha256": "5a8f15894c9b9cca687f068d70fceb7b35e9fba840683ca203a2881831ca1a94",
+      "inode": 67209966,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-07.jpg",
+      "bytes": 9917,
+      "sha256": "591c86356b96e3893e87b119c001a76ba02952079ad90ba73e23ee2ab41cbd6b",
+      "inode": 67209967,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-08.jpg",
+      "bytes": 14089,
+      "sha256": "87bdfe11832537f2f667a86958576987f7f31399fbe3f56337e1479524c9f183",
+      "inode": 67209968,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-frame-09.jpg",
+      "bytes": 9843,
+      "sha256": "26f2c45a930d1f5c69f8549a2506534465dfa2d3193ddeda6dfd3189ab42413c",
+      "inode": 67209969,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-lint.log",
+      "bytes": 59,
+      "sha256": "1b5b513e9458f194afb75d4f98cae3b527bf9c5b7569c45bc5216059e6156f52",
+      "inode": 67202744,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-published-v1.mp4",
+      "bytes": 9385422,
+      "sha256": "d27d8978d586f4fdf5b06624beb425af024c2395e585dd1bd5f2227d6e6c70d3",
+      "inode": 67209949,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-render.log",
+      "bytes": 192487,
+      "sha256": "2bacc3a6fe508c2ddfe319a33aecfc1d798f57c1dc2bb027f49ffeb0a970475d",
+      "inode": 67202751,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-source-baseline.json",
+      "bytes": 22893,
+      "sha256": "431fec32c64759f8896d38801be3a6d48d3d2f4c0b0b91c74f594669619e4883",
+      "inode": 67202743,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-visual-review.json",
+      "bytes": 684,
+      "sha256": "a474d7a43f66eb43d172cbeb38443c0387d61a2ce148e3f09c53f7c9f2d73feb",
+      "inode": 67212483,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-audio-render.log",
+      "bytes": 118683,
+      "sha256": "71faa72e0397c0ec07551a7288001d5a9bc5c8ee58c4af342dcd9b46ac7f6b51",
+      "inode": 67233653,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-audio.log",
+      "bytes": 168516,
+      "sha256": "e0298f151a4e207ab7586ab0019a6dfa9f145df5432552904f9581bc04e84b0b",
+      "inode": 67236714,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-concat.txt",
+      "bytes": 274,
+      "sha256": "c642651f1187a2ca21f4bdefb6e612819908b9acba46c507c29c69dfe9a33ec0",
+      "inode": 67236494,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-decode.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "inode": 67236709,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-encoded-sheet.jpg",
+      "bytes": 106398,
+      "sha256": "b26eef08c7179f57c0db094a528aec6928f19064490fa5771a78107d74a53409",
+      "inode": 67236730,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-00.jpg",
+      "bytes": 13525,
+      "sha256": "78f538c3fac8d4010a7657a5903fc3bbbd3ceebe764520980800202236f34529",
+      "inode": 67236719,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-01.jpg",
+      "bytes": 13906,
+      "sha256": "c6200cde72f52c7a9d222e40fcf588e66c921b44720231f2d3499a340a4eea2c",
+      "inode": 67236720,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-02.jpg",
+      "bytes": 7749,
+      "sha256": "8ff02469b378c0d0d32851f697865fdf6f94a3ce0a695d4330645317cc9408ac",
+      "inode": 67236721,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-03.jpg",
+      "bytes": 7002,
+      "sha256": "9a37ee3ee4dd93bf4fed16a062dd217cedf95ca66fe0f94bded27e36a2ffc35a",
+      "inode": 67236722,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-04.jpg",
+      "bytes": 9038,
+      "sha256": "84a0a0a2db6cfbf35b7789adb94ab9e1a37b2ab0c16e849275cd62b97ca41206",
+      "inode": 67236723,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-05.jpg",
+      "bytes": 4780,
+      "sha256": "332688aceac6762c86a2250c2e42cb35267fb4b592ed4ce8eccd60088bcf9bf1",
+      "inode": 67236724,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-06.jpg",
+      "bytes": 4949,
+      "sha256": "63f5353c232676b0ab30625fa543be66556ea593e14e245cc5626c38d16032f7",
+      "inode": 67236725,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-07.jpg",
+      "bytes": 8429,
+      "sha256": "769b9555e6ad54f3b89ac6ee7fae6c62c2dd246c03bb49d4f54ab791e2ea4de8",
+      "inode": 67236726,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-08.jpg",
+      "bytes": 6332,
+      "sha256": "fdbb121c30d7c6e269cb6e0c3c265ef702ad5284d599b0b0b5cbbc74586d0934",
+      "inode": 67236728,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame-09.jpg",
+      "bytes": 9809,
+      "sha256": "2857200ab941b918d7657b3252f47a9974d3924cc3a5f95c5e5ead6ec94eb695",
+      "inode": 67236729,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-frame2899-repro.png",
+      "bytes": 838477,
+      "sha256": "9e6c2765f6512397670206405dd8fcb14359a37317ed29d348c56b1f9e4c28d0",
+      "inode": 67228974,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-fullaudio.wav",
+      "bytes": 18848078,
+      "sha256": "e55118d4a57bcaf6179f2f7131b108bdfb85c8439d302129d976463534e148bf",
+      "inode": 67236613,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-join-2897-2900.jpg",
+      "bytes": 49400,
+      "sha256": "0c0680d70cdce04901a270bdbbe39ec24333cb28b43a76f880a495f02a72812b",
+      "inode": 67236569,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-joined-video.mp4",
+      "bytes": 8958109,
+      "sha256": "dde863df280557ab83e0b4355f827c702ee70a7aa9cd37448b946e302569bb60",
+      "inode": 67236496,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-lint.log",
+      "bytes": 59,
+      "sha256": "1dc029f91396e73a295caa555195f762673e2787d8d87896aa3741e886e0168d",
+      "inode": 67209972,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-published-v4.mp4",
+      "bytes": 12353422,
+      "sha256": "0b5acb393db44334d2ae23d360cf7fda09a90161dfa9c0dae853e17d871e54de",
+      "inode": 67236706,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-recoverable-prefix.mp4",
+      "bytes": 8907531,
+      "sha256": "94188e6db055ecb4ca07a94bf36c2e70c0af01ed9af5176b88f380b15f4e79dc",
+      "inode": 67212380,
+      "device": 16777232,
+      "links": 2,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-render.log",
+      "bytes": 160113,
+      "sha256": "059de608feb82c96f6be5792b2b2fc388180ddfd69525a083ebd3d3481954891",
+      "inode": 67209979,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-source-baseline.json",
+      "bytes": 33532,
+      "sha256": "ee0134eb24bb25c5bd89337c62bf07592f4a655ff7480cfb49cd0fdd99ab097d",
+      "inode": 67209971,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-tail-render.log",
+      "bytes": 2144,
+      "sha256": "b1a3b2a5665521694002c3e34451c0f824d9a1ca6b03c50ef1d2415d3f785b74",
+      "inode": 67231537,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-tail.mp4",
+      "bytes": 50790,
+      "sha256": "2dc47101ebc3b3c5803a47a9f7f4df23cc1c039ed129f79e5a6bf36d486769c2",
+      "inode": 67236137,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-visual-review.json",
+      "bytes": 929,
+      "sha256": "58dc31e90aff18158903dcd88e4c431961310c0476d2336e95a8abdf1933eee5",
+      "inode": 67236762,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/render.py",
+      "bytes": 6277,
+      "sha256": "4da9699171bf1375ddc9582a73cbd27822472f3516bef91c522f9814dbcdb578",
+      "inode": 67199101,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/verify-day3.py",
+      "bytes": 5463,
+      "sha256": "b01d6496dd2e88797bc965037da7db46757f4dde752b630325c5ae24f3b2b8c2",
+      "inode": 67236587,
+      "device": 16777232,
+      "links": 1,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    },
+    {
+      "path": "/var/folders/55/s4vfr3_53_s4cs4bb1c4zgtr0000gn/T/react-motion-rendersWRYC2/pre-encode.mp4",
+      "bytes": 8907531,
+      "sha256": "94188e6db055ecb4ca07a94bf36c2e70c0af01ed9af5176b88f380b15f4e79dc",
+      "inode": 67212380,
+      "device": 16777232,
+      "links": 2,
+      "reason": "New task-only reproducible video export, render/review intermediate or helper. Not an input to any retained production composition."
+    }
+  ],
+  "keep": [
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day1-encoded-sheet.jpg",
+      "bytes": 100500,
+      "sha256": "a4aea6251246b0c920d007207750c4f5deec7c9a3fe3ecaf52ae9e64e3258869",
+      "reason": "Compact actually reviewed encoded visual evidence"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day2-encoded-sheet.jpg",
+      "bytes": 121257,
+      "sha256": "6fa524a0967b9d46b90eee79801278fa4f500ec78d77f3ad22836b8e479fe210",
+      "reason": "Compact actually reviewed encoded visual evidence"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day3-encoded-sheet.jpg",
+      "bytes": 106398,
+      "sha256": "b26eef08c7179f57c0db094a528aec6928f19064490fa5771a78107d74a53409",
+      "reason": "Compact actually reviewed encoded visual evidence"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day3-join-2897-2900.jpg",
+      "bytes": 49400,
+      "sha256": "0c0680d70cdce04901a270bdbbe39ec24333cb28b43a76f880a495f02a72812b",
+      "reason": "Compact actually reviewed encoded visual evidence"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+      "bytes": 179093,
+      "sha256": "c8e506689d7b61554cf5a3feb715468fd586c82914d60f1c0f84e8e07d009d50",
+      "reason": "815 protected source/audio/asset/metadata paths and pre-render hashes; all verified unchanged after render"
+    }
+  ],
+  "protectedSources": {
+    "count": 815,
+    "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+    "policy": "Preserve all original production projects and required media/dependencies; existing cleanup manifests are unchanged."
+  },
+  "verificationBeforeRemoval": "All three retained projects linted and rendered; 815 protected hashes matched after renders. Repeat current hashes and lint before staging deletion.",
+  "verificationAfterStaging": "Repeat all protected hashes and lint. Restore on failure; purge only after pass.",
+  "unscoped": "No sweep of global caches, unknown temporary folders, Downloads, original production projects or dependencies. Only specifically owned crashed render temp directory included.",
+  "candidateUniqueInodeLogicalBytes": 68069639,
+  "preRemovalVerification": {
+    "at": "2026-10-17T12:51:50.814639+00:00",
+    "protectedHashes": 815,
+    "result": "all unchanged",
+    "eslintAndTypeScript": {
+      "day1": "passed",
+      "day2": "passed",
+      "day3": "passed"
+    }
+  },
+  "result": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/cleanup-days1-3-result.json",
+  "completedAt": "2026-10-17T13:02:30.344746+00:00"
+}

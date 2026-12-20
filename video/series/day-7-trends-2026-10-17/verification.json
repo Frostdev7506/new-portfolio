@@ -1,0 +1,47 @@
+{
+  "checked_on": "2026-10-17",
+  "time_zone": "Asia/Kolkata",
+  "average_rows_match": {
+    "worldwide-90d-youtube.txt": [
+      8,
+      7,
+      12,
+      8,
+      4
+    ],
+    "india-90d-youtube.txt": [
+      2,
+      1,
+      2,
+      5,
+      2
+    ],
+    "worldwide-12m-youtube.txt": [
+      6,
+      3,
+      5,
+      4,
+      2
+    ],
+    "india-12m-youtube.txt": [
+      5,
+      7,
+      9,
+      52,
+      13
+    ]
+  },
+  "new_document_relative_links": "passed",
+  "new_document_whitespace": "passed",
+  "independent_editorial_review": "no actionable errors",
+  "repository_lint": "passed",
+  "repository_build": "passed",
+  "scope": "research and documentation; no video, audio or publication changes",
+  "evidence_sha256": {
+    "github-weekly.txt": "46eebfc5614452a7a79d23f7799488ac302229ca2be8f75321dd47a89a4c5d45",
+    "india-12m-youtube.txt": "9ed9c89f9bdc6e79ecc65227193b5333beff87595009c3a45e7faa0634289a25",
+    "india-90d-youtube.txt": "64a4cb11119cace68029d8d2e0f80a76fd8ab9966b40785cb2c21e76fc48d435",
+    "worldwide-12m-youtube.txt": "e85a630a4555a1940b6e12737fc2392c2bd8706625024a2eeae0d7133a58c073",
+    "worldwide-90d-youtube.txt": "40fa5367bb572cace7965ec34bb107f1005694a1a7d093e43a695afc24f684a3"
+  }
+}

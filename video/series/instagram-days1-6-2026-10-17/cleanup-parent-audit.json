@@ -1,0 +1,14 @@
+{
+  "protectedHashesMatch": {
+    "day1": 546,
+    "day2": 111,
+    "day3": 158,
+    "day4": 227,
+    "day5": 203,
+    "day6": 399
+  },
+  "totalProtectedFiles": 1644,
+  "all345GeneratedCandidatesAbsent": true,
+  "outputRootRemoved": true,
+  "note": "Independent parent post-cleanup audit; actual APFS free-space delta not measured."
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1",
+  "description": "Claude Skill of the Week #1: agent-browser.\n\nGive Claude Code a real browser with Vercel\u2019s agent-browser tool and companion skill. Use text snapshots and element references to test a form, check validation, and verify the result. For parallel helpers, use separate locally launched browser sessions.\n\nSETUP COMMANDS\nnpm install -g agent-browser\nagent-browser install\nnpx skills add vercel-labs/agent-browser\n\nTRY THIS PROMPT\n\u201cOpen our staging site, verify that invalid emails trigger validation errors, then submit a valid contact form and show the confirmation.\u201d\n\nRefresh snapshots after navigation or page changes. Saved login reuse requires an explicit profile/state setup. Separate browsers do not isolate shared application data.\n\nOfficial docs: https://agent-browser.dev\nSource: https://github.com/vercel-labs/agent-browser\n\nThis video uses a local demo form; the worker diagrams illustrate a workflow. It does not show a live Claude Code multi-agent run.\n\nMusic: Sleepy Cat \u2014 Mixkit.\n\nFollow for the next Claude skill.\n\n#ClaudeCode #AgentBrowser #AIagents #DevTools #WebDevelopment #Automation",
+  "tags": [
+    "Claude Code",
+    "agent-browser",
+    "Claude skills",
+    "Claude Skill of the Week",
+    "Vercel",
+    "AI agents",
+    "browser automation",
+    "developer tools",
+    "web development",
+    "coding agents"
+  ],
+  "audience": "not made for kids",
+  "language": "English",
+  "category": "Education",
+  "scheduled_local": "2026-11-08T12:00:00+05:30",
+  "scheduled_utc": "2026-11-08T06:30:00Z",
+  "timezone": "Asia/Kolkata",
+  "channel_id": "UCG1i2iE02xO84Hxy4dbPtAQ",
+  "channel_name": "Neeraj Butola",
+  "ai_disclosure_basis": "Own-voice clone and non-realistic workflow graphics; YouTube official policy exempts own-voice voice-overs. Follow actual Studio questions.",
+  "ai_policy_url": "https://support.google.com/youtube/answer/14328491?hl=en",
+  "music_license_url": "https://mixkit.co/license/modal/musicFree/",
+  "status": "Scheduled",
+  "video_id": "Y1sdih8Ay3M",
+  "url": "https://youtube.com/shorts/Y1sdih8Ay3M"
+}

@@ -1,0 +1,61 @@
+{
+  "platform": "LinkedIn",
+  "publicationState": "post-successful-public-and-reopened",
+  "observedDate": "2026-10-21",
+  "observedTimezone": "Asia/Kolkata",
+  "post": {
+    "activityId": "7518539795246137344",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518539795246137344/",
+    "copyFile": "post.txt",
+    "visibility": "Public",
+    "nativeVideo": true,
+    "coverFile": "../cover/day9-agentic-rag-cover.png",
+    "productionNoteIncluded": false,
+    "productionNoteOmissionBasis": "user-preference"
+  },
+  "composerReadback": {
+    "postSuccessfulObserved": true,
+    "optionalAiSelfAttestationSelected": false,
+    "automaticProvenanceLabelAbsenceGuaranteed": false,
+    "autoCaptionsToggle": "off",
+    "autoCaptionsApplyUsed": true
+  },
+  "sourceMedia": {
+    "verificationFile": "../export/verification.json",
+    "canonicalRevision": 9,
+    "audioRevision": 10,
+    "sha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8",
+    "bytes": 11336902,
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 7282,
+    "videoDurationSeconds": 121.366667,
+    "containerDurationSeconds": 121.387,
+    "decodeExit": 0,
+    "blackRunCount": 0,
+    "integratedLufs": -22.9,
+    "truePeakDbfs": -4.7
+  },
+  "publicPlayerReadback": {
+    "durationSeconds": 121.366,
+    "platformWidth": 720,
+    "platformHeight": 1280,
+    "playingObserved": true,
+    "sampledAtSeconds": 35.13,
+    "mutedByDefaultObserved": true,
+    "serviceBanner": "Auto captions have been added to your video",
+    "captionControl": "Turn closed captions on",
+    "platformCaptionTrackAtSample": "off",
+    "subjectiveListeningEstablished": false
+  },
+  "evidence": {
+    "publicNativeVideo": "public-native-video.jpg"
+  },
+  "handoff": {
+    "unattributedEditorChangeObserved": "e.g. to etc.",
+    "action": "left-untouched",
+    "receiptBoundToExportSha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8"
+  }
+}

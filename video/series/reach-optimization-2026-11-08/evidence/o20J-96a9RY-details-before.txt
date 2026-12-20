@@ -1,0 +1,47 @@
+- generic: Video details
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"'
+  - generic: 2:55
+  - generic: Your video
+  - generic: "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips & Shorts":
+      - generic: Clips & Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video details" [level=1]

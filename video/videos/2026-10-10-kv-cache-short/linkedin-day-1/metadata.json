@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-11",
+  "status": "saved as unpublished LinkedIn draft",
+  "author": "Neeraj Butola",
+  "inspiration_post": "https://www.linkedin.com/feed/update/urn:li:activity:7511041751709696000/",
+  "mention": {
+    "name": "Puneet Patwari",
+    "profile": "https://www.linkedin.com/in/puneet-patwari/",
+    "verified_in_ui": "Selected suggestion matched Principal Software Engineer at Atlassian / former Microsoft engineer; editor contains a native mention.",
+    "persisted_after_reopen": true
+  },
+  "video_url": "https://www.youtube.com/shorts/fdulpDUOA_E",
+  "fact_check_source": "https://huggingface.co/docs/transformers/cache_explanation",
+  "publication_authorized": false,
+  "scope": "Create and save an unpublished LinkedIn post. User intends to try sharing a concept each day; no schedule or automation requested.",
+  "save_confirmation": "Draft successfully saved.",
+  "composer_url": "https://www.linkedin.com/sharing/compose",
+  "published": false,
+  "evidence": [
+    "saved-confirmation.png",
+    "draft-preview.png"
+  ],
+  "reopened_verified": true,
+  "linkedin_generated_short_link": "https://lnkd.in/dpePTmkV",
+  "saved_text": "saved-text.txt",
+  "link_preview": "Day1 KV cache YouTube title and youtube.com preview persisted"
+}

@@ -1,0 +1,716 @@
+{
+  "createdAt": "2026-10-17T17:51:28+0530",
+  "scope": "Unchanged published Days1\u20133 rerender for requested Instagram upload",
+  "remotionVersion": "4.0.534",
+  "outputDirectory": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3",
+  "status": "Days1\u20133 Instagram publications verified; local generated outputs cleaned; editable projects and compact evidence retained",
+  "days": [
+    {
+      "day": 1,
+      "status": "published_verified; local export removed under standing cleanup policy",
+      "project": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion",
+      "composition": "KVCacheMotion",
+      "version": 10,
+      "framesExpected": 2778,
+      "durationExpected": 92.6,
+      "output": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-published-v10.mp4",
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/index.ts",
+        "KVCacheMotion",
+        "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-published-v10.mp4",
+        "--codec=h264",
+        "--crf=18",
+        "--pixel-format=yuv420p",
+        "--audio-codec=aac",
+        "--audio-bitrate=320k",
+        "--concurrency=1",
+        "--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+      ],
+      "cover": {
+        "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-1-clean-thumbnail.png",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1275986,
+        "sha256": "6d444d990f3e72407af94ac6b2467757f70f154bb153cb0d8cbe3f9d3c1218fb"
+      },
+      "sourceBaseline": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+      "bytes": 6718899,
+      "sha256": "e3077e5a83ceb2205c34cd475c536d2143fd3dc814efe55b97d5525813c603ad",
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "mime_codec_string": "avc1.640028",
+            "width": 1080,
+            "height": 1920,
+            "coded_width": 1080,
+            "coded_height": 1920,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "9:16",
+            "pix_fmt": "yuvj420p",
+            "level": 40,
+            "color_range": "pc",
+            "color_space": "bt470bg",
+            "chroma_location": "center",
+            "field_order": "progressive",
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "time_base": "1/90000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 8334000,
+            "duration": "92.600000",
+            "bit_rate": "253973",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "2778",
+            "extradata_size": 51,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "VideoHandler"
+            },
+            "side_data_list": [
+              {
+                "side_data_type": "ICC Profile"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "mime_codec_string": "mp4a.40.2",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 4445184,
+            "duration": "92.608000",
+            "bit_rate": "317375",
+            "nb_frames": "4343",
+            "extradata_size": 2,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler"
+            }
+          }
+        ],
+        "format": {
+          "filename": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day1-published-v10.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "92.608000",
+          "size": "6718899",
+          "bit_rate": "580416",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "comment": "Made with Remotion 4.0.534"
+          }
+        }
+      },
+      "audio": {
+        "loudnessSummary": "Integrated loudness:\n    I:         -17.7 LUFS\n    Threshold: -28.4 LUFS\n\n  Loudness range:\n    LRA:         4.6 LU\n    Threshold: -38.3 LUFS\n    LRA low:   -20.8 LUFS\n    LRA high:  -16.2 LUFS\n\n  True peak:\n    Peak:       -4.7 dBFS\n[out#0/null @ 0xbf0c3c300] video:1150KiB audio:17364KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe= 2778 fps=2761 q=-0.0 Lsize=N/A time=00:01:32.60 bitrate=N/A speed=  92x elapsed=0:00:01.00",
+        "zeroLagWindows": [
+          {
+            "startSeconds": 20.372,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999720995329794,
+            "actualRms": 0.09531014412641525
+          },
+          {
+            "startSeconds": 46.3,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999715493235675,
+            "actualRms": 0.15508072078227997
+          },
+          {
+            "startSeconds": 76.85799999999999,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999709772232896,
+            "actualRms": 0.1350119411945343
+          }
+        ],
+        "clippedDecodedSamples": 0,
+        "decodedClippingCheck": {
+          "sampleRate": 16000,
+          "channels": "mono"
+        }
+      },
+      "protectedFileCount": 546,
+      "protectedHashesAfter": "all unchanged",
+      "lint": "passed",
+      "fullDecode": "passed",
+      "captions": {
+        "burnedIn": false,
+        "note": "Published composition has no narration caption overlay; approved source left unchanged."
+      },
+      "encodedContactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day1-encoded-sheet.jpg",
+      "visualReview": {
+        "day": 1,
+        "sampledEncodedFrames": 10,
+        "review": "Opening, email, no-cache/cache comparison and memory payoff match retained approved composition. No blank frames, missing assets or clipped essential copy in sampled images.",
+        "mutedComprehension": "Sampled static sequence shows recalculation/reuse/memory progression; no new full-motion review claimed.",
+        "narrationSync": "Three zero-lag waveform anchors >0.999970; source cue and timeline files unchanged.",
+        "audioReview": "Objective loudness/peak/no-clipping and waveform checks only; no subjective listening acceptance.",
+        "cover": "Approved 941\u00d71672 clean charcoal/white/cyan PNG inspected."
+      },
+      "retainedEncodedContactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day1-encoded-sheet.jpg",
+      "retainedSourceHashes": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+      "instagramUrl": "https://www.instagram.com/reel/DemG8BVgMKJ/",
+      "localOutputState": "removed after publication verification; path/hash retained as historical render record"
+    },
+    {
+      "day": 2,
+      "status": "published_verified; local export removed under standing cleanup policy",
+      "project": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion",
+      "composition": "PrefillDecode",
+      "version": 1,
+      "framesExpected": 3828,
+      "durationExpected": 127.6,
+      "output": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-published-v1.mp4",
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/index.ts",
+        "PrefillDecode",
+        "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-published-v1.mp4",
+        "--codec=h264",
+        "--crf=18",
+        "--pixel-format=yuv420p",
+        "--audio-codec=aac",
+        "--audio-bitrate=320k",
+        "--concurrency=1",
+        "--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+      ],
+      "cover": {
+        "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-2-clean-thumbnail-v2.png",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1236710,
+        "sha256": "d82d76e5836c7cf5e0ddef9a516c5f62766adcef69e4b26b1d13fb3238a66414"
+      },
+      "sourceBaseline": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+      "bytes": 9385422,
+      "sha256": "d27d8978d586f4fdf5b06624beb425af024c2395e585dd1bd5f2227d6e6c70d3",
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "mime_codec_string": "avc1.640028",
+            "width": 1080,
+            "height": 1920,
+            "coded_width": 1080,
+            "coded_height": 1920,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "9:16",
+            "pix_fmt": "yuvj420p",
+            "level": 40,
+            "color_range": "pc",
+            "color_space": "bt470bg",
+            "chroma_location": "center",
+            "field_order": "progressive",
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "time_base": "1/90000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 11484000,
+            "duration": "127.600000",
+            "bit_rate": "262042",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "3828",
+            "extradata_size": 51,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "VideoHandler"
+            },
+            "side_data_list": [
+              {
+                "side_data_type": "ICC Profile"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "mime_codec_string": "mp4a.40.2",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 6125568,
+            "duration": "127.616000",
+            "bit_rate": "317375",
+            "nb_frames": "5984",
+            "extradata_size": 2,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler"
+            }
+          }
+        ],
+        "format": {
+          "filename": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day2-published-v1.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "127.616000",
+          "size": "9385422",
+          "bit_rate": "588353",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf61.7.100",
+            "comment": "Made with Remotion 4.0.534"
+          }
+        }
+      },
+      "audio": {
+        "loudnessSummary": "Integrated loudness:\n    I:         -18.3 LUFS\n    Threshold: -29.3 LUFS\n\n  Loudness range:\n    LRA:         4.0 LU\n    Threshold: -39.3 LUFS\n    LRA low:   -21.3 LUFS\n    LRA high:  -17.4 LUFS\n\n  True peak:\n    Peak:       -4.4 dBFS\n[out#0/null @ 0xcb6c04900] video:1585KiB audio:23928KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe= 3828 fps=1830 q=-0.0 Lsize=N/A time=00:02:07.60 bitrate=N/A speed=  61x elapsed=0:00:02.09",
+        "zeroLagWindows": [
+          {
+            "startSeconds": 28.072,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999592901386778,
+            "actualRms": 0.09199295938014984
+          },
+          {
+            "startSeconds": 63.8,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999545187504973,
+            "actualRms": 0.10189090669155121
+          },
+          {
+            "startSeconds": 105.90799999999999,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999576099319168,
+            "actualRms": 0.07927494496107101
+          }
+        ],
+        "clippedDecodedSamples": 0,
+        "decodedClippingCheck": {
+          "sampleRate": 16000,
+          "channels": "mono"
+        }
+      },
+      "protectedFileCount": 111,
+      "protectedHashesAfter": "all unchanged",
+      "lint": "passed",
+      "fullDecode": "passed",
+      "captions": {
+        "burnedIn": false,
+        "note": "Published composition has no narration caption overlay; approved source left unchanged."
+      },
+      "encodedContactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day2-encoded-sheet.jpg",
+      "visualReview": {
+        "day": 2,
+        "sampledEncodedFrames": 10,
+        "review": "Intro, email prefill/decode, compute/memory distinctions and payoff match retained approved composition. No blank images, missing assets or clipped essential copy in sampled images.",
+        "mutedComprehension": "Sampled static sequence shows prefill/decode and memory differences; no new full-motion review claimed.",
+        "narrationSync": "Three zero-lag waveform anchors >=0.999954; source cue and timeline files unchanged.",
+        "audioReview": "Objective loudness/peak/no-clipping and waveform checks only; no subjective listening acceptance.",
+        "cover": "Approved 941\u00d71672 clean charcoal/white/cyan Day2-v2 PNG inspected."
+      },
+      "retainedEncodedContactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day2-encoded-sheet.jpg",
+      "retainedSourceHashes": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+      "instagramUrl": "https://www.instagram.com/reel/DemHoOXAIpn/",
+      "localOutputState": "removed after publication verification; path/hash retained as historical render record"
+    },
+    {
+      "day": 3,
+      "status": "published_verified; local export removed under standing cleanup policy",
+      "project": "/Users/neeraj/.codex/visualizations/2026/10/13/01a13484-bc36-7300-a61e-a59bd1ecafcc/prompt-caching-remotion",
+      "composition": "PromptCaching",
+      "version": 4,
+      "framesExpected": 2945,
+      "durationExpected": 98.16666666666667,
+      "output": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-published-v4.mp4",
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/index.ts",
+        "PromptCaching",
+        "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-published-v4.mp4",
+        "--codec=h264",
+        "--crf=18",
+        "--pixel-format=yuv420p",
+        "--audio-codec=aac",
+        "--audio-bitrate=320k",
+        "--concurrency=1",
+        "--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+      ],
+      "cover": {
+        "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-3-clean-thumbnail.png",
+        "width": 941,
+        "height": 1672,
+        "bytes": 1269257,
+        "sha256": "22f5c7cf4f24446a7cfcc50d69776e32e6e52a36ec1e0bfc0c125c9bea570ad5"
+      },
+      "sourceBaseline": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+      "bytes": 12353422,
+      "sha256": "0b5acb393db44334d2ae23d360cf7fda09a90161dfa9c0dae853e17d871e54de",
+      "probe": {
+        "streams": [
+          {
+            "index": 0,
+            "codec_name": "h264",
+            "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+            "profile": "High",
+            "codec_type": "video",
+            "codec_tag_string": "avc1",
+            "codec_tag": "0x31637661",
+            "mime_codec_string": "avc1.640028",
+            "width": 1080,
+            "height": 1920,
+            "coded_width": 1080,
+            "coded_height": 1920,
+            "has_b_frames": 2,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "9:16",
+            "pix_fmt": "yuvj420p",
+            "level": 40,
+            "color_range": "pc",
+            "color_space": "bt470bg",
+            "chroma_location": "center",
+            "field_order": "progressive",
+            "is_avc": "true",
+            "nal_length_size": "4",
+            "id": "0x1",
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "time_base": "1/90000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 8835000,
+            "duration": "98.166667",
+            "bit_rate": "727085",
+            "bits_per_raw_sample": "8",
+            "nb_frames": "2945",
+            "extradata_size": 51,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "VideoHandler",
+              "encoder": "Lavc61.19.100 libx264"
+            },
+            "side_data_list": [
+              {
+                "side_data_type": "ICC Profile"
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "codec_name": "aac",
+            "codec_long_name": "AAC (Advanced Audio Coding)",
+            "profile": "LC",
+            "codec_type": "audio",
+            "codec_tag_string": "mp4a",
+            "codec_tag": "0x6134706d",
+            "mime_codec_string": "mp4a.40.2",
+            "sample_fmt": "fltp",
+            "sample_rate": "48000",
+            "channels": 2,
+            "channel_layout": "stereo",
+            "bits_per_sample": 0,
+            "initial_padding": 0,
+            "id": "0x2",
+            "r_frame_rate": "0/0",
+            "avg_frame_rate": "0/0",
+            "time_base": "1/48000",
+            "start_pts": 0,
+            "start_time": "0.000000",
+            "duration_ts": 4711968,
+            "duration": "98.166000",
+            "bit_rate": "270664",
+            "nb_frames": "4603",
+            "extradata_size": 5,
+            "disposition": {
+              "default": 1,
+              "dub": 0,
+              "original": 0,
+              "comment": 0,
+              "lyrics": 0,
+              "karaoke": 0,
+              "forced": 0,
+              "hearing_impaired": 0,
+              "visual_impaired": 0,
+              "clean_effects": 0,
+              "attached_pic": 0,
+              "timed_thumbnails": 0,
+              "non_diegetic": 0,
+              "captions": 0,
+              "descriptions": 0,
+              "metadata": 0,
+              "dependent": 0,
+              "still_image": 0,
+              "multilayer": 0
+            },
+            "tags": {
+              "language": "und",
+              "handler_name": "SoundHandler"
+            }
+          }
+        ],
+        "format": {
+          "filename": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day1-3/day3-published-v4.mp4",
+          "nb_streams": 2,
+          "nb_programs": 0,
+          "nb_stream_groups": 0,
+          "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+          "format_long_name": "QuickTime / MOV",
+          "start_time": "0.000000",
+          "duration": "98.166667",
+          "size": "12353422",
+          "bit_rate": "1006730",
+          "probe_score": 100,
+          "tags": {
+            "major_brand": "isom",
+            "minor_version": "512",
+            "compatible_brands": "isomiso2avc1mp41",
+            "encoder": "Lavf62.12.101"
+          }
+        }
+      },
+      "audio": {
+        "loudnessSummary": "Integrated loudness:\n    I:         -21.5 LUFS\n    Threshold: -32.9 LUFS\n\n  Loudness range:\n    LRA:         6.4 LU\n    Threshold: -42.9 LUFS\n    LRA low:   -26.4 LUFS\n    LRA high:  -20.0 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x79ac04900] video:1219KiB audio:18408KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nframe= 2945 fps=1023 q=-0.0 Lsize=N/A time=00:01:38.16 bitrate=N/A speed=34.1x elapsed=0:00:02.87",
+        "zeroLagWindows": [
+          {
+            "startSeconds": 22,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999730931195394,
+            "actualRms": 0.04464755952358246
+          },
+          {
+            "startSeconds": 49.083333333333336,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.999976037367042,
+            "actualRms": 0.06803496927022934
+          },
+          {
+            "startSeconds": 81.47833333333334,
+            "durationSeconds": 3.0,
+            "zeroLagCorrelation": 0.9999714140768263,
+            "actualRms": 0.04331052303314209
+          }
+        ],
+        "clippedDecodedSamples": 0,
+        "decodedClippingCheck": {
+          "sampleRate": 16000,
+          "channels": "mono"
+        }
+      },
+      "protectedFileCount": 158,
+      "protectedHashesAfter": "all unchanged",
+      "lint": "passed",
+      "fullDecode": "passed",
+      "captions": {
+        "burnedIn": true,
+        "phrases": 60,
+        "words": 208,
+        "endSeconds": 97.41,
+        "srtPath": "/Users/neeraj/.codex/visualizations/2026/10/13/01a13484-bc36-7300-a61e-a59bd1ecafcc/prompt-caching-remotion/out/day3-english.srt",
+        "srtSha256": "a8814d6ab50611818a014be3f881e77ca129c6ed97fa0b5bc00080def7475e00",
+        "timing": "ordered nonoverlapping and inside runtime"
+      },
+      "encodedContactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day3-encoded-sheet.jpg",
+      "recovery": {
+        "reason": "Default Chrome crashed on frame2899; internal restart stalled. Fresh ANGLE frame2899 passed.",
+        "preservedPrefixFrames": 2899,
+        "tailFrames": 46,
+        "tailFrameRange": [
+          2899,
+          2944
+        ],
+        "tailOpenGL": "angle",
+        "videoConcat": "stream copy with no concat warnings; 2945 final frames",
+        "audio": "Full timeline regenerated through unchanged Remotion composition using codec=wav, then AAC320k muxed",
+        "joinVisualReview": "Encoded frames2897\u20132900 inspected; stable same arrangement, no flash, duplicated transition or pose jump."
+      },
+      "visualReview": {
+        "day": 3,
+        "sampledEncodedFrames": 14,
+        "review": "Cookbook/B-roll, prompt caching examples, changed-prefix consequence and payoff match approved composition. Ten overview frames and joinframes2897\u20132900 inspected; no missing assets, clipped essential copy, blank frames or discontinuity at recovery join.",
+        "mutedComprehension": "Sampled static sequence shows repeated input, reused work and changed-prefix consequence; no new full-motion review claimed.",
+        "narrationSync": "Three zero-lag waveform anchors >=0.999971; 60 captionphrases/208words ordered, nonoverlapping, ending97.41s within98.167s runtime.",
+        "audioReview": "Full original timeline exported through unchanged Remotion composition; narration/music/SFX preserved. Objective loudness/peak/no-clipping and waveform checks only; no subjective listening acceptance.",
+        "cover": "Approved 941\u00d71672 clean charcoal/white/cyan Day3 PNG inspected."
+      },
+      "retainedEncodedContactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day3-encoded-sheet.jpg",
+      "retainedSourceHashes": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/protected-source-hashes.json",
+      "instagramUrl": "https://www.instagram.com/reel/DemJoyog30M/",
+      "localOutputState": "removed after publication verification; path/hash retained as historical render record"
+    }
+  ],
+  "limits": "Objective signal checks and sampled encoded frames; no full subjective listening review. No creative edits or new captions.",
+  "verificationLimits": "Sampled encoded-frame inspection, full decode, metadata/timing checks and objective audio comparisons. Not a new full-duration listening or motion-comprehension acceptance.",
+  "retainedJoinProof": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-days1-3-evidence/day3-join-2897-2900.jpg",
+  "cleanupPlan": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/cleanup-days1-3-plan.json",
+  "cleanupResult": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/cleanup-days1-3-result.json"
+}

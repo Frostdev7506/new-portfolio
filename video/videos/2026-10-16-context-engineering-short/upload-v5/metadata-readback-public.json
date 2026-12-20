@@ -1,0 +1,11 @@
+{
+  "id": "UjbE681aoXY",
+  "url": "https://youtube.com/shorts/UjbE681aoXY",
+  "visibility": "Public",
+  "title": "Context Engineering Explained: What the AI Sees | Day 6",
+  "description": "Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input.\n\nDay 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bigger context window does not guarantee a better answer.\n\nPrevious lesson: Day 5 — LLM Model Routing\nhttps://youtube.com/shorts/vXV51kD1LW0\nUse the related-video link in the Shorts player.\n\nFurther reading: Anthropic's context-engineering guide\nhttps://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\n\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\nB-roll: “A person texting on a smartphone” — Mixkit 1711.\nhttps://mixkit.co/free-stock-video/a-person-texting-on-a-smartphone-1711/\n\nFind my work and profiles (clickable links are on my channel profile):\nPortfolio: https://neerajbutola.in\nGitHub: https://github.com/Frostdev7506\nLinkedIn: https://www.linkedin.com/in/neeraj-butola/\nInstagram: https://www.instagram.com/jareenforthewin/\n\nFollow for Day 7.\n\n#ContextEngineering #AIEngineering #LLM",
+  "titleMatches": true,
+  "descriptionMatches": true,
+  "sdHdComplete": true,
+  "saveDisabled": true
+}

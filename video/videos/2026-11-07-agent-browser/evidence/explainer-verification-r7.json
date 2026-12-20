@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-07",
+  "revision": "explainer-r7",
+  "article": "blog/posts/agent-browser-explained.md",
+  "sha256": "430cfc3da67dcf4ae2d5e0d54f116f358a1a37d51f4908dab2b071bd37728ca6",
+  "word_count": 1035,
+  "headings": 11,
+  "draft": true,
+  "editorial_changes": [
+    "Added direct keep-working-Playwright-MCP conclusion with specific reasons to try agent-browser.",
+    "Cited positive January output-size report and November user-run comparison; kept anecdotal limits explicit.",
+    "Explained the PostHog workflow split with everyday language and expanded CI once."
+  ],
+  "checks": {
+    "parser": "passed",
+    "lint": "passed",
+    "build": "passed",
+    "preview": "CUA verified the full conclusion and Reddit source links in the refreshed reader preview; tab retained.",
+    "tests": "Automated suite not rerun for this editorial-only revision."
+  },
+  "http_checks": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/prefill-vs-decode-explained",
+      "status": 200
+    },
+    {
+      "route": "/api/hello",
+      "status": 200
+    },
+    {
+      "route": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    },
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200
+    }
+  ],
+  "research": "docs/research/agent-browser-switching-verdict-2026-11-07.md",
+  "limits": [
+    "Community reports are not a representative survey or reproduced local benchmark.",
+    "X posts could not be directly verified; published conclusion uses Reddit sources."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-04",
+  "requested": [
+    "companion repository",
+    "matching blog",
+    "YouTube publication"
+  ],
+  "video_revision": 7,
+  "video_duration_seconds": 1096.8,
+  "render_authorization": "User explicitly requested publication of current video on YouTube. Current R7 was the active reviewed preview. No composition changes made for publication.",
+  "repository": {
+    "url": "https://github.com/Frostdev7506/mcp-api-production-guide",
+    "commit": "ea59292",
+    "fresh_public_clone_tests": {
+      "passed": 16,
+      "failed": 0
+    },
+    "tag": "video-r7",
+    "working_tree": "clean"
+  },
+  "blog": {
+    "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/blog/posts/mcp-explained-build-server-for-api.md",
+    "status": "draft",
+    "diagrams": 2,
+    "sha256": "3313cd4ced934292b793c9046750196c3baab11fdfd194866edf2b817f8e6503",
+    "portfolio_tests": {
+      "passed": 90,
+      "failed": 0
+    },
+    "limits": [
+      "Root lint includes generated GSAP bundles and fails on those existing files.",
+      "Root build includes a recording source snapshot and fails on its unavailable Express types."
+    ],
+    "preview": "http://127.0.0.1:3000/dev/blog?article=mcp-explained-build-server-for-api"
+  },
+  "youtube": {
+    "channel": "Neeraj Butola",
+    "channel_id": "UCG1i2iE02xO84Hxy4dbPtAQ",
+    "intermediate_features": "Enabled: videos over 15 minutes, custom thumbnails and live streaming",
+    "advanced_features": "Enabled",
+    "status": "Public; verified after reopening Studio and signed-out public playback",
+    "video_id": "W_5nOBNx1ss",
+    "url": "https://youtu.be/W_5nOBNx1ss",
+    "title": "MCP Explained: Build a Server for Your API (TypeScript + OAuth)",
+    "duration_display_studio": "18:17",
+    "duration_display_watch": "18:16 (YouTube floors fractional seconds)",
+    "quality": "1080p HD available and selected in public player",
+    "subtitles": "English track publicly available; optional CC left off to avoid duplication with baked captions",
+    "chapters": 24,
+    "checks": {
+      "copyright": "No issues found",
+      "community_guidelines": "No issues found"
+    },
+    "signed_out_playback": "Advanced from 00:00 to 01:02 with actual rendered content visible",
+    "thumbnail": "Uploaded custom 1280x720 PNG, retained after reopening Studio"
+  },
+  "export": {
+    "revision": 7,
+    "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/mcp-production-guide/renders/mcp-guide-r7-youtube.mp4",
+    "bytes": 116437089,
+    "sha256": "f26fefcbf3137db4e0e63ae4ccd95931fcdbfd24861a5abe46e85642b798eb8c",
+    "duration_seconds": 1096.8,
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "frames": 32904,
+    "full_decode": "passed",
+    "blackdetect_log": "full-decode-blackdetect.log",
+    "loudness_log": "encoded-audio-ebur128.log",
+    "contact_sheet": "export-contact-sheet.jpg",
+    "manual_visual_review": {
+      "scope": "13 representative frames plus 16 frames around renderer recapture warnings",
+      "result": "Reviewed: genuine source, diagrams and ending present; warning frames are short fade-ins, with content visible in adjacent frames. No composition edits made."
+    },
+    "blackdetect": "No intervals detected at pix_th=0.02, minimum duration 0.12s",
+    "encoded_audio_summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -27.0 LUFS\n\n  Loudness range:\n    LRA:         4.2 LU\n    Threshold: -37.0 LUFS\n    LRA low:   -19.2 LUFS\n    LRA high:  -15.0 LUFS\n\n  True peak:\n    Peak:       -1.9 dBFS",
+    "retention": "Removed after verified upload and passed 55-scene runtime/source check; see cleanup.json",
+    "exists_locally": false
+  },
+  "cleanup": {
+    "authorization": "Standing playbook rule: remove redundant exports after all requested uploads are verified. YouTube publication and signed-out playback verified.",
+    "files": [
+      {
+        "original_path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/mcp-production-guide/renders/mcp-guide-r7-youtube.mp4",
+        "recovery_path": "/tmp/mcp-r7-published-recovery.mp4",
+        "bytes": 116437089,
+        "sha256": "f26fefcbf3137db4e0e63ae4ccd95931fcdbfd24861a5abe46e85642b798eb8c",
+        "reason": "Published delivery; not referenced by root or scene compositions. Sources, required media, captions, fonts, licenses and compact evidence retained.",
+        "status": "removed_after_passed_preview_validation"
+      }
+    ],
+    "validation": "Pinned HyperFrames check passed at all 55 scene midpoints after moving the export out of the project; recovery copy removed after that pass."
+  }
+}

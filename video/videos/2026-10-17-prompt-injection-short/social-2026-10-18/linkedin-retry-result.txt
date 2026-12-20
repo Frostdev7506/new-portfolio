@@ -1,0 +1,6 @@
+LinkedIn retry observed 2026-10-18 about 07:28:46 UTC.
+Submitting page: https://www.linkedin.com/feed/foryou/
+Progress indicator: 64 percent complete.
+Visible text: Uploading... Keep the page open to finish uploading 64 %.
+Subsequent screenshot: 69%.
+Then Post successful; View post: https://www.linkedin.com/feed/update/urn:li:activity:7517486954079461376/

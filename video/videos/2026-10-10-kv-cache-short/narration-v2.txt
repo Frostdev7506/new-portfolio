@@ -1,0 +1,20 @@
+AI engineering interview series. Day one: KV caching.
+
+Say an AI is replying to a customer using your refund policy.
+It writes in small pieces called tokens.
+Every next piece needs the email, the policy, and the reply so far.
+Without a cache, it repeats some calculations for that earlier text.
+With a cache, it keeps those numbers, reuses them, and adds new ones as the reply grows.
+It still uses the earlier context.
+
+These saved numbers are the keys and values.
+Keys help find relevant context; values carry its information.
+That's your KV cache.
+
+Now a coding assistant is fixing this checkout function.
+A hundred times three should be three hundred.
+While it writes the fix, it reuses calculations for the file, the test, and the patch so far.
+The answer is still being generated, piece by piece.
+
+The tradeoff? Longer histories store more numbers, using more memory.
+KV caching: less repeated work, more memory.

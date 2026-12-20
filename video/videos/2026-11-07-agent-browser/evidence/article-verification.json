@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-07",
+  "article": "blog/posts/agent-browser-explained.md",
+  "checks": {
+    "tests": "90 passed; 0 failed",
+    "lint": "passed",
+    "build": "passed",
+    "parser": "draft:true; 11 headings; existing local cover; 1793 parser-counted words",
+    "browser_preview": "Opened local editor Preview; observed title, date, Draft label, article prose and code blocks. This is CUA inspection of the article, not an agent-browser product task or Claude run."
+  },
+  "http_smoke_checks": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/prefill-vs-decode-explained",
+      "status": 200
+    },
+    {
+      "route": "/api/hello",
+      "status": 200
+    },
+    {
+      "route": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    },
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200,
+      "draft": true,
+      "title": "agent-browser Explained: Give Your AI Agent a Browser"
+    }
+  ],
+  "limits": [
+    "Illustrative form workflow has not been executed.",
+    "Temporary existing notebook cover remains.",
+    "No full end-to-end visual or subjective narration review; narration has not been written or generated."
+  ]
+}

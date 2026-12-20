@@ -1,0 +1,35 @@
+Your study agent processes the entire chapter for every doubt. At this point, the AI is studying harder than you.
+
+Day three of the AI Engineering Interview Series: let’s discuss prompt caching.
+
+Imagine sending the same teaching instructions and long algorithms chapter with every question.
+
+First, you ask, “What is binary search?”
+
+The model processes the instructions, chapter and question, then explains the concept. It can cache processing results for the shared instructions and chapter.
+
+Next, you ask, “When would I use binary search?”
+
+If that same beginning has available cached results, the model reuses them, processes the new question, and generates a fresh explanation.
+
+The chapter remains part of the context.
+
+Now, for the interview, explain three things.
+
+First: what gets cached?
+
+The model’s processing results for the shared prompt prefix—the identical beginning. It still generates an answer to your new question.
+
+Second: what does it improve?
+
+It reduces repeated prefill work, which can shorten the wait before the first token. APIs with discounted cache reads can also reduce input costs. It doesn’t directly speed up output-token generation.
+
+Third: when can it miss?
+
+Changing the beginning breaks the match from that point onward. An expired cache or a prompt below the provider’s minimum length can also prevent a hit.
+
+Keep shared instructions and the chapter first, and changing questions last.
+
+And if asked how you’d verify it: check the API’s cached-token usage, time to first token, and actual cost.
+
+Prompt caching reuses shared processing while each question gets a fresh answer.

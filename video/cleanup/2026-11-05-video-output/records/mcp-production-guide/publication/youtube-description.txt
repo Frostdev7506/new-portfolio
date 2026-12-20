@@ -1,0 +1,58 @@
+Understand MCP by building one useful integration: an AI assistant that can read support tickets through an existing API, sign in with OAuth, and prepare a confirmed write with safe retries.
+
+Code + complete setup:
+https://github.com/Frostdev7506/mcp-api-production-guide
+
+Start locally with Node.js 24, Docker, Keycloak and MCP Inspector. Then follow the hosted Auth0 + Neon + Vercel guide using your own accounts (check current plan entitlements). The repository includes the exact application source, troubleshooting and a chapter-by-chapter walkthrough.
+
+In this video:
+• What MCP, hosts, clients and servers do
+• Tools, resources and prompts
+• Build a TypeScript MCP adapter over an API
+• OAuth, scopes and company isolation
+• Prepare, confirm, create and retry without duplicate tickets
+• Failures, untrusted ticket text and production operating limits
+• A real private ChatGPT read and an Inspector comparison
+• When direct APIs, function calling or fixed workflows fit better
+
+CHAPTERS
+00:00 The result
+00:51 Start with the API
+01:29 Why MCP
+02:08 Follow one request
+03:05 Tools and context
+03:41 Use a local server
+04:57 Build our server
+05:38 The first tool
+06:33 Test before the assistant
+07:09 Read one ticket
+07:48 Connect over HTTP
+08:28 Add sign-in
+09:28 Check permissions
+10:06 Keep the API boundary
+10:26 Create safely
+11:11 Retry without duplicates
+11:54 Handle failures
+12:35 Untrusted ticket text
+13:15 Operate the service
+13:54 Connect a real host
+14:38 Test another client
+15:02 Choose the right approach
+16:23 Product distribution
+17:31 What to ship
+
+Hosting note: Local setup needs no paid service. Auth0 currently documents Private Key JWT client authentication as an Enterprise feature; the recorded tenant accepted it, but that does not establish permanent free access for new tenants. Check provider entitlements; do not upgrade just to follow along. The repo includes the fully local alternative.
+
+Scope: All tickets and demo users are synthetic. The hosted ChatGPT demo verifies reads and sign-in/refresh; ChatGPT write confirmation was not verified. This is a production-oriented reference with documented launch checks, not an uptime or complete security guarantee. Private MCP connections and public plugin-directory submission are separate steps; a listing does not guarantee users or faster API performance.
+
+Recorded code and UI results are real. Narration is AI-assisted in my own voice. The same natural delivery is retained with sentence pauses.
+
+Music: Sleepy Cat — Alejandro Magaña (A. M.), via Mixkit, Stock Music Free License.
+https://mixkit.co/free-stock-music/
+
+Official references:
+https://modelcontextprotocol.io/specification/2026-07-28/architecture
+https://modelcontextprotocol.io/specification/2026-07-28/basic/authorization
+https://developers.openai.com/plugins/deploy/connect-chatgpt
+
+#MCP #TypeScript #AIEngineering

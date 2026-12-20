@@ -1,0 +1,29 @@
+[
+  {
+    "day": 3,
+    "videoId": "vNJjm7b1QDU",
+    "file": "day-3-prompt-caching.png",
+    "savedReopened": true,
+    "metadataUnchanged": true,
+    "visibility": "Public",
+    "checkedAt": "2026-10-14T02:37:39.373Z"
+  },
+  {
+    "day": 2,
+    "videoId": "5rKn3R9MxU8",
+    "file": "day-2-prefill-decode.png",
+    "savedReopened": true,
+    "metadataUnchanged": true,
+    "visibility": "Public",
+    "checkedAt": "2026-10-14T02:38:42.271Z"
+  },
+  {
+    "day": 1,
+    "videoId": "fdulpDUOA_E",
+    "file": "day-1-kv-cache.png",
+    "savedReopened": true,
+    "metadataUnchanged": true,
+    "visibility": "Public",
+    "checkedAt": "2026-10-14T02:39:16.722Z"
+  }
+]

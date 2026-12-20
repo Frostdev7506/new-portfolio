@@ -1,0 +1,93 @@
+{
+  "episode": "Day 9 \u2014 RAG vs agentic RAG",
+  "publicationState": "published-all-three-cleanup-complete",
+  "observedDate": "2026-10-21",
+  "observedTimezone": "Asia/Kolkata",
+  "sourceMedia": {
+    "verificationFile": "export/verification.json",
+    "canonicalRevision": 9,
+    "audioRevision": 10,
+    "sha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8",
+    "bytes": 11336902,
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 7282,
+    "videoDurationSeconds": 121.366667,
+    "containerDurationSeconds": 121.387,
+    "decodeExit": 0,
+    "blackRunCount": 0,
+    "integratedLufs": -22.9,
+    "truePeakDbfs": -4.7
+  },
+  "platforms": {
+    "youtube": {
+      "state": "published-public-and-reopened",
+      "url": "https://www.youtube.com/shorts/BLcwFprzpwE",
+      "receipt": "youtube/publication.json"
+    },
+    "linkedin": {
+      "state": "post-successful-public-and-reopened",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518539795246137344/",
+      "receipt": "linkedin/publication.json"
+    },
+    "instagram": {
+      "state": "published-public-and-reloaded",
+      "url": "https://www.instagram.com/jareenforthewin/reel/DevptFDg4z7/",
+      "receipt": "instagram/publication.json",
+      "facebookCrosspostFinalState": "unverified"
+    }
+  },
+  "verificationLimits": {
+    "subjectiveListeningEstablished": false,
+    "policyComplianceClaimed": false,
+    "automaticProvenanceLabelAbsenceGuaranteed": false,
+    "companionBlogState": "local-and-undeployed"
+  },
+  "history": {
+    "publicationInProgressSnapshot": "publication-in-progress.json",
+    "publicationInProgressSuperseded": true,
+    "instagramUploadInProgressSnapshot": "instagram/upload-in-progress.json",
+    "instagramUploadInProgressSuperseded": true
+  },
+  "cleanup": {
+    "state": "complete",
+    "proposedScope": "cleanup-proposed.json",
+    "receipt": "cleanup-receipt.json",
+    "manifest": "cleanup-manifest.json",
+    "verificationFrame": "cleanup-verification-frame.png",
+    "removedFiles": 441,
+    "removedLogicalBytes": 325508779,
+    "removedLogicalMiB": 310.43,
+    "measuredFreeDiskChange": null,
+    "baselineRetainedProtectedFilesChecked": 538,
+    "baselineRetainedHashesUnchanged": true,
+    "finalAudit": {
+      "cleanupCandidatesAbsent": 441,
+      "protectedPathsPresent": 538,
+      "nonProjectReadmeHashesChecked": 537,
+      "nonProjectReadmeHashesUnchanged": true,
+      "projectReadmeException": "Expected final publication and recovery status update after baseline verification."
+    },
+    "currentTakePairsRetained": 20,
+    "beforeAfterStillIdentical": true,
+    "stillFrame": 1650,
+    "stillSha256": "1a5a85338bcb114259f625880d7276bed58b79b3159ab93400726f753748557d",
+    "temporaryVerificationBundle": {
+      "fileCount": 72,
+      "logicalBytes": 126817589,
+      "removed": true
+    },
+    "renderedMp4ExportsRemoved": true,
+    "rawReviewImagesRemoved": true,
+    "retainedSourceAndPublicationEvidenceUnchanged": true,
+    "retainedHashesUnchangedAtCleanupVerification": true,
+    "finalIndependentAudit": {
+      "protectedPathsExist": 538,
+      "nonReadmeHashesMatched": 537,
+      "expectedDocumentationChange": "output/day9-agentic-rag-video/README.md updated with final publication and cleanup status",
+      "materialMismatch": false
+    }
+  }
+}

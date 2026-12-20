@@ -1,0 +1,20 @@
+{
+  "checkedAt": "2026-10-14T02:44:57.072Z",
+  "commands": {
+    "npm run lint": {
+      "exitCode": 0
+    },
+    "npm run build": {
+      "exitCode": 0,
+      "staticPages": 32
+    },
+    "node --check render.mjs": {
+      "exitCode": 0
+    }
+  },
+  "rendererReproduction": "Three final PNG hashes matched the ES module renderer output; temporary reproduction files removed.",
+  "assetCopiesVerified": 27,
+  "studioReopenReceiptsVerified": 3,
+  "publicChannelGrid": "All three replacement covers visibly present",
+  "untouchedExistingWork": "Pre-existing AGENTS.md modification, .playwright-cli and unrelated output/playbook files preserved."
+}

@@ -1,0 +1,38 @@
+{
+  "/": {
+    "status": 200
+  },
+  "/blog": {
+    "status": 200,
+    "day5Referenced": true
+  },
+  "/blog/llm-model-routing-explained": {
+    "status": 200
+  },
+  "/blog/semantic-caching-explained": {
+    "status": 200,
+    "day5Referenced": true
+  },
+  "/sitemap.xml": {
+    "status": 200,
+    "day5Referenced": true
+  },
+  "/feed.xml": {
+    "status": 200,
+    "day5Referenced": true
+  },
+  "/api/hello": {
+    "status": 200
+  },
+  "/api/github-repos": {
+    "status": 200
+  },
+  "productionHtml": {
+    "title": "LLM Model Routing Explained",
+    "canonical": "https://neerajbutola.in/blog/llm-model-routing-explained",
+    "youtubeId": "vXV51kD1LW0",
+    "socialMetadata": true,
+    "schema": true,
+    "bodyDiagrams": true
+  }
+}

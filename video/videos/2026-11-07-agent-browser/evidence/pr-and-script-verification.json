@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-07",
+  "pull_request": "https://github.com/Frostdev7506/new-portfolio/pull/26",
+  "status_observed": "Draft, one commit, three files changed",
+  "branch": "feature/agent-browser-article",
+  "base_commit": "8309dc6",
+  "head_commit": "c1b418716d2bda497f6596d911628458d295ddb4",
+  "checkout": "/Users/neeraj/.codex/worktrees/agent-browser-article/Porfolio_blog_Site",
+  "scope": [
+    "blog/posts/agent-browser-explained.md",
+    "public/illustrations/articles/agent-browser.png",
+    "public/illustrations/articles/agent-browser.svg"
+  ],
+  "checks": {
+    "parser": "passed",
+    "lint": "passed",
+    "node_tests": "passed",
+    "production_build": "passed",
+    "production_routes": "passed; existing routes and cover 200, draft route 404 and excluded from blog/RSS/sitemap",
+    "pr_readback": "CUA observed saved title, body, Draft status, base main, source branch, one commit and three files"
+  },
+  "voiceover": {
+    "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-11-07-agent-browser/voiceover.txt",
+    "sha256": "abc6156fbf8eaef74d786594c688d33f319fa32471c9b3c3c3b7d29dfa865302",
+    "words": 155,
+    "duration_estimate_seconds": [
+      60,
+      75
+    ],
+    "duration_measured": false,
+    "user_choice": "Written script first, about 60\u201375 seconds",
+    "audio_generated": false,
+    "video_rendered": false
+  },
+  "access": "Pushed with existing SSH authentication; created PR in signed-in browser because gh CLI token was invalid. No credential changes.",
+  "limits": [
+    "Article remains draft and unpublished.",
+    "Script example is illustrative until a product demonstration is captured.",
+    "No generated-audio listening or video-preview review applies at this stage."
+  ]
+}

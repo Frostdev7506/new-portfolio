@@ -1,0 +1,48 @@
+{
+  "draft": true,
+  "youtubeId": "W_5nOBNx1ss",
+  "wordCount": 1918,
+  "diagrams": 2,
+  "checks": [
+    {
+      "id": "content",
+      "status": "pass"
+    },
+    {
+      "id": "headings",
+      "status": "pass"
+    },
+    {
+      "id": "images",
+      "status": "pass"
+    },
+    {
+      "id": "references",
+      "status": "pass"
+    },
+    {
+      "id": "links",
+      "status": "pass"
+    },
+    {
+      "id": "search-title",
+      "status": "pass"
+    },
+    {
+      "id": "search-description",
+      "status": "pass"
+    },
+    {
+      "id": "unique-title",
+      "status": "pass"
+    },
+    {
+      "id": "unique-description",
+      "status": "pass"
+    },
+    {
+      "id": "social-image",
+      "status": "pass"
+    }
+  ]
+}

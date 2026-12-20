@@ -1,0 +1,16 @@
+VERIFIED v7: 2026-10-10
+Export: renders/godaddy-domain-short-v7-voiceover.mp4
+Picture: H.264, 1080x1920, 30fps, 1350frames,45.000s.
+Audio: AAC,48kHz,stereo,45.000s.
+Source original49.322667s preserved, SHA256 matches browser download.
+Narration edit44.182667s; original pitch/rate, no time stretching.
+Clip joins faded over4ms; independent waveform check found no hard discontinuity.
+Independent scene-to-sentence sync review passed.
+Final HyperFrames check:0errors,0warnings,18/18contrast checks;browser ran.
+Exported keyframes visually inspected in /tmp/godaddy-v7-export/contact-sheet.jpg.
+Final mix -19.1LUFS integrated,5.6LU loudness range,-1.3dBTP. No output clipping.
+Renderer applied3.5dB master attenuation for true-peak protection.
+Final encoded audio transcribed to verify speech is present from opening to closing recap; transcription contains recognition errors and is not a subtitle file.
+Music uses native speech-driven spectral carve and gain envelope, strength0.8; source/license unchanged.
+Preview HTTP200, local Studio remains available.
+HyperFrames upgraded0.8.144 to0.8.145 and checked successfully. Usage unknown:invalid_usage_response. Telemetry disabled.

@@ -1,0 +1,16 @@
+{
+  "revision": 3,
+  "duration": 55.266666666666666,
+  "tempo": 0.918,
+  "approved_preset_restored": true,
+  "approved_speed_increase": 1.08,
+  "approved_baseline": 0.85,
+  "relative_to_r2": 1.099709803786683,
+  "extra_pause_seconds": 4.739583333333331,
+  "caption_words": 129,
+  "visual_timing_changed": false,
+  "check_passed": true,
+  "rendered": false,
+  "shared_voice_profile_changed": false,
+  "source_index_sha256": "966adffb0d1b2f65cf49771482bcdaf905f0dd3f3f2702275b964a50c212b33f"
+}

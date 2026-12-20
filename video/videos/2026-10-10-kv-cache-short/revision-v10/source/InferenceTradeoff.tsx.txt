@@ -1,0 +1,128 @@
+import { Easing, interpolate } from "remotion";
+
+const cream = "#F2F0E9";
+const orange = "#F08B50";
+const ink = "#15171C";
+const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
+const settle = Easing.bezier(0.22, 1, 0.36, 1);
+const mix = (from: number, to: number, amount: number) => from + (to - from) * amount;
+
+const loopToLine = (amount: number, targetY: number, radius: number) => {
+  const centerX = 540;
+  const centerY = 870;
+  const bend = radius * 0.5523;
+  const loop = [
+    [centerX, centerY - radius],
+    [centerX + bend, centerY - radius], [centerX + radius, centerY - bend], [centerX + radius, centerY],
+    [centerX + radius, centerY + bend], [centerX + bend, centerY + radius], [centerX, centerY + radius],
+    [centerX - bend, centerY + radius], [centerX - radius, centerY + bend], [centerX - radius, centerY],
+    [centerX - radius, centerY - bend], [centerX - bend, centerY - radius], [centerX, centerY - radius],
+  ];
+  const point = (index: number) => `${mix(loop[index][0], 300 + index * 25, amount)} ${mix(loop[index][1], targetY, amount)}`;
+  return `M${point(0)} C${point(1)} ${point(2)} ${point(3)} C${point(4)} ${point(5)} ${point(6)} C${point(7)} ${point(8)} ${point(9)} C${point(10)} ${point(11)} ${point(12)}`;
+};
+
+const ResultTrace = ({
+  x, y, width, color, opacity, id, variation,
+}: {
+  x: number; y: number; width: number; color: string; opacity: number; id: string; variation: readonly number[];
+}) => {
+  const points = Array.from({ length: 10 }, (_, index) => ({
+    x: index < 5 ? 20 + index * 65 : 330 + (index - 5) * 55,
+    y: 31 + variation[index % variation.length],
+  }));
+  return (
+    <g transform={`translate(${x} ${y})`} opacity={opacity}>
+      <defs><clipPath id={id}><rect width={width} height="62" /></clipPath></defs>
+      <g clipPath={`url(#${id})`} stroke={color} strokeLinecap="round" strokeLinejoin="round">
+        <polyline points={points.map((point) => `${point.x},${point.y}`).join(" ")} fill="none" strokeWidth="3" strokeOpacity=".65" />
+        {points.map((point, index) => <circle key={index} cx={point.x} cy={point.y} r="9" fill={ink} strokeWidth="4" />)}
+      </g>
+    </g>
+  );
+};
+
+/** Global narration seconds; intentionally independent of any warped visual timeline. */
+export const InferenceTradeoff = ({ seconds }: { seconds: number }) => {
+  const ramp = (start: number, end: number) => interpolate(seconds, [start, end], [0, 1], { ...clamp, easing: settle });
+  const enter = ramp(77.18, 77.65);
+  const leave = interpolate(seconds, [92.34, 92.6], [1, 0], clamp);
+  const unwind = ramp(78.34, 80.2);
+  const retained = ramp(79.65, 80.2);
+  const faster = ramp(82.28, 82.7);
+  const memory = ramp(84.56, 85.55);
+  const memoryLabel = ramp(85.65, 86.62);
+  const writing = interpolate(seconds, [80.2, 82.1, 83.1, 84.19], [0, 0.51, 0.78, 1], clamp);
+  // Original points stay fixed; the growing reveal exposes only added results.
+  const growth = interpolate(seconds, [87.74, 89.39, 90.52, 92.32], [0, 0.35, 0.66, 1], { ...clamp, easing: Easing.inOut(Easing.sin) });
+  const traceX = mix(300, 255, memory);
+  const keyY = mix(1240, 807, memory);
+  const valueY = mix(1328, 984, memory);
+  const traceWidth = 300 + growth * 270;
+  const handAngle = interpolate(seconds, [77.18, 79.19, 81.96, 84.19], [-68, -10, 96, 157], { ...clamp, easing: Easing.inOut(Easing.quad) });
+  const watchX = mix(330, 180, memory);
+  const watchY = mix(660, 650, memory);
+  const watchWidth = mix(420, 720, memory);
+  const watchHeight = mix(420, 500, memory);
+  const replyOpacity = ramp(80.2, 80.6) * (1 - ramp(84.56, 84.95));
+  const labelOpacity = 1 - ramp(84.56, 84.9);
+
+  return (
+    <div style={{ position: "absolute", inset: 0, opacity: enter * leave, color: cream }}>
+      <div style={{ position: "absolute", left: 84, top: 308, width: 912, height: 235, textAlign: "center", fontFamily: '"Archivo Black", sans-serif', fontSize: 83, lineHeight: 1.11, letterSpacing: -3 }}>
+        <div style={{ position: "absolute", inset: 0, opacity: (1 - faster) * labelOpacity, transform: `translateY(${-faster * 26}px)` }}>Less repeated<br />work</div>
+        <div style={{ position: "absolute", inset: 0, opacity: faster * labelOpacity, transform: `translateY(${(1 - faster) * 26}px)` }}>Faster<br />generation</div>
+        <div style={{ position: "absolute", inset: 0, paddingTop: 42, opacity: memoryLabel, transform: `translateY(${(1 - memoryLabel) * 24}px)` }}>More memory</div>
+      </div>
+
+      <svg width="1080" height="1920" viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+        <defs>
+          <clipPath id="tradeoff-reply-first"><rect x="175" y="1453" width={720 * Math.min(writing * 2, 1)} height="88" /></clipPath>
+          <clipPath id="tradeoff-reply-second"><rect x="175" y="1541" width={720 * Math.max((writing - 0.5) * 2, 0)} height="88" /></clipPath>
+        </defs>
+
+        {/* The rotating repetition path physically opens into the two retained result rails. */}
+        <g fill="none" strokeWidth="8" strokeLinecap="round" opacity={(1 - retained) * (1 - memory)}>
+          {[{ y: 1271, radius: 272, color: cream }, { y: 1359, radius: 247, color: orange }].map(({ y, radius, color }) => (
+            <path key={radius} d={loopToLine(unwind, y, radius)} stroke={color} pathLength="1" strokeDasharray={`${mix(0.91, 1, unwind)} ${mix(0.09, 0, unwind)}`} strokeDashoffset={-(seconds - 77.18) * 0.22 * (1 - unwind)} />
+          ))}
+        </g>
+
+        {/* One outline changes from the stopwatch housing into the memory package. */}
+        <rect x={watchX} y={watchY} width={watchWidth} height={watchHeight} rx={mix(210, 42, memory)} fill="#23282F" stroke={cream} strokeWidth={mix(10, 7, memory)} />
+        <g stroke={cream} strokeWidth="14" strokeLinecap="round" opacity={1 - memory}>
+          <path d="M507 611 H573 M540 611 V647" />
+          <path d="M700 667 L724 642" />
+        </g>
+        <g transform={`translate(540 870) rotate(${handAngle})`} opacity={1 - memory}>
+          <path d={`M0 0 V${-133 * (1 - memory)}`} stroke={orange} strokeWidth="12" strokeLinecap="round" />
+          <circle r="13" fill={orange} />
+        </g>
+        <g opacity={1 - memory} stroke="#717983" strokeWidth="5" strokeLinecap="round">
+          <path d="M540 692 V710 M700 870 H718 M540 1030 V1048 M362 870 H380" />
+        </g>
+        <g opacity={memory} stroke={cream} strokeWidth="13" strokeLinecap="round">
+          {[266, 357, 448, 539, 630, 721, 812].map((x) => <path key={x} d={`M${x} 617 V650 M${x} 1150 V1183`} />)}
+          {[730, 812, 894, 976, 1058].map((y) => <path key={y} d={`M147 ${y} H180 M900 ${y} H933`} />)}
+        </g>
+        <rect x="224" y="704" width="632" height="391" rx="24" fill={ink} stroke="#414954" strokeWidth="3" opacity={memory} />
+
+        <text x="255" y="777" fill={cream} fontFamily="Inter, sans-serif" fontSize="44" fontWeight="600" opacity={memory}>Keys</text>
+        <text x="255" y="954" fill={orange} fontFamily="Inter, sans-serif" fontSize="44" fontWeight="600" opacity={memory}>Values</text>
+        <ResultTrace x={traceX} y={keyY} width={traceWidth} color={cream} opacity={retained} id="tradeoff-keys" variation={[-7, 8, -4, 10, 0]} />
+        <ResultTrace x={traceX} y={valueY} width={traceWidth} color={orange} opacity={retained} id="tradeoff-values" variation={[8, -5, 10, -8, 3]} />
+        {/* The moving edge makes added storage visible without erasing old results. */}
+        <g opacity={memory * (1 - ramp(92.0, 92.32)) * ramp(87.74, 88.05)} stroke={orange} strokeWidth="5" strokeLinecap="round">
+          <path d={`M${traceX + traceWidth + 13} ${keyY + 9} V${keyY + 53} M${traceX + traceWidth + 13} ${valueY + 9} V${valueY + 53}`} />
+        </g>
+
+        <g opacity={replyOpacity}>
+          <path d="M164 1420 H898 Q935 1420 935 1457 V1631 Q935 1668 898 1668 H236 L177 1710 V1668 H164 Q127 1668 127 1631 V1457 Q127 1420 164 1420" fill="#242A32" stroke="#65707E" strokeWidth="3" />
+          <text x="175" y="1521" fill={cream} fontFamily="Inter, sans-serif" fontSize="65" fontWeight="550" letterSpacing="-2" clipPath="url(#tradeoff-reply-first)">Yes, tomorrow</text>
+          <text x="175" y="1609" fill={cream} fontFamily="Inter, sans-serif" fontSize="65" fontWeight="550" letterSpacing="-2" clipPath="url(#tradeoff-reply-second)">works for me.</text>
+        </g>
+        <text x="540" y="1320" textAnchor="middle" fill="#A7A9AF" fontFamily="Inter, sans-serif" fontSize="39" fontWeight="600" letterSpacing="5" opacity={ramp(86.19, 86.62)}>KV CACHE</text>
+      </svg>
+    </div>
+  );
+};

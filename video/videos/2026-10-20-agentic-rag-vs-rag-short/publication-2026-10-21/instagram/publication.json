@@ -1,0 +1,53 @@
+{
+  "platform": "Instagram",
+  "publicationState": "published-public-and-reloaded",
+  "observedDate": "2026-10-21",
+  "observedTimezone": "Asia/Kolkata",
+  "account": "jareenforthewin",
+  "post": {
+    "shortcode": "DevptFDg4z7",
+    "canonicalUrl": "https://www.instagram.com/jareenforthewin/reel/DevptFDg4z7/",
+    "alternatePostUrl": "https://www.instagram.com/p/DevptFDg4z7/",
+    "captionFile": "caption.txt",
+    "nativeReel": true,
+    "portraitCrop": "9:16"
+  },
+  "authorization": {
+    "latestInstruction": "publish with the AI-generated toggle off",
+    "supersededState": "temporary publication hold"
+  },
+  "composerReadback": {
+    "aiGeneratedToggle": "off",
+    "aiGeneratedToggleTouchedByParent": false,
+    "automaticLabelAbsenceGuaranteed": false,
+    "autoCaptionsLastObserved": "off",
+    "facebookCrosspostLastObserved": "on",
+    "facebookCrosspostFinalState": "unverified",
+    "submissionTransition": "UI changed to Sharing and then exposed the permalink before the parent clicked a final Share control.",
+    "submissionAttribution": "unattributed",
+    "parentSentDirectMessage": false,
+    "originalTabContinuedToDmShareDialogByHuman": true,
+    "separateVerificationTabUsedByParent": true
+  },
+  "sourceMedia": {
+    "verificationFile": "../export/verification.json",
+    "sha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8",
+    "bytes": 11336902
+  },
+  "publicPlayerReadback": {
+    "durationSeconds": 121.36666666666667,
+    "platformWidth": 720,
+    "platformHeight": 1280,
+    "preReloadSampledAtSeconds": [35.865823, 36.520048, 46.038131],
+    "preReloadLaterSamplesPaused": false,
+    "preReloadLaterSamplesMuted": true,
+    "postReloadSampledAtSeconds": 16.566129,
+    "postReloadPaused": false,
+    "postReloadMuted": true,
+    "sameAccountPermalinkAndCaptionVerifiedAfterReload": true,
+    "subjectiveListeningEstablished": false
+  },
+  "evidence": {
+    "publicReel": "public-reel.jpg"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "all-three-publications-verified",
+  "verifiedAt": "2026-10-19T19:37:50.902421+00:00",
+  "destinations": {
+    "youtube": "https://www.youtube.com/shorts/sbBbtV1DqYQ",
+    "instagram": "https://www.instagram.com/jareenforthewin/reel/DesBHrrOUwJ/",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7518030843366404097/"
+  },
+  "sameApprovedExport": {
+    "sha256": "bef5a863700b12117f8e66fd3d38995026670dd38f20855b0d8ee9c619122430",
+    "bytes": 10153939
+  },
+  "agents": [
+    "/root/publish_youtube",
+    "/root/publish_instagram",
+    "/root/publish_linkedin"
+  ],
+  "finalPublishOwnership": "LinkedIn platform agent; YouTube and Instagram root after intact staged handoffs.",
+  "cleanup": "Complete; see cleanup-receipt.json and exact cleanup-manifest.json. Export path is historical."
+}

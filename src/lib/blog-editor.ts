@@ -141,7 +141,7 @@ function documentFromSource(slug: string, source: string): EditorDocument {
 
 async function readSource(slug: string, root: string) {
   checkSlug(slug);
-  const file = await safePath(root, ["content", "posts", `${slug}.md`]);
+  const file = await safePath(root, ["blog", "posts", `${slug}.md`]);
   const handle = await fs.open(file, constants.O_RDONLY | constants.O_NOFOLLOW);
   try {
     const stat = await handle.stat();
@@ -161,7 +161,7 @@ export async function getEditorDocument(slug: string, root = process.cwd()) {
 
 export async function getEditorIndex(root = process.cwd()): Promise<EditorIndex> {
   developmentOnly();
-  const directory = await safePath(root, ["content", "posts"]);
+  const directory = await safePath(root, ["blog", "posts"]);
   const files = (await fs.readdir(directory, { withFileTypes: true }))
     .filter((entry) => entry.isFile() && entry.name.endsWith(".md"));
   const results = await Promise.allSettled(files.map(async (entry) => {
@@ -242,7 +242,7 @@ export async function saveEditorDocument(slug: string, input: unknown, root = pr
   if (Buffer.byteLength(JSON.stringify(payload)) > MAX_DOCUMENT_BYTES) {
     throw new BlogEditorError(413, "The article exceeds the 1 MB editor limit.");
   }
-  const directory = await safePath(root, ["content", "posts"]);
+  const directory = await safePath(root, ["blog", "posts"]);
   const lockPath = path.join(directory, `.${slug}.editor-lock`);
   const lock = await fs.open(lockPath, "wx").catch((error: NodeJS.ErrnoException) => {
     if (error.code === "EEXIST") {

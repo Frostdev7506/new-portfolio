@@ -1,0 +1,397 @@
+URL: https://www.google.com/search?q=kv+cache&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA%3A1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&biw=1470&bih=779&uact=5&oq=kv+cache&gs_lp=Egxnd3Mtd2l6LXNlcnAiCGt2IGNhY2hlSBJQAFgAcAB4AZABAJgBAKABAKoBALgBA8gBAPgBAvgBAZgCAKACAJgDAJIHAKAHALIHALgHAMIHAMgHAIAIAQ&sclient=gws-wiz-serp
+Observed: 2026-10-14
+
+- link "Skip to main content"
+- link "Accessibility help":
+  - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+- search:
+  - link "Go to Google Home":
+    - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQPHoECAYQBA
+  - combobox "Search": kv cache kv cache
+  - button "Clear":
+  - button "Search by voice":
+  - button "Search by image":
+- button "Share":
+- button "Google apps":
+- navigation:
+  - list:
+    - link "AI Mode":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9i-p_ALr7slx3OYYzZdb8IW-R1LzE5KqO0zvVKgsBns8kgMJaSh6kAHTMsDvnMCK2zFrqX3wG413nZj_zIfXTdTZb8HfTVJZEJ4tuAcusjIC770cV5fULhfIO6Gr7ULNw1zNwcA&vsint=&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ2J8OegQIGBAD
+      - generic: AI Mode
+    - link "All" [disabled]:
+      - generic: All
+    - link "Images":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9i-p_ALr7slx3OYYzZdb8IW-R1LzE5KqO0zvVKgsBns8kgMJaSh6kAHTMsDvnMCK2zFrqX3wG413nZj_zIfXTdTZb8HfTVJZEJ4tuAcusjIC770cV5fULhfIO6Gr7ULNw1zNwcA&q=kv+cache&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQtKgLegQIHhAB
+      - generic: Images
+    - link "Shopping":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9i-p_ALr7slx3OYYzZdb8IW-R1LzE5KqO0zvVKgsBns8kgMJaSh6kAHTMsDvnMCK2zFrqX3wG413nZj_zIfXTdTZb8HfTVJZEJ4tuAcusjIC770cV5fULhfIO6Gr7ULNw1zNwcA&q=kv+cache&ved=1t:220175&ictx=111
+      - generic: Shopping
+    - link "Videos":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9i-p_ALr7slx3OYYzZdb8IW-R1LzE5KqO0zvVKgsBns8kgMJaSh6kAHTMsDvnMCK2zFrqX3wG413nZj_zIfXTdTZb8HfTVJZEJ4tuAcusjIC770cV5fULhfIO6Gr7ULNw1zNwcA&q=kv+cache&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQtKgLegQIGxAB
+      - generic: Videos
+    - link "News":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=kv+cache&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9i-p_ALr7slx3OYYzZdb8IW-R1LzE5KqO0zvVKgsBns8kgMJaSh6kAHTMsDvnMCK2zFrqX3wG413nZj_zIfXTdTZb8HfTVJZEJ4tuAcusjIC770cV5fULhfIO6Gr7ULNw1zNwcA&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ0pQJegQIHBAB
+      - generic: News
+    - link "Forums":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&udm=forums&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYQR84vEJkyW62ul7Q3Bkhu9i-p_ALr7slx3OYYzZdb8IW-R1LzE5KqO0zvVKgsBns8kgMJaSh6kAHTMsDvnMCK2zFrqX3wG413nZj_zIfXTdTZb8HfTVJZEJ4tuAcusjIC770cV5fULhfIO6Gr7ULNw1zNwcA&q=kv+cache&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQs6gLegQIGhAB
+      - generic: Forums
+    - button "More filters":
+      - generic "More filters":
+        - generic: More
+  - button "Tools":
+    - generic: Tools
+- heading "Search Results" [level=1]
+- heading "AI Overview" [level=2]
+- button "Listen":
+- 'button "kv_cache Explained: How It Enhances vLLM Inference - Cloudthrill"':
+  - 'img "kv_cache Explained: How It Enhances vLLM Inference - Cloudthrill"'
+- text: A
+- strong: KV cache
+- text: (Key-Value cache) is
+- mark: a performance optimization technique used during the inference of Large Language Models (LLMs) and transformer architectures to avoid recomputing past token representations
+- text: .
+- link "Hugging Face":
+  - /url: https://huggingface.co/blog/not-lain/kv-caching
+- button "Hugging Face (+1) – related results":
+  - generic: Hugging Face
+  - generic: "+1"
+- heading "What It Does" [level=3]
+- list:
+  - strong: "Stores Attention States:"
+  - text: During self-attention, each token generates
+  - strong: Key (K)
+  - text: and
+  - strong: Value (V)
+  - text: matrices. The KV cache saves these intermediate K and V tensors in memory.
+  - link:
+    - /url: https://huggingface.co/blog/not-lain/kv-caching
+  - button:
+    - generic: Hugging Face
+    - generic: "+2"
+  - strong: "Reuses Past Work:"
+  - text: As the model generates text autoregressively (one token at a time), it only computes the K, V, and Q (Query) for the
+  - emphasis: new
+  - text: token. It reads the stored K and V vectors for all previous tokens directly from the cache.
+  - link:
+    - /url: https://huggingface.co/blog/not-lain/kv-caching
+  - button:
+    - generic: Hugging Face
+    - generic: "+1"
+- heading [level=3]: Why It Matters
+- list:
+  - strong: "Speed:"
+  - text: It changes the computational complexity of token generation from quadratic O(n²) down to linear O(n). This makes generation several times faster (often 3x to 5x faster) as detailed in
+  - link:
+    - /url: https://huggingface.co/blog/not-lain/kv-caching
+    - text: KV Caching Explained by Hugging Face
+  - text: and
+  - link:
+    - /url: https://machinelearningmastery.com/kv-caching-in-llms-a-guide-for-developers/
+    - text: Machine Learning Mastery
+  - text: .
+  - button:
+  - strong: "Trade-off (Memory Usage):"
+  - text: While it saves compute time, the cache consumes significant GPU VRAM or system RAM. As context lengths and batch sizes grow, the KV cache footprint expands linearly and can rival the size of the model weights themselves.
+  - link:
+    - /url: https://medium.com/@joaolages/kv-caching-explained-276520203249
+  - button:
+    - generic: Medium
+    - generic: ·João Lages
+    - generic: "+3"
+- text: If you'd like, I can explain how production techniques like
+- strong: PagedAttention
+- text: ","
+- strong: KV cache quantization
+- text: ", or"
+- strong: prompt caching
+- text: help manage these memory limits.
+- list:
+  - 'link "KV Caching Explained: Optimizing Transformer Inference Efficiency. Opens in new tab."':
+    - /url: https://huggingface.co/blog/not-lain/kv-caching
+  - generic: Hugging Face
+  - button "About this result":
+  - generic: "KV Caching Explained: Optimizing Transformer Inference Efficiency"
+  - generic: "Core Mechanism: KV caching stores intermediate keys and values from attention layers during autoregressive transformer inference, ..."
+  - link "Transformers KV Caching Explained | by João Lages | Medium. Opens in new tab.":
+    - /url: https://medium.com/@joaolages/kv-caching-explained-276520203249
+  - generic: Medium
+  - button "About this result":
+  - generic: Transformers KV Caching Explained | by João Lages | Medium
+  - generic: "Mechanism: KV caching stores Key and Value states during auto-regressive multi-token generation in decoder-only or encoder-decoder..."
+  - link:
+    - /url: https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms
+  - generic: Ahead of AI | Sebastian Raschka, PhD | Substack
+  - button:
+  - generic: Understanding and Coding the KV Cache in LLMs from Scratch
+  - generic: "Concept: KV caches store intermediate key and value computations during LLM inference to avoid redundant token re-encoding and inc..."
+- button:
+  - generic: Show all
+- button "Show more AI Overview":
+  - generic: Show more
+- main:
+  - heading "Web results" [level=2]
+  - 'link "KV Caching Explained: Optimizing Transformer Inference ... Hugging Face https://huggingface.co › blog › not-lain › kv-caching"':
+    - /url: https://huggingface.co/blog/not-lain/kv-caching
+    - 'heading "KV Caching Explained: Optimizing Transformer Inference ..." [level=3]'
+    - generic: Hugging Face
+    - generic: https://huggingface.co › blog › not-lain › kv-caching
+  - button "About this result":
+  - generic: 30 Jan 2025 —
+  - emphasis: KV caching
+  - text: is a simple but powerful technique that helps AI models generate text faster and more efficiently. By remembering past calculations ...
+  - link "Read more":
+    - /url: https://huggingface.co/blog/not-lain/kv-caching#:~:text=KV%20caching%20is%20a%20simple,needed%20to%20predict%20new%20words.
+  - link:
+    - /url: https://huggingface.co/blog/not-lain/kv-caching
+  - link "Understanding and Coding the KV Cache in LLMs from Scratch Ahead of AI | Sebastian Raschka, PhD | Substack https://magazine.sebastianraschka.com › coding-the-kv-...":
+    - /url: https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms
+    - heading "Understanding and Coding the KV Cache in LLMs from Scratch" [level=3]
+    - generic: Ahead of AI | Sebastian Raschka, PhD | Substack
+    - generic: https://magazine.sebastianraschka.com › coding-the-kv-...
+  - button "About this result":
+  - generic: 17 Jun 2025 —
+  - text: In short, a KV cache
+  - emphasis: stores intermediate key (K) and value (V) computations
+  - text: for reuse during inference (after training), which results in a ...
+  - link "Read more":
+    - /url: https://magazine.sebastianraschka.com/p/coding-the-kv-cache-in-llms#:~:text=In%20short%2C%20a%20KV%20cache,substantial%20speed%2Dup%20when%20generating%20text.
+  - heading "People also ask" [level=2]
+  - button "What is a KV cache?":
+    - generic: What is a KV cache?
+  - button "Does ChatGPT use KV cache?":
+    - generic: Does ChatGPT use KV cache?
+  - button "Is Redis a KV cache?":
+    - generic: Is Redis a KV cache?
+  - button "Why is it called KV cache?":
+    - generic: Why is it called KV cache?
+  - heading "Web results" [level=2]
+  - link "What Is KV Cache? How It Works & How to Optimize It WEKA https://www.weka.io › learn › what-is-kv-cache":
+    - /url: https://www.weka.io/learn/what-is-kv-cache
+    - heading "What Is KV Cache? How It Works & How to Optimize It" [level=3]
+    - generic: WEKA
+    - generic: https://www.weka.io › learn › what-is-kv-cache
+  - button "About this result":
+  - generic: 13 May 2026 —
+  - emphasis: KV cache is the working memory of AI inference
+  - text: . It makes it possible for the model to remember what it has processed before, eliminating the ...
+  - heading "Videos" [level=2]
+  - button "About this result":
+  - link "KV Caching explained!! Imagine an LLM processing a ... LinkedIn Pallavi Ahuja 1 day ago":
+    - /url: https://www.linkedin.com/posts/progressivethinker_kv-caching-explained-imagine-an-llm-processing-activity-7515401100896804866-E2Hp
+    - heading "KV Caching explained!! Imagine an LLM processing a ... LinkedIn Pallavi Ahuja 1 day ago" [level=3]:
+      - generic: KV Caching explained!! Imagine an LLM processing a ...
+      - text: LinkedIn
+      - generic: · Pallavi Ahuja
+      - generic: 1 day ago
+  - text: LinkedIn
+  - generic: · Pallavi Ahuja
+  - button "About this result":
+  - link "KV Caching explained!! Imagine an LLM processing a ... by Pallavi Ahuja on LinkedIn. Play on LinkedIn. 0:13":
+    - /url: https://www.linkedin.com/posts/progressivethinker_kv-caching-explained-imagine-an-llm-processing-activity-7515401100896804866-E2Hp
+    - generic: 0:13
+  - link "KV Cache in LLMs Explained Visually YouTube ExplainingAI 9 Apr 2026":
+    - /url: https://www.youtube.com/watch?v=7OrMFn86PlM&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+    - heading "KV Cache in LLMs Explained Visually YouTube ExplainingAI 9 Apr 2026" [level=3]:
+      - generic: KV Cache in LLMs Explained Visually
+      - text: YouTube
+      - generic: · ExplainingAI
+      - generic: 9 Apr 2026
+  - text: YouTube
+  - generic: · ExplainingAI
+  - button "About this result":
+  - button "KV Cache in LLMs Explained Visually by ExplainingAI on YouTube. Play on Google. 20:30":
+    - generic: 20:30
+  - button "6 key moments in this video":
+    - generic: 6 key moments in this video
+  - link "KV Cache Crash Course YouTube AI Anytime 12 Oct 2025":
+    - /url: https://www.youtube.com/watch?v=SLYUBsZE72E&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+    - heading "KV Cache Crash Course YouTube AI Anytime 12 Oct 2025" [level=3]:
+      - generic: KV Cache Crash Course
+      - text: YouTube
+      - generic: · AI Anytime
+      - generic: 12 Oct 2025
+  - text: YouTube
+  - generic: · AI Anytime
+  - button "About this result":
+  - button "KV Cache Crash Course by AI Anytime on YouTube. Play on Google. 34:00":
+    - generic: 34:00
+  - button "5 key moments in this video":
+    - generic: 5 key moments in this video
+  - link "View all videos":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&udm=vids&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=kv+cache&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8ccDKAJ6BAhREAU
+    - separator
+    - generic: View all
+  - heading "Web results" [level=2]
+  - link "Transformers KV Caching Explained | by João Lages Medium · João Lages 3 years ago":
+    - /url: https://medium.com/@joaolages/kv-caching-explained-276520203249
+    - heading "Transformers KV Caching Explained | by João Lages" [level=3]
+    - generic: Medium · João Lages
+    - generic: 3 years ago
+  - button "About this result":
+  - emphasis: KV caching occurs during multiple token generation steps
+  - text: and only happens in the decoder (i.e., in decoder-only models like GPT, or in the ...
+  - link "Read more":
+    - /url: https://medium.com/@joaolages/kv-caching-explained-276520203249#:~:text=KV%20caching%20occurs%20during%20multiple,of%20encoder%2Ddecoder%20models%20like%20T5).
+  - link:
+    - /url: https://medium.com/@joaolages/kv-caching-explained-276520203249
+  - link "kv cache optimization strategies for scalable arXiv.org https://arxiv.org › pdf":
+    - /url: https://arxiv.org/pdf/2603.20397
+    - heading "kv cache optimization strategies for scalable" [level=3]
+    - generic: arXiv.org
+    - generic: https://arxiv.org › pdf
+  - generic: PDF
+  - button "About this result":
+  - generic: by Y Xu · 2026 · Cited by 28 —
+  - text: The
+  - emphasis: key-value (KV) cache
+  - text: is a foundational optimization in Transformer-based large language models (LLMs), eliminating redundant recomputation ...
+  - link "The Five Eras of KVCache Modular https://www.modular.com › blog › the-five-eras-of-kvc...":
+    - /url: https://www.modular.com/blog/the-five-eras-of-kvcache
+    - heading "The Five Eras of KVCache" [level=3]
+    - generic: Modular
+    - generic: https://www.modular.com › blog › the-five-eras-of-kvc...
+  - button "About this result":
+  - generic: 5 Feb 2026 —
+  - emphasis: Key–Value Cache (KV cache/KVCache
+  - text: ) is a foundational building block of modern LLM serving systems. It stores past attention states so the model ...
+  - link "What is a KV Cache? AI21 https://www.ai21.com › glossary › foundational-llm":
+    - /url: https://www.ai21.com/glossary/foundational-llm/what-is-a-kv-cache/
+    - heading "What is a KV Cache?" [level=3]
+    - generic: AI21
+    - generic: https://www.ai21.com › glossary › foundational-llm
+  - button "About this result":
+  - generic: 25 Mar 2026 —
+  - text: A KV cache (key-value cache) is
+  - emphasis: a memory structure used in large language model inference
+  - text: to store the intermediate attention computations ...
+  - link "Read more":
+    - /url: https://www.ai21.com/glossary/foundational-llm/what-is-a-kv-cache/#:~:text=A%20KV%20cache%20(key%2Dvalue%20cache),processing%20a%20sequence%20of%20tokens.
+  - heading "Short videos" [level=2]
+  - list:
+    - link "KV caching is one reason LLMs can respond faster. When a ... by Anjali Viramgama on LinkedIn. Play on LinkedIn. 0:46":
+      - /url: https://www.linkedin.com/posts/anjali-viramgama_kv-caching-is-one-reason-llms-can-respond-activity-7510677373051092992-o0O6
+      - generic: 0:46
+    - link "KV caching is one reason LLMs can respond faster. When a ... LinkedIn · Anjali Viramgama":
+      - /url: https://www.linkedin.com/posts/anjali-viramgama_kv-caching-is-one-reason-llms-can-respond-activity-7510677373051092992-o0O6
+      - heading "KV caching is one reason LLMs can respond faster. When a ..." [level=3]:
+        - generic: KV caching is one reason LLMs can respond faster. When a ...
+      - generic: LinkedIn · Anjali Viramgama
+    - button "About this result":
+    - button "KV Cache Savings by Stephen Blum on YouTube. Play on Google. 0:18":
+      - generic: 0:18
+    - link "KV Cache Savings YouTube · Stephen Blum":
+      - /url: https://www.youtube.com/shorts/NBVJbp3k4rA?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - heading "KV Cache Savings" [level=3]:
+        - generic: KV Cache Savings
+      - generic: YouTube · Stephen Blum
+    - button "About this result":
+    - link "Neeraj Butola's Post by Neeraj Butola on LinkedIn. Play on LinkedIn. 1:33":
+      - /url: https://www.linkedin.com/posts/neeraj-butola_what-is-kv-cache-kvcaching-aiengineering-activity-7515070112203354112-U09x
+      - generic: 1:33
+    - link "Neeraj Butola's Post LinkedIn · Neeraj Butola":
+      - /url: https://www.linkedin.com/posts/neeraj-butola_what-is-kv-cache-kvcaching-aiengineering-activity-7515070112203354112-U09x
+      - heading "Neeraj Butola's Post" [level=3]:
+        - generic: Neeraj Butola's Post
+      - generic: LinkedIn · Neeraj Butola
+    - button "About this result":
+    - link "Why does KV cache store K/V vectors but never Q? ... by Daily Dose of Data Science on Instagram. Play on Instagram. 0:10":
+      - /url: https://www.instagram.com/reel/DeRujxsDIGH/
+      - generic: 0:10
+    - link "Why does KV cache store K/V vectors but never Q? ... Instagram · Daily Dose of Data Science":
+      - /url: https://www.instagram.com/reel/DeRujxsDIGH/
+      - heading "Why does KV cache store K/V vectors but never Q? ..." [level=3]:
+        - generic: Why does KV cache store K/V vectors but never Q? ...
+      - generic: Instagram · Daily Dose of Data Science
+    - button "About this result":
+    - 'link "RAM vs SSD vs Cache: What''s the Difference? Your computer ... by Vishakha Sadhwani | Cloud Tech on Instagram. Play on Instagram. 2:23"':
+      - /url: https://www.instagram.com/reel/DeZnUiyJ_yQ/
+      - generic: 2:23
+    - 'link "RAM vs SSD vs Cache: What''s the Difference? Your computer ... Instagram · Vishakha Sadhwani | Cloud Tech"':
+      - /url: https://www.instagram.com/reel/DeZnUiyJ_yQ/
+      - 'heading "RAM vs SSD vs Cache: What''s the Difference? Your computer ..." [level=3]':
+        - generic: "RAM vs SSD vs Cache: What's the Difference? Your computer ..."
+      - generic: Instagram · Vishakha Sadhwani | Cloud Tech
+    - button "About this result":
+    - button "How to Serve an LLM to a Million Users on One GPU by KGP Talkie on YouTube. Play on Google. 1:54":
+      - generic: 1:54
+    - link "How to Serve an LLM to a Million Users on One GPU YouTube · KGP Talkie":
+      - /url: https://www.youtube.com/shorts/tjnw4ruNEEQ?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+      - heading "How to Serve an LLM to a Million Users on One GPU" [level=3]:
+        - generic: How to Serve an LLM to a Million Users on One GPU
+      - generic: YouTube · KGP Talkie
+    - button "About this result":
+    - link "How we learn from AI's failures; Improving AI tutoring; ... by Microsoft Research on Instagram. Play on Instagram. 2:00":
+      - /url: https://www.instagram.com/reel/DeZ_6ybCOKh/
+      - generic: 2:00
+    - link "How we learn from AI's failures; Improving AI tutoring; ... Instagram · Microsoft Research":
+      - /url: https://www.instagram.com/reel/DeZ_6ybCOKh/
+      - heading "How we learn from AI's failures; Improving AI tutoring; ..." [level=3]:
+        - generic: How we learn from AI's failures; Improving AI tutoring; ...
+      - generic: Instagram · Microsoft Research
+    - button "About this result":
+  - button:
+  - link "More short videos":
+    - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&udm=short_vids&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ3egMegQIShAP
+    - separator
+    - generic: More short videos
+  - heading "People also search for" [level=2]
+  - link "KV cache paper":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+paper&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAgxEAE
+    - generic: KV cache paper
+  - link "KV cache vLLM":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+vLLM&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAhHEAE
+    - generic: KV cache vLLM
+  - link "KV cache LLM":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+LLM&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAhFEAE
+    - generic: KV cache LLM
+  - link "KV cache AI":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+AI&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAhAEAE
+    - generic: KV cache AI
+  - link "KV cache transformer":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+transformer&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAg6EAE
+    - generic: KV cache transformer
+  - link "KV cache quantization":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+quantization&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAg5EAE
+    - generic: KV cache quantization
+  - link "KV cache medium":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+medium&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAg3EAE
+    - generic: KV cache medium
+  - link "KV cache attention":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&q=KV+cache+attention&sa=X&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ1QJ6BAgyEAE
+    - generic: KV cache attention
+  - navigation:
+    - heading "Page navigation" [level=1]
+    - text: "1"
+    - link "Page 2":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=10&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAE
+      - text: "2"
+    - link "Page 3":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=20&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAG
+      - text: "3"
+    - link "Page 4":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=30&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAI
+      - text: "4"
+    - link "Page 5":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=40&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAK
+      - text: "5"
+    - link "Page 6":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=50&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAM
+      - text: "6"
+    - link "Page 7":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=60&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAO
+      - text: "7"
+    - link "Page 8":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=70&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAQ
+      - text: "8"
+    - link "Page 9":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=80&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAS
+      - text: "9"
+    - link "Page 10":
+      - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=90&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8tMDegQILxAU
+      - text: "10"
+    - heading "Next" [level=2]:
+      - link "Next":
+        - /url: /search?q=kv+cache&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnsjU1NQgz0b0RoQqazmoQAa0Vdw9Q:1791972405867&ei=NVTPatmzNJ2hhvcPmMfGmA8&start=10&sa=N&sstk=AS6-VmJ9HbZBAmC5ZCn4SuZ0siSqgT80VG_YfMl5zHjxCFANbvd9E7SEAKZqdWICXdeYdnpgc4iF3_2BcW_BWFJMHJVrAW84dbKePg&ved=2ahUKEwiZosu1obmXAxWdkOEIHZijEfMQ8NMDegQILxAW
+        - generic: Next
+  - navigation
+- contentinfo:

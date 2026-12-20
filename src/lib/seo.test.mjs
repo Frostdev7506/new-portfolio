@@ -14,9 +14,9 @@ import {
 } from "./seo.ts";
 
 const posts = await Promise.all(
-  (await readdir("content/posts"))
+  (await readdir("blog/posts"))
     .filter((file) => file.endsWith(".md"))
-    .map(async (file) => parsePost(await readFile(`content/posts/${file}`, "utf8"), file)),
+    .map(async (file) => parsePost(await readFile(`blog/posts/${file}`, "utf8"), file)),
 );
 
 test("article metadata and structured data agree with published content and real images", async () => {

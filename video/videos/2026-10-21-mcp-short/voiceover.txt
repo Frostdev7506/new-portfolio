@@ -1,0 +1,21 @@
+Direct APIs, APIs through a sandbox, and MCP. Which one should an agent use?
+
+If the job is something specific, like finding an invoice, a direct API tool is often enough. The model chooses the action. Your application checks it and makes the call.
+
+Decagon describes this kind of support work with systems like Stripe.
+
+Now, if the agent needs to work through a job in code, give it an isolated sandbox. It can run the code, check the result, and try again if something fails.
+
+Lark uses E2B for this kind of testing.
+
+MCP helps you connect the same tools to different AI apps. The server lists the tools it offers, and compatible clients can discover and call them through a standard interface.
+
+Block uses Goose to connect to company systems through MCP.
+
+These can work together. An MCP server can call an ordinary API underneath. A program running in a sandbox can call MCP tools too.
+
+Start with a direct tool for known actions. Use a sandbox when the work needs code. Choose MCP when you want to reuse a tool interface across compatible apps.
+
+Whichever combination you use, the application still enforces what’s allowed.
+
+Follow for Day eleven.

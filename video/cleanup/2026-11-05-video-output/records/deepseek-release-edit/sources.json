@@ -1,0 +1,191 @@
+{
+  "reference": {
+    "url": "https://www.reddit.com/r/DeepSeek/comments/1xbjdxn/41_flash_1017_be_like/",
+    "file": "assets/reddit-reference.mp4"
+  },
+  "announcement": {
+    "url": "https://api-docs.deepseek.com/news/news261017/",
+    "date": "2026-10-17",
+    "file": "assets/receipts/official-page-portrait.jpg",
+    "capture": "Real official page captured in Chrome using its responsive layout; 735x1500; continuous scroll crop in the composition"
+  },
+  "simon": {
+    "url": "https://www.youtube.com/watch?v=ZUq4-FYfNXE&t=361s",
+    "source_range": [
+      360,
+      361.4
+    ],
+    "file": "assets/reviewer-simon.mp4",
+    "local_range": [
+      0,
+      1.4
+    ],
+    "caption_source": "assets/reviewer-simon-alignment.json",
+    "quote": "So, it's good. It's dirt cheap, and it does what I ask.",
+    "audio": "muted; short visual reaction with an attributed review quote",
+    "quote_on_screen": "It’s good. It’s dirt cheap."
+  },
+  "ai_coding_daily": {
+    "url": "https://www.youtube.com/watch?v=UpZpXzLgFeo&t=646s",
+    "source_range": [
+      647.74,
+      648.5733333333334
+    ],
+    "file": "assets/reviewer-ai-coding-daily.mp4",
+    "local_range": [
+      2.74,
+      3.5733333333333337
+    ],
+    "caption_source": "assets/reviewer-coding-alignment.json",
+    "quote": "It's really impressive jump. Not on high level, but of course, max level is still cheap and pretty fast.",
+    "audio": "muted; short visual reaction",
+    "quote_on_screen": "Impressive jump",
+    "on_screen_context": "Review at max reasoning"
+  },
+  "user_demo": {
+    "url": "https://www.reddit.com/r/DeepSeek/comments/1x8exxe/v41_flash_1017_is_a_massive_jump_same_zeroshot/",
+    "file": "assets/flash-1017-user-demo.mp4",
+    "source_range": [
+      20,
+      22.233333333333334
+    ],
+    "crop": "bottom-right Flash 1017 quadrant",
+    "scope": "one user run, not a benchmark"
+  },
+  "additional_written_review": {
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1x8mq6f/deepseek_v41_flash_1017_vs_v41_flash_pi_vs/",
+    "file": "assets/receipts/reaction-coding-tasks.jpg",
+    "usage": "retained alternative; not mounted in current preview"
+  },
+  "song": {
+    "title": "GxL - MONTAGEM INDIA",
+    "uploader": "NoCopyrightSounds",
+    "url": "https://ncs.io/montagemindia",
+    "download_url": "https://ncsmusic.s3.eu-west-1.amazonaws.com/tracks/000/001/971/1758877915_gM1ELSAIAH_GxL---MONTAGEM-INDIA-NCS-Release.mp3",
+    "file": "assets/gxl-montagem-india-ncs.mp3",
+    "source_range": [
+      5.062,
+      25.595333333333336
+    ],
+    "playback": "One continuous excerpt at natural speed; all source videos muted",
+    "analysis": "ncs-audiomap.json; canonical analyzer; 129.2 BPM",
+    "license": "assets/licenses/ncs-montagem-india-license.json",
+    "required_credit": "Song: GxL - MONTAGEM INDIA\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/montagemindia\nWatch: http://ncs.lnk.to/montagemindiaAT/youtube",
+    "rights": "Licensed independent creator UGC under NCS usage policy, with attribution; new upload not yet checked"
+  },
+  "motion": {
+    "registry_component": "beat-accent",
+    "adaptation": "Existing beat-accent scale/decay on entrance and immediate benchmark numbers. Registry stat-counter patterns considered; no animated count-up because each score must be readable immediately in a ~0.53s beat cut."
+  },
+  "internet_montage": {
+    "official_demos": [
+      {
+        "url": "https://api-docs.deepseek.com/img/v4.1_261017_case1.gif",
+        "context": "https://api-docs.deepseek.com/news/news261017/",
+        "title": "Forbidden City 3D",
+        "file": "assets/flash1017-official-demo-1.mp4",
+        "original": "assets/flash1017-official-demo-1.gif",
+        "source_dimensions": [
+          480,
+          207
+        ],
+        "processing": "H264 derivative, no source timing change; even-dimension padding for decode compatibility"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/img/v4.1_261017_case2.gif",
+        "context": "https://api-docs.deepseek.com/news/news261017/",
+        "title": "Browser racing game",
+        "file": "assets/flash1017-official-demo-2.mp4",
+        "original": "assets/flash1017-official-demo-2.gif",
+        "source_dimensions": [
+          480,
+          270
+        ],
+        "processing": "H264 derivative, no source timing change; even-dimension padding for decode compatibility"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/img/v4.1_261017_case3.gif",
+        "context": "https://api-docs.deepseek.com/news/news261017/",
+        "title": "Portal recreation in Godot",
+        "file": "assets/flash1017-official-demo-3.mp4",
+        "original": "assets/flash1017-official-demo-3.gif",
+        "source_dimensions": [
+          480,
+          270
+        ],
+        "processing": "H264 derivative, no source timing change; even-dimension padding for decode compatibility"
+      },
+      {
+        "url": "https://api-docs.deepseek.com/img/v4.1_261017_case4.gif",
+        "context": "https://api-docs.deepseek.com/news/news261017/",
+        "title": "Valley of Ages",
+        "file": "assets/flash1017-official-demo-4.mp4",
+        "original": "assets/flash1017-official-demo-4.gif",
+        "source_dimensions": [
+          480,
+          270
+        ],
+        "processing": "H264 derivative, no source timing change; even-dimension padding for decode compatibility"
+      }
+    ],
+    "limitation": "Official demo GIF originals are 480 pixels wide and use square framed panels. Founder archive source is 1920x1080. Huawei product image is 650x488. No public distribution or rights clearance performed.",
+    "founder_archive": {
+      "url": "https://www.youtube.com/watch?v=PqPAhR5qTxQ",
+      "publisher": "Reuters",
+      "published": "2025-01-28",
+      "file": "assets/liang-wenfeng-reuters.mp4",
+      "usage": "Three Liang Wenfeng founder close-ups only; all muted and labelled archive. Nvidia shots removed from this revision."
+    },
+    "huawei": {
+      "url": "https://e.huawei.com/cn/products/computing/ascend/atlas-900-a3-superpod",
+      "publisher": "Huawei",
+      "file": "assets/huawei-atlas-900-a3-overview.png",
+      "asset_url": "https://e-file.huawei.com/marketingcloud/pep/asset/2000000101/images/products/computing/ascend/atlas-900-a3-superpod/overview.png",
+      "logo": "assets/huawei-official-logo.png",
+      "logo_url": "https://www.huawei.com/-/media/hcomponent-header/1.0.1.20260908162100/component/img/huawei_logo.png",
+      "usage": "Two illustrative Huawei/Ascend product shots, replacing Nvidia. No claim that Flash 1017 runs on or was trained with this hardware."
+    },
+    "benchmarks": {
+      "publisher": "DeepSeek",
+      "context": "https://api-docs.deepseek.com/news/news261017/",
+      "url": "https://api-docs.deepseek.com/img/v4.1_261017_benchmark_table_en.png",
+      "file": "assets/flash1017-official-benchmarks.png",
+      "metrics": [
+        {
+          "name": "DeepSWE v1.1",
+          "score": 77.0,
+          "detail": "Pass@1 · mini-swe-v2"
+        },
+        {
+          "name": "Terminal-Bench 4.0",
+          "score": 42.3,
+          "detail": "Claude Code harness"
+        },
+        {
+          "name": "Automation-Bench",
+          "score": 60.5,
+          "detail": "v1.0.6"
+        }
+      ],
+      "usage": "Three immediate score cards with DeepSeek-reported attribution; no blanket comparison to Claude."
+    }
+  },
+  "superseded_music": {
+    "status": "resolved from the song name supplied by the user",
+    "title": "ANDROMEDA - MONTAGEM COMA (Slowed)",
+    "uploader": "elysian.",
+    "url": "https://soundcloud.com/elysianrecords/montagem-coma-slowed",
+    "label_smartlink": "https://elysian.ffm.to/montagemcoma",
+    "source_id": "2101009815",
+    "source_duration": 82.527,
+    "file": "assets/montagem-coma-slowed.m4a",
+    "source_range": [
+      3.158,
+      24.224666666666668
+    ],
+    "playback": "one unbroken clip at natural speed; all video source audio muted",
+    "analysis": "audiomap.json; canonical music-to-video analyzer; 107.7 BPM",
+    "rights": "No public upload or distribution requested; reuse rights not established",
+    "private_upload": "upload/montagem-coma-private.json"
+  }
+}

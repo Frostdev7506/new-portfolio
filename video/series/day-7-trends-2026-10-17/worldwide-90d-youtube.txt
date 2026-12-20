@@ -1,0 +1,1621 @@
+Browser tab: 643167418, Title: "prompt injection, tool calling, model context protocol, agentic RAG, llm evaluation - Explore - Google Trends", URL: "https://trends.google.com/trends/explore?date=today%203-m&gprop=youtube&q=prompt%20injection,tool%20calling,model%20context%20protocol,agentic%20RAG,llm%20evaluation".
+0 AXWebArea prompt injection, tool calling, model context protocol, agentic RAG, llm evaluation - Explore - Google Trends, URL: trends.google.com/trends/explore?date=today%203-m&gprop=youtube&q=prompt%20injection,tool%20calling,model%20context%20protocol,agentic%20RAG,llm%20evaluation
+	1 container
+		2 container
+			3 button sidenav-menu-btn
+			4 link trends.google.com/trends?geo=&hl=en-US
+			5 link Description: Home, Value: trends.google.com/trends/?geo=&hl=en-US
+			6 link Description: Explore, Value: trends.google.com/trends/explore?geo=&hl=en-US
+			7 link Description: Trending Now, Value: trends.google.com/trends/trendingsearches/daily?geo=&hl=en-US
+			8 container onebar-container
+				9 button Share
+					10 text share
+				11 button feedback
+					12 text feedback
+				13 container
+					14 button (collapsed) Description: Google apps, Secondary Actions: Expand
+					15 button (collapsed) Description: Google Account: [redacted]
+			16 text info
+			17 text Try the new experience! Explore search trends with Gemini. A quick and easy way to find search terms and discover trends.
+			18 link Description: Go to new Explore, Value: trends.google.com/explore
+			19 button Dismiss
+				20 text close_24px
+			21 container explorepage-content-header
+				22 container
+					23 container
+						24 text •
+						25 list
+							26 search text field (settable) Description: Add a search term, Value: prompt injection, ID: input-28
+						27 pop up button (collapsed) Secondary Actions: Expand
+						28 text Search term
+					29 container
+						30 text •
+						31 list
+							32 search text field (settable) Description: Add a search term, Value: tool calling, ID: input-29
+						33 pop up button (collapsed) Secondary Actions: Expand
+						34 text Search term
+					35 container
+						36 text •
+						37 list
+							38 search text field (settable) Description: Add a search term, Value: model context protocol, ID: input-30
+						39 pop up button (collapsed) Secondary Actions: Expand
+						40 text Search term
+					41 container
+						42 text •
+						43 list
+							44 search text field (settable) Description: Add a search term, Value: agentic RAG, ID: input-31
+						45 pop up button (collapsed) Secondary Actions: Expand
+						46 text Search term
+					47 container
+						48 text •
+						49 list
+							50 search text field (settable) Description: Add a search term, Value: llm evaluation, ID: input-32
+						51 pop up button (collapsed) Secondary Actions: Expand
+						52 text Search term
+				53 container
+					54 button Worldwide
+						55 text Worldwide
+					56 list Description: Select time period: Past 90 days , ID: select_10
+						57 text Past 90 days
+					58 button All categories
+						59 text All categories
+					60 list Description: Select stories location: YouTube Search , ID: select_1
+						61 text YouTube Search
+			62 container
+				63 text prompt injection
+				64 text tool calling
+				65 text model context protocol
+				66 text agentic RAG
+				67 text llm evaluation
+				68 text Worldwide, Past 90 days , YouTube Search
+		69 container
+			70 container
+				71 container
+					72 text Interest over time 
+					73 button help_outline, Help: Help
+						74 text help_outline
+				75 button file_download, Help: CSV
+					76 text file_download
+				77 button code, Help: Embed
+					78 text code
+				79 button share, Help: Share
+					80 text share
+				81 container
+					82 container A chart.
+						83 image A chart.
+							84 text Average
+						85 container A tabular representation of the data in the chart.
+							86 table
+								87 row
+									88 cell
+										89 text x1
+									90 cell
+										91 text prompt injection
+									92 cell
+										93 text tool calling
+									94 cell
+										95 text model context protocol
+									96 cell
+										97 text agentic RAG
+									98 cell
+										99 text llm evaluation
+								100 row
+									101 cell
+										102 text Average
+									103 cell
+										104 text 8
+									105 cell
+										106 text 7
+									107 cell
+										108 text 12
+									109 cell
+										110 text 8
+									111 cell
+										112 text 4
+					113 container
+						114 container A chart.
+							115 image A chart.
+								116 text ‪Jul 17‬
+								117 text ‪Aug 15‬
+								118 text ‪Sep 13‬
+								119 text ‪Oct 12‬
+								120 text 25
+								121 text 50
+								122 text 75
+								123 text 100
+							124 container A tabular representation of the data in the chart.
+								125 table
+									126 row
+										127 cell
+											128 text x
+										129 cell
+											130 text y1
+										131 cell
+											132 text y2
+										133 cell
+											134 text y3
+										135 cell
+											136 text y4
+										137 cell
+											138 text y5
+									139 row
+										140 cell
+											141 text ‪Jul 17‬
+										142 cell
+											143 text 0
+										144 cell
+											145 text 0
+										146 cell
+											147 text 0
+										148 cell
+											149 text 0
+										150 cell
+											151 text 0
+									152 row
+										153 cell
+											154 text ‪Jul 18‬
+										155 cell
+											156 text 0
+										157 cell
+											158 text 0
+										159 cell
+											160 text 0
+										161 cell
+											162 text 0
+										163 cell
+											164 text 0
+									165 row
+										166 cell
+											167 text ‪Jul 19‬
+										168 cell
+											169 text 0
+										170 cell
+											171 text 0
+										172 cell
+											173 text 0
+										174 cell
+											175 text 28
+										176 cell
+											177 text 0
+									178 row
+										179 cell
+											180 text ‪Jul 20‬
+										181 cell
+											182 text 0
+										183 cell
+											184 text 0
+										185 cell
+											186 text 0
+										187 cell
+											188 text 0
+										189 cell
+											190 text 0
+									191 row
+										192 cell
+											193 text ‪Jul 21‬
+										194 cell
+											195 text 32
+										196 cell
+											197 text 0
+										198 cell
+											199 text 39
+										200 cell
+											201 text 33
+										202 cell
+											203 text 0
+									204 row
+										205 cell
+											206 text ‪Jul 22‬
+										207 cell
+											208 text 26
+										209 cell
+											210 text 0
+										211 cell
+											212 text 0
+										213 cell
+											214 text 0
+										215 cell
+											216 text 0
+									217 row
+										218 cell
+											219 text ‪Jul 23‬
+										220 cell
+											221 text 0
+										222 cell
+											223 text 0
+										224 cell
+											225 text 0
+										226 cell
+											227 text 0
+										228 cell
+											229 text 0
+									230 row
+										231 cell
+											232 text ‪Jul 24‬
+										233 cell
+											234 text 0
+										235 cell
+											236 text 0
+										237 cell
+											238 text 0
+										239 cell
+											240 text 0
+										241 cell
+											242 text 0
+									243 row
+										244 cell
+											245 text ‪Jul 25‬
+										246 cell
+											247 text 0
+										248 cell
+											249 text 0
+										250 cell
+											251 text 0
+										252 cell
+											253 text 0
+										254 cell
+											255 text 0
+									256 row
+										257 cell
+											258 text ‪Jul 26‬
+										259 cell
+											260 text 0
+										261 cell
+											262 text 0
+										263 cell
+											264 text 26
+										265 cell
+											266 text 0
+										267 cell
+											268 text 0
+									269 row
+										270 cell
+											271 text ‪Jul 27‬
+										272 cell
+											273 text 29
+										274 cell
+											275 text 0
+										276 cell
+											277 text 0
+										278 cell
+											279 text 0
+										280 cell
+											281 text 0
+									282 row
+										283 cell
+											284 text ‪Jul 28‬
+										285 cell
+											286 text 0
+										287 cell
+											288 text 0
+										289 cell
+											290 text 0
+										291 cell
+											292 text 0
+										293 cell
+											294 text 0
+									295 row
+										296 cell
+											297 text ‪Jul 29‬
+										298 cell
+											299 text 0
+										300 cell
+											301 text 0
+										302 cell
+											303 text 0
+										304 cell
+											305 text 0
+										306 cell
+											307 text 0
+									308 row
+										309 cell
+											310 text ‪Jul 30‬
+										311 cell
+											312 text 0
+										313 cell
+											314 text 0
+										315 cell
+											316 text 0
+										317 cell
+											318 text 0
+										319 cell
+											320 text 0
+									321 row
+										322 cell
+											323 text ‪Jul 31‬
+										324 cell
+											325 text 0
+										326 cell
+											327 text 0
+										328 cell
+											329 text 0
+										330 cell
+											331 text 0
+										332 cell
+											333 text 0
+									334 row
+										335 cell
+											336 text ‪Aug 1‬
+										337 cell
+											338 text 0
+										339 cell
+											340 text 0
+										341 cell
+											342 text 25
+										343 cell
+											344 text 0
+										345 cell
+											346 text 0
+									347 row
+										348 cell
+											349 text ‪Aug 2‬
+										350 cell
+											351 text 0
+										352 cell
+											353 text 0
+										354 cell
+											355 text 0
+										356 cell
+											357 text 0
+										358 cell
+											359 text 0
+									360 row
+										361 cell
+											362 text ‪Aug 3‬
+										363 cell
+											364 text 0
+										365 cell
+											366 text 0
+										367 cell
+											368 text 0
+										369 cell
+											370 text 0
+										371 cell
+											372 text 0
+									373 row
+										374 cell
+											375 text ‪Aug 4‬
+										376 cell
+											377 text 0
+										378 cell
+											379 text 0
+										380 cell
+											381 text 0
+										382 cell
+											383 text 0
+										384 cell
+											385 text 0
+									386 row
+										387 cell
+											388 text ‪Aug 5‬
+										389 cell
+											390 text 0
+										391 cell
+											392 text 0
+										393 cell
+											394 text 34
+										395 cell
+											396 text 0
+										397 cell
+											398 text 0
+									399 row
+										400 cell
+											401 text ‪Aug 6‬
+										402 cell
+											403 text 0
+										404 cell
+											405 text 0
+										406 cell
+											407 text 0
+										408 cell
+											409 text 0
+										410 cell
+											411 text 0
+									412 row
+										413 cell
+											414 text ‪Aug 7‬
+										415 cell
+											416 text 0
+										417 cell
+											418 text 0
+										419 cell
+											420 text 0
+										421 cell
+											422 text 0
+										423 cell
+											424 text 0
+									425 row
+										426 cell
+											427 text ‪Aug 8‬
+										428 cell
+											429 text 0
+										430 cell
+											431 text 0
+										432 cell
+											433 text 0
+										434 cell
+											435 text 0
+										436 cell
+											437 text 0
+									438 row
+										439 cell
+											440 text ‪Aug 9‬
+										441 cell
+											442 text 0
+										443 cell
+											444 text 0
+										445 cell
+											446 text 0
+										447 cell
+											448 text 0
+										449 cell
+											450 text 0
+									451 row
+										452 cell
+											453 text ‪Aug 10‬
+										454 cell
+											455 text 0
+										456 cell
+											457 text 0
+										458 cell
+											459 text 0
+										460 cell
+											461 text 0
+										462 cell
+											463 text 29
+									464 row
+										465 cell
+											466 text ‪Aug 11‬
+										467 cell
+											468 text 0
+										469 cell
+											470 text 27
+										471 cell
+											472 text 0
+										473 cell
+											474 text 0
+										475 cell
+											476 text 0
+									477 row
+										478 cell
+											479 text ‪Aug 12‬
+										480 cell
+											481 text 0
+										482 cell
+											483 text 0
+										484 cell
+											485 text 30
+										486 cell
+											487 text 0
+										488 cell
+											489 text 0
+									490 row
+										491 cell
+											492 text ‪Aug 13‬
+										493 cell
+											494 text 0
+										495 cell
+											496 text 0
+										497 cell
+											498 text 0
+										499 cell
+											500 text 0
+										501 cell
+											502 text 0
+									503 row
+										504 cell
+											505 text ‪Aug 14‬
+										506 cell
+											507 text 0
+										508 cell
+											509 text 0
+										510 cell
+											511 text 0
+										512 cell
+											513 text 0
+										514 cell
+											515 text 0
+									516 row
+										517 cell
+											518 text ‪Aug 15‬
+										519 cell
+											520 text 0
+										521 cell
+											522 text 0
+										523 cell
+											524 text 33
+										525 cell
+											526 text 0
+										527 cell
+											528 text 0
+									529 row
+										530 cell
+											531 text ‪Aug 16‬
+										532 cell
+											533 text 0
+										534 cell
+											535 text 0
+										536 cell
+											537 text 0
+										538 cell
+											539 text 0
+										540 cell
+											541 text 0
+									542 row
+										543 cell
+											544 text ‪Aug 17‬
+										545 cell
+											546 text 0
+										547 cell
+											548 text 0
+										549 cell
+											550 text 0
+										551 cell
+											552 text 0
+										553 cell
+											554 text 0
+									555 row
+										556 cell
+											557 text ‪Aug 18‬
+										558 cell
+											559 text 0
+										560 cell
+											561 text 0
+										562 cell
+											563 text 0
+										564 cell
+											565 text 0
+										566 cell
+											567 text 0
+									568 row
+										569 cell
+											570 text ‪Aug 19‬
+										571 cell
+											572 text 0
+										573 cell
+											574 text 0
+										575 cell
+											576 text 53
+										577 cell
+											578 text 0
+										579 cell
+											580 text 0
+									581 row
+										582 cell
+											583 text ‪Aug 20‬
+										584 cell
+											585 text 0
+										586 cell
+											587 text 0
+										588 cell
+											589 text 0
+										590 cell
+											591 text 0
+										592 cell
+											593 text 0
+									594 row
+										595 cell
+											596 text ‪Aug 21‬
+										597 cell
+											598 text 0
+										599 cell
+											600 text 0
+										601 cell
+											602 text 35
+										603 cell
+											604 text 38
+										605 cell
+											606 text 0
+									607 row
+										608 cell
+											609 text ‪Aug 22‬
+										610 cell
+											611 text 26
+										612 cell
+											613 text 0
+										614 cell
+											615 text 0
+										616 cell
+											617 text 0
+										618 cell
+											619 text 0
+									620 row
+										621 cell
+											622 text ‪Aug 23‬
+										623 cell
+											624 text 0
+										625 cell
+											626 text 0
+										627 cell
+											628 text 0
+										629 cell
+											630 text 0
+										631 cell
+											632 text 0
+									633 row
+										634 cell
+											635 text ‪Aug 24‬
+										636 cell
+											637 text 0
+										638 cell
+											639 text 0
+										640 cell
+											641 text 31
+										642 cell
+											643 text 30
+										644 cell
+											645 text 0
+									646 row
+										647 cell
+											648 text ‪Aug 25‬
+										649 cell
+											650 text 0
+										651 cell
+											652 text 0
+										653 cell
+											654 text 0
+										655 cell
+											656 text 0
+										657 cell
+											658 text 0
+									659 row
+										660 cell
+											661 text ‪Aug 26‬
+										662 cell
+											663 text 0
+										664 cell
+											665 text 0
+										666 cell
+											667 text 28
+										668 cell
+											669 text 0
+										670 cell
+											671 text 0
+									672 row
+										673 cell
+											674 text ‪Aug 27‬
+										675 cell
+											676 text 0
+										677 cell
+											678 text 0
+										679 cell
+											680 text 0
+										681 cell
+											682 text 0
+										683 cell
+											684 text 0
+									685 row
+										686 cell
+											687 text ‪Aug 28‬
+										688 cell
+											689 text 0
+										690 cell
+											691 text 0
+										692 cell
+											693 text 31
+										694 cell
+											695 text 27
+										696 cell
+											697 text 0
+									698 row
+										699 cell
+											700 text ‪Aug 29‬
+										701 cell
+											702 text 0
+										703 cell
+											704 text 0
+										705 cell
+											706 text 0
+										707 cell
+											708 text 0
+										709 cell
+											710 text 0
+									711 row
+										712 cell
+											713 text ‪Aug 30‬
+										714 cell
+											715 text 0
+										716 cell
+											717 text 0
+										718 cell
+											719 text 0
+										720 cell
+											721 text 0
+										722 cell
+											723 text 0
+									724 row
+										725 cell
+											726 text ‪Aug 31‬
+										727 cell
+											728 text 0
+										729 cell
+											730 text 0
+										731 cell
+											732 text 0
+										733 cell
+											734 text 0
+										735 cell
+											736 text 0
+									737 row
+										738 cell
+											739 text ‪Sep 1‬
+										740 cell
+											741 text 0
+										742 cell
+											743 text 0
+										744 cell
+											745 text 32
+										746 cell
+											747 text 0
+										748 cell
+											749 text 34
+									750 row
+										751 cell
+											752 text ‪Sep 2‬
+										753 cell
+											754 text 0
+										755 cell
+											756 text 0
+										757 cell
+											758 text 30
+										759 cell
+											760 text 37
+										761 cell
+											762 text 30
+									763 row
+										764 cell
+											765 text ‪Sep 3‬
+										766 cell
+											767 text 67
+										768 cell
+											769 text 0
+										770 cell
+											771 text 0
+										772 cell
+											773 text 0
+										774 cell
+											775 text 33
+									776 row
+										777 cell
+											778 text ‪Sep 4‬
+										779 cell
+											780 text 0
+										781 cell
+											782 text 0
+										783 cell
+											784 text 0
+										785 cell
+											786 text 0
+										787 cell
+											788 text 0
+									789 row
+										790 cell
+											791 text ‪Sep 5‬
+										792 cell
+											793 text 0
+										794 cell
+											795 text 0
+										796 cell
+											797 text 0
+										798 cell
+											799 text 0
+										800 cell
+											801 text 0
+									802 row
+										803 cell
+											804 text ‪Sep 6‬
+										805 cell
+											806 text 0
+										807 cell
+											808 text 0
+										809 cell
+											810 text 0
+										811 cell
+											812 text 46
+										813 cell
+											814 text 0
+									815 row
+										816 cell
+											817 text ‪Sep 7‬
+										818 cell
+											819 text 0
+										820 cell
+											821 text 0
+										822 cell
+											823 text 0
+										824 cell
+											825 text 34
+										826 cell
+											827 text 0
+									828 row
+										829 cell
+											830 text ‪Sep 8‬
+										831 cell
+											832 text 0
+										833 cell
+											834 text 0
+										835 cell
+											836 text 0
+										837 cell
+											838 text 0
+										839 cell
+											840 text 34
+									841 row
+										842 cell
+											843 text ‪Sep 9‬
+										844 cell
+											845 text 0
+										846 cell
+											847 text 30
+										848 cell
+											849 text 0
+										850 cell
+											851 text 0
+										852 cell
+											853 text 0
+									854 row
+										855 cell
+											856 text ‪Sep 10‬
+										857 cell
+											858 text 0
+										859 cell
+											860 text 32
+										861 cell
+											862 text 49
+										863 cell
+											864 text 49
+										865 cell
+											866 text 0
+									867 row
+										868 cell
+											869 text ‪Sep 11‬
+										870 cell
+											871 text 37
+										872 cell
+											873 text 34
+										874 cell
+											875 text 0
+										876 cell
+											877 text 39
+										878 cell
+											879 text 0
+									880 row
+										881 cell
+											882 text ‪Sep 12‬
+										883 cell
+											884 text 0
+										885 cell
+											886 text 0
+										887 cell
+											888 text 0
+										889 cell
+											890 text 0
+										891 cell
+											892 text 29
+									893 row
+										894 cell
+											895 text ‪Sep 13‬
+										896 cell
+											897 text 0
+										898 cell
+											899 text 0
+										900 cell
+											901 text 0
+										902 cell
+											903 text 0
+										904 cell
+											905 text 0
+									906 row
+										907 cell
+											908 text ‪Sep 14‬
+										909 cell
+											910 text 0
+										911 cell
+											912 text 50
+										913 cell
+											914 text 0
+										915 cell
+											916 text 0
+										917 cell
+											918 text 0
+									919 row
+										920 cell
+											921 text ‪Sep 15‬
+										922 cell
+											923 text 0
+										924 cell
+											925 text 0
+										926 cell
+											927 text 0
+										928 cell
+											929 text 0
+										930 cell
+											931 text 0
+									932 row
+										933 cell
+											934 text ‪Sep 16‬
+										935 cell
+											936 text 0
+										937 cell
+											938 text 0
+										939 cell
+											940 text 45
+										941 cell
+											942 text 0
+										943 cell
+											944 text 0
+									945 row
+										946 cell
+											947 text ‪Sep 17‬
+										948 cell
+											949 text 0
+										950 cell
+											951 text 42
+										952 cell
+											953 text 0
+										954 cell
+											955 text 0
+										956 cell
+											957 text 0
+									958 row
+										959 cell
+											960 text ‪Sep 18‬
+										961 cell
+											962 text 0
+										963 cell
+											964 text 0
+										965 cell
+											966 text 0
+										967 cell
+											968 text 0
+										969 cell
+											970 text 0
+									971 row
+										972 cell
+											973 text ‪Sep 19‬
+										974 cell
+											975 text 0
+										976 cell
+											977 text 0
+										978 cell
+											979 text 0
+										980 cell
+											981 text 0
+										982 cell
+											983 text 0
+									984 row
+										985 cell
+											986 text ‪Sep 20‬
+										987 cell
+											988 text 0
+										989 cell
+											990 text 0
+										991 cell
+											992 text 0
+										993 cell
+											994 text 0
+										995 cell
+											996 text 0
+									997 row
+										998 cell
+											999 text ‪Sep 21‬
+										1000 cell
+											1001 text 0
+										1002 cell
+											1003 text 0
+										1004 cell
+											1005 text 0
+										1006 cell
+											1007 text 0
+										1008 cell
+											1009 text 0
+									1010 row
+										1011 cell
+											1012 text ‪Sep 22‬
+										1013 cell
+											1014 text 0
+										1015 cell
+											1016 text 0
+										1017 cell
+											1018 text 30
+										1019 cell
+											1020 text 0
+										1021 cell
+											1022 text 0
+									1023 row
+										1024 cell
+											1025 text ‪Sep 23‬
+										1026 cell
+											1027 text 0
+										1028 cell
+											1029 text 0
+										1030 cell
+											1031 text 0
+										1032 cell
+											1033 text 0
+										1034 cell
+											1035 text 0
+									1036 row
+										1037 cell
+											1038 text ‪Sep 24‬
+										1039 cell
+											1040 text 0
+										1041 cell
+											1042 text 0
+										1043 cell
+											1044 text 0
+										1045 cell
+											1046 text 37
+										1047 cell
+											1048 text 0
+									1049 row
+										1050 cell
+											1051 text ‪Sep 25‬
+										1052 cell
+											1053 text 45
+										1054 cell
+											1055 text 100
+										1056 cell
+											1057 text 28
+										1058 cell
+											1059 text 0
+										1060 cell
+											1061 text 0
+									1062 row
+										1063 cell
+											1064 text ‪Sep 26‬
+										1065 cell
+											1066 text 0
+										1067 cell
+											1068 text 27
+										1069 cell
+											1070 text 0
+										1071 cell
+											1072 text 0
+										1073 cell
+											1074 text 0
+									1075 row
+										1076 cell
+											1077 text ‪Sep 27‬
+										1078 cell
+											1079 text 26
+										1080 cell
+											1081 text 0
+										1082 cell
+											1083 text 0
+										1084 cell
+											1085 text 26
+										1086 cell
+											1087 text 0
+									1088 row
+										1089 cell
+											1090 text ‪Sep 28‬
+										1091 cell
+											1092 text 0
+										1093 cell
+											1094 text 34
+										1095 cell
+											1096 text 0
+										1097 cell
+											1098 text 31
+										1099 cell
+											1100 text 0
+									1101 row
+										1102 cell
+											1103 text ‪Sep 29‬
+										1104 cell
+											1105 text 32
+										1106 cell
+											1107 text 0
+										1108 cell
+											1109 text 40
+										1110 cell
+											1111 text 36
+										1112 cell
+											1113 text 0
+									1114 row
+										1115 cell
+											1116 text ‪Sep 30‬
+										1117 cell
+											1118 text 80
+										1119 cell
+											1120 text 0
+										1121 cell
+											1122 text 33
+										1123 cell
+											1124 text 0
+										1125 cell
+											1126 text 0
+									1127 row
+										1128 cell
+											1129 text ‪Oct 1‬
+										1130 cell
+											1131 text 0
+										1132 cell
+											1133 text 0
+										1134 cell
+											1135 text 47
+										1136 cell
+											1137 text 0
+										1138 cell
+											1139 text 0
+									1140 row
+										1141 cell
+											1142 text ‪Oct 2‬
+										1143 cell
+											1144 text 0
+										1145 cell
+											1146 text 31
+										1147 cell
+											1148 text 0
+										1149 cell
+											1150 text 0
+										1151 cell
+											1152 text 0
+									1153 row
+										1154 cell
+											1155 text ‪Oct 3‬
+										1156 cell
+											1157 text 15
+										1158 cell
+											1159 text 13
+										1160 cell
+											1161 text 21
+										1162 cell
+											1163 text 19
+										1164 cell
+											1165 text 10
+									1166 row
+										1167 cell
+											1168 text ‪Oct 4‬
+										1169 cell
+											1170 text 17
+										1171 cell
+											1172 text 10
+										1173 cell
+											1174 text 24
+										1175 cell
+											1176 text 21
+										1177 cell
+											1178 text 9
+									1179 row
+										1180 cell
+											1181 text ‪Oct 5‬
+										1182 cell
+											1183 text 20
+										1184 cell
+											1185 text 13
+										1186 cell
+											1187 text 22
+										1188 cell
+											1189 text 21
+										1190 cell
+											1191 text 16
+									1192 row
+										1193 cell
+											1194 text ‪Oct 6‬
+										1195 cell
+											1196 text 24
+										1197 cell
+											1198 text 16
+										1199 cell
+											1200 text 23
+										1201 cell
+											1202 text 23
+										1203 cell
+											1204 text 12
+									1205 row
+										1206 cell
+											1207 text ‪Oct 7‬
+										1208 cell
+											1209 text 26
+										1210 cell
+											1211 text 11
+										1212 cell
+											1213 text 25
+										1214 cell
+											1215 text 18
+										1216 cell
+											1217 text 8
+									1218 row
+										1219 cell
+											1220 text ‪Oct 8‬
+										1221 cell
+											1222 text 20
+										1223 cell
+											1224 text 14
+										1225 cell
+											1226 text 26
+										1227 cell
+											1228 text 16
+										1229 cell
+											1230 text 9
+									1231 row
+										1232 cell
+											1233 text ‪Oct 9‬
+										1234 cell
+											1235 text 21
+										1236 cell
+											1237 text 14
+										1238 cell
+											1239 text 23
+										1240 cell
+											1241 text 18
+										1242 cell
+											1243 text 9
+									1244 row
+										1245 cell
+											1246 text ‪Oct 10‬
+										1247 cell
+											1248 text 16
+										1249 cell
+											1250 text 11
+										1251 cell
+											1252 text 21
+										1253 cell
+											1254 text 13
+										1255 cell
+											1256 text 7
+									1257 row
+										1258 cell
+											1259 text ‪Oct 11‬
+										1260 cell
+											1261 text 20
+										1262 cell
+											1263 text 11
+										1264 cell
+											1265 text 20
+										1266 cell
+											1267 text 13
+										1268 cell
+											1269 text 8
+									1270 row
+										1271 cell
+											1272 text ‪Oct 12‬
+										1273 cell
+											1274 text 28
+										1275 cell
+											1276 text 12
+										1277 cell
+											1278 text 28
+										1279 cell
+											1280 text 16
+										1281 cell
+											1282 text 12
+									1283 row
+										1284 cell
+											1285 text ‪Oct 13‬
+										1286 cell
+											1287 text 28
+										1288 cell
+											1289 text 15
+										1290 cell
+											1291 text 27
+										1292 cell
+											1293 text 17
+										1294 cell
+											1295 text 17
+									1296 row
+										1297 cell
+											1298 text ‪Oct 14‬
+										1299 cell
+											1300 text 30
+										1301 cell
+											1302 text 18
+										1303 cell
+											1304 text 30
+										1305 cell
+											1306 text 20
+										1307 cell
+											1308 text 13
+									1309 row
+										1310 cell
+											1311 text ‪Oct 15‬
+										1312 cell
+											1313 text 30
+										1314 cell
+											1315 text 22
+										1316 cell
+											1317 text 40
+										1318 cell
+											1319 text 17
+										1320 cell
+											1321 text 13
+									1322 row
+										1323 cell
+											1324 text ‪Oct 16‬
+										1325 cell
+											1326 text 22
+										1327 cell
+											1328 text 12
+										1329 cell
+											1330 text 28
+										1331 cell
+											1332 text 11
+										1333 cell
+											1334 text 7
+									1335 row
+										1336 cell
+											1337 text ‪Oct 17‬
+										1338 cell
+											1339 text 18
+										1340 cell
+											1341 text 9
+										1342 cell
+											1343 text 26
+										1344 cell
+											1345 text 13
+										1346 cell
+											1347 text 9
+			1348 container
+				1349 text Compared breakdown by region
+				1350 list Description: Select resolution: Region , ID: select_50
+					1351 text Region
+				1352 button file_download, Help: CSV
+					1353 text file_download
+				1354 button code, Help: Embed
+					1355 text code
+				1356 button share, Help: Share
+					1357 text share
+				1358 container fe-multi-heat-map-legends#1792237272218
+					1359 text prompt injection
+					1360 text tool calling
+					1361 text model context protocol
+					1362 text agentic RAG
+					1363 text llm evaluation
+				1364 image A chart.
+				1365 text Color intensity represents percentage of searches 
+				1366 link Description: LEARN MORE, Value: support.google.com/trends/answer/4355212
+				1367 checkbox Description: Include low search volume regions, Value: 0
+					1368 text Include low search volume regions
+				1369 text Sort:
+				1370 list Description: Sort by term: Interest for prompt injection , ID: select_102
+					1371 text Interest for prompt injection
+				1372 button 1 Austria
+					1373 text 1
+					1374 text Austria
+				1375 button 2 Israel
+					1376 text 2
+					1377 text Israel
+				1378 button 3 Belgium
+					1379 text 3
+					1380 text Belgium
+				1381 button 4 Morocco
+					1382 text 4
+					1383 text Morocco
+				1384 button 5 Algeria
+					1385 text 5
+					1386 text Algeria
+				1387 container
+					1388 button (disabled) Previous
+					1389 text Showing 1-5 of 31 regions 
+					1390 button Next
+			1391 text prompt injection
+			1392 container
+				1393 text Interest by region
+				1394 button help_outline, Help: Help
+					1395 text help_outline
+				1396 list Description: Select resolution: Region , ID: select_111
+					1397 text Region
+				1398 button List view
+				1399 button file_download, Help: CSV
+					1400 text file_download
+				1401 button code, Help: Embed
+					1402 text code
+				1403 button share, Help: Share
+					1404 text share
+				1405 image A chart.
+				1406 checkbox Description: Include low search volume regions, Value: 0
+					1407 text Include low search volume regions
+			1408 container
+				1409 text Related queries
+				1410 button help_outline, Help: Help
+					1411 text help_outline
+				1412 list Description: Select bullets view: Rising , ID: select_72
+					1413 text Rising
+				1414 button file_download, Help: CSV
+					1415 text file_download
+				1416 button code, Help: Embed
+					1417 text code
+				1418 button share, Help: Share
+					1419 text share
+				1420 container Explore prompt engineering
+					1421 link Description: 1 prompt engineering +70%, Value: trends.google.com/trends/explore?q=prompt+engineering&date=today+3-m
+					1422 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1423 text more_vert
+				1424 container Explore what is prompt injection
+					1425 link Description: 2 what is prompt injection +50%, Value: trends.google.com/trends/explore?q=what+is+prompt+injection&date=today+3-m
+					1426 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1427 text more_vert
+			1428 text tool calling
+			1429 container
+				1430 text Interest by region
+				1431 button help_outline, Help: Help
+					1432 text help_outline
+				1433 list Description: Select resolution: Region , ID: select_45
+					1434 text Region
+				1435 button List view
+				1436 button file_download, Help: CSV
+					1437 text file_download
+				1438 button code, Help: Embed
+					1439 text code
+				1440 button share, Help: Share
+					1441 text share
+				1442 image A chart.
+				1443 checkbox Description: Include low search volume regions, Value: 0
+					1444 text Include low search volume regions
+			1445 container
+				1446 text Related queries
+				1447 button help_outline, Help: Help
+					1448 text help_outline
+				1449 list Description: Select bullets view: Rising , ID: select_56
+					1450 text Rising
+				1451 button file_download, Help: CSV
+					1452 text file_download
+				1453 button code, Help: Embed
+					1454 text code
+				1455 button share, Help: Share
+					1456 text share
+				1457 container Explore mcp
+					1458 link Description: 1 mcp +140%, Value: trends.google.com/trends/explore?q=mcp&date=today+3-m
+					1459 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1460 text more_vert
+			1461 text model context protocol
+			1462 container
+				1463 text Interest by region
+				1464 button help_outline, Help: Help
+					1465 text help_outline
+				1466 list Description: Select resolution: Region , ID: select_116
+					1467 text Region
+				1468 button List view
+				1469 button file_download, Help: CSV
+					1470 text file_download
+				1471 button code, Help: Embed
+					1472 text code
+				1473 button share, Help: Share
+					1474 text share
+				1475 image A chart.
+				1476 checkbox Description: Include low search volume regions, Value: 0
+					1477 text Include low search volume regions
+			1478 container
+				1479 text Related queries
+				1480 button help_outline, Help: Help
+					1481 text help_outline
+				1482 list Description: Select bullets view: Rising , ID: select_79
+					1483 text Rising
+				1484 button file_download, Help: CSV
+					1485 text file_download
+				1486 button code, Help: Embed
+					1487 text code
+				1488 button share, Help: Share
+					1489 text share
+				1490 container Explore open weight models
+					1491 link Description: 1 open weight models Breakout, Value: trends.google.com/trends/explore?q=open+weight+models&date=today+3-m
+					1492 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1493 text more_vert
+				1494 container Explore agentic ai
+					1495 link Description: 2 agentic ai Breakout, Value: trends.google.com/trends/explore?q=agentic+ai&date=today+3-m
+					1496 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1497 text more_vert
+				1498 container Explore ai coding agents
+					1499 link Description: 3 ai coding agents Breakout, Value: trends.google.com/trends/explore?q=ai+coding+agents&date=today+3-m
+					1500 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1501 text more_vert
+				1502 container Explore ai video editing
+					1503 link Description: 4 ai video editing Breakout, Value: trends.google.com/trends/explore?q=ai+video+editing&date=today+3-m
+					1504 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1505 text more_vert
+				1506 container Explore video editing
+					1507 link Description: 5 video editing Breakout, Value: trends.google.com/trends/explore?q=video+editing&date=today+3-m
+					1508 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1509 text more_vert
+				1510 button (disabled) Previous
+				1511 text Showing 1-5 of 14 queries 
+				1512 button Next
+			1513 text agentic RAG
+			1514 container
+				1515 text Interest by region
+				1516 button help_outline, Help: Help
+					1517 text help_outline
+				1518 list Description: Select resolution: Region , ID: select_35
+					1519 text Region
+				1520 button List view
+				1521 button file_download, Help: CSV
+					1522 text file_download
+				1523 button code, Help: Embed
+					1524 text code
+				1525 button share, Help: Share
+					1526 text share
+				1527 image A chart.
+				1528 checkbox Description: Include low search volume regions, Value: 0
+					1529 text Include low search volume regions
+			1530 container
+				1531 text Related queries
+				1532 button help_outline, Help: Help
+					1533 text help_outline
+				1534 list Description: Select bullets view: Rising , ID: select_89
+					1535 text Rising
+				1536 button file_download, Help: CSV
+					1537 text file_download
+				1538 button code, Help: Embed
+					1539 text code
+				1540 button share, Help: Share
+					1541 text share
+				1542 container Explore python for ai
+					1543 link Description: 1 python for ai Breakout, Value: trends.google.com/trends/explore?q=python+for+ai&date=today+3-m
+					1544 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1545 text more_vert
+				1546 container Explore model context protocol
+					1547 link Description: 2 model context protocol Breakout, Value: trends.google.com/trends/explore?q=model+context+protocol&date=today+3-m
+					1548 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1549 text more_vert
+				1550 container Explore llm evaluation
+					1551 link Description: 3 llm evaluation Breakout, Value: trends.google.com/trends/explore?q=llm+evaluation&date=today+3-m
+					1552 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1553 text more_vert
+				1554 container Explore machine learning
+					1555 link Description: 4 machine learning +300%, Value: trends.google.com/trends/explore?q=machine+learning&date=today+3-m
+					1556 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1557 text more_vert
+				1558 container Explore agentic rag langchain
+					1559 link Description: 5 agentic rag langchain +170%, Value: trends.google.com/trends/explore?q=agentic+rag+langchain&date=today+3-m
+					1560 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1561 text more_vert
+				1562 button (disabled) Previous
+				1563 text Showing 1-5 of 11 queries 
+				1564 button Next
+			1565 text llm evaluation
+			1566 container
+				1567 text Interest by region
+				1568 button help_outline, Help: Help
+					1569 text help_outline
+				1570 list Description: Select resolution: Region , ID: select_40
+					1571 text Region
+				1572 button List view
+				1573 button file_download, Help: CSV
+					1574 text file_download
+				1575 button code, Help: Embed
+					1576 text code
+				1577 button share, Help: Share
+					1578 text share
+				1579 image A chart.
+				1580 checkbox Description: Include low search volume regions, Value: 0
+					1581 text Include low search volume regions
+			1582 container
+				1583 text Related queries
+				1584 button help_outline, Help: Help
+					1585 text help_outline
+				1586 list Description: Select bullets view: Rising , ID: select_62
+					1587 text Rising
+				1588 button file_download, Help: CSV
+					1589 text file_download
+				1590 button code, Help: Embed
+					1591 text code
+				1592 button share, Help: Share
+					1593 text share
+				1594 container Explore llm guardrails
+					1595 link Description: 1 llm guardrails Breakout, Value: trends.google.com/trends/explore?q=llm+guardrails&date=today+3-m
+					1596 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1597 text more_vert
+				1598 container Explore llm gateway
+					1599 link Description: 2 llm gateway Breakout, Value: trends.google.com/trends/explore?q=llm+gateway&date=today+3-m
+					1600 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1601 text more_vert
+				1602 container Explore langgraph
+					1603 link Description: 3 langgraph Breakout, Value: trends.google.com/trends/explore?q=langgraph&date=today+3-m
+					1604 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1605 text more_vert
+				1606 container Explore mcp
+					1607 link Description: 4 mcp Breakout, Value: trends.google.com/trends/explore?q=mcp&date=today+3-m
+					1608 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1609 text more_vert
+				1610 container Explore fastapi
+					1611 link Description: 5 fastapi Breakout, Value: trends.google.com/trends/explore?q=fastapi&date=today+3-m
+					1612 pop up button (collapsed) more_vert, Secondary Actions: Expand
+						1613 text more_vert
+				1614 button (disabled) Previous
+				1615 text Showing 1-5 of 15 queries 
+				1616 button Next
+		1617 text Could not connect to the reCAPTCHA service. Please check your internet connection and reload to get a reCAPTCHA challenge.
+
+The focused UI element is 0 AXWebArea prompt injection, tool calling, model context protocol, agentic RAG, llm evaluation - Explore - Google Trends, URL: trends.google.com/trends/explore?date=today%203-m&gprop=youtube&q=prompt%20injection,tool%20calling,model%20context%20protocol,agentic%20RAG,llm%20evaluation

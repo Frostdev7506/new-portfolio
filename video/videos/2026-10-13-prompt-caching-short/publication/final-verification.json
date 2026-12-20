@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "video": "/Users/neeraj/.codex/visualizations/2026/10/13/01a13484-bc36-7300-a61e-a59bd1ecafcc/prompt-caching-remotion/out/ai-engineering-day-3-prompt-caching-v4.mp4",
+  "sha256": "409cdc38889e22ae0b11deec8e36476ca40a48c09951fcf0ee5db8ec062117d4",
+  "bytes": 12893135,
+  "videoDuration": 98.166667,
+  "containerDuration": 98.176,
+  "frames": 2945,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "h264",
+  "audioCodec": "aac",
+  "pixelFormat": "yuvj420p",
+  "colorRange": "pc",
+  "formatRationale": "H264 High with 8-bit 4:2:0 full-range (yuvj420p/pc). YouTube official upload settings support 4:2:0 and convert full range to limited range; no extra conversion performed.",
+  "formatSources": [
+    "https://support.google.com/youtube/answer/1722171?hl=en",
+    "https://ffmpeg.org/doxygen/trunk/pixfmt_8h.html"
+  ],
+  "completeDecode": true,
+  "blackFrameEvents": [],
+  "integratedLUFS": -21.5,
+  "truePeakDBTP": -4.5,
+  "voiceDuration": 97.5595,
+  "lastCaptionEnd": 97.41,
+  "subjectiveListeningPerformed": false,
+  "limits": "Probe/decode/loudness and sampled rendered visual review do not establish listening comfort. Ambiguous recorded words are documented in audio/verification.json.",
+  "downloadsPath": "/Users/neeraj/Downloads/ai-engineering-day-3-prompt-caching-v4.mp4",
+  "downloadsHashMatches": true,
+  "approvedInputsUnchanged": true,
+  "sampledEncodedVisualReview": "Encoded prefix and cache-miss frames inspected: retained charcoal/ivory/semantic colours, readable captions, no clipping or washed-out appearance in these samples.",
+  "encodedSpeechBoundaryASR": {
+    "firstWords": "Imagine reading the entire cookbook every time you bake a cake.",
+    "lastWords": "Follow for day 4.",
+    "method": "Local whisper.cpp small.en on first5s and final6.176s of encodedAAC; unrelated fragment and technical misrecognitions retained in raw logs. Not subjective listening."
+  },
+  "captionSha256": "07d485eda8f1db90572d2e5d6bf43b5d9deea4b87f0afedca2787f701055cb9d",
+  "cueSha256": "d43f336f29b0c98d6c42ec8d2b531c0c1c3c0a4efad0509ff86b82a8d92ab72b",
+  "voiceSha256": "1518c49e10a1fd8d31d3960d42da8edac195a4ca5098b8bec4b513e7b318f0c9",
+  "sourceVoiceSha256": "bd1fcb21ddd3058f25555983a0e1a5d99d09b4dcfe8230ee6c3fdb487c7c6710"
+}

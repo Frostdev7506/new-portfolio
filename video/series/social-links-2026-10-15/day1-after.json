@@ -1,0 +1,7 @@
+{
+  "capturedAt": "2026-10-15T01:26:31.459Z",
+  "videoId": "fdulpDUOA_E",
+  "title": "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1",
+  "description": "KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token.\n\nDay 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step.\n\nNext: Prefill vs Decode — Day 2. Tap the related video in this Short to see how prompt processing and token generation connect.\n\nConnect with me:\nPortfolio & blog: https://neerajbutola.in\nGitHub: https://github.com/Frostdev7506\nLinkedIn: https://www.linkedin.com/in/neeraj-butola/\nInstagram: https://www.instagram.com/jareenforthewin/\nClickable links are on my channel profile.\n\n#KVCache #LLMInference #AIEngineering",
+  "savedAfterReload": true
+}

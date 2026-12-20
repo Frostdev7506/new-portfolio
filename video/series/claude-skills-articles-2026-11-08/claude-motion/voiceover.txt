@@ -1,0 +1,17 @@
+Your report has three bars. Somehow, explaining them needs twelve slides.
+
+Imagine Maya has a fictional onboarding report: forty percent completed in quarter one, fifty-five in quarter two, and seventy in quarter three.
+
+She wants a thirty-second explanation for the team meeting.
+
+Claude Motion can build an animation from that content as editable code. Think text and charts moving through an explanation. It doesn't generate realistic footage or people.
+
+Here's the proposed workflow: give it the data, name the audience, and ask it to reveal each quarter on the same scale.
+
+Now correct quarter three to sixty-eight percent. Ask for that edit, then check the label, bar, and final comparison. The increase is now twenty-eight percentage points.
+
+Watch the whole animation before exporting the MP4. A confident moving bar can still be wrong.
+
+Motion is currently in beta on Team and Enterprise, with organization settings controlling access.
+
+Follow for the next Claude skill.

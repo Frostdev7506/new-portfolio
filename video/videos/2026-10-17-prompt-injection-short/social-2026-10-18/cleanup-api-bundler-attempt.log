@@ -1,0 +1,22 @@
+
+> day7-prompt-injection@1.0.0 lint
+> eslint src && tsc
+
+Error: Module build failed (from ../day6-context-remotion/node_modules/@remotion/bundler/dist/esbuild-loader/index.js):
+Error: Transform failed with 1 error:
+/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/src/fonts.ts:3:0: ERROR: Top-level await is not available in the configured target environment ("chrome85")
+    at failureErrorWithLog (/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/esbuild/lib/main.js:1748:15)
+    at /Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/esbuild/lib/main.js:1017:50
+    at responseCallbacks.<computed> (/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/esbuild/lib/main.js:884:9)
+    at handleIncomingPacket (/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/esbuild/lib/main.js:939:12)
+    at Socket.readFromStdout (/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/esbuild/lib/main.js:862:7)
+    at Socket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at Readable.push (node:internal/streams/readable:390:5)
+    at Pipe.onStreamRead (node:internal/stream_base_commons:189:23)
+undefined
+    at runWebpack (/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/@remotion/bundler/dist/bundle.js:236:23)
+    at async internalBundle (/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/@remotion/bundler/dist/bundle.js:240:13)
+    at async bundle (/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/@remotion/bundler/dist/bundle.js:366:20)
+    at async [eval]:1:205

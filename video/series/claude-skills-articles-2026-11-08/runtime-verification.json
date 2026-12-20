@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-11-08T08:26:42.008Z",
+  "server": "http://127.0.0.1:4399",
+  "scope": "Local production HTTP checks; drafts intentionally return 404, not published. No browser layout or product demo was tested.",
+  "records": [
+    {
+      "path": "/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/blog/kv-cache-explained",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/api/hello",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/api/github-repos",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "path": "/blog/rea-reverse-engineer-anything",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "path": "/blog/ui-ux-pro-max-explained",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "path": "/blog/claude-motion-explained",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "path": "/blog/matt-pocock-claude-skills",
+      "status": 404,
+      "expected": 404
+    },
+    {
+      "path": "/blog/die-a-rea-hardening-explained",
+      "status": 404,
+      "expected": 404
+    }
+  ]
+}

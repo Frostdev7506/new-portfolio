@@ -1,0 +1,393 @@
+{
+  "date": "2026-10-15",
+  "status": "timing generator corrected; picture integration and playback review still required",
+  "beforeMechanism": "piecewise design-time interpolation",
+  "afterMechanism": "real elapsed seconds; explicit cue offsets derived from existing caption starts",
+  "captionPages": 55,
+  "spokenCaptionPages": 54,
+  "captionWords": 209,
+  "captionsIdentical": true,
+  "durationInFrames": 3191,
+  "fps": 30,
+  "seconds": 106.36666666666666,
+  "sceneCutsIdentical": true,
+  "allWordCentersStrictlyIncreasing": true,
+  "allCaptionRangesNonoverlapping": true,
+  "noMotionTime": true,
+  "correctedOccurrences": [
+    {
+      "index": 123,
+      "part": 2,
+      "text": "router",
+      "sourceCenter": 48.24,
+      "oldCenter": 40.22,
+      "center": 61.01,
+      "issue": "bare router correction intended for source13.69 also affected later occurrence"
+    },
+    {
+      "index": 204,
+      "part": 3,
+      "text": "latency",
+      "sourceCenter": 26.28,
+      "oldCenter": 86.83,
+      "center": 99.74,
+      "issue": "bare latency correction intended for source13.09 also affected final occurrence"
+    }
+  ],
+  "cues": [
+    {
+      "scene": "hook",
+      "cue": "cost",
+      "localSeconds": 4.8,
+      "globalSeconds": 4.8,
+      "firstFrameAtOrAfter": 144,
+      "sourceType": "existing caption page start",
+      "caption": "you could be wasting money.",
+      "captionScene": "hook"
+    },
+    {
+      "scene": "typo",
+      "cue": "fix",
+      "localSeconds": 3.646667,
+      "globalSeconds": 13.78,
+      "firstFrameAtOrAfter": 414,
+      "sourceType": "occurrence-scoped fixing word center minus180ms",
+      "word": {
+        "text": "fixing",
+        "part": 1,
+        "sourceCenter": 15.9,
+        "center": 13.96
+      },
+      "wordCenterLeadSeconds": 0.18
+    },
+    {
+      "scene": "choose",
+      "cue": "select",
+      "localSeconds": 1.333333,
+      "globalSeconds": 16.3,
+      "firstFrameAtOrAfter": 489,
+      "sourceType": "existing caption page start",
+      "caption": "and tested model capability.",
+      "captionScene": "choose"
+    },
+    {
+      "scene": "tasks",
+      "cue": "lightweight",
+      "localSeconds": 1.466667,
+      "globalSeconds": 21.166667,
+      "firstFrameAtOrAfter": 635,
+      "sourceType": "existing caption page start",
+      "caption": "to a lightweight model,",
+      "captionScene": "tasks"
+    },
+    {
+      "scene": "tasks",
+      "cue": "debug",
+      "localSeconds": 3.533333,
+      "globalSeconds": 23.233333,
+      "firstFrameAtOrAfter": 697,
+      "sourceType": "existing caption page start",
+      "caption": "and complex debugging task",
+      "captionScene": "tasks"
+    },
+    {
+      "scene": "tasks",
+      "cue": "capable",
+      "localSeconds": 6.133333,
+      "globalSeconds": 25.833333,
+      "firstFrameAtOrAfter": 775,
+      "sourceType": "existing caption page start",
+      "caption": "can go to a model",
+      "captionScene": "tasks"
+    },
+    {
+      "scene": "precall",
+      "cue": "decide",
+      "localSeconds": 2.2,
+      "globalSeconds": 36.0,
+      "firstFrameAtOrAfter": 1080,
+      "sourceType": "existing caption page start",
+      "caption": "that is deciding before generating",
+      "captionScene": "precall"
+    },
+    {
+      "scene": "precall",
+      "cue": "rules",
+      "localSeconds": 4.666667,
+      "globalSeconds": 38.466667,
+      "firstFrameAtOrAfter": 1154,
+      "sourceType": "existing caption page start",
+      "caption": "using rules or a trained router.",
+      "captionScene": "precall"
+    },
+    {
+      "scene": "cascade",
+      "cue": "cheap",
+      "localSeconds": 2.033333,
+      "globalSeconds": 43.766666,
+      "firstFrameAtOrAfter": 1313,
+      "sourceType": "existing caption page start",
+      "caption": "trying a cheap model first,",
+      "captionScene": "cascade"
+    },
+    {
+      "scene": "cascade",
+      "cue": "check",
+      "localSeconds": 3.9,
+      "globalSeconds": 45.633333,
+      "firstFrameAtOrAfter": 1369,
+      "sourceType": "existing caption page start",
+      "caption": "checking its output,",
+      "captionScene": "cascade"
+    },
+    {
+      "scene": "cascade",
+      "cue": "escalate",
+      "localSeconds": 5.233333,
+      "globalSeconds": 46.966666,
+      "firstFrameAtOrAfter": 1409,
+      "sourceType": "existing caption page start",
+      "caption": "and escalating",
+      "captionScene": "cascade"
+    },
+    {
+      "scene": "cascade",
+      "cue": "failed",
+      "localSeconds": 6.2,
+      "globalSeconds": 47.933333,
+      "firstFrameAtOrAfter": 1438,
+      "sourceType": "existing caption page start",
+      "caption": "if that check fails.",
+      "captionScene": "cascade"
+    },
+    {
+      "scene": "cascade",
+      "cue": "failureWord",
+      "localSeconds": 7.046667,
+      "globalSeconds": 48.78,
+      "firstFrameAtOrAfter": 1464,
+      "sourceType": "occurrence-scoped corrected word center minus180ms",
+      "word": {
+        "text": "fails.",
+        "part": 2,
+        "sourceCenter": 22.74,
+        "center": 48.96
+      },
+      "wordCenterLeadSeconds": 0.18
+    },
+    {
+      "scene": "validate",
+      "cue": "test",
+      "localSeconds": 5.733333,
+      "globalSeconds": 55.333333,
+      "firstFrameAtOrAfter": 1660,
+      "sourceType": "existing caption page start",
+      "caption": "Run an A/B test",
+      "captionScene": "experiment"
+    },
+    {
+      "scene": "validate",
+      "cue": "traffic",
+      "localSeconds": 7.0,
+      "globalSeconds": 56.6,
+      "firstFrameAtOrAfter": 1698,
+      "sourceType": "existing caption page start",
+      "caption": "on held-out production traffic.",
+      "captionScene": "experiment"
+    },
+    {
+      "scene": "baseline",
+      "cue": "always",
+      "localSeconds": 2.366667,
+      "globalSeconds": 62.433334,
+      "firstFrameAtOrAfter": 1873,
+      "sourceType": "existing caption page start",
+      "caption": "of always using",
+      "captionScene": "baseline"
+    },
+    {
+      "scene": "metrics",
+      "cue": "list",
+      "localSeconds": 1.333333,
+      "globalSeconds": 68.633333,
+      "firstFrameAtOrAfter": 2059,
+      "sourceType": "existing caption page start",
+      "caption": "three metrics:",
+      "captionScene": "metrics"
+    },
+    {
+      "scene": "metrics",
+      "cue": "quality",
+      "localSeconds": 2.833333,
+      "globalSeconds": 70.133333,
+      "firstFrameAtOrAfter": 2104,
+      "sourceType": "existing caption page start",
+      "caption": "answer quality,",
+      "captionScene": "metrics"
+    },
+    {
+      "scene": "metrics",
+      "cue": "cost",
+      "localSeconds": 4.566667,
+      "globalSeconds": 71.866667,
+      "firstFrameAtOrAfter": 2156,
+      "sourceType": "existing caption page start",
+      "caption": "cost per successful task,",
+      "captionScene": "metrics"
+    },
+    {
+      "scene": "metrics",
+      "cue": "latency",
+      "localSeconds": 6.833333,
+      "globalSeconds": 74.133333,
+      "firstFrameAtOrAfter": 2224,
+      "sourceType": "existing caption page start",
+      "caption": "and end-to-end latency.",
+      "captionScene": "metrics"
+    },
+    {
+      "scene": "misses",
+      "cue": "missed",
+      "localSeconds": 2.2,
+      "globalSeconds": 81.7,
+      "firstFrameAtOrAfter": 2451,
+      "sourceType": "existing caption page start",
+      "caption": "or misses,",
+      "captionScene": "misses"
+    },
+    {
+      "scene": "misses",
+      "cue": "extra",
+      "localSeconds": 3.633333,
+      "globalSeconds": 83.133333,
+      "firstFrameAtOrAfter": 2494,
+      "sourceType": "existing caption page start",
+      "caption": "resulting in extra model calls",
+      "captionScene": "misses"
+    },
+    {
+      "scene": "misses",
+      "cue": "cost",
+      "localSeconds": 5.3,
+      "globalSeconds": 84.8,
+      "firstFrameAtOrAfter": 2544,
+      "sourceType": "existing caption page start",
+      "caption": "which adds cost and latency.",
+      "captionScene": "misses"
+    },
+    {
+      "scene": "hybrid",
+      "cue": "initial",
+      "localSeconds": 1.766667,
+      "globalSeconds": 89.8,
+      "firstFrameAtOrAfter": 2694,
+      "sourceType": "existing caption page start",
+      "caption": "route to an initial model,",
+      "captionScene": "hybrid"
+    },
+    {
+      "scene": "hybrid",
+      "cue": "escalate",
+      "localSeconds": 3.6,
+      "globalSeconds": 91.633333,
+      "firstFrameAtOrAfter": 2749,
+      "sourceType": "existing caption page start",
+      "caption": "and then escalate",
+      "captionScene": "hybrid"
+    },
+    {
+      "scene": "hybrid",
+      "cue": "better",
+      "localSeconds": 4.466667,
+      "globalSeconds": 92.5,
+      "firstFrameAtOrAfter": 2775,
+      "sourceType": "existing caption page start",
+      "caption": "to a better model",
+      "captionScene": "hybrid"
+    },
+    {
+      "scene": "hybrid",
+      "cue": "failed",
+      "localSeconds": 5.6,
+      "globalSeconds": 93.633333,
+      "firstFrameAtOrAfter": 2809,
+      "sourceType": "existing caption page start",
+      "caption": "when validation fails.",
+      "captionScene": "hybrid"
+    },
+    {
+      "scene": "hybrid",
+      "cue": "goal",
+      "localSeconds": 7.4,
+      "globalSeconds": 95.433333,
+      "firstFrameAtOrAfter": 2863,
+      "sourceType": "existing caption page start",
+      "caption": "The goal of model routing",
+      "captionScene": "goal"
+    },
+    {
+      "scene": "hybrid",
+      "cue": "failureWord",
+      "localSeconds": 6.606667,
+      "globalSeconds": 94.64,
+      "firstFrameAtOrAfter": 2840,
+      "sourceType": "occurrence-scoped corrected word center minus180ms",
+      "word": {
+        "text": "fails.",
+        "part": 3,
+        "sourceCenter": 21.24,
+        "center": 94.82
+      },
+      "wordCenterLeadSeconds": 0.18
+    }
+  ],
+  "protected": {
+    "out/day5-captions.srt": {
+      "before": "59e9fdaaa865b0daa0bacceadc35287103b7dff6cc9ffc28315c6a884bc49b25",
+      "after": "59e9fdaaa865b0daa0bacceadc35287103b7dff6cc9ffc28315c6a884bc49b25",
+      "unchanged": true
+    },
+    "public/audio/day5-voice.wav": {
+      "before": "29f9adb31ce969afca99c9ce7c8fe8ef2317903bf62abbb483a259f04a257c32",
+      "after": "29f9adb31ce969afca99c9ce7c8fe8ef2317903bf62abbb483a259f04a257c32",
+      "unchanged": true
+    },
+    "public/audio/day5-bgm.wav": {
+      "before": "30c6ef5167cabf8beb4874407c52f2c8121e5176ea3d357afee4fb35917b2e94",
+      "after": "30c6ef5167cabf8beb4874407c52f2c8121e5176ea3d357afee4fb35917b2e94",
+      "unchanged": true
+    },
+    "public/audio/day5-mix.wav": {
+      "before": "b618ba4f22254b501a936febf0bf31ccbd2d576d51720673ca89e889077e0b9a",
+      "after": "b618ba4f22254b501a936febf0bf31ccbd2d576d51720673ca89e889077e0b9a",
+      "unchanged": true
+    },
+    "audio/source/recording-0915-cleaned.wav": {
+      "sha256": "01983552446aeccc46f41684458b79a47dc3f948002778a9d221378c30135065",
+      "matchesEditManifest": true
+    },
+    "audio/source/recording-0920-cleaned.wav": {
+      "sha256": "9614afc3cec2fa5c2588b9732173f1cf4884a2c789b937beb4c0147cfe8daede",
+      "matchesEditManifest": true
+    },
+    "audio/source/recording-0924-cleaned.wav": {
+      "sha256": "e4ea189b54622da4ee5ab2fe1dcb25bfae976d51b39b608a2c01f34d8ef99e53",
+      "matchesEditManifest": true
+    }
+  },
+  "generatedHashes": {
+    "scripts/prepare-timeline.py": "1f8c75b85067fe8dc45850d02cecd70f30eabe4fe59dc516ecee05a5645bc637",
+    "src/timeline.json": "5c397b9a22cfa56a7b711aa6d83940004eb116be149832d639f4bb062a789596",
+    "src/words.json": "fc107b8b81aa660e6bcccd8d4b3da9f8f66abd4f5d19d6a1a4224b9f03dbe8d0",
+    "out/day5-captions.srt": "59e9fdaaa865b0daa0bacceadc35287103b7dff6cc9ffc28315c6a884bc49b25"
+  },
+  "limits": [
+    "Caption starts use approximate source-DTW word centers minus180ms and frame rounding; they are not manually verified phoneme onsets.",
+    "The two bad centers were interior phrase tokens; no existing phrase page needed to move.",
+    "No further ASR, source recording edit, speed/pitch change, mix change, rendering or subjective listening was performed in this council timing fix.",
+    "Integrated picture must be reviewed after scene components use these actual-time cues.",
+    "failureWord cues use the corrected fails occurrence center minus180ms; these are approximate onset estimates and may fall between video frames."
+  ],
+  "regenerationIdempotent": true,
+  "refinement": "Typo cue now uses fixing center13.96 minus180ms, rather than earlier like-phrase start13.266667."
+}

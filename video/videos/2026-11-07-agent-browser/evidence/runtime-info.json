@@ -1,0 +1,31 @@
+{
+  "observed_date": "2026-11-07",
+  "scope": "Read-only installed CLI version and served instructions; no browser task or Claude Code run",
+  "checks": [
+    {
+      "command": "agent-browser --version",
+      "exit_code": 0,
+      "stdout": "agent-browser 0.27.0"
+    },
+    {
+      "command": "agent-browser skills get core",
+      "exit_code": 0,
+      "capture": "installed-core-guide.md",
+      "sha256": "34243ed8ab696a9060fd7aebaf5d5765db0a615a4cca2b7a07d3d53d70a5fb3e"
+    },
+    {
+      "command": "agent-browser skills get core --ref authentication",
+      "outcome": "unsupported by installed 0.27.0",
+      "stderr": [
+        "Unknown flag ignored: --ref",
+        "Skill not found: authentication"
+      ],
+      "note": "Read-only instruction lookup; no repair or upgrade attempted."
+    }
+  ],
+  "limits": [
+    "Current online documentation is not automatically version-matched to installed CLI.",
+    "Installed guide and current snapshot docs differ in ref reuse wording.",
+    "Browser functionality and task success were not tested."
+  ]
+}

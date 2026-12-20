@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-17",
+  "tool": "Native image_gen__imagegen, built-in mode",
+  "selected_revision": 2,
+  "initial": {
+    "prompt": "Use case: infographic-diagram.\nAsset type: final portrait YouTube Shorts cover for Day 6 of an AI engineering education series.\nCreate one polished portrait 9:16 thumbnail, target 1080×1920. Match this established series style: completely flat deep charcoal #101820 background, warm-white #F5F5F0 bold typography, one bright cyan #48D7E8 accent. Large heavy crisp condensed sans-serif topic headline. Intentional minimalism; clean vector-like teaching illustration. No photo.\nExact visible text only:\n\"DAY 6\" — small and secondary near upper-right.\n\"CONTEXT\" — very large white headline.\n\"ENGINEERING\" — large cyan headline directly below, spelled E N G I N E E R I N G, fit the complete word on one line without cropping.\n\"More than a prompt\" — one modest white supporting line below the title.\n\"AI\" — inside the diagram's model icon.\nComposition: keep all essential topic and diagram content comfortably inside 8–92% of width and 12–85% of image height. The title occupies the upper third, with generous spacing before the large teaching diagram in the middle/lower portion. DAY 6 may sit above the safe headline area but must remain legible.\nDiagram: one large cyan-outlined rounded input container. Inside, a large warm-white message bubble with three dark dots, plus three clear cyan/white pictograms in a row underneath: a checklist document for instructions, two overlapping speech bubbles for earlier conversation, and a simple wrench for available tools. All four pictograms are contained within the same input boundary. They represent information the app assembles, not separate models. No tiny written labels. A single thick cyan arrow begins at the container's bottom center and visibly reaches a simple flat warm-white outlined square model icon below it, containing only \"AI\". This shows the small user message is accompanied by context in one input to the model. Large recognizable icons; preserve meaningful negative space; one focal diagram; arrow endpoints fully inside the crop guard.\nAvoid: robot heads, brains, glossy 3D hardware, gradients, shadows, glows, grain, collage, decorative borders, tiny code, extra footers, extra labels, watermarks, and dense secondary diagrams. No implication that all private device data is sent. Typography spelling and the diagram relationship matter more than ornament.",
+    "output": "/Users/neeraj/.codex/generated_images/01a14882-1729-7ef0-bde0-4385ce4e4f23/exec-6744f808-76fa-42b0-b49d-ca953a1e9452.png",
+    "dimensions": [
+      940,
+      1672
+    ],
+    "review": "Full-size spelling and diagram passed; lower AI icon was clipped in simulated centered 2:3 crop, so not selected."
+  },
+  "revision": {
+    "prompt": "Make one targeted layout correction to this Day 6 thumbnail. Keep the exact typography, wording, palette, flat style and all icon identities. Keep \"DAY 6\", \"CONTEXT\", \"ENGINEERING\" and \"More than a prompt\" exactly as they are, with the same spelling, hierarchy and locations. Keep the 940×1672 portrait canvas.\nOnly compress the lower diagram vertically so its complete bottom AI box finishes by y=1430 (85.5% height), leaving at least 240 pixels empty charcoal below. Keep the top of the cyan context container around y=720, but reduce its bottom to about y=1120. Reduce and repack the message bubble and three context pictograms within it; retain generous separation so nothing touches or overlaps. Then use a short clear cyan arrow from the container's bottom to the AI box. The complete AI box should occupy roughly x=360–580 and y=1210–1430; all four borders visible. Do not crop or remove any part of the diagram. The single arrow must connect the input container to AI.\nNo new text, symbols, decoration, gradients or effects. This correction is needed so the entire model icon stays visible in a centered 2:3 crop. Do not change any other part of the cover.",
+    "input": "/Users/neeraj/.codex/generated_images/01a14882-1729-7ef0-bde0-4385ce4e4f23/exec-6744f808-76fa-42b0-b49d-ca953a1e9452.png",
+    "output": "/Users/neeraj/.codex/generated_images/01a14882-1729-7ef0-bde0-4385ce4e4f23/exec-2319f55e-4312-49e6-b6e3-9f031865497f.png",
+    "dimensions": [
+      940,
+      1673
+    ]
+  },
+  "references_visually_inspected": [
+    "playbook/series/thumbnail-clean-2026-10-15/day-2-clean-thumbnail-v2.png",
+    "playbook/series/thumbnail-clean-2026-10-15/day-5-clean-thumbnail.png"
+  ],
+  "reference_note": "Approved covers were inspected and their visual style described in the generation prompt. No reference image files were supplied to the initial generation; the targeted edit used the generated v1 as its sole image reference."
+}
+

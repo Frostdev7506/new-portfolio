@@ -1,0 +1,50 @@
+{
+  "at": "2026-10-29T19:49:46.012Z",
+  "checks": [
+    {
+      "name": "https://mcp-support-api.vercel.app health",
+      "status": 200
+    },
+    {
+      "name": "https://mcp-support-api.vercel.app ready",
+      "status": 200
+    },
+    {
+      "name": "https://mcp-support-server.vercel.app health",
+      "status": 200
+    },
+    {
+      "name": "https://mcp-support-server.vercel.app ready",
+      "status": 200
+    },
+    {
+      "name": "API requires delegation",
+      "status": 401
+    },
+    {
+      "name": "Acme can read T104",
+      "status": 200
+    },
+    {
+      "name": "Acme cannot read Northstar T204",
+      "status": 404
+    },
+    {
+      "name": "Read-only identity cannot prepare a write",
+      "status": 403
+    },
+    {
+      "name": "MCP resource metadata",
+      "status": 200
+    },
+    {
+      "name": "MCP requires OAuth",
+      "status": 401
+    },
+    {
+      "name": "MCP rejects malformed bearer token",
+      "status": 401
+    }
+  ],
+  "oauthLoginVerified": false
+}

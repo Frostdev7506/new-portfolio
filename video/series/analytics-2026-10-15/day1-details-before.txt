@@ -1,0 +1,1 @@
+Capture unavailable: the initial DOM capture failed. Original title and description are retained in day1-metadata-before.json. Tags were observed empty in the live UI (0/500); no pre-edit full-DOM proof was retained. Do not use this note as a captured Studio snapshot.

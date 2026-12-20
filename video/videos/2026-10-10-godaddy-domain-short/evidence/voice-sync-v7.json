@@ -1,0 +1,111 @@
+{
+  "duration": 45,
+  "source_duration": 49.322667,
+  "voice_duration": 44.182666999999995,
+  "rate": 1,
+  "source_kept": [
+    [
+      2.02,
+      32.64
+    ],
+    [
+      32.84,
+      33.62
+    ],
+    [
+      36.54,
+      49.322667
+    ]
+  ],
+  "removed": [
+    {
+      "start": 0,
+      "end": 2.02,
+      "reason": "Silent recording lead"
+    },
+    {
+      "start": 32.64,
+      "end": 32.84,
+      "reason": "Remove new qualifier before phone number"
+    },
+    {
+      "start": 33.62,
+      "end": 36.54,
+      "reason": "Remove unsupported never-registered-with-any-GoDaddy-account claim"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "one-rupee-catch-v7",
+      "start": 0,
+      "duration": 6.55,
+      "cue": "One-rupee ad; three years paid upfront"
+    },
+    {
+      "id": "price-tag-intro-v7",
+      "start": 6.55,
+      "duration": 2.5,
+      "cue": "Instead; ninety-nine-rupee offer"
+    },
+    {
+      "id": "india-offer-v7",
+      "start": 9.05,
+      "duration": 2.9,
+      "cue": "India offer link, while logged out"
+    },
+    {
+      "id": "search-domain-v7",
+      "start": 11.95,
+      "duration": 2.95,
+      "cue": "Pick dot-in or dot-co-dot-in"
+    },
+    {
+      "id": "add-domain-v7",
+      "start": 14.9,
+      "duration": 1.35,
+      "cue": "Add to cart"
+    },
+    {
+      "id": "skip-extras-v7",
+      "start": 16.25,
+      "duration": 2.05,
+      "cue": "Skip the extras"
+    },
+    {
+      "id": "one-year-term-v7",
+      "start": 18.3,
+      "duration": 2.05,
+      "cue": "Choose one year"
+    },
+    {
+      "id": "one-year-price-v7",
+      "start": 20.35,
+      "duration": 7.75,
+      "cue": "GOINDIA applied; confirm 99 before tax"
+    },
+    {
+      "id": "checkout-v7",
+      "start": 28.1,
+      "duration": 3.3,
+      "cue": "Sign up and verify with a phone number"
+    },
+    {
+      "id": "review-bill-v7",
+      "start": 31.4,
+      "duration": 1.75,
+      "cue": "Check the total and pay"
+    },
+    {
+      "id": "eligibility-offer-v7",
+      "start": 33.15,
+      "duration": 5.85,
+      "cue": "New-customer eligibility and closing setup"
+    },
+    {
+      "id": "price-tag-outro-v7",
+      "start": 39,
+      "duration": 6,
+      "cue": "Closing price recap, 99 plus taxes"
+    }
+  ]
+}

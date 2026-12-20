@@ -1,0 +1,296 @@
+Browser tab: 643167689, Title: "Channel analytics - YouTube Studio", URL: "https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default".
+0 AXWebArea Channel analytics - YouTube Studio, URL: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default
+	1 container html-body
+		2 container
+			3 text Channel analytics
+			4 container main-container
+				5 container
+					6 button Collapse menu
+					7 link Description: YouTube Studio dashboard, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ, ID: home-button
+					8 button Skip navigation
+						9 text Skip navigation
+					105 container search-layer
+						106 text field (settable) query-input
+					12 button Help
+					13 button Notifications
+					14 button Ask Studio
+						15 text Ask Studio
+					16 button Create
+						17 text Create
+					18 container Account
+						19 pop up button Description: Account, ID: avatar-btn
+				20 container
+					21 container left-nav
+						22 container
+							23 image Neeraj Butola
+							24 container entity-label-container
+								25 text Your channel
+								26 text Neeraj Butola
+						27 menu main-menu
+							107 text • 
+							29 Dashboard, ID: menu-item-0
+								30 container menu-paper-icon-item-0
+									31 text Dashboard
+							108 text • 
+							33 Content, ID: menu-item-1
+								34 container menu-paper-icon-item-1
+									35 text Content
+							109 text • 
+							37 Analytics, ID: menu-item-2
+								38 container menu-paper-icon-item-2
+									39 text Analytics
+							110 text • 
+							41 Community, ID: menu-item-3
+								42 container menu-paper-icon-item-3
+									43 text Community
+							111 text • 
+							45 Languages, ID: menu-item-4
+								46 container menu-paper-icon-item-4
+									47 text Languages
+							112 text • 
+							49 Content detection, ID: menu-item-5
+								50 container menu-paper-icon-item-5
+									51 text Content detection
+							113 text • 
+							53 Earn, ID: menu-item-6
+								54 container menu-paper-icon-item-6
+									55 text Earn
+							114 text • 
+							57 Customization, ID: menu-item-7
+								58 container menu-paper-icon-item-7
+									59 text Customization
+							115 text • 
+							61 Audio library, ID: menu-item-8
+								62 container menu-paper-icon-item-8
+									63 text Audio library
+						64 content list
+							65 button Settings, ID: settings-item
+								66 text Settings
+							67 button Send feedback, ID: send-feedback-item
+								68 text Send feedback
+					69 container main
+						116 container page-title-container
+							117 heading Channel analytics, Value: 1
+								118 text Channel analytics
+							119 link Description: Advanced mode, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+						83 container background
+							84 container
+								85 button How did viewers find my content?
+									86 text How did viewers find my content?
+								87 button How many new viewers did I reach?
+									88 text How many new viewers did I reach?
+								89 button Summarize my latest video performance
+									90 text Summarize my latest video performance
+								91 container Open overflow menu to dismiss suggestions
+									92 button Open overflow menu to dismiss suggestions
+								93 tab group
+									94 container tabsContent
+										95 tab (selectable, settable, boolean) Overview, ID: overview, Value: 0
+Overview
+										96 tab (selectable, settable, boolean) Content, ID: content, Value: 0
+Content
+										97 tab (selected, settable, boolean) Audience , Value: 1, ID: build_audience
+											120 text Audience
+										98 tab (selectable, settable, boolean) Trends, ID: research, Value: 0
+Trends
+								121 container yta-time-picker
+									122 button Sep 19 – Oct 16, 2026 Last 28 days
+										123 button Sep 19 – Oct 16, 2026 Last 28 days
+											124 text Sep 19 – Oct 16, 2026
+											125 text Last 28 days
+								104 container content
+									126 container
+										127 text Monthly audience
+										128 list key-metric-blocks
+											129 (selected) ID: ESTIMATED_UNIQUE_VIEWERS_LAST28_DAYS-tab, Value: Monthly audience 274 Estimated total number of viewers in the past 28 days. This metric is calculated daily, always looking back at the previous 28 days from that specific day.
+												130 container container
+													131 text Monthly audience
+													132 text 274
+													133 text Estimated total number of viewers in the past 28 days. This metric is calculated daily, always looking back at the previous 28 days from that specific day.
+											134 ID: SUBSCRIBERS_NET_CHANGE-tab, Value: Subscribers +8 The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.
+												135 container
+													136 container container
+														137 text Subscribers
+														138 text +8
+														139 text The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.
+										318 text Monthly audience
+										140 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=UNIQUE_VIEWERS_BY_SEGMENTS
+									141 container left-section
+										142 container
+											143 container container
+												144 container title-container
+													145 heading Audience by watch behavior, Value: 2, ID: title
+														146 text Audience by watch behavior
+												147 text Monthly audience · Oct 16, 2026
+											148 text New viewers
+											149 container Description:  Watched your channel for the first time , ID: info-tooltip-target-0
+											150 text 98.5%
+											151 text Casual viewers
+											152 container Description:  Watched your channel in up to 5 months over the past year , ID: info-tooltip-target-1
+											153 text 1.5%
+											154 text Regular viewers
+											155 container Description:  Watched your channel in 6 or more months over the past year Please press L to learn more., ID: info-tooltip-target-2
+											156 text < 0.1%
+											157 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=UNIQUE_VIEWERS_BY_SEGMENTS&segment_tab=AUDIENCE_LOYALTY_SEGMENT_TYPE
+										158 container When your viewers are on YouTube
+											159 container
+												160 container container
+													161 container title-container
+														162 heading When your viewers are on YouTube, Value: 2, ID: title
+															163 text When your viewers are on YouTube
+													164 text Your local time (GMT +0530) · Last 28 days
+												165 text Not enough viewer data to show this report
+										166 container
+											167 container container
+												168 container title-container
+													169 heading Watch time from subscribers, Value: 2, ID: title
+														170 text Watch time from subscribers
+												171 text Watch time · Last 28 days
+											172 container table-row-0
+												173 container Not subscribed
+													174 text Not subscribed
+												175 container 95.1%
+													176 text 95.1%
+											177 container table-row-1
+												178 container Subscribed
+													179 text Subscribed
+												180 container 4.9%
+													181 text 4.9%
+											182 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=SUBSCRIBED_TO_UPLOADER_STATE&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+										183 container
+											184 container container
+												185 container title-container
+													186 heading Age and gender, Value: 2, ID: title
+														187 text Age and gender
+												188 text Views · Last 28 days
+											189 container
+												190 text Female 0% Male 100% User-specified 0% 13–17 years 0% 18–24 years 0% 25–34 years 100% 35–44 years 0% 45–54 years 0% 55–64 years 0% 65+ years 0%
+												191 container explanation
+													192 container
+														193 text Viewer age is based on the age declared during account creation and includes an age estimation model to determine if a user is over or under the age of 18. 
+														194 text Learn more
+												195 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=DEMOGRAPHICS&metric=EXTERNAL_VIEWS
+									196 container right-section
+										197 container
+											198 container container
+												199 container title-container
+													200 heading Popular with different audiences, Value: 2, ID: title
+														201 text Popular with different audiences
+												202 text Views · Last 28 days
+											203 radio button New, Value: 1, ID: chip-0
+												204 text New
+											205 radio button Casual, Value: 0, ID: chip-1
+												206 text Casual
+											207 radio button Regular, Value: 0, ID: chip-2
+												208 text Regular
+											209 container
+												210 container table-row-0
+													211 container GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)
+														212 link Description: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India), Value: studio.youtube.com/video/U6Hxz7cQIY4/analytics/tab-overview/period-default
+													213 container 298
+														214 text 298
+												215 container table-row-1
+													216 container KV Cache Explained: How LLMs Avoid Repeated Work | Day 1
+														217 link Description: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1, Value: studio.youtube.com/video/fdulpDUOA_E/analytics/tab-overview/period-default
+													218 container 133
+														219 text 133
+												220 container table-row-2
+													221 container Semantic Caching Explained: Fewer LLM Calls | Day 4
+														222 link Description: Semantic Caching Explained: Fewer LLM Calls | Day 4, Value: studio.youtube.com/video/o20J-96a9RY/analytics/tab-overview/period-default
+													223 container 101
+														224 text 101
+												225 container table-row-3
+													226 container Prompt Caching Explained: Same Context, Fresh Answers | Day 3
+														227 link Description: Prompt Caching Explained: Same Context, Fresh Answers | Day 3, Value: studio.youtube.com/video/vNJjm7b1QDU/analytics/tab-overview/period-default
+													228 container 89
+														229 text 89
+												230 container table-row-4
+													231 container LLM Model Routing: When to Use a Cheaper Model | Day 5
+														232 link Description: LLM Model Routing: When to Use a Cheaper Model | Day 5, Value: studio.youtube.com/video/vXV51kD1LW0/analytics/tab-overview/period-default
+													233 container 75
+														234 text 75
+												235 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&ur_dimensions=AUDIENCE_LOYALTY_SEGMENT&ur_values=%27AUDIENCE_LOYALTY_SEGMENT_RECENT%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+										236 container Other channels your audience watches
+											237 container
+												238 container container
+													239 container title-container
+														240 heading Channels your audience watches, Value: 2, ID: title
+															241 text Channels your audience watches
+													242 text Last 28 days
+												243 text Not enough eligible audience data to show this report. 
+												244 text Learn more
+										245 container Other videos your audience watched
+											246 container
+												247 container container
+													248 container title-container
+														249 heading What your audience watches, Value: 2, ID: title
+															250 text What your audience watches
+													251 text Last 7 days
+												252 text Not enough eligible audience data to show this report. 
+												253 text Learn more
+										254 container
+											255 container container
+												256 container title-container
+													257 heading Formats your viewers watch on YouTube, Value: 2, ID: title
+														258 text Formats your viewers watch on YouTube
+												259 text Last 28 days
+											260 text Not enough data to show this report.
+										261 container
+											262 container container
+												263 container title-container
+													264 heading Device type, Value: 2, ID: title
+														265 text Device type
+												266 text Watch time (hours) · Last 28 days
+											267 radio button All, Value: 1, ID: chip-0
+												268 text All
+											269 radio button Videos, Value: 0, ID: chip-1
+												270 text Videos
+											271 radio button Shorts, Value: 0, ID: chip-2
+												272 text Shorts
+											273 container
+												274 text Mobile phone
+												275 text 62.7%
+												276 text Computer
+												277 text 35.6%
+												278 text Tablet
+												279 text 0.8%
+												280 text TV
+												281 text 0.2%
+												282 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=EPM&dimension=DEVICE_PLATFORM_TYPE&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+										283 container
+											284 container container
+												285 container title-container
+													286 heading Top geographies, Value: 2, ID: title
+														287 text Top geographies
+												288 text Views · Last 28 days
+											289 container
+												290 container table-row-0
+													291 container India
+														292 text India
+													293 container 71.3%
+														294 text 71.3%
+												295 container table-row-1
+													296 container United States
+														297 text United States
+													298 container 2.4%
+														299 text 2.4%
+												300 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=COUNTRY&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+										301 container
+											302 container container
+												303 container title-container
+													304 heading Top subtitle/CC languages, Value: 2, ID: title
+														305 text Top subtitle/CC languages
+												306 text Views · Last 28 days
+											307 container table-row-0
+												308 container No subtitles/CC
+													309 text No subtitles/CC
+												310 container 90.7%
+													311 text 90.7%
+											312 container table-row-1
+												313 container English
+													314 text English
+												315 container 9.3%
+													316 text 9.3%
+											317 link Description: See more, Value: …, ID: see-more-link
+
+The focused UI element is 97 tab (selected, settable, boolean) Audience , Value: 1, ID: build_audience

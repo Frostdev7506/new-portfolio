@@ -55,9 +55,9 @@ const example = "Keep exact spacing";
 async function withRoot(run) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), "blog-editor-"));
   try {
-    await fs.mkdir(path.join(root, "content", "posts"), { recursive: true });
+    await fs.mkdir(path.join(root, "blog", "posts"), { recursive: true });
     await fs.mkdir(path.join(root, "public", "illustrations"), { recursive: true });
-    await fs.writeFile(path.join(root, "content", "posts", "example.md"), fixture);
+    await fs.writeFile(path.join(root, "blog", "posts", "example.md"), fixture);
     await fs.writeFile(path.join(root, "public", "illustrations", "example.png"), png);
     await run(root);
   } finally {
@@ -126,7 +126,7 @@ test("Next's internal URL can differ from the validated browser Host without wea
 
 test("index includes drafts and local covers; a no-op keeps every original byte", async () => withRoot(async (root) => {
   const draft = fixture.replace('title: "Example article"', 'draft: true\ntitle: "A draft"');
-  await fs.writeFile(path.join(root, "content", "posts", "draft.md"), draft);
+  await fs.writeFile(path.join(root, "blog", "posts", "draft.md"), draft);
   const index = await getEditorIndex(root);
   assert.deepEqual(index.posts, [
     { slug: "draft", title: "A draft", description: "A small article for testing metadata.", seoTitle: undefined, seoDescription: undefined, draft: true },
@@ -142,26 +142,26 @@ test("index includes drafts and local covers; a no-op keeps every original byte"
   }
   assert.equal(original.metadata.customField, undefined);
   assert.deepEqual(await saveEditorDocument("example", original, root), original);
-  assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), fixture);
+  assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), fixture);
 }));
 
 test("an unfinished draft does not block valid articles or change any files", async () => withRoot(async (root) => {
   const unfinished = "---\ntitle: Unfinished draft\ndraft: true\n---\nWorking on this.\n";
-  const draftPath = path.join(root, "content", "posts", "unfinished.md");
+  const draftPath = path.join(root, "blog", "posts", "unfinished.md");
   await fs.writeFile(draftPath, unfinished);
   const index = await getEditorIndex(root);
   assert.deepEqual(index.posts.map((post) => post.slug), ["example"]);
   assert.deepEqual(index.errors, [{ fileName: "unfinished.md", message: "tags must be a nonempty list" }]);
   assert.equal((await getEditorDocument("example", root)).slug, "example");
-  assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), fixture);
+  assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), fixture);
   assert.equal(await fs.readFile(draftPath, "utf8"), unfinished);
 }));
 
 test("every existing article opens and saves without changing its original bytes", async () => withRoot(async (root) => {
-  const directory = new URL("../../content/posts/", import.meta.url);
+  const directory = new URL("../../blog/posts/", import.meta.url);
   for (const filename of (await fs.readdir(directory)).filter((file) => file.endsWith(".md"))) {
     const source = await fs.readFile(new URL(filename, directory), "utf8");
-    const destination = path.join(root, "content", "posts", filename);
+    const destination = path.join(root, "blog", "posts", filename);
     await fs.writeFile(destination, source);
     const slug = filename.slice(0, -3);
     const document = await getEditorDocument(slug, root);
@@ -181,12 +181,12 @@ test("saving edits the full body and known settings while preserving unknown YAM
   assert.notEqual(saved.revision, original.revision);
   assert.equal(saved.content, payload.content);
   assert.deepEqual(saved.metadata, payload.metadata);
-  const disk = matter(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"));
+  const disk = matter(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"));
   assert.deepEqual(disk.data.customField, { nested: ["one", "two"] });
   assert.equal(disk.content, payload.content);
   assert.deepEqual(await getEditorDocument("example", root), saved);
   assert.deepEqual(await saveEditorDocument("example", payload, root), saved);
-  assert.deepEqual((await fs.readdir(path.join(root, "content", "posts"))), ["example.md"]);
+  assert.deepEqual((await fs.readdir(path.join(root, "blog", "posts"))), ["example.md"]);
 }));
 
 test("save retry handles the serializer's trailing newline and optional blank fields", async () => withRoot(async (root) => {
@@ -220,9 +220,9 @@ test("SEO overrides and noindex round-trip, normalize, and reset without losing 
   assert.deepEqual(saved.metadata, { ...original.metadata, ...fields, noindex: true });
   assert.equal(saved.content, original.content);
   assert.deepEqual(await getEditorDocument("example", root), saved);
-  const savedSource = await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8");
+  const savedSource = await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8");
   assert.deepEqual(await saveEditorDocument("example", saved, root), saved);
-  assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), savedSource);
+  assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), savedSource);
 
   const indexEntry = (await getEditorIndex(root)).posts.find((post) => post.slug === "example");
   assert.equal(indexEntry.seoTitle, fields.seoTitle);
@@ -231,7 +231,7 @@ test("SEO overrides and noindex round-trip, normalize, and reset without losing 
   const blankFields = Object.fromEntries(Object.keys(fields).map((key) => [key, " "]));
   const reset = await saveEditorDocument("example", { ...saved, metadata: { ...saved.metadata, ...blankFields, noindex: false } }, root);
   assert.deepEqual(reset.metadata, { ...original.metadata, noindex: false });
-  const resetData = matter(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8")).data;
+  const resetData = matter(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8")).data;
   for (const key of Object.keys(fields)) assert.equal(Object.hasOwn(resetData, key), false, key);
   assert.equal(resetData.noindex, false);
   assert.deepEqual(resetData.customField, { nested: ["one", "two"] });
@@ -268,8 +268,8 @@ test("invalid SEO, canonical, robots, and social image settings leave article by
   await assert.rejects(saveEditorDocument("example", { ...original, metadata: { ...original.metadata, ogImage: "/illustrations/missing.png", ogImageAlt: "Image" } }, root), { status: 404 });
   await fs.mkdir(path.join(root, "public", "illustrations", "directory.png"));
   await assert.rejects(saveEditorDocument("example", { ...original, metadata: { ...original.metadata, ogImage: "/illustrations/directory.png", ogImageAlt: "Image" } }, root), { status: 400 });
-  assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), fixture);
-  assert.deepEqual(await fs.readdir(path.join(root, "content", "posts")), ["example.md"]);
+  assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), fixture);
+  assert.deepEqual(await fs.readdir(path.join(root, "blog", "posts")), ["example.md"]);
 }));
 
 test("a body starting with a Markdown thematic break is never parsed as frontmatter", async () => withRoot(async (root) => {
@@ -299,8 +299,8 @@ test("invalid metadata, headings, diagrams, covers and oversized saves leave the
     await assert.rejects(saveEditorDocument("example", payload, root), { status: 400 });
   }
   await assert.rejects(saveEditorDocument("example", { ...original, content: "x".repeat(1024 * 1024) }, root), { status: 413 });
-  assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), fixture);
-  assert.deepEqual(await fs.readdir(path.join(root, "content", "posts")), ["example.md"]);
+  assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), fixture);
+  assert.deepEqual(await fs.readdir(path.join(root, "blog", "posts")), ["example.md"]);
 }));
 
 test("stale or simultaneous saves cannot overwrite a newer article", async () => withRoot(async (root) => {
@@ -325,7 +325,7 @@ test("path traversal and symlinked posts, covers and upload directories are reje
     await assert.rejects(getEditorDocument(slug, root), { status: 400 });
   }
   const original = await getEditorDocument("example", root);
-  await fs.symlink(path.join(root, "content", "posts", "example.md"), path.join(root, "content", "posts", "linked.md"));
+  await fs.symlink(path.join(root, "blog", "posts", "example.md"), path.join(root, "blog", "posts", "linked.md"));
   await assert.rejects(getEditorDocument("linked", root), { status: 400 });
   await assert.rejects(saveEditorDocument("linked", original, root), { status: 400 });
   await fs.symlink(path.join(root, "public", "illustrations", "example.png"), path.join(root, "public", "illustrations", "linked.png"));
@@ -335,7 +335,7 @@ test("path traversal and symlinked posts, covers and upload directories are reje
   }
   await fs.symlink(path.join(root, "content"), path.join(root, "public", "illustrations", "blog"));
   await assert.rejects(uploadEditorImage(imageRequest(), root), { status: 400 });
-  assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), fixture);
+  assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), fixture);
 }));
 
 test("JSON and streamed request size validation rejects malformed or oversized input", async () => {
@@ -371,16 +371,16 @@ test("advanced robots and X card settings round-trip and can be cleared without 
     current = await saveEditorDocument("example", { ...current, metadata: { ...current.metadata, ...fields } }, root);
     assert.deepEqual(current.metadata, { ...originalMetadata, ...fields });
     assert.deepEqual(await getEditorDocument("example", root), current);
-    const bytes = await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8");
+    const bytes = await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8");
     assert.deepEqual(await saveEditorDocument("example", current, root), current);
-    assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), bytes);
+    assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), bytes);
   }
   const cleared = await saveEditorDocument("example", {
     ...current,
     metadata: { ...current.metadata, nofollow: undefined, nosnippet: undefined, maxSnippet: undefined, maxImagePreview: undefined, maxVideoPreview: undefined, twitterCard: undefined },
   }, root);
   assert.deepEqual(cleared.metadata, originalMetadata);
-  const data = matter(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8")).data;
+  const data = matter(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8")).data;
   for (const key of ["nofollow", "nosnippet", "maxSnippet", "maxImagePreview", "maxVideoPreview", "twitterCard"]) {
     assert.equal(Object.hasOwn(data, key), false, key);
   }
@@ -398,7 +398,7 @@ test("X image saves require existing regular raster assets and keep bytes unchan
       }, root), { status }, key);
     }
   }
-  assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), fixture);
+  assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), fixture);
 }));
 
 
@@ -420,7 +420,7 @@ test("cover dimensions round-trip, update and clear without dropping other front
   }, root);
   assert.equal(Object.hasOwn(cleared.metadata, "coverWidth"), false);
   assert.equal(Object.hasOwn(cleared.metadata, "coverHeight"), false);
-  const disk = matter(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"));
+  const disk = matter(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"));
   assert.equal(Object.hasOwn(disk.data, "coverWidth"), false);
   assert.equal(Object.hasOwn(disk.data, "coverHeight"), false);
   assert.deepEqual(disk.data.customField, { nested: ["one", "two"] });
@@ -438,6 +438,6 @@ test("invalid cover dimensions cannot modify the saved file", async () => withRo
     await assert.rejects(saveEditorDocument("example", {
       ...original, metadata: { ...original.metadata, ...dimensions },
     }, root), (error) => error.status === 400 && /coverWidth and coverHeight/.test(error.message));
-    assert.equal(await fs.readFile(path.join(root, "content", "posts", "example.md"), "utf8"), fixture);
+    assert.equal(await fs.readFile(path.join(root, "blog", "posts", "example.md"), "utf8"), fixture);
   }
 }));

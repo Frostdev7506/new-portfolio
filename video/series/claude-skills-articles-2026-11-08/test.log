@@ -1,0 +1,150 @@
+
+> new-portfolio@0.1.0 test
+> node --test src/lib/*.test.mjs
+
+(node:73530) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/data/site.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ index and full bundle omit drafts and retain public profile, projects, and articles (1.804458ms)
+✔ exported links stay absolute when the configured website URL has a trailing slash (39.402375ms)
+✔ relative links, images, and references resolve against canonical HTML while code stays exact (10.449791ms)
+✔ Markdown punctuation in article titles stays literal in headings and index labels (11.416083ms)
+✔ all existing article code and diagram blocks survive the complete bundle (457.153042ms)
+(node:73531) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/article-content.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ TOC IDs match rendered Markdown including repeated, formatted, and Unicode headings (18.398042ms)
+✔ reading time follows content length and diagram prose, not frontmatter estimates (15.765291ms)
+✔ diagrams accept optional input/output nodes and count their readable text (41.893334ms)
+✔ supplied diagram input/output nodes must be objects with nonempty label and detail strings (0.946417ms)
+✔ bad dates, absent metadata, external covers, and broken diagrams fail early (1.191375ms)
+✔ nested Markdown validates diagram data and H1 headings before rendering (4.835167ms)
+✔ nested headings keep renderer IDs and nested diagrams count their prose once (4.349458ms)
+✔ article images accept local assets and HTTPS sources without unsafe URL forms (0.183917ms)
+✔ optional YouTube IDs accept the four series videos and reject unsafe values (3.072958ms)
+✔ optional SEO titles are trimmed and reject blank or non-string overrides (0.624625ms)
+✔ cover dimensions are omitted for older posts and retained as a positive integer pair (0.609458ms)
+✔ cover dimensions reject lone values, non-numbers, and invalid integers (1.085208ms)
+✔ SEO description and social text overrides are optional, trimmed, and strictly text (9.811042ms)
+✔ canonical URLs require absolute HTTPS without credentials, fragments, or embedded whitespace (3.236ms)
+✔ custom social images use local illustrations and require their own alternative text (0.945083ms)
+✔ noindex defaults to false and accepts only explicit booleans (0.774291ms)
+✔ client-safe SEO validators reject incomplete preview values using save validation (0.35775ms)
+✔ related articles favor shared topics and exclude current article and drafts (0.129416ms)
+✔ RSS escapes user-visible text, uses stable permalinks, and omits drafts (0.223708ms)
+✔ advanced SEO frontmatter keeps optional values typed and rejects invalid values (5.667791ms)
+✔ both social image validators require safe raster paths and matching alternative text (2.245083ms)
+(node:73532) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/blog-editor-export.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ cleared optional settings export valid article frontmatter without changing the draft (27.11775ms)
+✔ exports preserve false, zero, numeric directives, and escaped scalar text (0.473625ms)
+✔ exports preserve body boundaries, leading thematic breaks, and trailing whitespace (2.377375ms)
+✔ required blank values are preserved for validation rather than silently omitted (0.357834ms)
+✔ cover dimensions survive Markdown export and can be removed (2.892125ms)
+(node:73533) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/blog-editor-recovery.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ clean tabs and stale recovery actions preserve another tab's unsaved edits (0.411667ms)
+(node:73534) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/blog-editor.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ editor reads, writes, uploads and request gates all fail closed outside development (48.103333ms)
+✔ requests require a loopback host and mutations require the exact origin (0.737ms)
+✔ Next's internal URL can differ from the validated browser Host without weakening origin checks (0.39175ms)
+✔ index includes drafts and local covers; a no-op keeps every original byte (91.134542ms)
+✔ an unfinished draft does not block valid articles or change any files (27.070583ms)
+✔ every existing article opens and saves without changing its original bytes (658.623667ms)
+✔ saving edits the full body and known settings while preserving unknown YAML and Markdown (11.200625ms)
+✔ save retry handles the serializer's trailing newline and optional blank fields (9.18825ms)
+✔ SEO overrides and noindex round-trip, normalize, and reset without losing article content (24.862833ms)
+✔ invalid SEO, canonical, robots, and social image settings leave article bytes unchanged (24.595583ms)
+✔ a body starting with a Markdown thematic break is never parsed as frontmatter (10.630708ms)
+✔ invalid metadata, headings, diagrams, covers and oversized saves leave the article untouched (11.884833ms)
+✔ stale or simultaneous saves cannot overwrite a newer article (7.827ms)
+✔ path traversal and symlinked posts, covers and upload directories are rejected (9.795084ms)
+✔ JSON and streamed request size validation rejects malformed or oversized input (0.523625ms)
+✔ image uploads verify signature, ignore user filenames and reject SVG or oversized images (14.786958ms)
+✔ advanced robots and X card settings round-trip and can be cleared without adding defaults (30.049458ms)
+✔ X image saves require existing regular raster assets and keep bytes unchanged on failure (10.907959ms)
+✔ cover dimensions round-trip, update and clear without dropping other frontmatter (19.940709ms)
+✔ invalid cover dimensions cannot modify the saved file (9.038ms)
+(node:73535) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/blog-seo-checks.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ checks well-formed content with shared word counts, repeated heading IDs, images and local links (24.643166ms)
+✔ invalid content and diagrams are reported without crashing the SEO UI (2.914375ms)
+✔ image checks match discarded renderer sources and distinguish decorative alt warnings (11.812666ms)
+✔ resolved references are audited and explicit missing references are detected without inspecting code (8.45325ms)
+✔ local link checks handle relative paths and encoded anchors but skip external targets (3.834708ms)
+✔ table highlight markers do not count as broken section links (3.972334ms)
+✔ duplicates compare effective overrides and normalized whitespace without matching the current article (8.177583ms)
+✔ long titles and descriptions are editorial warnings, while SVG fallbacks advise a raster social override (6.230042ms)
+✔ local links distinguish drafts from unknown URLs that may have redirects (1.409792ms)
+✔ social image checks evaluate separate X images and inherit the Open Graph fallback (1.116916ms)
+(node:73536) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/blog-seo.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ default SEO preserves the title template and resolves absolute canonical and social URLs (1.947ms)
+✔ search overrides and social overrides remain independent of visible article content (0.207125ms)
+✔ unset social fields inherit search overrides and blank previews use article fallbacks (0.1745ms)
+✔ structured data describes the article, author, dates and breadcrumb trail (0.16875ms)
+✔ JSON-LD serialization cannot terminate its script and preserves the original text (0.192ms)
+✔ drafts and noindex articles produce noindex while keeping links followable (0.282417ms)
+✔ sitemap includes self-canonical articles after URL normalization and excludes other canonicals (0.249667ms)
+✔ X card overrides are independent and otherwise inherit Open Graph settings (0.182209ms)
+✔ appearance can render independently of malformed dates, body, and canonical settings (0.085792ms)
+✔ robots directives preserve zero and unlimited limits and match the public metadata (0.329542ms)
+✔ nosnippet takes precedence over snippet and video limits without hiding image limits (0.147333ms)
+✔ cover dimensions describe only the cover when social overrides use other images (0.444542ms)
+✔ X creator attribution comes only from the configured Twitter or X profile (0.524167ms)
+(node:73537) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/contact.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ accepts a valid enquiry, including surrounding whitespace (0.686292ms)
+✔ rejects empty, whitespace-only, short and malformed input (0.144ms)
+✔ email fallback preserves user text without creating extra mail headers (0.144208ms)
+(node:73538) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/newsletter.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ accepts a public HTTPS signup URL and trims configuration whitespace (1.400209ms)
+✔ keeps email signup disabled for missing or unsafe configuration (0.246584ms)
+(node:73540) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/post-content.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ series URLs redirect permanently to articles with the matching video and short SEO title (0.895375ms)
+✔ the published collection has ten LinkedIn expansions plus the revised rendering article (173.486542ms)
+✔ the published token-cost example computes its stated result (0.998583ms)
+(node:73541) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/data/site.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ site configuration normalizes whitespace and trailing slashes before metadata consumes it (70.5285ms)
+✔ unset or blank site configuration uses the production canonical domain (178.012708ms)
+✔ article metadata and structured data agree with published content and real images (37.9005ms)
+✔ the site, profile, blog and articles refer to the same author and canonical entities (0.693334ms)
+✔ JSON-LD cannot terminate its script element through article text (0.083458ms)
+(node:73542) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/neeraj/projects/Porfolio_blog_Site/src/lib/utils.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/neeraj/projects/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ article dates display the same calendar day across server and browser time zones (18.384209ms)
+✔ invalid or incomplete dates remain safe while editing an article (0.264917ms)
+ℹ tests 90
+ℹ suites 0
+ℹ pass 90
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1236.971375

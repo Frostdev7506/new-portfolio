@@ -1,0 +1,212 @@
+[
+  {
+    "checkedAt": "2026-10-17T06:31:20.360397+00:00",
+    "seed": "context engineering",
+    "requestedCountry": "IN",
+    "requestedLanguage": "en",
+    "searchProperty": "YouTube autocomplete (ds=yt)",
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&gl=IN&q=context+engineering",
+    "status": 200,
+    "response": [
+      "context engineering",
+      [
+        "context engineering",
+        "context engineering ai",
+        "context engineering vs prompt engineering",
+        "context engineering tutorial",
+        "context engineering course",
+        "context engineering full course",
+        "context engineering langchain",
+        "context engineering cursor",
+        "context engineering tamil",
+        "context engineering hindi"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512,
+            433,
+            131
+          ],
+          [
+            512,
+            433,
+            131
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "checkedAt": "2026-10-17T06:31:20.360746+00:00",
+    "seed": "context engineering explained",
+    "requestedCountry": "IN",
+    "requestedLanguage": "en",
+    "searchProperty": "YouTube autocomplete (ds=yt)",
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&gl=IN&q=context+engineering+explained",
+    "status": 200,
+    "response": [
+      "context engineering explained",
+      [
+        "context engineering explained"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "checkedAt": "2026-10-17T06:31:20.360840+00:00",
+    "seed": "context engineering",
+    "requestedCountry": "US",
+    "requestedLanguage": "en",
+    "searchProperty": "YouTube autocomplete (ds=yt)",
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&gl=US&q=context+engineering",
+    "status": 200,
+    "response": [
+      "context engineering",
+      [
+        "context engineering",
+        "context engineering ai",
+        "context engineering vs prompt engineering",
+        "context engineering claude code",
+        "context engineering for agents",
+        "context engineering cursor",
+        "context engineering tutorial",
+        "context engineering llc",
+        "context engineering course",
+        "context engineering langchain"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512,
+            433
+          ],
+          [
+            512,
+            433
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512,
+            433,
+            131
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "checkedAt": "2026-10-17T06:31:20.360903+00:00",
+    "seed": "llm context",
+    "requestedCountry": "US",
+    "requestedLanguage": "en",
+    "searchProperty": "YouTube autocomplete (ds=yt)",
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&gl=US&q=llm+context",
+    "status": 200,
+    "response": [
+      "llm context",
+      [
+        "llm context window",
+        "llm context",
+        "llm context management",
+        "llm context rot",
+        "llm context engineering",
+        "llm context window explained",
+        "llm context length",
+        "llm context caching",
+        "local llm context",
+        "llm in context learning"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            22,
+            30
+          ],
+          [
+            22,
+            30
+          ]
+        ]
+      }
+    ]
+  }
+]

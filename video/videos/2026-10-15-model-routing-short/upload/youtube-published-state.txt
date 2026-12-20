@@ -1,0 +1,331 @@
+- generic: All changes saved.
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola"
+  - generic: Your channel
+  - generic: Neeraj Butola
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel content" [level=1]
+  - tablist:
+    - tab "Videos":
+      - generic: Videos
+    - tab "Shorts" [selected]:
+      - generic: Shorts
+    - tab "Live":
+      - generic: Live
+    - tab "Posts":
+      - generic: Posts
+    - tab "Playlists":
+      - generic: Playlists
+    - tab "Podcasts":
+      - generic: Podcasts
+    - tab "Courses":
+      - generic: Courses
+    - tab "Promotions":
+      - generic: Promotions
+    - tab "Collaborations":
+      - generic: Collaborations
+    - tab "Ideas":
+      - generic: Ideas
+  - table "Video list":
+    - rowgroup:
+      - textbox "Filter"
+      - row "Select all Short Notices Visibility Sort by Date Sort by Views Comments":
+        - columnheader "Select all":
+          - generic "Select all":
+            - checkbox "Select all"
+        - columnheader "Short":
+          - heading "Short" [level=3]:
+            - generic: Short
+        - columnheader "Notices":
+          - heading "Notices" [level=3]:
+            - generic: Notices
+        - columnheader "Visibility":
+          - heading "Visibility" [level=3]:
+            - generic: Visibility
+        - columnheader "Sort by Date":
+          - heading "Sort by Date" [level=3]:
+            - button "Sort by Date":
+              - generic: Date
+        - columnheader "Sort by Views":
+          - heading "Sort by Views" [level=3]:
+            - button "Sort by Views":
+              - generic: Views
+        - columnheader "Comments":
+          - heading "Comments" [level=3]:
+            - generic: Comments
+    - 'row "Select Semantic Caching Explained: Fewer LLM Calls | Day 4 Video thumbnail: Semantic Caching Explained: Fewer LLM Calls | Day 4 2:55 Semantic Caching Explained: Fewer LLM Calls | Day 4 Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching. “What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval. Day 4 of the AI Engineering Interview Series covers: • Semantic caching vs prompt caching • Similarity thresholds and approximate nearest-nei — Public Oct 14, 2026 Published 84 Video has 0 comments. Video comments page"':
+      - 'cell "Select Semantic Caching Explained: Fewer LLM Calls | Day 4"':
+        - 'generic "Select Semantic Caching Explained: Fewer LLM Calls | Day 4"':
+          - 'checkbox "Select Semantic Caching Explained: Fewer LLM Calls | Day 4"'
+      - 'cell "Video thumbnail: Semantic Caching Explained: Fewer LLM Calls | Day 4 2:55 Semantic Caching Explained: Fewer LLM Calls | Day 4 Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching. “What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval. Day 4 of the AI Engineering Interview Series covers: • Semantic caching vs prompt caching • Similarity thresholds and approximate nearest-nei"':
+        - 'link "Video thumbnail: Semantic Caching Explained: Fewer LLM Calls | Day 4 2:55"':
+          - /url: /video/o20J-96a9RY/edit
+          - 'img "Video thumbnail: Semantic Caching Explained: Fewer LLM Calls | Day 4"'
+          - generic: 2:55
+        - 'link "Semantic Caching Explained: Fewer LLM Calls | Day 4"':
+          - /url: /video/o20J-96a9RY/edit
+          - generic: "Semantic Caching Explained: Fewer LLM Calls | Day 4"
+        - generic: "Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching. “What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval. Day 4 of the AI Engineering Interview Series covers: • Semantic caching vs prompt caching • Similarity thresholds and approximate nearest-nei"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 14, 2026 Published":
+        - text: Oct 14, 2026
+        - generic: Published
+      - cell "84"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/o20J-96a9RY/comments
+          - text: "0"
+    - 'row "Select Prompt Caching Explained: Same Context, Fresh Answers | Day 3 Video thumbnail: Prompt Caching Explained: Same Context, Fresh Answers | Day 3 1:39 Prompt Caching Explained: Same Context, Fresh Answers | Day 3 Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question. Imagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?” The golden rule: shared content first. New questions last. Reuse requires an exac — Public Oct 13, 2026 Published 61 Video has 0 comments. Video comments page"':
+      - 'cell "Select Prompt Caching Explained: Same Context, Fresh Answers | Day 3"':
+        - 'generic "Select Prompt Caching Explained: Same Context, Fresh Answers | Day 3"':
+          - 'checkbox "Select Prompt Caching Explained: Same Context, Fresh Answers | Day 3"'
+      - 'cell "Video thumbnail: Prompt Caching Explained: Same Context, Fresh Answers | Day 3 1:39 Prompt Caching Explained: Same Context, Fresh Answers | Day 3 Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question. Imagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?” The golden rule: shared content first. New questions last. Reuse requires an exac"':
+        - 'link "Video thumbnail: Prompt Caching Explained: Same Context, Fresh Answers | Day 3 1:39"':
+          - /url: /video/vNJjm7b1QDU/edit
+          - 'img "Video thumbnail: Prompt Caching Explained: Same Context, Fresh Answers | Day 3"'
+          - generic: 1:39
+        - 'link "Prompt Caching Explained: Same Context, Fresh Answers | Day 3"':
+          - /url: /video/vNJjm7b1QDU/edit
+          - generic: "Prompt Caching Explained: Same Context, Fresh Answers | Day 3"
+        - generic: "Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question. Imagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?” The golden rule: shared content first. New questions last. Reuse requires an exac"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 13, 2026 Published":
+        - text: Oct 13, 2026
+        - generic: Published
+      - cell "61"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/vNJjm7b1QDU/comments
+          - text: "0"
+    - 'row "Select Prefill vs Decode: How LLM Inference Works | Day 2 Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2 2:08 Prefill vs Decode: How LLM Inference Works | Day 2 Prefill vs decode explained with an animated LLM email-reply example. Day 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache. Learn the interview essentials: • Prefill and time to first token (TTFT) • Decode and inter-token latency (ITL) • Compute-bound vs memory-bandwidth-bound work • Why a growing KV cache uses more GPU memory Prefill is often compute-bo — Public Oct 12, 2026 Published 50 Video has 3 comments. Video comments page"':
+      - 'cell "Select Prefill vs Decode: How LLM Inference Works | Day 2"':
+        - 'generic "Select Prefill vs Decode: How LLM Inference Works | Day 2"':
+          - 'checkbox "Select Prefill vs Decode: How LLM Inference Works | Day 2"'
+      - 'cell "Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2 2:08 Prefill vs Decode: How LLM Inference Works | Day 2 Prefill vs decode explained with an animated LLM email-reply example. Day 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache. Learn the interview essentials: • Prefill and time to first token (TTFT) • Decode and inter-token latency (ITL) • Compute-bound vs memory-bandwidth-bound work • Why a growing KV cache uses more GPU memory Prefill is often compute-bo"':
+        - 'link "Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2 2:08"':
+          - /url: /video/5rKn3R9MxU8/edit
+          - 'img "Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2"'
+          - generic: 2:08
+        - 'link "Prefill vs Decode: How LLM Inference Works | Day 2"':
+          - /url: /video/5rKn3R9MxU8/edit
+          - generic: "Prefill vs Decode: How LLM Inference Works | Day 2"
+        - generic: "Prefill vs decode explained with an animated LLM email-reply example. Day 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache. Learn the interview essentials: • Prefill and time to first token (TTFT) • Decode and inter-token latency (ITL) • Compute-bound vs memory-bandwidth-bound work • Why a growing KV cache uses more GPU memory Prefill is often compute-bo"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 12, 2026 Published":
+        - text: Oct 12, 2026
+        - generic: Published
+      - cell "50"
+      - cell "Video has 3 comments. Video comments page":
+        - link "Video has 3 comments. Video comments page":
+          - /url: /video/5rKn3R9MxU8/comments
+          - text: "3"
+    - 'row "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 1:33 KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token. Day 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step. Next: Prefill vs Decode — Day 2. Tap the related video in this Short to see how promp — Public Oct 11, 2026 Published 121 Video has 1 comment. Video comments page"':
+      - 'cell "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+        - 'generic "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+          - 'checkbox "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"'
+      - 'cell "Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 1:33 KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token. Day 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step. Next: Prefill vs Decode — Day 2. Tap the related video in this Short to see how promp"':
+        - 'link "Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 1:33"':
+          - /url: /video/fdulpDUOA_E/edit
+          - 'img "Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"'
+          - generic: 1:33
+        - 'link "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+          - /url: /video/fdulpDUOA_E/edit
+          - generic: "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"
+        - generic: "KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token. Day 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step. Next: Prefill vs Decode — Day 2. Tap the related video in this Short to see how promp"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 11, 2026 Published":
+        - text: Oct 11, 2026
+        - generic: Published
+      - cell "121"
+      - cell "Video has 1 comment. Video comments page":
+        - link "Video has 1 comment. Video comments page":
+          - /url: /video/fdulpDUOA_E/comments
+          - text: "1"
+    - 'row "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 0:46 GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) Get an eligible .in or .co.in domain for ₹99 before tax for the first year with GoDaddy’s India offer. This quick tutorial shows the GOINDIA offer, a 1-year term and how to skip paid extras. OFFICIAL OFFER — copy this URL into your browser: https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia Promo code shown in the video: GOINDIA YouTube Shorts description links are not clickable. HOW TO USE THE OFFER 1. Open the official offer page above and read the eligibility terms. 2. Search for t — Public Oct 10, 2026 Published 273 Video has 0 comments. Video comments page"':
+      - 'cell "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+        - 'generic "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+          - 'checkbox "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"'
+      - 'cell "Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 0:46 GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) Get an eligible .in or .co.in domain for ₹99 before tax for the first year with GoDaddy’s India offer. This quick tutorial shows the GOINDIA offer, a 1-year term and how to skip paid extras. OFFICIAL OFFER — copy this URL into your browser: https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia Promo code shown in the video: GOINDIA YouTube Shorts description links are not clickable. HOW TO USE THE OFFER 1. Open the official offer page above and read the eligibility terms. 2. Search for t"':
+        - 'link "Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 0:46"':
+          - /url: /video/U6Hxz7cQIY4/edit
+          - 'img "Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"'
+          - generic: 0:46
+        - 'link "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+          - /url: /video/U6Hxz7cQIY4/edit
+          - generic: "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"
+        - generic: "Get an eligible .in or .co.in domain for ₹99 before tax for the first year with GoDaddy’s India offer. This quick tutorial shows the GOINDIA offer, a 1-year term and how to skip paid extras. OFFICIAL OFFER — copy this URL into your browser: https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia Promo code shown in the video: GOINDIA YouTube Shorts description links are not clickable. HOW TO USE THE OFFER 1. Open the official offer page above and read the eligibility terms. 2. Search for t"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 10, 2026 Published":
+        - text: Oct 10, 2026
+        - generic: Published
+      - cell "273"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/U6Hxz7cQIY4/comments
+          - text: "0"
+    - generic: "Rows per page:"
+    - generic "Menu for selecting the number of rows per page.":
+      - button "30":
+        - button "30":
+          - generic: "30"
+    - generic: 1–5 of 5
+    - button "Navigate to the first page" [disabled]:
+    - button "Navigate to the previous page" [disabled]:
+    - button "Navigate to the next page" [disabled]:
+    - button "Navigate to the last page" [disabled]:
+- dialog:
+  - generic: "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+  - button "Send Feedback":
+  - button "Save and close" [disabled]:
+  - tablist:
+    - tab "Details":
+      - generic: Details
+    - tab "Video elements":
+      - generic: Video elements
+    - tab "Initial check":
+      - generic: Initial check
+    - tab "Visibility" [selected]:
+      - generic: Visibility
+  - progressbar
+  - heading "Visibility" [level=1]
+  - generic: Choose when to publish and who can see your video
+  - paragraph: Save or publish
+  - paragraph:
+    - generic: Make your video public, unlisted, or private
+  - radiogroup:
+    - radio "Private":
+      - generic: Private
+    - paragraph: Only you and people you choose can watch your video
+    - radio "Unlisted":
+      - generic: Unlisted
+    - generic: Anyone with the video link can watch your video
+    - radio "Public" [checked]:
+      - generic: Public
+    - paragraph: Everyone can watch your video
+  - paragraph: Schedule
+  - paragraph:
+    - generic: Select a date to make your video public.
+  - button "Click to expand":
+  - heading "Before you publish, check the following:" [level=2]
+  - heading "Do kids appear in this video?" [level=3]
+  - text: Make sure you follow our policies to protect minors from harm, exploitation, bullying, and violations of labor law.
+  - link "Learn more":
+    - /url: https://support.google.com/youtube/answer/2801999?hl=en
+  - heading "Looking for overall content guidance?" [level=3]
+  - text: Our Community Guidelines can help you avoid trouble and ensure that YouTube remains a safe and vibrant community.
+  - link "Learn more":
+    - /url: https://www.youtube.com/yt/about/policies#community-guidelines
+  - status
+  - region "Video player":
+    - button "Play":
+    - button "Mute":
+    - slider "volume"
+    - generic: 0:00 / 1:47
+    - button "Full screen":
+  - generic: "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+  - generic: Video link
+  - link "https://youtube.com/shorts/vXV51kD1LW0":
+    - /url: https://youtube.com/shorts/vXV51kD1LW0
+  - button "Copy video link":
+  - generic "Copyright check complete No issues found Community Guidelines":
+  - generic: Checks complete. No issues found.
+  - button "Back" [disabled]:
+    - generic: Back
+  - button "Publish" [disabled]:
+    - generic: Publish
+- generic "Video published":
+  - dialog "Video published" [active]:
+    - heading "Video published" [level=1]
+    - button "Close":
+    - generic: 1:47
+    - generic: "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+    - generic: Published Oct 15, 2026
+    - heading "Share a link" [level=2]
+    - toolbar:
+      - button "WhatsApp":
+        - button "WhatsApp":
+          - generic: WhatsApp
+      - button "Facebook":
+        - button "Facebook":
+          - generic: Facebook
+      - button "X":
+        - button "X":
+          - generic: X
+      - button "Email":
+        - button "Email":
+          - generic: Email
+      - button "Reddit":
+        - button "Reddit":
+          - generic: Reddit
+      - button "Pinterest":
+        - button "Pinterest":
+          - generic: Pinterest
+      - button "LinkedIn":
+        - button "LinkedIn":
+          - generic: LinkedIn
+    - button "HORIZONTAL_LIST_NEXT_LABEL":
+    - generic: Video link
+    - link "https://youtube.com/shorts/vXV51kD1LW0?feature=share":
+      - /url: https://youtube.com/shorts/vXV51kD1LW0?feature=share
+    - button "Copy video link":
+    - heading "Promote this video" [level=2]
+    - generic: Promote video to increase views, subscribers, or website visits.
+    - button "Promote":
+      - generic: Promote
+    - button "Close":
+      - generic: Close

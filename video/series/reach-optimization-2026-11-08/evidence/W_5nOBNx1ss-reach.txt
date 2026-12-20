@@ -1,0 +1,183 @@
+- generic: Video analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: MCP Explained: Build a Server for Your API (TypeScript + OAuth)"'
+  - generic: 18:17
+  - generic: Your video
+  - generic: "MCP Explained: Build a Server for Your API (TypeScript + OAuth)"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips & Shorts":
+      - generic: Clips & Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video analytics" [level=1]
+  - link "Advanced mode":
+    - /url: /video/W_5nOBNx1ss/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=W_5nOBNx1ss&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - button "Advanced mode":
+      - generic: Advanced mode
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Reach" [active] [selected]:
+      - generic: Reach
+    - tab "Engagement":
+      - generic: Engagement
+    - tab "Audience":
+      - generic: Audience
+  - button "Nov 4, 2026 — Now Since published":
+    - button "Nov 4, 2026 — Now Since published":
+      - generic: Nov 4, 2026 — Now
+      - generic: Since published
+  - generic: Thumbnail impressions
+  - listbox:
+    - option "Thumbnail impressions 73 Total number of times your video thumbnail was shown to viewers since the video was published." [selected]:
+      - generic: Thumbnail impressions
+      - generic: "73"
+      - generic: Total number of times your video thumbnail was shown to viewers since the video was published.
+    - option "Thumbnail click-through rate 1.4% How often viewers chose to watch a video after seeing a thumbnail. This is calculated as views per impression shown. Previously called ‘Impressions click-through rate’.":
+      - generic: Thumbnail click-through rate
+      - generic: 1.4%
+      - generic: How often viewers chose to watch a video after seeing a thumbnail. This is calculated as views per impression shown. Previously called ‘Impressions click-through rate’.
+    - option "Views 10 Total views since the video was published.":
+      - generic: Views
+      - generic: "10"
+      - generic: Total views since the video was published.
+    - option "Unique viewers Estimated number of people that watched your content within the selected date range. 1 day of data still processing Please press L to learn more. 3 Estimated number of people that watched your content within the selected date range.":
+      - generic: Unique viewers
+      - generic "Estimated number of people that watched your content within the selected date range. 1 day of data still processing Please press L to learn more.":
+      - generic: "3"
+      - generic: Estimated number of people that watched your content within the selected date range.
+  - generic: Thumbnail impressions
+  - link "See more":
+    - /url: /video/W_5nOBNx1ss/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=W_5nOBNx1ss&time_period=since_publish&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=VIDEO_THUMBNAIL_IMPRESSIONS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=ESTIMATED_UNIQUE_VIEWERS&v_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&v_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&v_metrics=EXTERNAL_VIEWS&v_metrics=EXTERNAL_WATCH_TIME&v_metrics=ESTIMATED_UNIQUE_VIEWERS&dimension=VIDEO&o_column=VIDEO_THUMBNAIL_IMPRESSIONS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "How viewers find this video" [level=2]
+  - generic: Views · Since published
+  - generic: Traffic Sources
+  - table:
+    - rowgroup:
+      - row "YouTube search 60.0%":
+        - cell
+        - cell "YouTube search":
+          - generic: YouTube search
+        - cell
+        - cell "60.0%":
+          - generic: 60.0%
+      - row "Browse features 20.0%":
+        - cell
+        - cell "Browse features":
+          - generic: Browse features
+        - cell
+        - cell "20.0%":
+          - generic: 20.0%
+      - row "Direct or unknown 10.0%":
+        - cell
+        - cell "Direct or unknown":
+          - generic: Direct or unknown
+        - cell
+        - cell "10.0%":
+          - generic: 10.0%
+      - row "External 10.0%":
+        - cell
+        - cell "External":
+          - generic: External
+        - cell
+        - cell "10.0%":
+          - generic: 10.0%
+  - link "See more":
+    - /url: /video/W_5nOBNx1ss/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=W_5nOBNx1ss&time_period=since_publish&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_TYPE&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "External sites or apps" [level=2]
+  - generic: Views · Since published
+  - paragraph: "Proportion of your total traffic:"
+  - paragraph: 10.0%
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/W_5nOBNx1ss/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=W_5nOBNx1ss&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=EXT_URL&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Content suggesting this video" [level=2]
+  - generic: Views · Since published
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/W_5nOBNx1ss/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=W_5nOBNx1ss&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_RELATED&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Playlists featuring this video" [level=2]
+  - generic: Views · Since published
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/W_5nOBNx1ss/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=W_5nOBNx1ss&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=PLAYLIST&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Impressions and how they led to watch time" [level=2]
+  - generic: Data available Nov 3 – 6, 2026 (4 days)
+  - generic: Thumbnail impressions
+  - generic: "68"
+  - generic: 1.5% from YouTube recommending your content
+  - generic "YouTube recommending your content 1.5% Recommended on homepage 1.5% Viewers seeking your content / Other 98.5% You can increase the chance of YouTube suggesting your content by increasing your click-through rate and your video watch time. Learn more":
+  - generic: 1.5% Thumbnail click-through rate
+  - generic: Engaged views from impressions
+  - generic: "1"
+  - generic: 0:11 average view duration
+  - generic: Watch time from impressions
+  - generic: "0"
+  - heading "YouTube search terms" [level=2]
+  - generic: Views · Since published
+  - paragraph: "Proportion of your total traffic:"
+  - paragraph: 60.0%
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/W_5nOBNx1ss/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=W_5nOBNx1ss&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_SEARCH&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more

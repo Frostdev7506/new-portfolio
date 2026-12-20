@@ -1,0 +1,505 @@
+- generic: Channel content
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola | AI & Engineering"
+  - generic: Your channel
+  - generic: Neeraj Butola | AI & Engineering
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel content" [level=1]
+  - tablist:
+    - tab "Videos":
+      - generic: Videos
+    - tab "Shorts" [active] [selected]:
+      - generic: Shorts
+    - tab "Live":
+      - generic: Live
+    - tab "Posts":
+      - generic: Posts
+    - tab "Playlists":
+      - generic: Playlists
+    - tab "Podcasts":
+      - generic: Podcasts
+    - tab "Courses":
+      - generic: Courses
+    - tab "Promotions":
+      - generic: Promotions
+    - tab "Collaborations":
+      - generic: Collaborations
+    - tab "Ideas":
+      - generic: Ideas
+  - table "Video list":
+    - rowgroup:
+      - textbox "Filter"
+      - row "Select all Short Notices Visibility Sort by Date Sort by Views Comments":
+        - columnheader "Select all":
+          - generic "Select all":
+            - checkbox "Select all"
+        - columnheader "Short":
+          - heading "Short" [level=3]:
+            - generic: Short
+        - columnheader "Notices":
+          - heading "Notices" [level=3]:
+            - generic: Notices
+        - columnheader "Visibility":
+          - heading "Visibility" [level=3]:
+            - generic: Visibility
+        - columnheader "Sort by Date":
+          - heading "Sort by Date" [level=3]:
+            - button "Sort by Date":
+              - generic: Date
+        - columnheader "Sort by Views":
+          - heading "Sort by Views" [level=3]:
+            - button "Sort by Views":
+              - generic: Views
+        - columnheader "Comments":
+          - heading "Comments" [level=3]:
+            - generic: Comments
+    - 'row "Select Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1 Video thumbnail: Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1 0:56 Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1 Claude Skill of the Week #1: agent-browser. Give Claude Code a real browser with Vercel’s agent-browser tool and companion skill. Use text snapshots and element references to test a form, check validation, and verify the result. For parallel helpers, use separate locally launched browser sessions. SETUP COMMANDS npm install -g agent-browser agent-browser install npx skills add vercel-labs/agent-browser TRY THIS PROMPT “Open our staging site, verify that invalid emails trigger validation error — Public Nov 8, 2026 Published 2 Video has 0 comments. Video comments page"':
+      - 'cell "Select Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"':
+        - 'generic "Select Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"':
+          - 'checkbox "Select Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"'
+      - 'cell "Video thumbnail: Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1 0:56 Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1 Claude Skill of the Week #1: agent-browser. Give Claude Code a real browser with Vercel’s agent-browser tool and companion skill. Use text snapshots and element references to test a form, check validation, and verify the result. For parallel helpers, use separate locally launched browser sessions. SETUP COMMANDS npm install -g agent-browser agent-browser install npx skills add vercel-labs/agent-browser TRY THIS PROMPT “Open our staging site, verify that invalid emails trigger validation error"':
+        - 'link "Video thumbnail: Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1 0:56"':
+          - /url: /video/Y1sdih8Ay3M/edit
+          - 'img "Video thumbnail: Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"'
+          - generic: 0:56
+        - 'link "Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"':
+          - /url: /video/Y1sdih8Ay3M/edit
+          - generic: "Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"
+        - generic: "Claude Skill of the Week #1: agent-browser. Give Claude Code a real browser with Vercel’s agent-browser tool and companion skill. Use text snapshots and element references to test a form, check validation, and verify the result. For parallel helpers, use separate locally launched browser sessions. SETUP COMMANDS npm install -g agent-browser agent-browser install npx skills add vercel-labs/agent-browser TRY THIS PROMPT “Open our staging site, verify that invalid emails trigger validation error"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Nov 8, 2026 Published":
+        - text: Nov 8, 2026
+        - generic: Published
+      - cell "2"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/Y1sdih8Ay3M/comments
+          - text: "0"
+    - 'row "Select Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login Video thumbnail: Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login 1:35 Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login SSHhole is an authentication bypass affecting specific OpenSSH + musl configurations on Alpine Linux. This animation explains the asterisk comparison, the required conditions, why account access does not automatically mean root, and the patch/restart lesson. Precise conditions: password authentication enabled, PAM disabled/not used, a target password field containing *, and another local account with a SHA-256 or SHA-512 password hash. Install the fixed package for your Alpine branch and resta — Public Nov 6, 2026 Published 63 Video has 1 comment. Video comments page"':
+      - 'cell "Select Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"':
+        - 'generic "Select Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"':
+          - 'checkbox "Select Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"'
+      - 'cell "Video thumbnail: Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login 1:35 Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login SSHhole is an authentication bypass affecting specific OpenSSH + musl configurations on Alpine Linux. This animation explains the asterisk comparison, the required conditions, why account access does not automatically mean root, and the patch/restart lesson. Precise conditions: password authentication enabled, PAM disabled/not used, a target password field containing *, and another local account with a SHA-256 or SHA-512 password hash. Install the fixed package for your Alpine branch and resta"':
+        - 'link "Video thumbnail: Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login 1:35"':
+          - /url: /video/-8zRKHt9_SI/edit
+          - 'img "Video thumbnail: Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"'
+          - generic: 1:35
+        - 'link "Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"':
+          - /url: /video/-8zRKHt9_SI/edit
+          - generic: "Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"
+        - generic: "SSHhole is an authentication bypass affecting specific OpenSSH + musl configurations on Alpine Linux. This animation explains the asterisk comparison, the required conditions, why account access does not automatically mean root, and the patch/restart lesson. Precise conditions: password authentication enabled, PAM disabled/not used, a target password field containing *, and another local account with a SHA-256 or SHA-512 password hash. Install the fixed package for your Alpine branch and resta"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Nov 6, 2026 Published":
+        - text: Nov 6, 2026
+        - generic: Published
+      - cell "63"
+      - cell "Video has 1 comment. Video comments page":
+        - link "Video has 1 comment. Video comments page":
+          - /url: /video/-8zRKHt9_SI/comments
+          - text: "1"
+    - 'row "Select MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10 Video thumbnail: MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10 1:24 MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10 MCP, sandboxed code, or a direct API tool—which should an AI agent use? Day 10 compares three ways to connect an agent to real work: • Direct API tools for known actions, such as finding an invoice. • Isolated sandboxes when the work needs code, tests or retries. • MCP when compatible AI apps should share a standard tool interface. Examples: Decagon and Stripe, Lark and E2B, and Block’s Goose. The patterns can work together; the application still enforces permissions. The browser pages, invoic — Public Oct 25, 2026 Published 59 Video has 0 comments. Video comments page"':
+      - 'cell "Select MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10"':
+        - 'generic "Select MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10"':
+          - 'checkbox "Select MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10"'
+      - 'cell "Video thumbnail: MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10 1:24 MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10 MCP, sandboxed code, or a direct API tool—which should an AI agent use? Day 10 compares three ways to connect an agent to real work: • Direct API tools for known actions, such as finding an invoice. • Isolated sandboxes when the work needs code, tests or retries. • MCP when compatible AI apps should share a standard tool interface. Examples: Decagon and Stripe, Lark and E2B, and Block’s Goose. The patterns can work together; the application still enforces permissions. The browser pages, invoic"':
+        - 'link "Video thumbnail: MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10 1:24"':
+          - /url: /video/BhYEjyvxyXo/edit
+          - 'img "Video thumbnail: MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10"'
+          - generic: 1:24
+        - 'link "MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10"':
+          - /url: /video/BhYEjyvxyXo/edit
+          - generic: "MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10"
+        - generic: "MCP, sandboxed code, or a direct API tool—which should an AI agent use? Day 10 compares three ways to connect an agent to real work: • Direct API tools for known actions, such as finding an invoice. • Isolated sandboxes when the work needs code, tests or retries. • MCP when compatible AI apps should share a standard tool interface. Examples: Decagon and Stripe, Lark and E2B, and Block’s Goose. The patterns can work together; the application still enforces permissions. The browser pages, invoic"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 25, 2026 Published":
+        - text: Oct 25, 2026
+        - generic: Published
+      - cell "59"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/BhYEjyvxyXo/comments
+          - text: "0"
+    - 'row "Select DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit 0:21 DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit DeepSeek V4.1 Flash 1017 is here. A beat-synced phonk edit with the official October 17 announcement, quick reactions, coding demos and benchmark highlights. DeepSeek-reported scores shown: DeepSWE v1.1 — 77.0; Terminal-Bench 4.0 — 42.3; Automation-Bench v1.0.6 — 60.5. These are not independent test results or a claim that DeepSeek wins every benchmark. Huawei Atlas 900 A3 / Ascend imagery is illustrative. Founder footage is 2025 archive footage. The Claude/DeepSeek logo reaction is a meme. S — Public Oct 21, 2026 Published 263 Video has 0 comments. Video comments page"':
+      - cell "Select DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit":
+        - generic "Select DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit":
+          - checkbox "Select DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit"
+      - 'cell "Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit 0:21 DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit DeepSeek V4.1 Flash 1017 is here. A beat-synced phonk edit with the official October 17 announcement, quick reactions, coding demos and benchmark highlights. DeepSeek-reported scores shown: DeepSWE v1.1 — 77.0; Terminal-Bench 4.0 — 42.3; Automation-Bench v1.0.6 — 60.5. These are not independent test results or a claim that DeepSeek wins every benchmark. Huawei Atlas 900 A3 / Ascend imagery is illustrative. Founder footage is 2025 archive footage. The Claude/DeepSeek logo reaction is a meme. S"':
+        - 'link "Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit 0:21"':
+          - /url: /video/06ic5DURpl0/edit
+          - 'img "Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit"'
+          - generic: 0:21
+        - link "DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit":
+          - /url: /video/06ic5DURpl0/edit
+          - generic: DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit
+        - generic: "DeepSeek V4.1 Flash 1017 is here. A beat-synced phonk edit with the official October 17 announcement, quick reactions, coding demos and benchmark highlights. DeepSeek-reported scores shown: DeepSWE v1.1 — 77.0; Terminal-Bench 4.0 — 42.3; Automation-Bench v1.0.6 — 60.5. These are not independent test results or a claim that DeepSeek wins every benchmark. Huawei Atlas 900 A3 / Ascend imagery is illustrative. Founder footage is 2025 archive footage. The Claude/DeepSeek logo reaction is a meme. S"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 21, 2026 Published":
+        - text: Oct 21, 2026
+        - generic: Published
+      - cell "263"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/06ic5DURpl0/comments
+          - text: "0"
+    - 'row "Select DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit 0:22 DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit DeepSeek V4.1 Flash 1017 is here. A beat-synced Montagem Coma edit with the official October 17 announcement, quick reactions, coding demos and benchmark highlights. DeepSeek-reported scores shown: DeepSWE v1.1 — 77.0; Terminal-Bench 4.0 — 42.3; Automation-Bench v1.0.6 — 60.5. These are not independent test results or a claim that DeepSeek wins every benchmark. Huawei Atlas 900 A3 / Ascend imagery is illustrative. Founder footage is 2025 archive footage. The Claude/DeepSeek logo reaction is a Other notices Private Oct 21, 2026 Uploaded 0 Video has 0 comments. Video comments page"':
+      - cell "Select DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit":
+        - generic "Select DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit":
+          - checkbox "Select DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit"
+      - 'cell "Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit 0:22 DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit DeepSeek V4.1 Flash 1017 is here. A beat-synced Montagem Coma edit with the official October 17 announcement, quick reactions, coding demos and benchmark highlights. DeepSeek-reported scores shown: DeepSWE v1.1 — 77.0; Terminal-Bench 4.0 — 42.3; Automation-Bench v1.0.6 — 60.5. These are not independent test results or a claim that DeepSeek wins every benchmark. Huawei Atlas 900 A3 / Ascend imagery is illustrative. Founder footage is 2025 archive footage. The Claude/DeepSeek logo reaction is a"':
+        - 'link "Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit 0:22"':
+          - /url: /video/LEfBaBF60oE/edit
+          - 'img "Video thumbnail: DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit"'
+          - generic: 0:22
+        - link "DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit":
+          - /url: /video/LEfBaBF60oE/edit
+          - generic: DeepSeek Flash 1017 Is Here 🔥 | Montagem Coma Edit
+        - generic: "DeepSeek V4.1 Flash 1017 is here. A beat-synced Montagem Coma edit with the official October 17 announcement, quick reactions, coding demos and benchmark highlights. DeepSeek-reported scores shown: DeepSWE v1.1 — 77.0; Terminal-Bench 4.0 — 42.3; Automation-Bench v1.0.6 — 60.5. These are not independent test results or a claim that DeepSeek wins every benchmark. Huawei Atlas 900 A3 / Ascend imagery is illustrative. Founder footage is 2025 archive footage. The Claude/DeepSeek logo reaction is a"
+      - cell "Other notices":
+        - generic: Other notices
+      - cell "Private":
+        - generic: Private
+      - cell "Oct 21, 2026 Uploaded":
+        - text: Oct 21, 2026
+        - generic: Uploaded
+      - cell "0"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/LEfBaBF60oE/comments
+          - text: "0"
+    - 'row "Select RAG vs Agentic RAG: When to Use Each | Day 9 Video thumbnail: RAG vs Agentic RAG: When to Use Each | Day 9 2:02 RAG vs Agentic RAG: When to Use Each | Day 9 RAG vs agentic RAG comes down to who controls the retrieval path. Standard RAG follows retrieval steps your application defines. Agentic RAG lets the model plan dependent lookups, while the application validates tools, inputs, permissions and execution. Day 9 uses Slack AI and Dropbox Dash to show the difference, then covers bounded tool calls, citation quality, latency, cost and safe abstention. The workplace screens are illustrative examples of the documented features. Sources: Slack Engine — Public Oct 21, 2026 Published 79 Video has 0 comments. Video comments page"':
+      - 'cell "Select RAG vs Agentic RAG: When to Use Each | Day 9"':
+        - 'generic "Select RAG vs Agentic RAG: When to Use Each | Day 9"':
+          - 'checkbox "Select RAG vs Agentic RAG: When to Use Each | Day 9"'
+      - 'cell "Video thumbnail: RAG vs Agentic RAG: When to Use Each | Day 9 2:02 RAG vs Agentic RAG: When to Use Each | Day 9 RAG vs agentic RAG comes down to who controls the retrieval path. Standard RAG follows retrieval steps your application defines. Agentic RAG lets the model plan dependent lookups, while the application validates tools, inputs, permissions and execution. Day 9 uses Slack AI and Dropbox Dash to show the difference, then covers bounded tool calls, citation quality, latency, cost and safe abstention. The workplace screens are illustrative examples of the documented features. Sources: Slack Engine"':
+        - 'link "Video thumbnail: RAG vs Agentic RAG: When to Use Each | Day 9 2:02"':
+          - /url: /video/BLcwFprzpwE/edit
+          - 'img "Video thumbnail: RAG vs Agentic RAG: When to Use Each | Day 9"'
+          - generic: 2:02
+        - 'link "RAG vs Agentic RAG: When to Use Each | Day 9"':
+          - /url: /video/BLcwFprzpwE/edit
+          - generic: "RAG vs Agentic RAG: When to Use Each | Day 9"
+        - generic: "RAG vs agentic RAG comes down to who controls the retrieval path. Standard RAG follows retrieval steps your application defines. Agentic RAG lets the model plan dependent lookups, while the application validates tools, inputs, permissions and execution. Day 9 uses Slack AI and Dropbox Dash to show the difference, then covers bounded tool calls, citation quality, latency, cost and safe abstention. The workplace screens are illustrative examples of the documented features. Sources: Slack Engine"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 21, 2026 Published":
+        - text: Oct 21, 2026
+        - generic: Published
+      - cell "79"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/BLcwFprzpwE/comments
+          - text: "0"
+    - 'row "Select Production RAG Pipeline: Stop AI Guessing | Day 8 Video thumbnail: Production RAG Pipeline: Stop AI Guessing | Day 8 1:26 Production RAG Pipeline: Stop AI Guessing | Day 8 A production RAG pipeline retrieves useful, authorized context before an AI model answers, then keeps the source attached so the answer can be checked. Read the full guide: https://neerajbutola.in/blog/production-rag-pipeline Day 8 of the AI Engineering Interview Series follows one support error through parent-document retrieval, a vector database, hybrid search for distinctive codes, scoped metadata, cross-encoder reranking and context injection. It also shows the limits: a relevance score do — Public Oct 20, 2026 Published 106 Video has 0 comments. Video comments page"':
+      - 'cell "Select Production RAG Pipeline: Stop AI Guessing | Day 8"':
+        - 'generic "Select Production RAG Pipeline: Stop AI Guessing | Day 8"':
+          - 'checkbox "Select Production RAG Pipeline: Stop AI Guessing | Day 8"'
+      - 'cell "Video thumbnail: Production RAG Pipeline: Stop AI Guessing | Day 8 1:26 Production RAG Pipeline: Stop AI Guessing | Day 8 A production RAG pipeline retrieves useful, authorized context before an AI model answers, then keeps the source attached so the answer can be checked. Read the full guide: https://neerajbutola.in/blog/production-rag-pipeline Day 8 of the AI Engineering Interview Series follows one support error through parent-document retrieval, a vector database, hybrid search for distinctive codes, scoped metadata, cross-encoder reranking and context injection. It also shows the limits: a relevance score do"':
+        - 'link "Video thumbnail: Production RAG Pipeline: Stop AI Guessing | Day 8 1:26"':
+          - /url: /video/sbBbtV1DqYQ/edit
+          - 'img "Video thumbnail: Production RAG Pipeline: Stop AI Guessing | Day 8"'
+          - generic: 1:26
+        - 'link "Production RAG Pipeline: Stop AI Guessing | Day 8"':
+          - /url: /video/sbBbtV1DqYQ/edit
+          - generic: "Production RAG Pipeline: Stop AI Guessing | Day 8"
+        - generic: "A production RAG pipeline retrieves useful, authorized context before an AI model answers, then keeps the source attached so the answer can be checked. Read the full guide: https://neerajbutola.in/blog/production-rag-pipeline Day 8 of the AI Engineering Interview Series follows one support error through parent-document retrieval, a vector database, hybrid search for distinctive codes, scoped metadata, cross-encoder reranking and context injection. It also shows the limits: a relevance score do"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 20, 2026 Published":
+        - text: Oct 20, 2026
+        - generic: Published
+      - cell "106"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/sbBbtV1DqYQ/comments
+          - text: "0"
+    - 'row "Select What Is Prompt Injection? Direct vs Indirect Attacks | Day 7 Video thumbnail: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7 1:07 What Is Prompt Injection? Direct vs Indirect Attacks | Day 7 Prompt injection happens when untrusted text tries to override an AI application''s real instructions. Day 7 of the AI Engineering Interview Series explains direct and indirect prompt injection using a poisoned PDF. The model may request an action, but application code must enforce permission gates. A second model can miss attacks, human approval still matters for sensitive actions, and valid JSON does not make untrusted instructions safe. Test that blocked actions stay blocked. Read the full a — Public Oct 18, 2026 Published 88 Video has 0 comments. Video comments page"':
+      - cell "Select What Is Prompt Injection? Direct vs Indirect Attacks | Day 7":
+        - generic "Select What Is Prompt Injection? Direct vs Indirect Attacks | Day 7":
+          - checkbox "Select What Is Prompt Injection? Direct vs Indirect Attacks | Day 7"
+      - 'cell "Video thumbnail: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7 1:07 What Is Prompt Injection? Direct vs Indirect Attacks | Day 7 Prompt injection happens when untrusted text tries to override an AI application''s real instructions. Day 7 of the AI Engineering Interview Series explains direct and indirect prompt injection using a poisoned PDF. The model may request an action, but application code must enforce permission gates. A second model can miss attacks, human approval still matters for sensitive actions, and valid JSON does not make untrusted instructions safe. Test that blocked actions stay blocked. Read the full a"':
+        - 'link "Video thumbnail: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7 1:07"':
+          - /url: /video/RYmhrVb4BZg/edit
+          - 'img "Video thumbnail: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7"'
+          - generic: 1:07
+        - link "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7":
+          - /url: /video/RYmhrVb4BZg/edit
+          - generic: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7
+        - generic: Prompt injection happens when untrusted text tries to override an AI application's real instructions. Day 7 of the AI Engineering Interview Series explains direct and indirect prompt injection using a poisoned PDF. The model may request an action, but application code must enforce permission gates. A second model can miss attacks, human approval still matters for sensitive actions, and valid JSON does not make untrusted instructions safe. Test that blocked actions stay blocked. Read the full a
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 18, 2026 Published":
+        - text: Oct 18, 2026
+        - generic: Published
+      - cell "88"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/RYmhrVb4BZg/comments
+          - text: "0"
+    - 'row "Select Context Engineering: What Your AI Needs to Answer Well | Day 6 Video thumbnail: Context Engineering: What Your AI Needs to Answer Well | Day 6 1:31 Context Engineering: What Your AI Needs to Answer Well | Day 6 Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bigger context window does not guarantee a better answer. Read the full article: https://neerajbutola.in/blog/context-engineering-explained Previous les — Public Oct 17, 2026 Published 187 Video has 0 comments. Video comments page"':
+      - 'cell "Select Context Engineering: What Your AI Needs to Answer Well | Day 6"':
+        - 'generic "Select Context Engineering: What Your AI Needs to Answer Well | Day 6"':
+          - 'checkbox "Select Context Engineering: What Your AI Needs to Answer Well | Day 6"'
+      - 'cell "Video thumbnail: Context Engineering: What Your AI Needs to Answer Well | Day 6 1:31 Context Engineering: What Your AI Needs to Answer Well | Day 6 Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bigger context window does not guarantee a better answer. Read the full article: https://neerajbutola.in/blog/context-engineering-explained Previous les"':
+        - 'link "Video thumbnail: Context Engineering: What Your AI Needs to Answer Well | Day 6 1:31"':
+          - /url: /video/UjbE681aoXY/edit
+          - 'img "Video thumbnail: Context Engineering: What Your AI Needs to Answer Well | Day 6"'
+          - generic: 1:31
+        - 'link "Context Engineering: What Your AI Needs to Answer Well | Day 6"':
+          - /url: /video/UjbE681aoXY/edit
+          - generic: "Context Engineering: What Your AI Needs to Answer Well | Day 6"
+        - generic: "Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bigger context window does not guarantee a better answer. Read the full article: https://neerajbutola.in/blog/context-engineering-explained Previous les"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 17, 2026 Published":
+        - text: Oct 17, 2026
+        - generic: Published
+      - cell "187"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/UjbE681aoXY/comments
+          - text: "0"
+    - 'row "Select Context Engineering Explained: What the AI Sees | Day 6 Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6 1:11 Context Engineering Explained: What the AI Sees | Day 6 Updated Day 6 with the expanded example and revised animation: https://youtube.com/shorts/UjbE681aoXY Use the related-video link in the Shorts player. Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bi — Unlisted Oct 17, 2026 Uploaded 13 Video has 0 comments. Video comments page"':
+      - 'cell "Select Context Engineering Explained: What the AI Sees | Day 6"':
+        - 'generic "Select Context Engineering Explained: What the AI Sees | Day 6"':
+          - 'checkbox "Select Context Engineering Explained: What the AI Sees | Day 6"'
+      - 'cell "Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6 1:11 Context Engineering Explained: What the AI Sees | Day 6 Updated Day 6 with the expanded example and revised animation: https://youtube.com/shorts/UjbE681aoXY Use the related-video link in the Shorts player. Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bi"':
+        - 'link "Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6 1:11"':
+          - /url: /video/uDV2LcIh6k8/edit
+          - 'img "Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6"'
+          - generic: 1:11
+        - 'link "Context Engineering Explained: What the AI Sees | Day 6"':
+          - /url: /video/uDV2LcIh6k8/edit
+          - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+        - generic: "Updated Day 6 with the expanded example and revised animation: https://youtube.com/shorts/UjbE681aoXY Use the related-video link in the Shorts player. Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bi"
+      - cell "—":
+        - generic: —
+      - cell "Unlisted":
+        - generic: Unlisted
+      - cell "Oct 17, 2026 Uploaded":
+        - text: Oct 17, 2026
+        - generic: Uploaded
+      - cell "13"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/uDV2LcIh6k8/comments
+          - text: "0"
+    - 'row "Select LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5 Video thumbnail: LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5 1:47 LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5 LLM model routing chooses a model for each request using the task and tested capability. Day 5 of the AI Engineering Interview Series compares a README typo with complex payment debugging. Two common designs: - Pre-call routing: choose before generating, using rules or a trained router. - Cascading: try a cheaper model, check its output, and escalate if that check fails. Evaluate on held-out production requests against a baseline that always uses the more capable model. Track answer quality, c — Public Oct 15, 2026 Published 103 Video has 0 comments. Video comments page"':
+      - 'cell "Select LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"':
+        - 'generic "Select LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"':
+          - 'checkbox "Select LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"'
+      - 'cell "Video thumbnail: LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5 1:47 LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5 LLM model routing chooses a model for each request using the task and tested capability. Day 5 of the AI Engineering Interview Series compares a README typo with complex payment debugging. Two common designs: - Pre-call routing: choose before generating, using rules or a trained router. - Cascading: try a cheaper model, check its output, and escalate if that check fails. Evaluate on held-out production requests against a baseline that always uses the more capable model. Track answer quality, c"':
+        - 'link "Video thumbnail: LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5 1:47"':
+          - /url: /video/vXV51kD1LW0/edit
+          - 'img "Video thumbnail: LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"'
+          - generic: 1:47
+        - 'link "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"':
+          - /url: /video/vXV51kD1LW0/edit
+          - generic: "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"
+        - generic: "LLM model routing chooses a model for each request using the task and tested capability. Day 5 of the AI Engineering Interview Series compares a README typo with complex payment debugging. Two common designs: - Pre-call routing: choose before generating, using rules or a trained router. - Cascading: try a cheaper model, check its output, and escalate if that check fails. Evaluate on held-out production requests against a baseline that always uses the more capable model. Track answer quality, c"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 15, 2026 Published":
+        - text: Oct 15, 2026
+        - generic: Published
+      - cell "103"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/vXV51kD1LW0/comments
+          - text: "0"
+    - 'row "Select Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4 Video thumbnail: Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4 2:55 Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4 Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching. “What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval. Day 4 of the AI Engineering Interview Series covers: • Semantic caching vs prompt caching • Similarity thresholds and approximate nearest-nei — Public Oct 14, 2026 Published 124 Video has 0 comments. Video comments page"':
+      - 'cell "Select Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"':
+        - 'generic "Select Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"':
+          - 'checkbox "Select Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"'
+      - 'cell "Video thumbnail: Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4 2:55 Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4 Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching. “What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval. Day 4 of the AI Engineering Interview Series covers: • Semantic caching vs prompt caching • Similarity thresholds and approximate nearest-nei"':
+        - 'link "Video thumbnail: Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4 2:55"':
+          - /url: /video/o20J-96a9RY/edit
+          - 'img "Video thumbnail: Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"'
+          - generic: 2:55
+        - 'link "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"':
+          - /url: /video/o20J-96a9RY/edit
+          - generic: "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"
+        - generic: "Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching. “What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval. Day 4 of the AI Engineering Interview Series covers: • Semantic caching vs prompt caching • Similarity thresholds and approximate nearest-nei"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 14, 2026 Published":
+        - text: Oct 14, 2026
+        - generic: Published
+      - cell "124"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/o20J-96a9RY/comments
+          - text: "0"
+    - 'row "Select Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3 Video thumbnail: Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3 1:39 Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3 Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question. Imagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?” The golden rule: shared content first. New questions last. Reuse requires an exac — Public Oct 13, 2026 Published 115 Video has 0 comments. Video comments page"':
+      - 'cell "Select Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"':
+        - 'generic "Select Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"':
+          - 'checkbox "Select Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"'
+      - 'cell "Video thumbnail: Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3 1:39 Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3 Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question. Imagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?” The golden rule: shared content first. New questions last. Reuse requires an exac"':
+        - 'link "Video thumbnail: Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3 1:39"':
+          - /url: /video/vNJjm7b1QDU/edit
+          - 'img "Video thumbnail: Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"'
+          - generic: 1:39
+        - 'link "Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"':
+          - /url: /video/vNJjm7b1QDU/edit
+          - generic: "Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"
+        - generic: "Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question. Imagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?” The golden rule: shared content first. New questions last. Reuse requires an exac"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 13, 2026 Published":
+        - text: Oct 13, 2026
+        - generic: Published
+      - cell "115"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/vNJjm7b1QDU/comments
+          - text: "0"
+    - 'row "Select Prefill vs Decode: How LLM Inference Works | Day 2 Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2 2:08 Prefill vs Decode: How LLM Inference Works | Day 2 Prefill vs decode explained with an animated LLM email-reply example. Day 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache. Learn the interview essentials: • Prefill and time to first token (TTFT) • Decode and inter-token latency (ITL) • Compute-bound vs memory-bandwidth-bound work • Why a growing KV cache uses more GPU memory Prefill is often compute-bo — Public Oct 12, 2026 Published 190 Video has 3 comments. Video comments page"':
+      - 'cell "Select Prefill vs Decode: How LLM Inference Works | Day 2"':
+        - 'generic "Select Prefill vs Decode: How LLM Inference Works | Day 2"':
+          - 'checkbox "Select Prefill vs Decode: How LLM Inference Works | Day 2"'
+      - 'cell "Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2 2:08 Prefill vs Decode: How LLM Inference Works | Day 2 Prefill vs decode explained with an animated LLM email-reply example. Day 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache. Learn the interview essentials: • Prefill and time to first token (TTFT) • Decode and inter-token latency (ITL) • Compute-bound vs memory-bandwidth-bound work • Why a growing KV cache uses more GPU memory Prefill is often compute-bo"':
+        - 'link "Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2 2:08"':
+          - /url: /video/5rKn3R9MxU8/edit
+          - 'img "Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2"'
+          - generic: 2:08
+        - 'link "Prefill vs Decode: How LLM Inference Works | Day 2"':
+          - /url: /video/5rKn3R9MxU8/edit
+          - generic: "Prefill vs Decode: How LLM Inference Works | Day 2"
+        - generic: "Prefill vs decode explained with an animated LLM email-reply example. Day 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache. Learn the interview essentials: • Prefill and time to first token (TTFT) • Decode and inter-token latency (ITL) • Compute-bound vs memory-bandwidth-bound work • Why a growing KV cache uses more GPU memory Prefill is often compute-bo"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 12, 2026 Published":
+        - text: Oct 12, 2026
+        - generic: Published
+      - cell "190"
+      - cell "Video has 3 comments. Video comments page":
+        - link "Video has 3 comments. Video comments page":
+          - /url: /video/5rKn3R9MxU8/comments
+          - text: "3"
+    - 'row "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 1:33 KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token. Day 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step. Next: Prefill vs Decode — Day 2. Tap the related video in this Short to see how promp — Public Oct 11, 2026 Published 148 Video has 1 comment. Video comments page"':
+      - 'cell "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+        - 'generic "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+          - 'checkbox "Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"'
+      - 'cell "Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 1:33 KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token. Day 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step. Next: Prefill vs Decode — Day 2. Tap the related video in this Short to see how promp"':
+        - 'link "Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 1:33"':
+          - /url: /video/fdulpDUOA_E/edit
+          - 'img "Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"'
+          - generic: 1:33
+        - 'link "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+          - /url: /video/fdulpDUOA_E/edit
+          - generic: "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"
+        - generic: "KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token. Day 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step. Next: Prefill vs Decode — Day 2. Tap the related video in this Short to see how promp"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 11, 2026 Published":
+        - text: Oct 11, 2026
+        - generic: Published
+      - cell "148"
+      - cell "Video has 1 comment. Video comments page":
+        - link "Video has 1 comment. Video comments page":
+          - /url: /video/fdulpDUOA_E/comments
+          - text: "1"
+    - 'row "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 0:46 GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) Get an eligible .in or .co.in domain for ₹99 before tax for the first year with GoDaddy’s India offer. This quick tutorial shows the GOINDIA offer, a 1-year term and how to skip paid extras. OFFICIAL OFFER — copy this URL into your browser: https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia Promo code shown in the video: GOINDIA YouTube Shorts description links are not clickable. HOW TO USE THE OFFER 1. Open the official offer page above and read the eligibility terms. 2. Search for t — Public Oct 10, 2026 Published 349 Video has 0 comments. Video comments page"':
+      - 'cell "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+        - 'generic "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+          - 'checkbox "Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"'
+      - 'cell "Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 0:46 GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) Get an eligible .in or .co.in domain for ₹99 before tax for the first year with GoDaddy’s India offer. This quick tutorial shows the GOINDIA offer, a 1-year term and how to skip paid extras. OFFICIAL OFFER — copy this URL into your browser: https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia Promo code shown in the video: GOINDIA YouTube Shorts description links are not clickable. HOW TO USE THE OFFER 1. Open the official offer page above and read the eligibility terms. 2. Search for t"':
+        - 'link "Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 0:46"':
+          - /url: /video/U6Hxz7cQIY4/edit
+          - 'img "Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"'
+          - generic: 0:46
+        - 'link "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+          - /url: /video/U6Hxz7cQIY4/edit
+          - generic: "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"
+        - generic: "Get an eligible .in or .co.in domain for ₹99 before tax for the first year with GoDaddy’s India offer. This quick tutorial shows the GOINDIA offer, a 1-year term and how to skip paid extras. OFFICIAL OFFER — copy this URL into your browser: https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia Promo code shown in the video: GOINDIA YouTube Shorts description links are not clickable. HOW TO USE THE OFFER 1. Open the official offer page above and read the eligibility terms. 2. Search for t"
+      - cell "—":
+        - generic: —
+      - cell "Public":
+        - generic: Public
+      - cell "Oct 10, 2026 Published":
+        - text: Oct 10, 2026
+        - generic: Published
+      - cell "349"
+      - cell "Video has 0 comments. Video comments page":
+        - link "Video has 0 comments. Video comments page":
+          - /url: /video/U6Hxz7cQIY4/comments
+          - text: "0"
+    - generic: "Rows per page:"
+    - generic "Menu for selecting the number of rows per page.":
+      - button "30":
+        - button "30":
+          - generic: "30"
+    - generic: 1–16 of 16
+    - button "Navigate to the first page" [disabled]:
+    - button "Navigate to the previous page" [disabled]:
+    - button "Navigate to the next page" [disabled]:
+    - button "Navigate to the last page" [disabled]:

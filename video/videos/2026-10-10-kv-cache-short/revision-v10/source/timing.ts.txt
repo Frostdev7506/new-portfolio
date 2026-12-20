@@ -1,0 +1,26 @@
+import { interpolate } from "remotion";
+
+export const FPS = 30;
+export const AUDIO_SECONDS = 92.6;
+export const DURATION_IN_FRAMES = Math.round(AUDIO_SECONDS * FPS);
+export const EMAIL_START_SECONDS = 11.4;
+
+// Retain the series/topic opening choreography. The explainer uses global narration cues directly.
+export const timingCues = [
+  { audio: 0, visual: 0, cue: "Series opening" },
+  { audio: 1.4, visual: 1.4, cue: "Series title settled" },
+  { audio: 7.55, visual: 3.28, cue: "Series title exits" },
+  { audio: 8.06, visual: 4, cue: "KV caching topic" },
+  { audio: 9.4, visual: 6, cue: "Topic graphic settled" },
+  { audio: 11.4, visual: 8, cue: "Email example" },
+
+];
+
+const audioTimes = timingCues.map(({ audio }) => audio);
+const visualTimes = timingCues.map(({ visual }) => visual);
+
+export const visualTime = (audioSeconds: number) =>
+  interpolate(audioSeconds, audioTimes, visualTimes, {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });

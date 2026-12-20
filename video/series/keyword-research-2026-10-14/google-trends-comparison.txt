@@ -1,0 +1,784 @@
+URL: https://trends.google.com/trends/explore?q=kv%20cache,kv%20caching,prompt%20caching,semantic%20caching,prefill%20vs%20decode
+Observed: 2026-10-14
+Scope: Worldwide, past12months, Web Search; normalized indices, not search counts.
+
+- banner:
+  - button:
+    - generic "Open menu":
+  - link:
+    - /url: /trends?geo=&hl=en-US
+  - link "Home":
+    - /url: /trends/?geo=&hl=en-US
+    - text: Home
+  - link "Explore":
+    - /url: /trends/explore?geo=&hl=en-US
+    - text: Explore
+  - link "Trending Now":
+    - /url: /trends/trendingsearches/daily?geo=&hl=en-US
+    - text: Trending Now
+  - button "Share":
+    - generic: share
+  - button "feedback":
+    - generic: feedback
+  - button "Google apps":
+  - generic: info
+  - generic: Try the new experience!
+  - generic: Explore search trends with Gemini. A quick and easy way to find search terms and discover trends.
+  - link "Go to new Explore":
+    - /url: /explore
+  - button "Dismiss":
+    - generic: close_24px
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": kv cache
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": kv caching
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": prompt caching
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": semantic caching
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": prefill vs decode
+  - status
+  - button:
+  - generic: Search term
+  - button "Worldwide":
+    - generic: Worldwide
+    - generic: ▼
+  - 'listbox "Select time period: Past 12 months"':
+    - generic: Past 12 months
+    - generic: ▼
+  - button "All categories":
+    - generic: All categories
+    - generic: ▼
+  - 'listbox "Select stories location: Web Search"':
+    - generic: Web Search
+    - generic: ▼
+  - generic "kv cache":
+    - generic: kv cache
+  - generic "kv caching":
+    - generic: kv caching
+  - generic "prompt caching":
+    - generic: prompt caching
+  - generic "semantic caching":
+    - generic: semantic caching
+  - generic "prefill vs decode":
+    - generic: prefill vs decode
+  - generic: Worldwide, Past 12 months
+- text: Interest over time
+- button "help_outline":
+  - generic: help_outline
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "A chart.":
+  - img "A chart.":
+    - generic: Average
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x1 kv cache kv caching prompt caching semantic caching prefill vs decode":
+          - columnheader "x1"
+          - columnheader "kv cache"
+          - columnheader "kv caching"
+          - columnheader "prompt caching"
+          - columnheader "semantic caching"
+          - columnheader "prefill vs decode"
+      - rowgroup:
+        - row "Average 46 2 17 2 1":
+          - cell "Average"
+          - cell "46"
+          - cell "2"
+          - cell "17"
+          - cell "2"
+          - cell "1"
+- generic "A chart.":
+  - img "A chart.":
+    - generic: ‪Oct 12, 2025‬
+    - generic: ‪Feb 22, 2026‬
+    - generic: ‪Jul 5, 2026‬
+    - generic: "25"
+    - generic: "50"
+    - generic: "75"
+    - generic: "100"
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x y1 y2 y3 y4 y5":
+          - columnheader "x"
+          - columnheader "y1"
+          - columnheader "y2"
+          - columnheader "y3"
+          - columnheader "y4"
+          - columnheader "y5"
+      - rowgroup:
+        - row "‪Oct 12, 2025‬ 25 1 10 1 0":
+          - cell "‪Oct 12, 2025‬"
+          - cell "25"
+          - cell "1"
+          - cell "10"
+          - cell "1"
+          - cell "0"
+        - row "‪Oct 19, 2025‬ 23 1 9 0 0":
+          - cell "‪Oct 19, 2025‬"
+          - cell "23"
+          - cell "1"
+          - cell "9"
+          - cell "0"
+          - cell "0"
+        - row "‪Oct 26, 2025‬ 22 1 7 1 0":
+          - cell "‪Oct 26, 2025‬"
+          - cell "22"
+          - cell "1"
+          - cell "7"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 2, 2025‬ 23 1 7 1 0":
+          - cell "‪Nov 2, 2025‬"
+          - cell "23"
+          - cell "1"
+          - cell "7"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 9, 2025‬ 24 1 11 1 1":
+          - cell "‪Nov 9, 2025‬"
+          - cell "24"
+          - cell "1"
+          - cell "11"
+          - cell "1"
+          - cell "1"
+        - row "‪Nov 16, 2025‬ 27 1 11 1 0":
+          - cell "‪Nov 16, 2025‬"
+          - cell "27"
+          - cell "1"
+          - cell "11"
+          - cell "1"
+          - cell "0"
+        - row "‪Nov 23, 2025‬ 34 1 9 1 1":
+          - cell "‪Nov 23, 2025‬"
+          - cell "34"
+          - cell "1"
+          - cell "9"
+          - cell "1"
+          - cell "1"
+        - row "‪Nov 30, 2025‬ 31 1 10 1 1":
+          - cell "‪Nov 30, 2025‬"
+          - cell "31"
+          - cell "1"
+          - cell "10"
+          - cell "1"
+          - cell "1"
+        - row "‪Dec 7, 2025‬ 21 1 8 1 1":
+          - cell "‪Dec 7, 2025‬"
+          - cell "21"
+          - cell "1"
+          - cell "8"
+          - cell "1"
+          - cell "1"
+        - row "‪Dec 14, 2025‬ 26 2 11 1 0":
+          - cell "‪Dec 14, 2025‬"
+          - cell "26"
+          - cell "2"
+          - cell "11"
+          - cell "1"
+          - cell "0"
+        - row "‪Dec 21, 2025‬ 20 1 7 1 1":
+          - cell "‪Dec 21, 2025‬"
+          - cell "20"
+          - cell "1"
+          - cell "7"
+          - cell "1"
+          - cell "1"
+        - row "‪Dec 28, 2025‬ 20 1 7 1 1":
+          - cell "‪Dec 28, 2025‬"
+          - cell "20"
+          - cell "1"
+          - cell "7"
+          - cell "1"
+          - cell "1"
+        - row "‪Jan 4, 2026‬ 24 1 9 1 1":
+          - cell "‪Jan 4, 2026‬"
+          - cell "24"
+          - cell "1"
+          - cell "9"
+          - cell "1"
+          - cell "1"
+        - row "‪Jan 11, 2026‬ 27 1 8 1 1":
+          - cell "‪Jan 11, 2026‬"
+          - cell "27"
+          - cell "1"
+          - cell "8"
+          - cell "1"
+          - cell "1"
+        - row "‪Jan 18, 2026‬ 28 1 8 1 1":
+          - cell "‪Jan 18, 2026‬"
+          - cell "28"
+          - cell "1"
+          - cell "8"
+          - cell "1"
+          - cell "1"
+        - row "‪Jan 25, 2026‬ 29 2 9 1 1":
+          - cell "‪Jan 25, 2026‬"
+          - cell "29"
+          - cell "2"
+          - cell "9"
+          - cell "1"
+          - cell "1"
+        - row "‪Feb 1, 2026‬ 27 1 9 1 1":
+          - cell "‪Feb 1, 2026‬"
+          - cell "27"
+          - cell "1"
+          - cell "9"
+          - cell "1"
+          - cell "1"
+        - row "‪Feb 8, 2026‬ 28 1 13 1 0":
+          - cell "‪Feb 8, 2026‬"
+          - cell "28"
+          - cell "1"
+          - cell "13"
+          - cell "1"
+          - cell "0"
+        - row "‪Feb 15, 2026‬ 37 2 15 1 1":
+          - cell "‪Feb 15, 2026‬"
+          - cell "37"
+          - cell "2"
+          - cell "15"
+          - cell "1"
+          - cell "1"
+        - row "‪Feb 22, 2026‬ 32 1 17 2 1":
+          - cell "‪Feb 22, 2026‬"
+          - cell "32"
+          - cell "1"
+          - cell "17"
+          - cell "2"
+          - cell "1"
+        - row "‪Mar 1, 2026‬ 45 2 21 1 1":
+          - cell "‪Mar 1, 2026‬"
+          - cell "45"
+          - cell "2"
+          - cell "21"
+          - cell "1"
+          - cell "1"
+        - row "‪Mar 8, 2026‬ 43 2 24 2 1":
+          - cell "‪Mar 8, 2026‬"
+          - cell "43"
+          - cell "2"
+          - cell "24"
+          - cell "2"
+          - cell "1"
+        - row "‪Mar 15, 2026‬ 48 2 21 2 1":
+          - cell "‪Mar 15, 2026‬"
+          - cell "48"
+          - cell "2"
+          - cell "21"
+          - cell "2"
+          - cell "1"
+        - row "‪Mar 22, 2026‬ 91 3 21 2 1":
+          - cell "‪Mar 22, 2026‬"
+          - cell "91"
+          - cell "3"
+          - cell "21"
+          - cell "2"
+          - cell "1"
+        - row "‪Mar 29, 2026‬ 81 2 24 2 1":
+          - cell "‪Mar 29, 2026‬"
+          - cell "81"
+          - cell "2"
+          - cell "24"
+          - cell "2"
+          - cell "1"
+        - row "‪Apr 5, 2026‬ 68 2 24 2 1":
+          - cell "‪Apr 5, 2026‬"
+          - cell "68"
+          - cell "2"
+          - cell "24"
+          - cell "2"
+          - cell "1"
+        - row "‪Apr 12, 2026‬ 69 3 26 3 1":
+          - cell "‪Apr 12, 2026‬"
+          - cell "69"
+          - cell "3"
+          - cell "26"
+          - cell "3"
+          - cell "1"
+        - row "‪Apr 19, 2026‬ 81 3 25 2 1":
+          - cell "‪Apr 19, 2026‬"
+          - cell "81"
+          - cell "3"
+          - cell "25"
+          - cell "2"
+          - cell "1"
+        - row "‪Apr 26, 2026‬ 76 4 28 3 1":
+          - cell "‪Apr 26, 2026‬"
+          - cell "76"
+          - cell "4"
+          - cell "28"
+          - cell "3"
+          - cell "1"
+        - row "‪May 3, 2026‬ 77 4 32 3 1":
+          - cell "‪May 3, 2026‬"
+          - cell "77"
+          - cell "4"
+          - cell "32"
+          - cell "3"
+          - cell "1"
+        - row "‪May 10, 2026‬ 86 4 34 3 1":
+          - cell "‪May 10, 2026‬"
+          - cell "86"
+          - cell "4"
+          - cell "34"
+          - cell "3"
+          - cell "1"
+        - row "‪May 17, 2026‬ 79 4 27 3 1":
+          - cell "‪May 17, 2026‬"
+          - cell "79"
+          - cell "4"
+          - cell "27"
+          - cell "3"
+          - cell "1"
+        - row "‪May 24, 2026‬ 88 5 33 3 1":
+          - cell "‪May 24, 2026‬"
+          - cell "88"
+          - cell "5"
+          - cell "33"
+          - cell "3"
+          - cell "1"
+        - row "‪May 31, 2026‬ 96 5 32 3 1":
+          - cell "‪May 31, 2026‬"
+          - cell "96"
+          - cell "5"
+          - cell "32"
+          - cell "3"
+          - cell "1"
+        - row "‪Jun 7, 2026‬ 95 5 33 4 1":
+          - cell "‪Jun 7, 2026‬"
+          - cell "95"
+          - cell "5"
+          - cell "33"
+          - cell "4"
+          - cell "1"
+        - row "‪Jun 14, 2026‬ 82 4 35 3 1":
+          - cell "‪Jun 14, 2026‬"
+          - cell "82"
+          - cell "4"
+          - cell "35"
+          - cell "3"
+          - cell "1"
+        - row "‪Jun 21, 2026‬ 91 4 35 2 1":
+          - cell "‪Jun 21, 2026‬"
+          - cell "91"
+          - cell "4"
+          - cell "35"
+          - cell "2"
+          - cell "1"
+        - row "‪Jun 28, 2026‬ 100 4 28 3 2":
+          - cell "‪Jun 28, 2026‬"
+          - cell "100"
+          - cell "4"
+          - cell "28"
+          - cell "3"
+          - cell "2"
+        - row "‪Jul 5, 2026‬ 78 3 27 3 1":
+          - cell "‪Jul 5, 2026‬"
+          - cell "78"
+          - cell "3"
+          - cell "27"
+          - cell "3"
+          - cell "1"
+        - row "‪Jul 12, 2026‬ 44 1 13 1 1":
+          - cell "‪Jul 12, 2026‬"
+          - cell "44"
+          - cell "1"
+          - cell "13"
+          - cell "1"
+          - cell "1"
+        - row "‪Jul 19, 2026‬ 52 2 13 2 0":
+          - cell "‪Jul 19, 2026‬"
+          - cell "52"
+          - cell "2"
+          - cell "13"
+          - cell "2"
+          - cell "0"
+        - row "‪Jul 26, 2026‬ 40 2 15 1 1":
+          - cell "‪Jul 26, 2026‬"
+          - cell "40"
+          - cell "2"
+          - cell "15"
+          - cell "1"
+          - cell "1"
+        - row "‪Aug 2, 2026‬ 32 1 9 1 0":
+          - cell "‪Aug 2, 2026‬"
+          - cell "32"
+          - cell "1"
+          - cell "9"
+          - cell "1"
+          - cell "0"
+        - row "‪Aug 9, 2026‬ 27 1 9 1 0":
+          - cell "‪Aug 9, 2026‬"
+          - cell "27"
+          - cell "1"
+          - cell "9"
+          - cell "1"
+          - cell "0"
+        - row "‪Aug 16, 2026‬ 25 1 9 0 0":
+          - cell "‪Aug 16, 2026‬"
+          - cell "25"
+          - cell "1"
+          - cell "9"
+          - cell "0"
+          - cell "0"
+        - row "‪Aug 23, 2026‬ 21 1 8 1 0":
+          - cell "‪Aug 23, 2026‬"
+          - cell "21"
+          - cell "1"
+          - cell "8"
+          - cell "1"
+          - cell "0"
+        - row "‪Aug 30, 2026‬ 34 1 15 1 0":
+          - cell "‪Aug 30, 2026‬"
+          - cell "34"
+          - cell "1"
+          - cell "15"
+          - cell "1"
+          - cell "0"
+        - row "‪Sep 6, 2026‬ 32 1 16 1 0":
+          - cell "‪Sep 6, 2026‬"
+          - cell "32"
+          - cell "1"
+          - cell "16"
+          - cell "1"
+          - cell "0"
+        - row "‪Sep 13, 2026‬ 35 1 23 1 0":
+          - cell "‪Sep 13, 2026‬"
+          - cell "35"
+          - cell "1"
+          - cell "23"
+          - cell "1"
+          - cell "0"
+        - row "‪Sep 20, 2026‬ 33 1 29 2 0":
+          - cell "‪Sep 20, 2026‬"
+          - cell "33"
+          - cell "1"
+          - cell "29"
+          - cell "2"
+          - cell "0"
+        - row "‪Sep 27, 2026‬ 18 1 11 1 0":
+          - cell "‪Sep 27, 2026‬"
+          - cell "18"
+          - cell "1"
+          - cell "11"
+          - cell "1"
+          - cell "0"
+        - row "‪Oct 4, 2026‬ 9 0 5 0 0":
+          - cell "‪Oct 4, 2026‬"
+          - cell "9"
+          - cell "0"
+          - cell "5"
+          - cell "0"
+          - cell "0"
+        - row "‪Oct 11, 2026‬ 8 0 3 0 0":
+          - cell "‪Oct 11, 2026‬"
+          - cell "8"
+          - cell "0"
+          - cell "3"
+          - cell "0"
+          - cell "0"
+- generic: Compared breakdown by region
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic: kv cache
+- generic: kv caching
+- generic: prompt caching
+- generic: semantic caching
+- generic: prefill vs decode
+- img "A chart."
+- text: Color intensity represents percentage of searches
+- link "LEARN MORE":
+  - /url: https://support.google.com/trends/answer/4355212
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: ▼
+- generic: "Sort:"
+- 'listbox "Sort by term: Interest for kv cache"':
+  - generic: Interest for kv cache
+  - generic: ▼
+- button "1 China":
+  - generic: "1"
+  - generic: China
+- button "2 Kazakhstan":
+  - generic: "2"
+  - generic: Kazakhstan
+- button "3 South Korea":
+  - generic: "3"
+  - generic: South Korea
+- button "4 Taiwan":
+  - generic: "4"
+  - generic: Taiwan
+- button "5 Malaysia":
+  - generic: "5"
+  - generic: Malaysia
+- button "Previous" [disabled]
+- text: Showing 1-5 of 51 regions
+- button "Next"
+- generic: kv cache
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore turboquant":
+  - link "1 turboquant Breakout":
+    - /url: /trends/explore?q=turboquant&date=today+12-m
+    - generic: "1"
+    - generic: turboquant
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore dgx spark":
+  - link "2 dgx spark Breakout":
+    - /url: /trends/explore?q=dgx+spark&date=today+12-m
+    - generic: "2"
+    - generic: dgx spark
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore walmart near me":
+  - link "3 walmart near me Breakout":
+    - /url: /trends/explore?q=walmart+near+me&date=today+12-m
+    - generic: "3"
+    - generic: walmart near me
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore anthropic news today":
+  - link "4 anthropic news today Breakout":
+    - /url: /trends/explore?q=anthropic+news+today&date=today+12-m
+    - generic: "4"
+    - generic: anthropic news today
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore qwen 3.8 27b":
+  - link "5 qwen 3.8 27b Breakout":
+    - /url: /trends/explore?q=qwen+3.8+27b&date=today+12-m
+    - generic: "5"
+    - generic: qwen 3.8 27b
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 9 queries
+- button "Next"
+- generic: kv caching
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore vllm":
+  - link "1 vllm +60%":
+    - /url: /trends/explore?q=vllm&date=today+12-m
+    - generic: "1"
+    - generic: vllm
+    - generic: +60%
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore kv cache":
+  - link "2 kv cache +50%":
+    - /url: /trends/explore?q=kv+cache&date=today+12-m
+    - generic: "2"
+    - generic: kv cache
+    - generic: +50%
+  - button "more_vert":
+    - generic: more_vert
+- generic: prompt caching
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore what is prompt engineering":
+  - link "1 what is prompt engineering Breakout":
+    - /url: /trends/explore?q=what+is+prompt+engineering&date=today+12-m
+    - generic: "1"
+    - generic: what is prompt engineering
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore claude code":
+  - link "2 claude code +160%":
+    - /url: /trends/explore?q=claude+code&date=today+12-m
+    - generic: "2"
+    - generic: claude code
+    - generic: +160%
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore anthropic prompt caching":
+  - link "3 anthropic prompt caching +90%":
+    - /url: /trends/explore?q=anthropic+prompt+caching&date=today+12-m
+    - generic: "3"
+    - generic: anthropic prompt caching
+    - generic: +90%
+  - button "more_vert":
+    - generic: more_vert
+- generic: semantic caching
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore prompt caching":
+  - link "1 prompt caching +140%":
+    - /url: /trends/explore?q=prompt+caching&date=today+12-m
+    - generic: "1"
+    - generic: prompt caching
+    - generic: +140%
+  - button "more_vert":
+    - generic: more_vert
+- generic: prefill vs decode
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic: warning
+- paragraph: Hmm, your search doesn't have enough data to show here.
+- paragraph: Please make sure everything is spelled correctly, or try a more general term.

@@ -1,0 +1,28 @@
+{
+  "recorded_at": "2026-11-07T18:52:43.905790+05:30",
+  "video_id": "Y1sdih8Ay3M",
+  "url": "https://youtube.com/shorts/Y1sdih8Ay3M",
+  "studio_url": "https://studio.youtube.com/video/Y1sdih8Ay3M/edit",
+  "channel": "Neeraj Butola",
+  "channel_id": "UCG1i2iE02xO84Hxy4dbPtAQ",
+  "status": "Scheduled; private until release",
+  "scheduled_local": "2026-11-08T12:00:00+05:30",
+  "scheduled_utc": "2026-11-08T06:30:00Z",
+  "time_zone": "Asia/Kolkata (GMT+0530), verified in reopened native schedule dialog",
+  "processing": "SD and HD complete",
+  "checks": {
+    "copyright": "No issues found",
+    "community_guidelines": "No issues found"
+  },
+  "saved_cover": "Uploaded thumbnail, verified after reopening details",
+  "category": "Education",
+  "language": "English",
+  "audience": "Not made for kids",
+  "paid_promotion": false,
+  "realistic_altered_content": false,
+  "pinned_comment": "Prepared locally; not posted",
+  "delivery_file": "/Users/neeraj/Downloads/claude-skill-of-the-week-01-agent-browser.mp4",
+  "sha256": "a485e62ab3f74afcf49d9f55b0bae4f05cd90b9e2f7ac44c1069e8a8be19c7a1",
+  "proof": "youtube-scheduled-r3.jpg",
+  "verification": "Reopened saved video; metadata, cover, schedule and processing read from native YouTube Studio UI."
+}

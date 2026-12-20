@@ -1,0 +1,192 @@
+[
+  {
+    "evidence": "evidence/trends-india-12m.txt",
+    "scope": "India, Past 12 months , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "Claude Code",
+      "MCP",
+      "agentic RAG",
+      "context engineering",
+      "KV cache"
+    ],
+    "average_indices": [
+      47,
+      31,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-india-90d.txt",
+    "scope": "India, Past 90 days , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "Claude Code",
+      "MCP",
+      "agentic RAG",
+      "context engineering",
+      "KV cache"
+    ],
+    "average_indices": [
+      64,
+      39,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-keywords-india-90d.txt",
+    "scope": "India, Past 90 days , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "MCP server",
+      "Model Context Protocol",
+      "RAG",
+      "LLM routing",
+      "semantic caching"
+    ],
+    "average_indices": [
+      3,
+      0,
+      82,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-keywords-worldwide-90d.txt",
+    "scope": "Worldwide, Past 90 days , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "MCP server",
+      "Model Context Protocol",
+      "RAG",
+      "LLM routing",
+      "semantic caching"
+    ],
+    "average_indices": [
+      5,
+      1,
+      90,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-precise-india-12m.txt",
+    "scope": "India, Past 12 months , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "MCP server",
+      "Model Context Protocol",
+      "retrieval augmented generation",
+      "LLM routing",
+      "semantic caching"
+    ],
+    "average_indices": [
+      66,
+      2,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-precise-india-90d.txt",
+    "scope": "India, Past 90 days , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "MCP server",
+      "Model Context Protocol",
+      "retrieval augmented generation",
+      "LLM routing",
+      "semantic caching"
+    ],
+    "average_indices": [
+      46,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-precise-worldwide-12m.txt",
+    "scope": "Worldwide, Past 12 months , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "MCP server",
+      "Model Context Protocol",
+      "retrieval augmented generation",
+      "LLM routing",
+      "semantic caching"
+    ],
+    "average_indices": [
+      83,
+      11,
+      4,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-precise-worldwide-90d.txt",
+    "scope": "Worldwide, Past 90 days , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "MCP server",
+      "Model Context Protocol",
+      "retrieval augmented generation",
+      "LLM routing",
+      "semantic caching"
+    ],
+    "average_indices": [
+      66,
+      7,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-worldwide-12m.txt",
+    "scope": "Worldwide, Past 12 months , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "Claude Code",
+      "MCP",
+      "agentic RAG",
+      "context engineering",
+      "KV cache"
+    ],
+    "average_indices": [
+      53,
+      18,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "evidence": "evidence/trends-worldwide-90d.txt",
+    "scope": "Worldwide, Past 90 days , YouTube Search",
+    "type": "search terms",
+    "terms": [
+      "Claude Code",
+      "MCP",
+      "agentic RAG",
+      "context engineering",
+      "KV cache"
+    ],
+    "average_indices": [
+      61,
+      23,
+      0,
+      0,
+      0
+    ]
+  }
+]

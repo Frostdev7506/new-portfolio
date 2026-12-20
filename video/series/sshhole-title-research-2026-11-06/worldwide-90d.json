@@ -1,0 +1,69 @@
+{
+  "url": "https://trends.google.com/trends/explore?date=today%203-m&gprop=youtube&q=SSHhole,OpenSSH,Alpine%20Linux,SSH%20vulnerability,Linux%20vulnerability",
+  "geo": "Worldwide",
+  "window": "Past 90 days",
+  "property": "YouTube Search",
+  "categories": "All categories",
+  "kind": "All five items are search terms",
+  "observedDate": "2026-11-06",
+  "data": {
+    "relatedQueries": [
+      {
+        "href": "/trends/explore?q=openssh+server+windows+11&date=today+3-m",
+        "text": "1\nopenssh server windows 11\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=openssh+vulnerability&date=today+3-m",
+        "text": "2\nopenssh vulnerability\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=openssh+windows+11&date=today+3-m",
+        "text": "3\nopenssh windows 11\n+40%"
+      },
+      {
+        "href": "/trends/explore?q=alpine+lake&date=today+3-m",
+        "text": "1\nalpine lake\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=mx+linux&date=today+3-m",
+        "text": "2\nmx linux\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=puppy+linux&date=today+3-m",
+        "text": "3\npuppy linux\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=nixos&date=today+3-m",
+        "text": "4\nnixos\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=void+linux&date=today+3-m",
+        "text": "5\nvoid linux\n+110%"
+      },
+      {
+        "href": "/trends/explore?q=tailscale+ssh+vulnerability&date=today+3-m",
+        "text": "1\ntailscale ssh vulnerability\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=php+vulnerability&date=today+3-m",
+        "text": "1\nphp vulnerability\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=linux+tcp+vulnerability&date=today+3-m",
+        "text": "2\nlinux tcp vulnerability\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=php+vulnerability+2026&date=today+3-m",
+        "text": "3\nphp vulnerability 2026\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=linux+kernel&date=today+3-m",
+        "text": "4\nlinux kernel\n+250%"
+      }
+    ],
+    "tables": [
+      "x1\tSSHhole\tOpenSSH\tAlpine Linux\tSSH vulnerability\tLinux vulnerability\nAverage\t0\t2\t12\t0\t1",
+      "x\ty1\ty2\ty3\ty4\ty5\n‪Aug 6‬\t0\t0\t0\t0\t0\n‪Aug 7‬\t0\t0\t0\t0\t0\n‪Aug 8‬\t0\t0\t0\t0\t0\n‪Aug 9‬\t0\t0\t0\t0\t0\n‪Aug 10‬\t0\t0\t0\t0\t0\n‪Aug 11‬\t0\t0\t0\t0\t0\n‪Aug 12‬\t0\t0\t68\t0\t0\n‪Aug 13‬\t0\t0\t0\t0\t0\n‪Aug 14‬\t0\t0\t0\t0\t0\n‪Aug 15‬\t0\t0\t0\t0\t0\n‪Aug 16‬\t0\t0\t0\t0\t0\n‪Aug 17‬\t0\t0\t0\t0\t0\n‪Aug 18‬\t0\t0\t100\t0\t0\n‪Aug 19‬\t0\t0\t0\t0\t0\n‪Aug 20‬\t0\t0\t0\t0\t0\n‪Aug 21‬\t0\t0\t0\t0\t0\n‪Aug 22‬\t0\t0\t0\t0\t0\n‪Aug 23‬\t0\t0\t0\t0\t0\n‪Aug 24‬\t0\t0\t0\t0\t0\n‪Aug 25‬\t0\t0\t0\t0\t0\n‪Aug 26‬\t0\t0\t0\t0\t0\n‪Aug 27‬\t0\t0\t0\t0\t0\n‪Aug 28‬\t0\t0\t54\t0\t0\n‪Aug 29‬\t0\t0\t0\t0\t0\n‪Aug 30‬\t0\t0\t0\t0\t0\n‪Aug 31‬\t0\t0\t0\t0\t0\n‪Sep 1‬\t0\t0\t0\t0\t0\n‪Sep 2‬\t0\t0\t0\t0\t0\n‪Sep 3‬\t0\t0\t0\t0\t0\n‪Sep 4‬\t0\t0\t0\t0\t0\n‪Sep 5‬\t0\t0\t0\t0\t0\n‪Sep 6‬\t0\t0\t0\t0\t0\n‪Sep 7‬\t0\t0\t0\t0\t0\n‪Sep 8‬\t0\t0\t0\t0\t0\n‪Sep 9‬\t0\t0\t0\t0\t0\n‪Sep 10‬\t0\t0\t0\t0\t0\n‪Sep 11‬\t0\t0\t57\t0\t0\n‪Sep 12‬\t0\t0\t0\t0\t0\n‪Sep 13‬\t0\t0\t0\t0\t0\n‪Sep 14‬\t0\t0\t56\t0\t0\n‪Sep 15‬\t0\t0\t0\t0\t0\n‪Sep 16‬\t0\t0\t0\t0\t0\n‪Sep 17‬\t0\t0\t0\t0\t0\n‪Sep 18‬\t0\t0\t0\t0\t0\n‪Sep 19‬\t0\t0\t0\t0\t0\n‪Sep 20‬\t0\t0\t0\t0\t0\n‪Sep 21‬\t0\t0\t0\t0\t0\n‪Sep 22‬\t0\t0\t56\t0\t0\n‪Sep 23‬\t0\t0\t0\t0\t0\n‪Sep 24‬\t0\t0\t0\t0\t0\n‪Sep 25‬\t0\t0\t0\t0\t0\n‪Sep 26‬\t0\t0\t56\t0\t0\n‪Sep 27‬\t0\t0\t74\t0\t0\n‪Sep 28‬\t0\t0\t0\t0\t0\n‪Sep 29‬\t0\t0\t0\t0\t0\n‪Sep 30‬\t0\t0\t0\t0\t0\n‪Oct 1‬\t0\t0\t0\t0\t0\n‪Oct 2‬\t0\t0\t0\t0\t0\n‪Oct 3‬\t0\t0\t0\t0\t0\n‪Oct 4‬\t0\t0\t64\t0\t0\n‪Oct 5‬\t0\t0\t0\t0\t0\n‪Oct 6‬\t0\t0\t0\t0\t0\n‪Oct 7‬\t0\t0\t90\t0\t0\n‪Oct 8‬\t0\t0\t0\t0\t0\n‪Oct 9‬\t0\t0\t0\t0\t0\n‪Oct 10‬\t0\t0\t0\t0\t0\n‪Oct 11‬\t0\t0\t0\t0\t0\n‪Oct 12‬\t0\t0\t0\t0\t0\n‪Oct 13‬\t0\t0\t0\t0\t0\n‪Oct 14‬\t0\t0\t0\t0\t0\n‪Oct 15‬\t0\t0\t0\t0\t0\n‪Oct 16‬\t0\t0\t0\t0\t0\n‪Oct 17‬\t0\t0\t0\t0\t0\n‪Oct 18‬\t0\t0\t0\t0\t0\n‪Oct 19‬\t0\t0\t0\t0\t0\n‪Oct 20‬\t0\t0\t60\t0\t0\n‪Oct 21‬\t0\t0\t0\t0\t0\n‪Oct 22‬\t0\t0\t0\t0\t0\n‪Oct 23‬\t0\t12\t22\t0\t10\n‪Oct 24‬\t0\t15\t22\t0\t6\n‪Oct 25‬\t0\t13\t22\t0\t5\n‪Oct 26‬\t0\t11\t21\t0\t3\n‪Oct 27‬\t0\t10\t21\t0\t4\n‪Oct 28‬\t0\t8\t21\t0\t4\n‪Oct 29‬\t0\t14\t26\t0\t7\n‪Oct 30‬\t0\t5\t20\t0\t9\n‪Oct 31‬\t0\t10\t22\t0\t8\n‪Nov 1‬\t0\t11\t27\t0\t6\n‪Nov 2‬\t0\t12\t22\t0\t5\n‪Nov 3‬\t0\t12\t22\t0\t8\n‪Nov 4‬\t0\t11\t24\t0\t5\n‪Nov 5‬\t8\t25\t25\t0\t6\n‪Nov 6‬\t9\t25\t31\t0\t6"
+    ]
+  }
+}

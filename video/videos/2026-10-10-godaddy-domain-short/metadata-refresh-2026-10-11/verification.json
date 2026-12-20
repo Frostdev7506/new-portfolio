@@ -1,0 +1,35 @@
+{
+  "verified_at": "2026-10-11T14:36:25.268729+00:00",
+  "video_id": "U6Hxz7cQIY4",
+  "studio_url": "https://studio.youtube.com/video/U6Hxz7cQIY4/edit",
+  "saved_message": "All changes saved.",
+  "title_exact_match": true,
+  "description_exact_match": true,
+  "tags_exact_match": true,
+  "tag_count": 15,
+  "save_button_disabled": true,
+  "visibility_before": "public",
+  "visibility_after": "public",
+  "retained": "Existing video and custom thumbnail; English video language; Education category; not-made-for-kids audience. No profile link or comment added.",
+  "settings_changed": {
+    "educational_type": "How-to",
+    "title_description_language": "English"
+  },
+  "offer_check": {
+    "date": "2026-10-11",
+    "url": "https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia",
+    "observed": "Official page advertises ₹99 .in or .co.in, new customers only, 1-year term, validation at checkout and exclusions. No new cart/order created. GOINDIA and before-tax cart are supported by the original captured runbook evidence."
+  },
+  "official_guidance": [
+    {
+      "url": "https://support.google.com/youtube/answer/146402",
+      "finding": "Title, thumbnail and description matter more for discovery; tags play a minimal role except common misspellings."
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/13748639?hl=en",
+      "finding": "Shorts description/comment external URLs are not clickable; use explicit copy-to-browser wording."
+    }
+  ],
+  "evidence": "studio-saved.png",
+  "claim_limit": "Metadata refreshed for relevance and usability; no ranking or reach increase measured or promised."
+}

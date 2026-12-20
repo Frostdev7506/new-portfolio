@@ -1,0 +1,156 @@
+1
+00:00:00,190 --> 00:00:01,680
+You type one sentence.
+
+2
+00:00:01,710 --> 00:00:03,140
+Is that all the AI sees?
+
+3
+00:00:03,553 --> 00:00:06,013
+When you type into
+ChatGPT or Claude,
+
+4
+00:00:06,343 --> 00:00:07,563
+your message is only part
+
+5
+00:00:07,563 --> 00:00:08,913
+of what the model receives.
+
+6
+00:00:09,653 --> 00:00:11,603
+The app can add instructions,
+
+7
+00:00:12,043 --> 00:00:14,753
+earlier messages,
+relevant facts and tools.
+
+8
+00:00:14,753 --> 00:00:16,443
+Together, that’s the context.
+
+9
+00:00:16,833 --> 00:00:18,033
+Choosing what goes into it
+
+10
+00:00:18,033 --> 00:00:19,843
+at each step is
+context engineering.
+
+11
+00:00:20,553 --> 00:00:22,013
+Say a customer asks,
+
+12
+00:00:22,493 --> 00:00:23,423
+“Can I return it?”
+
+13
+00:00:23,663 --> 00:00:25,543
+On its own, that question
+
+14
+00:00:25,543 --> 00:00:26,533
+doesn’t tell the AI
+
+15
+00:00:26,533 --> 00:00:27,753
+which order they mean.
+
+16
+00:00:28,193 --> 00:00:29,863
+Your app adds
+their earlier message
+
+17
+00:00:29,863 --> 00:00:31,123
+about unopened headphones
+
+18
+00:00:31,123 --> 00:00:32,343
+and the matching order,
+
+19
+00:00:32,853 --> 00:00:34,153
+delivered ten days ago.
+
+20
+00:00:34,543 --> 00:00:35,963
+The policy for that order
+
+21
+00:00:35,963 --> 00:00:37,663
+allows unopened headphones back
+
+22
+00:00:37,663 --> 00:00:38,703
+within thirty days.
+
+23
+00:00:39,113 --> 00:00:40,283
+Now the AI can answer:
+
+24
+00:00:40,663 --> 00:00:42,993
+“Yes, those qualify for a return.”
+
+25
+00:00:43,303 --> 00:00:45,543
+Promotions and unrelated
+orders stay out.
+
+26
+00:00:45,903 --> 00:00:47,323
+As the conversation grows,
+
+27
+00:00:47,663 --> 00:00:49,383
+you can summarize older messages
+
+28
+00:00:49,383 --> 00:00:50,973
+while keeping important details.
+
+29
+00:00:51,343 --> 00:00:52,503
+If a fact is missing,
+
+30
+00:00:52,753 --> 00:00:54,163
+the model can call a tool.
+
+31
+00:00:54,623 --> 00:00:56,033
+The app adds the result
+
+32
+00:00:56,033 --> 00:00:58,253
+to its context before it answers.
+
+33
+00:00:58,763 --> 00:01:00,403
+But a bigger context window
+
+34
+00:01:00,403 --> 00:01:02,233
+doesn’t guarantee a better answer.
+
+35
+00:01:02,833 --> 00:01:04,123
+Keep what the task needs,
+
+36
+00:01:04,123 --> 00:01:05,693
+and test whether the model
+
+37
+00:01:05,693 --> 00:01:06,543
+uses it correctly.
+
+38
+00:01:07,253 --> 00:01:08,243
+Follow for Day 7.

@@ -1,0 +1,15 @@
+{
+  "status": "saved and verified after reopening the editor and reloading the public Reel",
+  "updatedAt": "2026-10-21",
+  "account": "jareenforthewin",
+  "reelUrl": "https://www.instagram.com/jareenforthewin/reel/DesBHrrOUwJ/",
+  "blogUrl": "https://neerajbutola.in/blog/production-rag-pipeline",
+  "addedLine": "Full guide: https://neerajbutola.in/blog/production-rag-pipeline",
+  "finalCaptionFile": "caption.txt",
+  "screenshot": "/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/day8-links-instagram.png",
+  "verification": [
+    "The reopened editor retained the exact Full guide line.",
+    "After a full Reel reload, Instagram showed Edited and the exact Full guide line in the public caption.",
+    "The original caption wording, music credit, hashtags and AI content label remained present."
+  ]
+}

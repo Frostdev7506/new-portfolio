@@ -1,0 +1,114 @@
+- generic: Channel analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - button "Search":
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola"
+  - generic: Your channel
+  - generic: Neeraj Butola
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel analytics" [level=1]
+  - button "How did viewers find my content?":
+    - generic: How did viewers find my content?
+  - button "How many new viewers did I reach?":
+    - generic: How many new viewers did I reach?
+  - button "Summarize my latest video performance":
+    - generic: Summarize my latest video performance
+  - generic "Open overflow menu to dismiss suggestions":
+    - button "Open overflow menu to dismiss suggestions":
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Content":
+      - generic: Content
+    - tab "Audience":
+      - generic: Audience
+    - tab "Trends" [selected]:
+      - generic: Trends
+  - button "Back":
+  - searchbox "Search" [active]: prefill vs decode
+  - button "Clear":
+  - text: prefill vs decode
+  - button "Brainstorm video ideas":
+    - generic: Brainstorm video ideas
+  - button "Save":
+  - button "More options":
+  - generic: Top searches for this topic
+  - button "Show all":
+    - generic: Show all
+  - link "preimage resistance in cryptography":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=preimage%20resistance%20in%20cryptography
+    - generic: Low volume
+    - paragraph: preimage resistance in cryptography
+    - button "Save":
+  - link "llm pre training explained":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=llm%20pre%20training%20explained
+    - generic: Low volume
+    - paragraph: llm pre training explained
+    - button "Save":
+  - link "evaluation metrics in nlp":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=evaluation%20metrics%20in%20nlp
+    - generic: Low volume
+    - paragraph: evaluation metrics in nlp
+    - button "Save":
+  - generic: What people are watching
+  - button "Show all":
+    - generic: Show all
+  - link "Prefill vs Decode explained in 60 seconds":
+    - /url: https://www.youtube.com/watch?v=1vEQ-LG4Ppc
+    - 'img "Premiere thumbnail: Prefill vs Decode explained in 60 seconds"'
+    - generic: 1:01
+    - generic: Prefill vs Decode explained in 60 seconds
+    - generic: 程工
+    - generic: 5.5K views • 9 months ago
+  - link "Prefill vs Decode":
+    - /url: https://www.youtube.com/watch?v=-uSWCo11x0Q
+    - 'img "Premiere thumbnail: Prefill vs Decode"'
+    - generic: 3:42
+    - generic: Prefill vs Decode
+    - generic: SambaNova
+    - generic: 1.8K views • 3 months ago
+  - 'link "LLM Inference Explained: Prefill vs Decode and Why Latency Matters"':
+    - /url: https://www.youtube.com/watch?v=HRKFa8LIAQg
+    - 'img "Premiere thumbnail: LLM Inference Explained: Prefill vs Decode and Why Latency Matters"'
+    - generic: 14:32
+    - generic: "LLM Inference Explained: Prefill vs Decode and Why Latency Matters"
+    - generic: Ready Tensor
+    - generic: 5.5K views • 9 months ago

@@ -1,0 +1,661 @@
+Browser tab: 643167695, Title: "agentic rag shorts - YouTube", URL: "https://www.youtube.com/results?search_query=agentic+rag+shorts".
+0 AXWebArea agentic rag shorts - YouTube, URL: youtube.com/results?search_query=agentic+rag+shorts
+	1 container
+		2 container content
+			3 container masthead
+				4 container container
+					5 container start
+						6 container guide-button
+							7 checkbox Description: Guide, Value: 1, ID: button
+						8 container logo
+							9 link Description: YouTube Home, Value: youtube.com/, ID: logo
+							10 text IN
+						11 container
+							12 button Skip navigation
+								13 text Skip navigation
+					14 container center
+						15 container
+							16 combo box (expanded, settable) Value: agentic rag shorts, Secondary Actions: Collapse
+							17 button Clear search query
+							18 button Search
+						19 container
+							20 button Search with your voice
+							21 container tooltip
+					22 container buttons
+						23 container
+							24 button Create
+								443 text Create
+						25 container
+							444 container icon
+								445 button Description: Notifications, ID: button
+							446 container tooltip
+						27 container
+							28 pop up button Description: Account menu, ID: avatar-btn
+								447 image Description: Avatar image, ID: img
+			448 container guide
+				449 container guide-wrapper
+					450 container guide-renderer
+						451 container sections
+							452 container items
+								453 container
+									454 link Description: Home, Value: youtube.com/, ID: endpoint
+								455 container
+									456 link Description: Shorts, ID: endpoint
+										457 link Shorts
+											458 text Shorts
+							459 container items
+								460 container header-entry
+									461 link Description: Subscriptions, Value: youtube.com/feed/subscriptions, ID: endpoint
+								462 container
+									463 link Description: How To Guys. Live streaming., Value: youtube.com/@HowToGuys, ID: endpoint
+								464 container
+									465 link Description: Whack. New content available., Value: youtube.com/@freishia, ID: endpoint
+								466 container
+									467 link Description: Jon Rettinger. New content available., Value: youtube.com/@jon4lakers, ID: endpoint
+								468 container
+									469 link Description: Yoga Practice Videos - Yoga Vidya. New content available., Value: youtube.com/@YogaVidyaEnglish, ID: endpoint
+								470 container
+									471 link Description: Chibi Reviews. New content available., Value: youtube.com/@ChibiReviews, ID: endpoint
+								472 container
+									473 link Description: NoCopyrightSounds. New content available., Value: youtube.com/@NoCopyrightSounds, ID: endpoint
+								474 container
+									475 link Description: Learn English | Let's Talk - Free English Lessons. New content available., Value: youtube.com/@letstalk, ID: endpoint
+								476 button Show more, ID: expander-item
+									477 link Description: Show more, ID: endpoint
+										478 link Show more
+											479 text Show more
+							480 container items
+								481 container header-entry
+									482 link Description: You, Value: youtube.com/feed/you, ID: endpoint
+								483 container section-items
+									484 container
+										485 link Description: Your channel, Value: youtube.com/@NeerajSSinghButola, ID: endpoint
+									486 container
+										487 link Description: History, Value: youtube.com/feed/history, ID: endpoint
+									488 container
+										489 link Description: Playlists, Value: youtube.com/feed/playlists, ID: endpoint
+									490 container
+										491 link Description: Watch later, Value: youtube.com/playlist?list=WL, ID: endpoint
+									492 container
+										493 link Description: Liked videos, Value: youtube.com/playlist?list=LL, ID: endpoint
+									494 container
+										495 link Description: Your videos, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/content, ID: endpoint
+									496 container downloads-entry
+										497 link Description: Downloads, Value: youtube.com/feed/downloads, ID: endpoint
+									498 button Show more, ID: expander-item
+										499 link Description: Show more, ID: endpoint
+											500 link Show more
+												501 text Show more
+							502 heading Explore, Value: 3
+								503 text Explore
+							504 container items
+								505 container
+									506 link Description: Music, Value: youtube.com/channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ, ID: endpoint
+								507 container
+									508 link Description: Movies & TV, Value: youtube.com/feed/storefront?bp=ogUCKAU%3D, ID: endpoint
+								509 container
+									510 link Description: Hype, Value: youtube.com/feed/hype, ID: endpoint
+								511 button Show more, ID: expander-item
+									512 link Description: Show more, ID: endpoint
+										513 link Show more
+											514 text Show more
+							515 heading More from YouTube, Value: 3
+								516 text More from YouTube
+							517 container items
+								518 container
+									519 link Description: YouTube Premium, Value: youtube.com/premium, ID: endpoint
+								520 container
+									521 link Description: YouTube Music, Value: music.youtube.com/, ID: endpoint
+								522 container
+									523 link Description: YouTube Kids, Value: youtubekids.com/?source=youtube_web, ID: endpoint
+							524 container
+								525 link Description: Report history, Value: youtube.com/reporthistory, ID: endpoint
+						526 container footer
+							527 container guide-links-primary
+								528 link Description: About, Value: youtube.com/about/
+								529 link Description: Press, Value: youtube.com/about/press/
+								530 link Description: Copyright, Value: youtube.com/about/copyright/
+								531 link Description: Contact us, Value: youtube.com/t/contact_us/
+								532 link Description: Creators, Value: youtube.com/creators/
+								533 link Description: Advertise, Value: youtube.com/ads/
+								534 link Description: Developers, Value: developers.google.com/youtube
+							535 container guide-links-secondary
+								536 link Description: Terms, Value: youtube.com/t/terms
+								537 link Description: Privacy, Value: youtube.com/t/privacy
+								538 link Description: Policy & Safety, Value: youtube.com/about/policies/
+								539 link Description: How YouTube works, Value: youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26utm_medium%3DLeftNav%26utm_campaign%3Dytgen
+								540 link Description: Test new features, Value: youtube.com/new
+							541 text © 2026 Google LLC
+			29 container
+				30 container container
+					31 container header
+						32 tab group chips
+							33 tab (selected, settable, boolean) All, Value: 1
+All
+							34 tab (selectable, settable, boolean) Shorts, Value: 0
+Shorts
+							35 tab (selectable, settable, boolean) Unwatched, Value: 0
+Unwatched
+							36 tab (selectable, settable, boolean) Videos, Value: 0
+Videos
+							37 tab (selectable, settable, boolean) Recently uploaded, Value: 0
+Recently uploaded
+							38 tab (selectable, settable, boolean) Live, Value: 0
+Live
+						39 container
+							40 button Search filters
+								41 text Filters
+							42 container tooltip
+					43 container primary
+						44 container contents
+							45 container
+								46 heading Shorts, Value: 2
+									47 text Shorts
+								48 container
+									49 heading Agentic RAG vs RAGs, Value: 3
+										50 link Description: Agentic RAG vs RAGs, Value: youtube.com/shorts/4jYZg6pkXyc
+									51 text 829K views
+									52 button More actions
+								53 container
+									54 heading How Agentic RAG works? RAG vs Agentic RAG in 1 minute, Value: 3
+										55 link Description: How Agentic RAG works? RAG vs Agentic RAG in 1 minute, Value: youtube.com/shorts/aruhqMGv5RI
+									56 text 27K views
+									57 button More actions
+								58 container
+									59 heading RAG vs Agentic RAG in 60 Seconds, Value: 3
+										60 link Description: RAG vs Agentic RAG in 60 Seconds, Value: youtube.com/shorts/wQ1X5bIwKMA
+									61 text 855 views
+									62 button More actions
+								63 container
+									64 heading RAG vs Agentic RAG vs AI Memory Explained 🧠 #shorts #coding #ai, Value: 3
+										65 link Description: RAG vs Agentic RAG vs AI Memory Explained 🧠 #shorts #coding #ai, Value: youtube.com/shorts/OTw3aL4pC7w
+									66 text 4.5K views
+									67 button More actions
+								68 container
+									69 heading RAG vs Agentic Search #rag #ai #agentic #search #explained #tech, Value: 3
+										70 link Description: RAG vs Agentic Search #rag #ai #agentic #search #explained #tech, Value: youtube.com/shorts/VjF0RrpO-5Q
+									71 text 2.7K views
+									72 button More actions
+							73 container
+								74 container dismissible
+									75 container
+										76 container meta
+											77 container title-wrapper
+												78 heading Agentic RAG Simply Explained 6 minutes, 27 seconds, Value: 3
+													79 link Description: Agentic RAG Simply Explained 6 minutes, 27 seconds, Value: youtube.com/watch?v=KurGnK76-EU&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												542 container menu
+													543 container button
+														544 button Description: Action menu, ID: button
+											80 container metadata-line
+												81 text 89K • 1y ago
+										82 container channel-info
+											83 link Description: Go to channel codebasics, Value: youtube.com/@codebasics, ID: channel-thumbnail
+											84 container channel-name
+												85 link Description: codebasics, Value: youtube.com/@codebasics
+												86 image Verified
+										87 text RAV vs  Agentic RAG . In this video, we will understand what is  Agentic RAG . We will also understand what is  RAG  and then ...
+										88 container tooltip
+										89 container header
+											90 container left-section
+												91 container prominent-collapsed-label
+													92 text Summary
+												93 button ID: collapsed-title, Codebasics explores the shift from traditional Retrieval-Augmented Generation to agentic RAG by demonstrating a car insurance company scenario. The video covers how AI agents autonomously select tools, reason through tasks, and manage multi-turn interactions to provide accurate, context-aware answers compared to rigid coding approaches.
+											94 container
+												95 button More
+							96 container
+								97 container dismissible
+									98 container
+										99 container meta
+											100 container title-wrapper
+												101 heading Agentic RAG Masterclass: This Changes the Game 28 minutes, Value: 3
+													102 link Description: Agentic RAG Masterclass: This Changes the Game 28 minutes, Value: youtube.com/watch?v=a8ngaK6pN_o&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz0gcJCUcMAYcqIYzv, ID: video-title
+												545 container menu
+													546 container button
+														547 button Description: Action menu, ID: button
+											103 container metadata-line
+												104 text 18K • 3d ago
+										105 container channel-info
+											106 link Description: Go to channel Aishwarya Srinivasan, Value: youtube.com/@aishwaryasrinivasan, ID: channel-thumbnail
+											107 container channel-name
+												108 link Description: Aishwarya Srinivasan, Value: youtube.com/@aishwaryasrinivasan
+												109 image Verified
+										110 text Learn how  agentic RAG  works, how agents retrieve information, evaluate what they find, and decide what to look for next.
+										111 container tooltip
+										112 container badges
+											113 image New
+											114 image 4K
+										115 container header
+											116 container left-section
+												117 container prominent-label-text
+													118 text 13  chapters
+												119 button ID: collapsed-title, Introduction to Agentic Retrieval | Models, Agents, and Harnesses Explained | The ReAct Pattern and Reflection | Agent Harness and System Boundaries | Traditional RAG Foundations | Chunking Strategies and Vector Search | Traditional RAG vs. Agentic RAG Workflows | Query Decomposition, Routing, and Multi-Hop Retrieval | Step-by-Step Travel Assistant Architecture Demo | Choosing Retrieval Paths: Pinecone and LlamaIndex | Reranking Candidate Chunks with Jev | Permissions, Verification, and Stopping Conditions | When to Use a Simple Pipeline vs. an Agent
+											120 container
+												121 button More
+							122 container
+								123 container dismissible
+									124 container
+										125 container meta
+											126 container title-wrapper
+												127 heading What is Agentic RAG? 5 minutes, 42 seconds, Value: 3
+													128 link Description: What is Agentic RAG? 5 minutes, 42 seconds, Value: youtube.com/watch?v=0z9_MhcYvcY&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												548 container menu
+													549 container button
+														550 button Description: Action menu, ID: button
+											129 container metadata-line
+												130 text 359K • 1y ago
+										131 container channel-info
+											132 link Description: Go to channel IBM Technology, Value: youtube.com/@IBMTechnology, ID: channel-thumbnail
+											133 container channel-name
+												134 link Description: IBM Technology, Value: youtube.com/@IBMTechnology
+												135 image Verified
+										136 text Want to learn more about AI agents and assistants? Register for Virtual Agents Day here → https://ibm.biz/BdaAVa Download the ...
+										137 container tooltip
+										138 image Closed captions
+										139 container header
+											140 container left-section
+												141 container prominent-collapsed-label
+													142 text Summary
+												143 button ID: collapsed-title, David Levy explains how this advanced pipeline uses large language models to actively decide which data sources to query. By routing user questions to specific vector databases for internal or general knowledge, the system enhances response accuracy and relevance.
+											144 container
+												145 button More
+							146 container
+								147 heading Shorts, Value: 2
+									148 text Shorts
+								149 container
+									150 heading Standard RAG vs Agentic RAG #ai #aiagents #rag #agenticrag #machinelearning #generativeai #shorts, Value: 3
+										151 link Description: Standard RAG vs Agentic RAG #ai #aiagents #rag #agenticrag #machinelearning #generativeai #shorts, Value: youtube.com/shorts/A6wM4wH83jE
+									152 text 1K views
+									153 button More actions
+								154 container
+									155 heading When do we need Agentic RAG? AI System Design Interview Question, Value: 3
+										156 link Description: When do we need Agentic RAG? AI System Design Interview Question, Value: youtube.com/shorts/UWFDBxiBR4Y
+									157 text 13K views
+									158 button More actions
+								159 container
+									160 heading How Agentic RAG Thinks in Loops, Value: 3
+										161 link Description: How Agentic RAG Thinks in Loops, Value: youtube.com/shorts/KLUHe-Cvkrk
+									162 text 7 views
+									163 button More actions
+								164 container
+									165 heading What is Agentic RAG? #agenticrag #artificialintelligence, Value: 3
+										166 link Description: What is Agentic RAG? #agenticrag #artificialintelligence, Value: youtube.com/shorts/W0L_hgU-DaM
+									167 text 2.2K views
+									168 button More actions
+								169 container
+									170 heading AI Agents vs LLMs vs RAG vs Agentic AI: Key Differences Explained | #Shorts | #Simplilearn, Value: 3
+										171 link Description: AI Agents vs LLMs vs RAG vs Agentic AI: Key Differences Explained | #Shorts | #Simplilearn, Value: youtube.com/shorts/gWMQNzUIJw0
+									172 text 21K views
+									173 button More actions
+								174 container
+									175 heading This RAG Bot Checks Its Own Search 🤖 Agentic RAG Explained #Shorts, Value: 3
+										176 link Description: This RAG Bot Checks Its Own Search 🤖 Agentic RAG Explained #Shorts, Value: youtube.com/shorts/3oajqnz4x1A
+									177 text 48 views
+									178 button More actions
+								179 container
+									180 heading Agentic Rag#shorts#coding#ai#programming#computer#python#hacker#hack#tech #agentic#generativeai#tech, Value: 3
+										181 link Description: Agentic Rag#shorts#coding#ai#programming#computer#python#hacker#hack#tech #agentic#generativeai#tech, Value: youtube.com/shorts/TORAyV3oL8E
+									182 text 8.2K views
+									183 button More actions
+								184 container
+									185 heading What is Retrieval Augmented Generation (RAG) ? Simplified Explanation, Value: 3
+										186 link Description: What is Retrieval Augmented Generation (RAG) ? Simplified Explanation, Value: youtube.com/shorts/CbAQUqnrDcA
+									187 text 838K views
+									188 button More actions
+								189 container
+									190 heading How Does Agentic RAG Actually Work?, Value: 3
+										191 link Description: How Does Agentic RAG Actually Work?, Value: youtube.com/shorts/Yt6-dWXDjUc
+									192 text 216 views
+									193 button More actions
+								194 container
+									195 heading The easiest way to understand RAG 🧠 #tech #shorts, Value: 3
+										196 link Description: The easiest way to understand RAG 🧠 #tech #shorts, Value: youtube.com/shorts/p0MrtuM038o
+									197 text 196 views
+									198 button More actions
+								199 button Show more
+									200 text Show more
+							201 container
+								202 container dismissible
+									203 container
+										204 container meta
+											205 container title-wrapper
+												206 heading What Is Agentic RAG? 14 minutes, 50 seconds, Value: 3
+													207 link Description: What Is Agentic RAG? 14 minutes, 50 seconds, Value: youtube.com/watch?v=HodCjnGv8Ag&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												551 container menu
+													552 container button
+														553 button Description: Action menu, ID: button
+											208 container metadata-line
+												209 text 207K • 1y ago
+										210 container channel-info
+											211 link Description: Go to channel Krish Naik, Value: youtube.com/@krishnaik06, ID: channel-thumbnail
+											212 container channel-name
+												213 link Description: Krish Naik, Value: youtube.com/@krishnaik06
+												214 image Verified
+										215 text In this video we will be discuss the basic differences between trditional  RAG  vs  agentic rag Agentic RAG  combines the structured ...
+										216 container tooltip
+										217 container header
+											218 container left-section
+												219 container prominent-collapsed-label
+													220 text Summary
+												221 button ID: collapsed-title, Krish Naik explores the differences between traditional retrieval-augmented generation systems and agentic RAG by walking through diagrams and code examples. The video demonstrates how AI agents can dynamically route queries to multiple specialized vector databases to improve context accuracy.
+											222 container
+												223 button More
+							224 container
+								225 container dismissible
+									226 container
+										227 container meta
+											228 container title-wrapper
+												229 heading What is RAG ? | Completely Explained in 15 Minutes 17 minutes, Value: 3
+													230 link Description: What is RAG ? | Completely Explained in 15 Minutes 17 minutes, Value: youtube.com/watch?v=Ty8gcCKuwNI&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												554 container menu
+													555 container button
+														556 button Description: Action menu, ID: button
+											231 container metadata-line
+												232 text 1.1M • 5mo ago
+										233 container channel-info
+											234 link Description: Go to channel Apna College, Value: youtube.com/@ApnaCollegeOfficial, ID: channel-thumbnail
+											235 container channel-name
+												236 link Description: Apna College, Value: youtube.com/@ApnaCollegeOfficial
+												237 image Verified
+										238 text Get Placement Ready & learn from the best No.1 Online Tech Placement Batches : https://linktr.ee/apnacollege.in 10  RAG  ...
+										239 container tooltip
+										240 container header
+											241 container left-section
+												242 container prominent-label-text
+													243 text 5  chapters
+												244 button ID: collapsed-title, RAG Explained | RAG Benefits over Traditional LLM | Complete RAG Pipeline | Tech Implementation Pillars | RAG Architecture & Use cases
+											245 container
+												246 button More
+							247 container
+								248 container dismissible
+									249 container
+										250 container meta
+											251 container title-wrapper
+												252 heading Value: 3, How agentic AI sealing your mental and physical activity #shortsfeed #ai by Aditya Gautam 1,866,240 views 1mo ago 1 minute, 13 seconds - play Short
+													253 link Value: youtube.com/shorts/ZuX-kKVN9oU, ID: video-title, Description: How agentic AI sealing your mental and physical activity #shortsfeed #ai by Aditya Gautam 1,866,240 views 1mo ago 1 minute, 13 seconds - play Short
+												557 container menu
+													558 container button
+														559 button Description: Action menu, ID: button
+											254 container metadata-line
+												255 text 1.8M • 1mo ago
+										256 container channel-info
+											257 link Description: Go to channel Aditya Gautam, Value: youtube.com/@Awareurself, ID: channel-thumbnail
+											258 container channel-name
+												259 link Description: Aditya Gautam, Value: youtube.com/@Awareurself
+												260 image Verified
+										261 text Agentic  Ai vs generative AI HOW  agentic  ai works Chat got gemini vs  agentic  ai  Shorts  viral Trending news #shortsfeed #agenticai ...
+										262 container tooltip
+										263 container badges
+											264 image 1 product
+											265 image Earns commission
+							266 container
+								267 container dismissible
+									268 container
+										269 container meta
+											270 container title-wrapper
+												271 heading RAG Explained For Beginners 10 minutes, 9 seconds, Value: 3
+													272 link Description: RAG Explained For Beginners 10 minutes, 9 seconds, Value: youtube.com/watch?v=_HQ2H_0Ayy0&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												560 container menu
+													561 container button
+														562 button Description: Action menu, ID: button
+											273 container metadata-line
+												274 text 854K • 1y ago
+										275 container channel-info
+											276 link Description: Go to channel KodeKloud, Value: youtube.com/@KodeKloud, ID: channel-thumbnail
+											277 container channel-name
+												278 link Description: KodeKloud, Value: youtube.com/@KodeKloud
+												279 image Verified
+										280 text Try  RAG  Hands-On Labs for Free - https://kode.wiki/4oANO8s Learn how  RAG  (Retrieval Augmented Generation) solves the ...
+										281 container tooltip
+										282 container header
+											283 container left-section
+												284 container prominent-label-text
+													285 text 15  chapters
+												286 button ID: collapsed-title, Introduction to RAG | Why Traditional Search Methods Don't Work | The RAG Method Explained | Step 1: Retrieval Process | Step 2: Augmentation Explained | Step 3: Generation Process | Strategies for RAG Calibration | Practical Lab Demo Introduction | Demo - Set up Development Environment | Demo - Initialize Vector Database | Demo - Chunking Strategy and Embedding | Demo - Feed AI Brain | Demo - Semantic Search | Demo - Launch a Simple Web Interface | Conclusion & Free Lab Access
+											287 container
+												288 button More
+							289 container
+								290 container dismissible
+									291 container
+										292 container meta
+											293 container title-wrapper
+												294 heading RAG vs Agentic AI: How LLMs Connect Data for Smarter AI 10 minutes, 1 second, Value: 3
+													295 link Description: RAG vs Agentic AI: How LLMs Connect Data for Smarter AI 10 minutes, 1 second, Value: youtube.com/watch?v=fB2JQXEH_94&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												563 container menu
+													564 container button
+														565 button Description: Action menu, ID: button
+											296 container metadata-line
+												297 text 194K • 10mo ago
+										298 container channel-info
+											299 link Description: Go to channel IBM Technology, Value: youtube.com/@IBMTechnology, ID: channel-thumbnail
+											300 container channel-name
+												301 link Description: IBM Technology, Value: youtube.com/@IBMTechnology
+												302 image Verified
+										303 text Ready to become a certified watsonx AI Assistant Engineer? Register now and use code IBMTechYT20 for 20% off of your exam ...
+										304 container tooltip
+										305 image Closed captions
+										306 container header
+											307 container left-section
+												308 container prominent-collapsed-label
+													309 text Summary
+												310 button ID: collapsed-title, IBM Technology explores how agentic AI workflows autonomously manage tasks like coding and support requests. Learn how to optimize data ingestion and retrieval techniques to improve accuracy and reduce costs when connecting LLMs to external information.
+											311 container
+												312 button More
+							313 container
+								314 container dismissible
+									315 container
+										316 container meta
+											317 container title-wrapper
+												318 heading What is Retrieval-Augmented Generation (RAG)? 6 minutes, 36 seconds, Value: 3
+													319 link Description: What is Retrieval-Augmented Generation (RAG)? 6 minutes, 36 seconds, Value: youtube.com/watch?v=T-D1OfcDW1M&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												566 container menu
+													567 container button
+														568 button Description: Action menu, ID: button
+											320 container metadata-line
+												321 text 2M • 3y ago
+										322 container channel-info
+											323 link Description: Go to channel IBM Technology, Value: youtube.com/@IBMTechnology, ID: channel-thumbnail
+											324 container channel-name
+												325 link Description: IBM Technology, Value: youtube.com/@IBMTechnology
+												326 image Verified
+										327 text Ready to become a certified GenAI engineer? Register now and use code IBMTechYT20 for 20% off of your exam ...
+										328 container tooltip
+										329 image Closed captions
+										330 container header
+											331 container left-section
+												332 container prominent-label-text
+													333 text 6  chapters
+												334 button Introduction | What is RAG | An anecdote | Two problems | Large language models | How does RAG help, ID: collapsed-title
+											335 container
+												336 button More
+							337 container
+								338 container dismissible
+									339 container
+										340 container meta
+											341 container title-wrapper
+												342 heading Complete RAG Crash Course With Langchain In 2 Hours 2 hours, 8 minutes, Value: 3
+													343 link Description: Complete RAG Crash Course With Langchain In 2 Hours 2 hours, 8 minutes, Value: youtube.com/watch?v=o126p1QN_RI&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												569 container menu
+													570 container button
+														571 button Description: Action menu, ID: button
+											344 container metadata-line
+												345 text 690K • 1y ago
+										346 container channel-info
+											347 link Description: Go to channel Krish Naik, Value: youtube.com/@krishnaik06, ID: channel-thumbnail
+											348 container channel-name
+												349 link Description: Krish Naik, Value: youtube.com/@krishnaik06
+												350 image Verified
+										351 text github: https://github.com/krishnaik06/ RAG -Tutorials Retrieval-Augmented Generation ( RAG ) is the process of optimizing the ...
+										352 container tooltip
+										353 container header
+											354 container left-section
+												355 container prominent-collapsed-label
+													356 text Summary
+												357 button ID: collapsed-title, Krish Naik demonstrates how to build a Retrieval Augmented Generation application from scratch using LangChain. The crash course covers data ingestion, parsing, embedding models, and vector database storage to optimize LLM outputs and reduce hallucinations.
+											358 container
+												359 button More
+							360 container
+								361 container dismissible
+									362 container
+										363 container meta
+											364 container title-wrapper
+												365 heading Don't learn AI Agents without Learning these Fundamentals 56 minutes, Value: 3
+													366 link Description: Don't learn AI Agents without Learning these Fundamentals 56 minutes, Value: youtube.com/watch?v=ZaPbP9DwBOE&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												572 container menu
+													573 container button
+														574 button Description: Action menu, ID: button
+											367 container metadata-line
+												368 text 1.3M • 11mo ago
+										369 container channel-info
+											370 link Description: Go to channel KodeKloud, Value: youtube.com/@KodeKloud, ID: channel-thumbnail
+											371 container channel-name
+												372 link Description: KodeKloud, Value: youtube.com/@KodeKloud
+												373 image Verified
+										374 text AI Agents Labs for Free: https://kode.wiki/3Wh4DZ6 Learn everything about AI agents from scratch in this comprehensive tutorial.
+										375 container tooltip
+										376 container badges
+											377 image Beginner
+											378 image Overview
+										379 container header
+											380 container left-section
+												381 container prominent-label-text
+													382 text 17  chapters
+												383 button ID: collapsed-title, Introduction to AI Agents | How LLMs work in real time? | Embeddings & Vector Representations | How LangChain works? | Practice Labs - Your First AI API Call | Practice Labs - LangChain | Prompt Engineering Techniques | Practice Labs - Master Prompt Engineering | Vector Databases Deep Dive | Practice Labs - Build Semantic Search Engine | RAG (Retrieval Augmented Generation) | Practice Labs - RAG Implementation | LangGraph for AI Workflows | Practice Labs - Build Stateful AI Workflow | Model Context Protocol (MCP) | Practice Labs - Advanced MCP Concepts | Conclusion
+											384 container
+												385 button More
+							386 container
+								575 container dismissible
+									576 container
+										577 container meta
+											578 container title-wrapper
+												579 heading Value: 3, What is Agentic RAG? | Agentic RAG Explained | Step-by-Step Workflow of Agentic RAG | Edureka 17 minutes
+													580 link Help: What is Agentic RAG? | Agentic RAG Explained | Step-by-Step Workflow of Agentic RAG | Edureka, Value: youtube.com/watch?v=KEeolG9JlC4&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title, Description: What is Agentic RAG? | Agentic RAG Explained | Step-by-Step Workflow of Agentic RAG | Edureka 17 minutes
+												581 container menu
+													582 container button
+														583 button Description: Action menu, ID: button
+											584 container metadata-line
+												585 text 4.4K • 10mo ago
+										586 container channel-info
+											587 link Description: Go to channel edureka!, Value: youtube.com/@edurekaIN, ID: channel-thumbnail
+											588 container channel-name
+												589 link Description: edureka!, Value: youtube.com/@edurekaIN
+												590 image Verified
+										591 text Agentic  AI Certification Training Course: https://www.edureka.co/ agentic -ai-training-course Integrated MS+PGP Program in ...
+										592 container tooltip
+										593 container header
+											594 container left-section
+												595 container prominent-collapsed-label
+													596 text Summary
+												597 button ID: collapsed-title, Edureka explores the transition from traditional retrieval systems to autonomous agents that plan, retrieve, validate, and generate responses. Discover how tools like LangChain and function-calling LLMs are implemented across industries such as finance and healthcare to automate complex, multi-step workflows.
+											598 container
+												599 button More
+							397 container
+								600 container dismissible
+									601 container
+										602 container meta
+											603 container title-wrapper
+												604 heading Building Agentic RAG From Scratch in Pure Python 27 minutes, Value: 3
+													605 link Description: Building Agentic RAG From Scratch in Pure Python 27 minutes, Value: youtube.com/watch?v=RxwjoegpI98&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												606 container menu
+													607 container button
+														608 button Description: Action menu, ID: button
+											609 container metadata-line
+												610 text 39K • 5mo ago
+										611 container channel-info
+											612 link Description: Go to channel Dave Ebbelaar, Value: youtube.com/@daveebbelaar, ID: channel-thumbnail
+											613 container channel-name
+												614 link Description: Dave Ebbelaar, Value: youtube.com/@daveebbelaar
+												615 image Verified
+										616 text Want to start freelancing? Let me help: https://go.datalumina.com/HbJnpc8 Want to learn real AI Engineering? Go here: ...
+										617 container tooltip
+										618 image 4K
+										619 container header
+											620 container left-section
+												621 container prominent-label-text
+													622 text 11  chapters
+												623 button ID: collapsed-title, Introduction to Agentic RAG | Semantic vs. Agentic RAG | Tool Definitions and Setup | Listing Files | Searching for Patterns | Reading Files | Building the Agent | Debugging the Agent | Structured Output | Production Considerations | Conclusion and Next Steps
+											624 container
+												625 button More
+							408 container
+								626 container dismissible
+									627 container
+										628 container meta
+											629 container title-wrapper
+												630 heading AI Agents, Clearly Explained 10 minutes, 9 seconds, Value: 3
+													631 link Description: AI Agents, Clearly Explained 10 minutes, 9 seconds, Value: youtube.com/watch?v=FwOTs4UxQS4&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												632 container menu
+													633 container button
+														634 button Description: Action menu, ID: button
+											635 container metadata-line
+												636 text 5.4M • 1y ago
+										637 container channel-info
+											638 link Description: Go to channel Jeff Su, Value: youtube.com/@JeffSu, ID: channel-thumbnail
+											639 container channel-name
+												640 link Description: Jeff Su, Value: youtube.com/@JeffSu
+												641 image Verified
+										642 text My AI Toolkit: https://academy.jeffsu.org/ai-toolkit?utm_source=youtube&utm_medium=video&utm_campaign=177 Understanding ...
+										643 container tooltip
+										644 image 4K
+										645 container header
+											646 container left-section
+												647 container prominent-label-text
+													648 text 6  chapters
+												649 button ID: collapsed-title, AI vs. AI Agents | Level 1: LLMs | Level 2: AI Workflows | Level 3: AI Agents | Real-world Example | Summary
+											650 container
+												651 button More
+							419 container
+								652 container dismissible
+									653 container
+										654 container meta
+											655 container title-wrapper
+												656 heading RAG Explained in 12 Minutes 12 minutes, 6 seconds, Value: 3
+													657 link Description: RAG Explained in 12 Minutes 12 minutes, 6 seconds, Value: youtube.com/watch?v=v0ynfDPpe4E&t=416s&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												658 container menu
+													659 container button
+														660 button Description: Action menu, ID: button
+											661 container metadata-line
+												662 text 780K • 6mo ago
+										663 container channel-info
+											664 link Description: Go to channel Aishwarya Srinivasan, Value: youtube.com/@aishwaryasrinivasan, ID: channel-thumbnail
+											665 container channel-name
+												666 link Description: Aishwarya Srinivasan, Value: youtube.com/@aishwaryasrinivasan
+												667 image Verified
+										668 text If you've been wondering what  RAG  (Retrieval-Augmented Generation) is and why everyone in AI is talking about it, this video is ...
+										669 container tooltip
+										670 image 4K
+										671 container header
+											672 container left-section
+												673 text Matching chapter
+												674 button 6:56 ... Branched, HyDE, Agentic, Graph RAG, and more!), ID: collapsed-title
+													675 text 6:56 ... Branched, HyDE,  Agentic , Graph  RAG , and more!)
+											676 container
+												677 button More
+							430 container
+								678 container dismissible
+									679 container
+										680 container meta
+											681 container title-wrapper
+												682 heading Introduction To Undertsanding RAG(Retrieval-Augmented Generation) 20 minutes, Value: 3
+													683 link Description: Introduction To Undertsanding RAG(Retrieval-Augmented Generation) 20 minutes, Value: youtube.com/watch?v=fZM3oX4xEyg&pp=ygUSYWdlbnRpYyByYWcgc2hvcnRz, ID: video-title
+												684 container menu
+													685 container button
+														686 button Description: Action menu, ID: button
+											687 container metadata-line
+												688 text 480K • 1y ago
+										689 container channel-info
+											690 link Description: Go to channel Krish Naik, Value: youtube.com/@krishnaik06, ID: channel-thumbnail
+											691 container channel-name
+												692 link Description: Krish Naik, Value: youtube.com/@krishnaik06
+												693 image Verified
+										694 text Retrieval-Augmented Generation ( RAG ) is the process of optimizing the output of a large language model, so it references an ...
+										695 container tooltip
+										696 container header
+											697 container left-section
+												698 container prominent-collapsed-label
+													699 text Summary
+												700 button ID: collapsed-title, Krish Naik explores the challenges of using LLMs alone, such as hallucination and lack of real-time data. The video covers how to implement a data ingestion pipeline to connect external knowledge bases, enabling more accurate and context-aware AI applications without retraining models.
+											701 container
+												702 button More
+		441 container media-container
+			442 link Value: …, ID: media-container-link
+
+The focused UI element is 7 checkbox Description: Guide, Value: 1, ID: button

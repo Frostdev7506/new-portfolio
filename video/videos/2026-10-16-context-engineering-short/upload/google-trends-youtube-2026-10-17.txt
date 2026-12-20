@@ -1,0 +1,633 @@
+- banner:
+  - button:
+    - generic "Open menu":
+  - link:
+    - /url: /trends?geo=&hl=en-US
+  - link "Home":
+    - /url: /trends/?geo=&hl=en-US
+    - text: Home
+  - link "Explore":
+    - /url: /trends/explore?geo=&hl=en-US
+    - text: Explore
+  - link "Trending Now":
+    - /url: /trends/trendingsearches/daily?geo=&hl=en-US
+    - text: Trending Now
+  - button "Share":
+    - generic: share
+  - button "feedback":
+    - generic: feedback
+  - button "Google apps":
+  - 'button "Google Account: Neeraj Butola (neerajbutola8910@gmail.com), Google membership"':
+  - generic: info
+  - generic: Try the new experience!
+  - generic: Explore search trends with Gemini. A quick and easy way to find search terms and discover trends.
+  - link "Go to new Explore":
+    - /url: /explore
+  - button "Dismiss":
+    - generic: close_24px
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": context engineering
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": prompt engineering
+  - status
+  - button:
+  - generic: Search term
+  - generic: •
+  - listbox:
+    - searchbox "Add a search term": LLM context
+  - status
+  - button:
+  - generic: Search term
+  - button "Add a search term for comparison":
+    - generic: Add comparison
+  - button "Worldwide":
+    - generic: Worldwide
+    - generic: ▼
+  - 'listbox "Select time period: Past 12 months"':
+    - generic: Past 12 months
+    - generic: ▼
+  - button "All categories":
+    - generic: All categories
+    - generic: ▼
+  - 'listbox "Select stories location: YouTube Search"':
+    - generic: YouTube Search
+    - generic: ▼
+  - generic "context engineering":
+    - generic: context engineering
+  - generic "prompt engineering":
+    - generic: prompt engineering
+  - generic "LLM context":
+    - generic: LLM context
+  - generic: Worldwide, Past 12 months , YouTube Search
+- text: Interest over time
+- button "help_outline":
+  - generic: help_outline
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "A chart.":
+  - img "A chart.":
+    - generic: Average
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x1 context engineering prompt engineering LLM context":
+          - columnheader "x1"
+          - columnheader "context engineering"
+          - columnheader "prompt engineering"
+          - columnheader "LLM context"
+      - rowgroup:
+        - row "Average 5 65 1":
+          - cell "Average"
+          - cell "5"
+          - cell "65"
+          - cell "1"
+- generic "A chart.":
+  - img "A chart.":
+    - generic: ‪Oct 12, 2025‬
+    - generic: ‪Feb 22, 2026‬
+    - generic: ‪Jul 5, 2026‬
+    - generic: "25"
+    - generic: "50"
+    - generic: "75"
+    - generic: "100"
+  - generic "A tabular representation of the data in the chart.":
+    - table:
+      - rowgroup:
+        - row "x y1 y2 y3":
+          - columnheader "x"
+          - columnheader "y1"
+          - columnheader "y2"
+          - columnheader "y3"
+      - rowgroup:
+        - row "‪Oct 12, 2025‬ 6 57 0":
+          - cell "‪Oct 12, 2025‬"
+          - cell "6"
+          - cell "57"
+          - cell "0"
+        - row "‪Oct 19, 2025‬ 4 54 0":
+          - cell "‪Oct 19, 2025‬"
+          - cell "4"
+          - cell "54"
+          - cell "0"
+        - row "‪Oct 26, 2025‬ 5 58 0":
+          - cell "‪Oct 26, 2025‬"
+          - cell "5"
+          - cell "58"
+          - cell "0"
+        - row "‪Nov 2, 2025‬ 5 57 0":
+          - cell "‪Nov 2, 2025‬"
+          - cell "5"
+          - cell "57"
+          - cell "0"
+        - row "‪Nov 9, 2025‬ 5 56 0":
+          - cell "‪Nov 9, 2025‬"
+          - cell "5"
+          - cell "56"
+          - cell "0"
+        - row "‪Nov 16, 2025‬ 4 51 0":
+          - cell "‪Nov 16, 2025‬"
+          - cell "4"
+          - cell "51"
+          - cell "0"
+        - row "‪Nov 23, 2025‬ 4 53 1":
+          - cell "‪Nov 23, 2025‬"
+          - cell "4"
+          - cell "53"
+          - cell "1"
+        - row "‪Nov 30, 2025‬ 5 64 1":
+          - cell "‪Nov 30, 2025‬"
+          - cell "5"
+          - cell "64"
+          - cell "1"
+        - row "‪Dec 7, 2025‬ 4 56 0":
+          - cell "‪Dec 7, 2025‬"
+          - cell "4"
+          - cell "56"
+          - cell "0"
+        - row "‪Dec 14, 2025‬ 4 55 0":
+          - cell "‪Dec 14, 2025‬"
+          - cell "4"
+          - cell "55"
+          - cell "0"
+        - row "‪Dec 21, 2025‬ 3 50 0":
+          - cell "‪Dec 21, 2025‬"
+          - cell "3"
+          - cell "50"
+          - cell "0"
+        - row "‪Dec 28, 2025‬ 4 52 0":
+          - cell "‪Dec 28, 2025‬"
+          - cell "4"
+          - cell "52"
+          - cell "0"
+        - row "‪Jan 4, 2026‬ 4 61 0":
+          - cell "‪Jan 4, 2026‬"
+          - cell "4"
+          - cell "61"
+          - cell "0"
+        - row "‪Jan 11, 2026‬ 5 72 0":
+          - cell "‪Jan 11, 2026‬"
+          - cell "5"
+          - cell "72"
+          - cell "0"
+        - row "‪Jan 18, 2026‬ 5 71 0":
+          - cell "‪Jan 18, 2026‬"
+          - cell "5"
+          - cell "71"
+          - cell "0"
+        - row "‪Jan 25, 2026‬ 4 66 0":
+          - cell "‪Jan 25, 2026‬"
+          - cell "4"
+          - cell "66"
+          - cell "0"
+        - row "‪Feb 1, 2026‬ 4 60 1":
+          - cell "‪Feb 1, 2026‬"
+          - cell "4"
+          - cell "60"
+          - cell "1"
+        - row "‪Feb 8, 2026‬ 4 72 0":
+          - cell "‪Feb 8, 2026‬"
+          - cell "4"
+          - cell "72"
+          - cell "0"
+        - row "‪Feb 15, 2026‬ 3 74 1":
+          - cell "‪Feb 15, 2026‬"
+          - cell "3"
+          - cell "74"
+          - cell "1"
+        - row "‪Feb 22, 2026‬ 5 69 1":
+          - cell "‪Feb 22, 2026‬"
+          - cell "5"
+          - cell "69"
+          - cell "1"
+        - row "‪Mar 1, 2026‬ 5 61 0":
+          - cell "‪Mar 1, 2026‬"
+          - cell "5"
+          - cell "61"
+          - cell "0"
+        - row "‪Mar 8, 2026‬ 5 60 0":
+          - cell "‪Mar 8, 2026‬"
+          - cell "5"
+          - cell "60"
+          - cell "0"
+        - row "‪Mar 15, 2026‬ 4 62 0":
+          - cell "‪Mar 15, 2026‬"
+          - cell "4"
+          - cell "62"
+          - cell "0"
+        - row "‪Mar 22, 2026‬ 4 65 1":
+          - cell "‪Mar 22, 2026‬"
+          - cell "4"
+          - cell "65"
+          - cell "1"
+        - row "‪Mar 29, 2026‬ 6 62 1":
+          - cell "‪Mar 29, 2026‬"
+          - cell "6"
+          - cell "62"
+          - cell "1"
+        - row "‪Apr 5, 2026‬ 4 64 3":
+          - cell "‪Apr 5, 2026‬"
+          - cell "4"
+          - cell "64"
+          - cell "3"
+        - row "‪Apr 12, 2026‬ 6 66 3":
+          - cell "‪Apr 12, 2026‬"
+          - cell "6"
+          - cell "66"
+          - cell "3"
+        - row "‪Apr 19, 2026‬ 6 64 3":
+          - cell "‪Apr 19, 2026‬"
+          - cell "6"
+          - cell "64"
+          - cell "3"
+        - row "‪Apr 26, 2026‬ 5 67 2":
+          - cell "‪Apr 26, 2026‬"
+          - cell "5"
+          - cell "67"
+          - cell "2"
+        - row "‪May 3, 2026‬ 5 70 3":
+          - cell "‪May 3, 2026‬"
+          - cell "5"
+          - cell "70"
+          - cell "3"
+        - row "‪May 10, 2026‬ 5 75 1":
+          - cell "‪May 10, 2026‬"
+          - cell "5"
+          - cell "75"
+          - cell "1"
+        - row "‪May 17, 2026‬ 5 73 2":
+          - cell "‪May 17, 2026‬"
+          - cell "5"
+          - cell "73"
+          - cell "2"
+        - row "‪May 24, 2026‬ 5 67 0":
+          - cell "‪May 24, 2026‬"
+          - cell "5"
+          - cell "67"
+          - cell "0"
+        - row "‪May 31, 2026‬ 5 69 2":
+          - cell "‪May 31, 2026‬"
+          - cell "5"
+          - cell "69"
+          - cell "2"
+        - row "‪Jun 7, 2026‬ 5 70 2":
+          - cell "‪Jun 7, 2026‬"
+          - cell "5"
+          - cell "70"
+          - cell "2"
+        - row "‪Jun 14, 2026‬ 6 72 2":
+          - cell "‪Jun 14, 2026‬"
+          - cell "6"
+          - cell "72"
+          - cell "2"
+        - row "‪Jun 21, 2026‬ 6 66 0":
+          - cell "‪Jun 21, 2026‬"
+          - cell "6"
+          - cell "66"
+          - cell "0"
+        - row "‪Jun 28, 2026‬ 5 69 0":
+          - cell "‪Jun 28, 2026‬"
+          - cell "5"
+          - cell "69"
+          - cell "0"
+        - row "‪Jul 5, 2026‬ 5 69 1":
+          - cell "‪Jul 5, 2026‬"
+          - cell "5"
+          - cell "69"
+          - cell "1"
+        - row "‪Jul 12, 2026‬ 7 69 2":
+          - cell "‪Jul 12, 2026‬"
+          - cell "7"
+          - cell "69"
+          - cell "2"
+        - row "‪Jul 19, 2026‬ 6 71 1":
+          - cell "‪Jul 19, 2026‬"
+          - cell "6"
+          - cell "71"
+          - cell "1"
+        - row "‪Jul 26, 2026‬ 7 74 1":
+          - cell "‪Jul 26, 2026‬"
+          - cell "7"
+          - cell "74"
+          - cell "1"
+        - row "‪Aug 2, 2026‬ 6 72 2":
+          - cell "‪Aug 2, 2026‬"
+          - cell "6"
+          - cell "72"
+          - cell "2"
+        - row "‪Aug 9, 2026‬ 4 67 1":
+          - cell "‪Aug 9, 2026‬"
+          - cell "4"
+          - cell "67"
+          - cell "1"
+        - row "‪Aug 16, 2026‬ 6 62 2":
+          - cell "‪Aug 16, 2026‬"
+          - cell "6"
+          - cell "62"
+          - cell "2"
+        - row "‪Aug 23, 2026‬ 5 61 1":
+          - cell "‪Aug 23, 2026‬"
+          - cell "5"
+          - cell "61"
+          - cell "1"
+        - row "‪Aug 30, 2026‬ 6 64 2":
+          - cell "‪Aug 30, 2026‬"
+          - cell "6"
+          - cell "64"
+          - cell "2"
+        - row "‪Sep 6, 2026‬ 7 67 2":
+          - cell "‪Sep 6, 2026‬"
+          - cell "7"
+          - cell "67"
+          - cell "2"
+        - row "‪Sep 13, 2026‬ 5 62 2":
+          - cell "‪Sep 13, 2026‬"
+          - cell "5"
+          - cell "62"
+          - cell "2"
+        - row "‪Sep 20, 2026‬ 6 74 2":
+          - cell "‪Sep 20, 2026‬"
+          - cell "6"
+          - cell "74"
+          - cell "2"
+        - row "‪Sep 27, 2026‬ 6 100 2":
+          - cell "‪Sep 27, 2026‬"
+          - cell "6"
+          - cell "100"
+          - cell "2"
+        - row "‪Oct 4, 2026‬ 7 73 2":
+          - cell "‪Oct 4, 2026‬"
+          - cell "7"
+          - cell "73"
+          - cell "2"
+        - row "‪Oct 11, 2026‬ 7 71 2":
+          - cell "‪Oct 11, 2026‬"
+          - cell "7"
+          - cell "71"
+          - cell "2"
+- generic: Compared breakdown by region
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic: context engineering
+- generic: prompt engineering
+- generic: LLM context
+- img "A chart."
+- text: Color intensity represents percentage of searches
+- link "LEARN MORE":
+  - /url: https://support.google.com/trends/answer/4355212
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: ▼
+- generic: "Sort:"
+- 'listbox "Sort by term: Interest for context engineering"':
+  - generic: Interest for context engineering
+  - generic: ▼
+- button "1 Bulgaria":
+  - generic: "1"
+  - generic: Bulgaria
+- button "2 Taiwan":
+  - generic: "2"
+  - generic: Taiwan
+- button "3 China":
+  - generic: "3"
+  - generic: China
+- button "4 South Korea":
+  - generic: "4"
+  - generic: South Korea
+- button "5 Sweden":
+  - generic: "5"
+  - generic: Sweden
+- button "Previous" [disabled]
+- text: Showing 1-5 of 41 regions
+- button "Next"
+- generic: context engineering
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore harness engineering":
+  - link "1 harness engineering Breakout":
+    - /url: /trends/explore?q=harness+engineering&date=today+12-m
+    - generic: "1"
+    - generic: harness engineering
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore agentic ai":
+  - link "2 agentic ai Breakout":
+    - /url: /trends/explore?q=agentic+ai&date=today+12-m
+    - generic: "2"
+    - generic: agentic ai
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore mcp model context protocol":
+  - link "3 mcp model context protocol Breakout":
+    - /url: /trends/explore?q=mcp+model+context+protocol&date=today+12-m
+    - generic: "3"
+    - generic: mcp model context protocol
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore anthropic":
+  - link "4 anthropic Breakout":
+    - /url: /trends/explore?q=anthropic&date=today+12-m
+    - generic: "4"
+    - generic: anthropic
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore harness engineering ai":
+  - link "5 harness engineering ai Breakout":
+    - /url: /trends/explore?q=harness+engineering+ai&date=today+12-m
+    - generic: "5"
+    - generic: harness engineering ai
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 24 queries
+- button "Next"
+- generic: prompt engineering
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore claude code tutorial":
+  - link "1 claude code tutorial Breakout":
+    - /url: /trends/explore?q=claude+code+tutorial&date=today+12-m
+    - generic: "1"
+    - generic: claude code tutorial
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore financial literacy":
+  - link "2 financial literacy Breakout":
+    - /url: /trends/explore?q=financial+literacy&date=today+12-m
+    - generic: "2"
+    - generic: financial literacy
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore claude code":
+  - link "3 claude code +3,500%":
+    - /url: /trends/explore?q=claude+code&date=today+12-m
+    - generic: "3"
+    - generic: claude code
+    - generic: +3,500%
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore claude":
+  - link "4 claude +600%":
+    - /url: /trends/explore?q=claude&date=today+12-m
+    - generic: "4"
+    - generic: claude
+    - generic: +600%
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore gemini prompt engineering":
+  - link "5 gemini prompt engineering +130%":
+    - /url: /trends/explore?q=gemini+prompt+engineering&date=today+12-m
+    - generic: "5"
+    - generic: gemini prompt engineering
+    - generic: +130%
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 10 queries
+- button "Next"
+- generic: LLM context
+- generic: Interest by region
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select resolution: Region"':
+  - generic: Region
+  - generic: ▼
+- button "List view"
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- img "A chart."
+- checkbox "Include low search volume regions":
+  - generic: Include low search volume regions
+- text: Related queries
+- button "help_outline":
+  - generic: help_outline
+- 'listbox "Select bullets view: Rising"':
+  - generic: Rising
+  - generic: ▼
+- button "file_download":
+  - generic: file_download
+- button "code":
+  - generic: code
+- button "share":
+  - generic: share
+- generic "Explore fastapi":
+  - link "1 fastapi Breakout":
+    - /url: /trends/explore?q=fastapi&date=today+12-m
+    - generic: "1"
+    - generic: fastapi
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore open weight models":
+  - link "2 open weight models Breakout":
+    - /url: /trends/explore?q=open+weight+models&date=today+12-m
+    - generic: "2"
+    - generic: open weight models
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore ai coding agents":
+  - link "3 ai coding agents Breakout":
+    - /url: /trends/explore?q=ai+coding+agents&date=today+12-m
+    - generic: "3"
+    - generic: ai coding agents
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore prompt engineering":
+  - link "4 prompt engineering Breakout":
+    - /url: /trends/explore?q=prompt+engineering&date=today+12-m
+    - generic: "4"
+    - generic: prompt engineering
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- generic "Explore andrej karpathy":
+  - link "5 andrej karpathy Breakout":
+    - /url: /trends/explore?q=andrej+karpathy&date=today+12-m
+    - generic: "5"
+    - generic: andrej karpathy
+    - generic: Breakout
+  - button "more_vert":
+    - generic: more_vert
+- button "Previous" [disabled]
+- text: Showing 1-5 of 12 queries
+- button "Next"

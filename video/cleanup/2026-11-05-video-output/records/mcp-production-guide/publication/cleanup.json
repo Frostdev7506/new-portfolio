@@ -1,0 +1,14 @@
+{
+  "authorization": "Standing playbook rule: remove redundant exports after all requested uploads are verified. YouTube publication and signed-out playback verified.",
+  "files": [
+    {
+      "original_path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/mcp-production-guide/renders/mcp-guide-r7-youtube.mp4",
+      "recovery_path": "/tmp/mcp-r7-published-recovery.mp4",
+      "bytes": 116437089,
+      "sha256": "f26fefcbf3137db4e0e63ae4ccd95931fcdbfd24861a5abe46e85642b798eb8c",
+      "reason": "Published delivery; not referenced by root or scene compositions. Sources, required media, captions, fonts, licenses and compact evidence retained.",
+      "status": "removed_after_passed_preview_validation"
+    }
+  ],
+  "validation": "Pinned HyperFrames check passed at all 55 scene midpoints after moving the export out of the project; recovery copy removed after that pass."
+}

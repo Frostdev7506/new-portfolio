@@ -1,0 +1,128 @@
+{
+  "status": "published and verified in Studio",
+  "preparedOn": "2026-10-15",
+  "title": "LLM Model Routing: When to Use a Cheaper Model | Day 5",
+  "titleCharacters": 54,
+  "description": "LLM model routing chooses a model for each request using the task and tested capability. Day 5 of the AI Engineering Interview Series compares a README typo with complex payment debugging.\n\nTwo common designs:\n- Pre-call routing: choose before generating, using rules or a trained router.\n- Cascading: try a cheaper model, check its output, and escalate if that check fails.\n\nEvaluate on held-out production requests against a baseline that always uses the more capable model. Track answer quality, cost per successful task, and end-to-end latency, including routing, validation and retries.\n\nA validator can accept an incorrect answer. A missed error does not automatically cause another call; retries depend on policy. Evaluate model choices on your own workload.\n\nPrevious lesson: Day 4 \u2014 Semantic Caching\nhttps://youtube.com/shorts/o20J-96a9RY\nUse the related-video link in the Shorts player.\n\nFind my work and profiles (clickable links are on my channel profile):\nPortfolio: https://neerajbutola.in\nGitHub: https://github.com/Frostdev7506\nLinkedIn: https://www.linkedin.com/in/neeraj-butola/\nInstagram: https://www.instagram.com/jareenforthewin/\n\nFollow for Day 6.\n\n#LLM #ModelRouting #AIEngineering",
+  "descriptionCharacters": 1204,
+  "tags": [
+    "llm model routing",
+    "model routing",
+    "llm routing",
+    "model routing explained",
+    "pre-call routing",
+    "llm cascading",
+    "model cascade",
+    "llm cost optimization",
+    "ai engineering interview",
+    "llm evaluation",
+    "cost per successful task",
+    "llm latency",
+    "ai engineering"
+  ],
+  "hashtags": [
+    "#LLM",
+    "#ModelRouting",
+    "#AIEngineering"
+  ],
+  "language": "English",
+  "category": "Education",
+  "madeForKids": false,
+  "audienceRationale": "Technical AI engineering/interview explainer intended for developers and learners, not directed at children.",
+  "relatedVideo": {
+    "id": "o20J-96a9RY",
+    "url": "https://youtube.com/shorts/o20J-96a9RY",
+    "title": "Semantic Caching Explained: Fewer LLM Calls | Day 4"
+  },
+  "verifiedProfiles": {
+    "portfolio": "https://neerajbutola.in",
+    "github": "https://github.com/Frostdev7506",
+    "linkedin": "https://www.linkedin.com/in/neeraj-butola/",
+    "instagram": "https://www.instagram.com/jareenforthewin/"
+  },
+  "profileEvidence": "playbook/series/social-links-2026-10-15/verified-links.json",
+  "contentEvidence": {
+    "actualRecordedWording": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/day5-model-routing-remotion/src/timeline.json",
+    "writtenReference": "playbook/videos/2026-10-15-model-routing-short/script.md",
+    "currentEpisode": "playbook/videos/2026-10-15-model-routing-short/README.md"
+  },
+  "rationale": [
+    "Lead with the actual topic and the model-selection decision. The cheaper-model question is conditional and does not promise a cost reduction.",
+    "Keep the episode number at the end and the series identity in the description.",
+    "The description follows the recorded pre-call/cascade explanation, held-out baseline comparison and three metrics. The brief validator note corrects the recorded causal simplification without changing speech.",
+    "Thirteen narrow tags describe covered concepts; they are not claimed to improve distribution. No unrelated search terms, model-provider keywords or unmeasured savings percentages are added.",
+    "Prior reach findings support testing clear topic wording, not a proven formula: search reports are partial and samples differ. No model-routing keyword volume or metadata-caused reach lift has been measured.",
+    "Preserve all four previously verified personal URLs. Since Shorts-description URLs are not clickable, use the dedicated Day 4 related-video control and existing channel-profile links."
+  ],
+  "analyticsEvidence": "playbook/series/analytics-2026-10-15/README.md",
+  "officialGuidanceCheckedOn": "2026-10-15",
+  "officialSources": [
+    {
+      "title": "Thumbnail & title tips",
+      "url": "https://support.google.com/youtube/answer/12340300?hl=en",
+      "guidance": "Accurate, succinct titles; important topic words near the beginning and episode branding at the end."
+    },
+    {
+      "title": "Video description tips",
+      "url": "https://support.google.com/youtube/answer/12948449?hl=en",
+      "guidance": "Unique description; use the first lines to explain the video and feature its main topic words naturally."
+    },
+    {
+      "title": "Add tags to your YouTube videos",
+      "url": "https://support.google.com/youtube/answer/146402?hl=en",
+      "guidance": "Title, thumbnail and description matter more; tags play a minimal discovery role outside useful spelling variants."
+    },
+    {
+      "title": "Search & discovery tips \u2014 Shorts",
+      "url": "https://support.google.com/youtube/answer/11914225?co=YOUTUBE._YTVideoType%3Dshorts&hl=en",
+      "guidance": "Search considers metadata relevance and viewer click/watch behavior; Shorts recommendations also depend on personalization and viewer response."
+    },
+    {
+      "title": "Add a related video to your YouTube Shorts",
+      "url": "https://support.google.com/youtube/answer/14075157?hl=en",
+      "guidance": "A related video from the channel can provide a clickable continuation in the Shorts player; advanced feature access is required."
+    },
+    {
+      "title": "Sharing links with your audiences",
+      "url": "https://support.google.com/youtube/answer/13748639?hl=en",
+      "guidance": "Shorts-description URLs are non-clickable; channel-profile and Shorts-related-video links provide clickable paths."
+    }
+  ],
+  "limits": [
+    "Saved metadata and publication are verified; no reach, retention or search-ranking improvement is established.",
+    "Stock/cover and audio licenses are preserved; platform checks are observed at publication, not a guarantee of future distribution."
+  ],
+  "videoId": "vXV51kD1LW0",
+  "url": "https://youtube.com/shorts/vXV51kD1LW0",
+  "visibility": "Public",
+  "savedTitle": "LLM Model Routing: When to Use a Cheaper Model | Day 5",
+  "savedDescription": "LLM model routing chooses a model for each request using the task and tested capability. Day 5 of the AI Engineering Interview Series compares a README typo with complex payment debugging.\n\nTwo common designs:\n- Pre-call routing: choose before generating, using rules or a trained router.\n- Cascading: try a cheaper model, check its output, and escalate if that check fails.\n\nEvaluate on held-out production requests against a baseline that always uses the more capable model. Track answer quality, cost per successful task, and end-to-end latency, including routing, validation and retries.\n\nA validator can accept an incorrect answer. A missed error does not automatically cause another call; retries depend on policy. Evaluate model choices on your own workload.\n\nPrevious lesson: Day 4 \u2014 Semantic Caching\nhttps://youtube.com/shorts/o20J-96a9RY\nUse the related-video link in the Shorts player.\n\nFind my work and profiles (clickable links are on my channel profile):\nPortfolio: https://neerajbutola.in\nGitHub: https://github.com/Frostdev7506\nLinkedIn: https://www.linkedin.com/in/neeraj-butola/\nInstagram: https://www.instagram.com/jareenforthewin/\n\nFollow for Day 6.\n\n#LLM #ModelRouting #AIEngineering",
+  "savedTags": [
+    "llm model routing",
+    "model routing",
+    "llm routing",
+    "model routing explained",
+    "pre-call routing",
+    "llm cascading",
+    "model cascade",
+    "llm cost optimization",
+    "ai engineering interview",
+    "llm evaluation",
+    "cost per successful task",
+    "llm latency",
+    "ai engineering"
+  ],
+  "verifiedAt": "2026-10-15T06:15:16.638Z",
+  "sdComplete": true,
+  "hdComplete": true,
+  "copyright": "No issues found",
+  "communityGuidelines": "No issues found",
+  "saveDisabled": true,
+  "titleDescriptionLanguage": "English",
+  "playlist": "AI Engineer Interview Preperation",
+  "subtitleSource": "English by you",
+  "thumbnail": "day5-thumbnail.png",
+  "publicPlayerVerified": true,
+  "publicRelatedVideoVerified": "o20J-96a9RY",
+  "subtitleVerification": "Imported54timedSRTentries; saved asEnglishbyyou beforepublication; afterpublication Englishsubtitles are the defaulttranslation source in Languages."
+}

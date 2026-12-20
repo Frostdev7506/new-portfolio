@@ -1,0 +1,85 @@
+{
+  "status": "published-and-verified",
+  "stagedAt": "2026-10-20T01:02:51+05:30",
+  "channel": {
+    "name": "Neeraj Butola",
+    "id": "UCG1i2iE02xO84Hxy4dbPtAQ"
+  },
+  "video": {
+    "id": "sbBbtV1DqYQ",
+    "shortUrl": "https://youtube.com/shorts/sbBbtV1DqYQ",
+    "studioUrl": "https://studio.youtube.com/video/sbBbtV1DqYQ/edit",
+    "filename": "production-rag-day8.mp4",
+    "bytes": 10153939,
+    "sha256": "bef5a863700b12117f8e66fd3d38995026670dd38f20855b0d8ee9c619122430",
+    "durationSeconds": 85.15,
+    "frames": 5109,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60
+  },
+  "settings": {
+    "title": "Production RAG Pipeline: Stop AI Guessing | Day 8",
+    "descriptionCharacters": 821,
+    "descriptionSha256": "8c8c522364244047d9df835a404efa623b76f1df059fb5b2974481b871969a5d",
+    "cover": "../cover/day8-production-rag-cover.png",
+    "coverSha256": "c998b84e4437c3b09a8715d4ec1e953c29b4eb1cea1fdaa4b08249be46fb6660",
+    "playlist": "AI Engineer Interview Preperation",
+    "audience": "Not made for kids",
+    "paidPromotion": false,
+    "aiUseDisclosure": "No",
+    "language": "English",
+    "category": "Education",
+    "educationalType": "Concept overview",
+    "relatedVideoId": "RYmhrVb4BZg",
+    "tagCount": 12,
+    "license": "Standard YouTube License",
+    "allowEmbedding": true,
+    "shortsRemixing": "Allow video and audio remixing",
+    "comments": "On; Basic moderation; Anyone; Top",
+    "visibilitySelected": "Public"
+  },
+  "subtitles": {
+    "language": "English",
+    "cueCount": 35,
+    "file": "production-rag-day8.en.srt",
+    "sha256": "f26e4ec0b87c36e0db3597c3bccc983d32aecfe1402a93ce4485df56eafaebc7",
+    "lastCue": "Follow for Day nine."
+  },
+  "checks": {
+    "copyright": "No issues found",
+    "communityGuidelines": "No issues found",
+    "previewDuration": "1:26",
+    "coverFilenameVisible": "day8-production-rag-cover.png"
+  },
+  "proof": {
+    "screenshot": "pre-publish-staged.png",
+    "screenshotSha256": "c964de6eea670286a09d57afd2e6403fe420ff4bc3ef1370e7750196d987ad52"
+  },
+  "publishedAtObservedDate": "2026-10-20 Asia/Kolkata",
+  "publicUrl": "https://www.youtube.com/shorts/sbBbtV1DqYQ",
+  "parentVerification": {
+    "publishSuccessText": "Video published",
+    "reopenedStudio": true,
+    "savedVisibility": "Public",
+    "sdComplete": true,
+    "hdComplete": true,
+    "titleAndDescriptionMatch": true,
+    "savedCoverObserved": true,
+    "publicPlayback": {
+      "durationSeconds": 85.201,
+      "width": 608,
+      "height": 1080,
+      "readyState": 4,
+      "advancedFromSeconds": 6.688723,
+      "advancedToSeconds": 54.400504,
+      "mutedAfterUnmute": false
+    },
+    "proof": [
+      "publish-success.png",
+      "studio-published.png",
+      "youtube-published.png",
+      "studio-readback.txt"
+    ]
+  }
+}

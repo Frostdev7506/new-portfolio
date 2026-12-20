@@ -1,0 +1,60 @@
+{
+  "status": "complete",
+  "date": "2026-10-21",
+  "manifest": "cleanup-manifest.json",
+  "standingInstruction": "playbook/video-production.md section10",
+  "removedFiles": 441,
+  "removedLogicalBytes": 325508779,
+  "removedLogicalMiB": 310.43,
+  "measuredFreeDiskChange": null,
+  "retainedProtectedFilesChecked": 538,
+  "retainedHashesUnchanged": true,
+  "currentTakePairsRetained": 20,
+  "sharedRuntimePreserved": {
+    "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day9-agentic-rag-video/node_modules",
+    "target": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules"
+  },
+  "beforeAfterStillIdentical": true,
+  "stillFrame": 1650,
+  "stillScale": 0.5,
+  "stillSha256": "1a5a85338bcb114259f625880d7276bed58b79b3159ab93400726f753748557d",
+  "stillEvidence": "cleanup-verification-frame.png",
+  "verification": {
+    "projectVerify": "Passed: 11 scenes, 250 captions, 5 reactions, anime present.",
+    "eslintAndTypeScript": "passed",
+    "bundle": "passed: npx remotion bundle src/index.ts --out-dir=/private/tmp/day9-cleanup-verify-build --log=error",
+    "representativeStill": "Passed: frame 1650 is byte-identical before and after cleanup.",
+    "extraVideoExportPerformed": false,
+    "initialCommandCorrection": "The positional bundle output argument is ignored by the pinned CLI. Replaced it with --out-dir; the first attempt safely aborted.",
+    "sandboxLimit": "The post-cleanup still required Chromium outside the sandbox, as used for the pre-cleanup still. Final exit code: 0."
+  },
+  "temporaryVerificationBundle": {
+    "fileCount": 72,
+    "logicalBytes": 126817589,
+    "removed": true
+  },
+  "publications": {
+    "youtube": "https://www.youtube.com/shorts/BLcwFprzpwE",
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7518539795246137344/",
+    "instagram": "https://www.instagram.com/jareenforthewin/reel/DevptFDg4z7/"
+  },
+  "renderedExportsNowHistorical": true,
+  "recovery": {
+    "project": "output/day9-agentic-rag-video",
+    "requiresExplicitReviewAndExportInstruction": true,
+    "command": "npx remotion render src/index.ts Day9AgenticRAG out/day9-agentic-rag-rev9.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=320k --sample-rate=48000 --concurrency=4 --log=error"
+  },
+  "finalIndependentAudit": {
+    "result": "pass",
+    "recordedRemovalCandidatesAbsent": 441,
+    "protectedPathsExist": 538,
+    "nonReadmeHashesMatched": 537,
+    "sourceMediaDrift": false,
+    "expectedDocumentationChange": {
+      "path": "output/day9-agentic-rag-video/README.md",
+      "reason": "Final publication and cleanup status updated after baseline verification.",
+      "currentSha256": "aa070eaf201b702eddfd4669596be373032f0f8e266e16f478e6c27fdb23e4d0"
+    },
+    "quarantineAndTemporaryBundleAbsent": true
+  }
+}

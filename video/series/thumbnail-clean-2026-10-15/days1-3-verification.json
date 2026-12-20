@@ -1,0 +1,105 @@
+{
+  "createdAt": "2026-10-15T11:57:05.909Z",
+  "method": "built-in image_gen",
+  "assets": [
+    {
+      "day": 1,
+      "file": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day-1-clean-thumbnail.png",
+      "source": "/Users/neeraj/.codex/generated_images/01a13ecd-673b-7342-b4f3-465efc132a1a/exec-c736bf47-ed26-49b6-b73f-a2d9817ed692.png",
+      "width": 941,
+      "height": 1672,
+      "format": "png",
+      "bytes": 1275986,
+      "sha256": "6d444d990f3e72407af94ac6b2467757f70f154bb153cb0d8cbe3f9d3c1218fb",
+      "status": "uploaded, saved, reloaded and verified on public Shorts grid"
+    },
+    {
+      "day": 2,
+      "file": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day-2-clean-thumbnail-v2.png",
+      "source": "/Users/neeraj/.codex/generated_images/01a13f6d-be36-7890-bbfe-5a1abad86cfd/exec-4ca1f3f1-b4bc-4602-b468-ff678c2e69f0.png",
+      "width": 941,
+      "height": 1672,
+      "format": "png",
+      "bytes": 1236710,
+      "sha256": "d82d76e5836c7cf5e0ddef9a516c5f62766adcef69e4b26b1d13fb3238a66414",
+      "status": "uploaded, saved, reloaded and verified on public Shorts grid",
+      "supersededDraft": {
+        "file": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day-2-clean-thumbnail.png",
+        "sha256": "51a19fb1bb97819bf9abf78eed642a7dddae0f1ed02f251716a780e7246f8aa8"
+      },
+      "revision": "v2 safe-crop spacing"
+    },
+    {
+      "day": 3,
+      "file": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day-3-clean-thumbnail.png",
+      "source": "/Users/neeraj/.codex/generated_images/01a13ecd-673b-7342-b4f3-465efc132a1a/exec-1e8573f2-17d7-4397-bf71-7876a153eec9.png",
+      "width": 941,
+      "height": 1672,
+      "format": "png",
+      "bytes": 1269257,
+      "sha256": "22f5c7cf4f24446a7cfcc50d69776e32e6e52a36ec1e0bfc0c125c9bea570ad5",
+      "status": "uploaded, saved, reloaded and verified on public Shorts grid"
+    }
+  ],
+  "review": {
+    "status": "pass",
+    "reviewers": [
+      "parent",
+      "cover_audit",
+      "day2_cover_edit"
+    ],
+    "sizesReviewed": [
+      180
+    ],
+    "cropReview": "Centered2:3 QA and actual public desktop Shorts grid. Day2 v2 corrects clipped Next tokens caption. All essential topic/diagram content visible in current grid.",
+    "technicalMeaning": [
+      "Saved computed K/V states plus new states",
+      "Prefill produces first token; decode adds subsequent tokens",
+      "Only shared leading prompt-prefix work reused; different question tails retained"
+    ],
+    "audioMotion": "Not applicable: still covers; approved recordings and videos unchanged",
+    "limitations": [
+      "No reach improvement established",
+      "No mobile-app review"
+    ],
+    "uploaded": true
+  },
+  "publication": {
+    "verifiedAt": "2026-10-15T12:07:50.761Z",
+    "authorization": "User: do the same for Days1,2,3",
+    "receipts": [
+      {
+        "day": 1,
+        "videoId": "fdulpDUOA_E",
+        "title": "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1",
+        "tagCount": 8,
+        "metadataUnchanged": true,
+        "saveDisabledAfterReload": true,
+        "publicVisibility": true,
+        "studioScreenshot": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day1-saved.jpg"
+      },
+      {
+        "day": 2,
+        "videoId": "5rKn3R9MxU8",
+        "title": "Prefill vs Decode: How LLM Inference Works | Day 2",
+        "tagCount": 17,
+        "metadataUnchanged": true,
+        "saveDisabledAfterReload": true,
+        "publicVisibility": true,
+        "studioScreenshot": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day2-saved.jpg"
+      },
+      {
+        "day": 3,
+        "videoId": "vNJjm7b1QDU",
+        "title": "Prompt Caching Explained: Same Context, Fresh Answers | Day 3",
+        "tagCount": 15,
+        "metadataUnchanged": true,
+        "saveDisabledAfterReload": true,
+        "publicVisibility": true,
+        "studioScreenshot": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day3-saved.jpg"
+      }
+    ],
+    "publicScreenshot": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/youtube-all-five-clean-covers.jpg",
+    "channelUrl": "https://www.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/shorts"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "status": "Prepared; awaiting verified export and cover before upload",
+  "preparedOn": "2026-10-20",
+  "channel": {
+    "name": "Neeraj Butola",
+    "id": "UCG1i2iE02xO84Hxy4dbPtAQ"
+  },
+  "title": "Production RAG Pipeline: Stop AI Guessing | Day 8",
+  "titleCharacters": 49,
+  "descriptionCharacters": 821,
+  "descriptionFile": "description.txt",
+  "language": "English",
+  "category": "Education",
+  "educationalType": "Concept overview",
+  "madeForKids": false,
+  "ageRestriction": false,
+  "playlist": "AI Engineer Interview Preperation",
+  "tags": [
+    "RAG",
+    "RAG pipeline",
+    "production RAG",
+    "retrieval augmented generation",
+    "parent document retrieval",
+    "hybrid search",
+    "vector database",
+    "cross encoder reranker",
+    "context injection",
+    "AI engineering",
+    "AI engineering interview",
+    "LLM retrieval"
+  ],
+  "hashtags": [
+    "#RAG",
+    "#AIEngineering",
+    "#RetrievalAugmentedGeneration"
+  ],
+  "relatedVideo": {
+    "id": "RYmhrVb4BZg",
+    "url": "https://youtube.com/shorts/RYmhrVb4BZg",
+    "title": "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7"
+  },
+  "companionArticle": "PR #18 remains open and is intentionally omitted from the public description until published.",
+  "paidPromotion": false,
+  "alteredContent": {
+    "recommendedAnswer": "No",
+    "reason": "The edit uses the creator's own cloned voice, non-realistic explanatory graphics and unaltered reaction footage. YouTube's current examples do not require disclosure for cloning one's own voice, non-realistic animation or AI production assistance; the footage does not make a real person appear to do something they did not do.",
+    "source": "https://support.google.com/youtube/answer/14328491?hl=en",
+    "checkedOn": "2026-10-20"
+  },
+  "license": "Standard YouTube License",
+  "allowEmbedding": true,
+  "shortsRemixing": "Allow video and audio remixing",
+  "comments": "On",
+  "commentModeration": "Basic",
+  "commentAudience": "Anyone",
+  "commentSort": "Top",
+  "showLikeCount": true,
+  "visibility": "Public",
+  "duplicateCheck": {
+    "checkedOn": "2026-10-20",
+    "result": "No Day 8 or Production RAG Short present in the signed-in channel's current Shorts list before upload."
+  }
+}

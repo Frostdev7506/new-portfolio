@@ -1,0 +1,13 @@
+The delivery app loads. It saves plans. Then it overlooks a cheaper plan.
+
+In an existing lab, a coding agent rebuilt a Next.js dispatch app from copied build files. Another attempt used files hardened with die-a-rea, which adds obfuscation and decoys to make the rules harder to follow.
+
+The actual hardened app passed the planning checks. The reconstruction was where things went wrong.
+
+From original files, the rebuilt planner matched all three hundred and twelve cases. From hardened files, it matched two hundred and fifty-eight. Both passed the selected state and HTTP checks. Apparently, saving the wrong plan was working beautifully.
+
+The protected reconstruction compared costs incorrectly. It took longer too, but both attempts shared a Node and scan-cleanup issue, so this isn't a clean speed benchmark.
+
+That's one attempt per build, using another coding agent, not Claude. Hardening added an obstacle here. It also made the browser chunk much larger. Test preserved behavior, recovered decisions and file size before choosing it.
+
+Follow for the next Claude skill.

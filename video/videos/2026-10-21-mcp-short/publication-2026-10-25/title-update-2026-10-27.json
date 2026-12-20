@@ -1,0 +1,16 @@
+{
+  "observedOn": "2026-10-27",
+  "videoId": "BhYEjyvxyXo",
+  "url": "https://www.youtube.com/shorts/BhYEjyvxyXo",
+  "oldTitle": "MCP vs Sandbox vs Direct APIs: When to Use Each | Day 10",
+  "newTitle": "MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10",
+  "newTitleCharacters": 72,
+  "rationale": "Retain the exact technology names while making the AI-agent selection question explicit. This is an editorial hypothesis, not evidence of search demand or a promise of higher reach.",
+  "scope": "Title only",
+  "verification": {
+    "youtubeStudioSaved": true,
+    "saveButtonDisabledAfterSave": true,
+    "visibility": "Public",
+    "descriptionChanged": false
+  }
+}

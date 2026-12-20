@@ -1,0 +1,15 @@
+Prompt Injection Explained: Direct vs Indirect Attacks
+
+Prompt injection can hide inside the content an AI reads.
+
+A direct injection is typed straight into the prompt. An indirect injection is hidden inside a PDF, webpage or email. The model can mistake that untrusted text for instructions.
+
+If the agent has tools, enforce the boundary in application code: limit permissions, require human approval before sensitive actions, and test that unauthorized actions stay blocked. A second model can help flag attacks, but it can miss them. Valid JSON does not make untrusted instructions safe.
+
+Day 7 of the AI Engineering Interview Series.
+Save this for your next LLM security review. Follow for Day 8.
+
+Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+B-roll: “Working on a Macbook Pro” — Mixkit 41183.
+
+#PromptInjection #LLMSecurity #AIEngineering #AIAgents

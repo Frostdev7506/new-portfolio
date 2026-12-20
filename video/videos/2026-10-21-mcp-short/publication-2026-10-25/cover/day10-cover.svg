@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#101820"/>
+<g font-family="Arial, sans-serif" fill="#F5F5F0">
+<text x="972" y="190" text-anchor="end" font-size="45" font-weight="700">DAY 10</text>
+<g font-family="Arial Black, Arial, sans-serif" font-weight="900">
+<text x="90" y="430" font-size="248" fill="#48D7E8">MCP</text>
+<text x="96" y="600" font-size="137">SANDBOX</text>
+<text x="96" y="765" font-size="133">DIRECT API</text>
+</g>
+<text x="100" y="865" font-size="49" font-weight="700">Which should your agent use?</text>
+<g transform="translate(108 1010)">
+<rect width="864" height="175" rx="24" fill="#48D7E8"/>
+<path d="M55 80H94M94 50V110M94 50H135M94 110H135" stroke="#101820" stroke-width="8" fill="none"/>
+<rect x="42" y="64" width="25" height="32" rx="4" fill="#101820"/><rect x="132" y="34" width="32" height="32" rx="4" fill="#101820"/><rect x="132" y="94" width="32" height="32" rx="4" fill="#101820"/>
+<text x="210" y="105" fill="#101820" font-size="67" font-weight="700">Shared tools</text>
+</g>
+<g transform="translate(108 1230)">
+<rect width="864" height="175" rx="24" fill="#F5F5F0"/>
+<rect x="40" y="40" width="128" height="94" rx="10" fill="none" stroke="#087E92" stroke-width="7"/>
+<path d="M45 63H163M65 82L85 97 65 112M100 112H140" stroke="#087E92" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210" y="108" fill="#101820" font-size="67" font-weight="700">Run code</text>
+</g>
+<g transform="translate(108 1450)">
+<rect width="864" height="175" rx="24" fill="#F5F5F0"/>
+<path d="M58 30H128L153 55V145H58ZM128 30V55H153M79 78H131M79 98H131M79 118H112" stroke="#087E92" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<text x="210" y="108" fill="#101820" font-size="67" font-weight="700">Known action</text>
+</g>
+</g></svg>

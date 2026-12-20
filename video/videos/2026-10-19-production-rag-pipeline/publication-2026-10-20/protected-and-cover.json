@@ -1,0 +1,37 @@
+{
+  "protectedFiles": {
+    "src/vector-art.tsx": true,
+    "src/main.tsx": true,
+    "src/source-story.tsx": true,
+    "src/search-scene.tsx": true,
+    "src/scenes.tsx": true,
+    "src/captions.tsx": true,
+    "src/opening-scene.tsx": true,
+    "src/chunking-scene.tsx": true,
+    "src/Root.tsx": true,
+    "src/rerank-scene.tsx": true,
+    "src/meme-footage.tsx": true,
+    "src/next-day.tsx": true,
+    "src/timeline.json": true,
+    "src/meme-cuts.json": true,
+    "public/broll/sparta-kick.mp4": true
+  },
+  "narrationUnchanged": true,
+  "nodeModulesLink": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/node_modules",
+  "nodeModulesResolved": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules",
+  "cover": {
+    "file": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-19-production-rag-pipeline/publication-2026-10-20/cover/day8-production-rag-cover.png",
+    "sha256": "c998b84e4437c3b09a8715d4ec1e953c29b4eb1cea1fdaa4b08249be46fb6660",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "creation": "Native SVG authored to match standing clean cover defaults; rendered with sharp. Arial Black/Arial system fonts. No generative-image prompt.",
+    "reviewed": [
+      "full size",
+      "180 px",
+      "centered 2:3 crop"
+    ],
+    "platformAppearance": "Pending live-platform verification"
+  }
+}

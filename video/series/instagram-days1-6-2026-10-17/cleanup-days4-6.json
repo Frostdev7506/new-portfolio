@@ -1,0 +1,2121 @@
+{
+  "status": "complete; all generated candidates purged after fresh lint/bundle and retained hash checks",
+  "scope": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6",
+  "date": "2026-10-17",
+  "candidates": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/caption-checks.json",
+      "relative": "caption-checks.json",
+      "bytes": 1344,
+      "sha256": "3a73822fdacac7d723d63be44a0218762eca2fd9104619f44a503fe9da87e1a3",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/cleanup_generated.py",
+      "relative": "cleanup_generated.py",
+      "bytes": 5969,
+      "sha256": "72076e30798c401f531db564563153b0e95694b34be40cfec59f5ab7cbed28ec",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/121.bundle.js",
+      "relative": "day4/bundle/121.bundle.js",
+      "bytes": 206,
+      "sha256": "bd60bdf40ea343116d48c347113db87e78c7a1503be52592f3714094c56b0957",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/121.bundle.js.map",
+      "relative": "day4/bundle/121.bundle.js.map",
+      "bytes": 280,
+      "sha256": "66f4ecc8d64428ea235bc498da69c35c9adc6740157a2effbe2d7a7c578cda30",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/253.bundle.js",
+      "relative": "day4/bundle/253.bundle.js",
+      "bytes": 56940,
+      "sha256": "d27b61d8e7c11dfd9968bf5342a2c49f49e1f4fb2777e9032410f886707a8e82",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/253.bundle.js.map",
+      "relative": "day4/bundle/253.bundle.js.map",
+      "bytes": 53029,
+      "sha256": "95e0cdf89ddcf6b94d017c1a6ac0801a463210db98c9a1e3b425459e4aaffc43",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/324.bundle.js",
+      "relative": "day4/bundle/324.bundle.js",
+      "bytes": 159684,
+      "sha256": "0753c6ebac8cdf909b00d3cfc518b75517993ba81a026c2583b678b70abdd0ba",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/324.bundle.js.map",
+      "relative": "day4/bundle/324.bundle.js.map",
+      "bytes": 178529,
+      "sha256": "11b89a483e55f3e8aa6e60531b6029b8b6682eb4d8254d362f296cb541befbbb",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/342.bundle.js",
+      "relative": "day4/bundle/342.bundle.js",
+      "bytes": 100600,
+      "sha256": "47b2995fd891a0965cf0e7418eadfac8078ac2ebd6430957d2761be2fa9326d5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/342.bundle.js.map",
+      "relative": "day4/bundle/342.bundle.js.map",
+      "bytes": 106181,
+      "sha256": "ec359f7f54a02097cd822a162285ba65efcb31f45feb08a3b9126e3c3f4f4fd6",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/382.bundle.js",
+      "relative": "day4/bundle/382.bundle.js",
+      "bytes": 2005,
+      "sha256": "7f1c63c87e70f87cc83c883d20d8c4d65d9e275ac6d38185d73f13d7ebc2e1d9",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/382.bundle.js.map",
+      "relative": "day4/bundle/382.bundle.js.map",
+      "bytes": 1947,
+      "sha256": "92f6afb28213b781a0f56af222edc3c23d99b8910a2ab66fa5c6298b1a230129",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/411.bundle.js",
+      "relative": "day4/bundle/411.bundle.js",
+      "bytes": 524256,
+      "sha256": "5bb0eb2adf24e19119443d8804f39fde6c334b1f4fe9367e50084aeb5b5da5ea",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/411.bundle.js.map",
+      "relative": "day4/bundle/411.bundle.js.map",
+      "bytes": 616402,
+      "sha256": "43ccbbda083f9347cc3ccb953b083e1909b0c693d57bd6b096f3facb6e6c2faa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/502.bundle.js",
+      "relative": "day4/bundle/502.bundle.js",
+      "bytes": 8091,
+      "sha256": "730b93705dc831689f2a624b8b2e7ff64e7d257538048b89e007c0c8c59775cf",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/502.bundle.js.map",
+      "relative": "day4/bundle/502.bundle.js.map",
+      "bytes": 8136,
+      "sha256": "d41cd1501c9d13502004bf2ffbaa4731e65d9f94b9d755bfb121e822aa2f35d6",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/53.bundle.js",
+      "relative": "day4/bundle/53.bundle.js",
+      "bytes": 327325,
+      "sha256": "75315cbc561826cda5cf8f0d816ce8882e5a35d6ce4522aacdf4d48bc7890176",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/53.bundle.js.map",
+      "relative": "day4/bundle/53.bundle.js.map",
+      "bytes": 654307,
+      "sha256": "87ec27b36a71688c8dc6ea9f92724f6a647afbbd3d92849249b4ddbe7828d6ac",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/537.bundle.js",
+      "relative": "day4/bundle/537.bundle.js",
+      "bytes": 6561384,
+      "sha256": "4a796755124c56c8c4e65aa0a7430aeeb742d862e3539c49844ec68528992ea7",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/537.bundle.js.map",
+      "relative": "day4/bundle/537.bundle.js.map",
+      "bytes": 7456653,
+      "sha256": "e752e6d7573a5f79a0d0784670231c58b9a0e0fded0ac0a8660e0338a2825af8",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/539.bundle.js",
+      "relative": "day4/bundle/539.bundle.js",
+      "bytes": 722335,
+      "sha256": "acb6dd95fdb079fd14b96e701f594320cbbedd60614e5301229b5a77a4e551c2",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/539.bundle.js.map",
+      "relative": "day4/bundle/539.bundle.js.map",
+      "bytes": 757083,
+      "sha256": "56423bbd2302603ead015eeaefe7776aaa27f49b7b244faa5db45a3bcf013b2c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/557.bundle.js",
+      "relative": "day4/bundle/557.bundle.js",
+      "bytes": 999421,
+      "sha256": "bc35f543e8d001c9c0790df0e9778397cc34bf4a3ec37ef5f8b852740533b112",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/557.bundle.js.map",
+      "relative": "day4/bundle/557.bundle.js.map",
+      "bytes": 1917703,
+      "sha256": "7dd9025ac699db7dcefc0cafc24c1e8ba9ebb11ecfc9bcaca24441f714395608",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/573.bundle.js",
+      "relative": "day4/bundle/573.bundle.js",
+      "bytes": 500729,
+      "sha256": "b00704fe9c252438ca7ddd4e65a353902f454860b53c6cce33f894cd6d5dcf06",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/573.bundle.js.map",
+      "relative": "day4/bundle/573.bundle.js.map",
+      "bytes": 540847,
+      "sha256": "de7d76c6938847d30574816d8b3b23760674261c85e7414f60d2a041132958b7",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/6.bundle.js",
+      "relative": "day4/bundle/6.bundle.js",
+      "bytes": 13451,
+      "sha256": "b41113efa9ca6a6f070942368ce7234e032c19750191bf58514fb68345a5169a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/6.bundle.js.map",
+      "relative": "day4/bundle/6.bundle.js.map",
+      "bytes": 12313,
+      "sha256": "7f0aad5a4d46613e18a8665fcec6af2cf67e44ee1465baa7673e0b815d3c951f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/669.bundle.js",
+      "relative": "day4/bundle/669.bundle.js",
+      "bytes": 317332,
+      "sha256": "eb64386ecd02b15865de531178b77e2a851f717a20831057742f1591f40fcc60",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/669.bundle.js.map",
+      "relative": "day4/bundle/669.bundle.js.map",
+      "bytes": 319717,
+      "sha256": "a6c0a8ae10f282393e5b6712e3ba1fb2def0bc72422235cdb8374892d111fa9a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/671.bundle.js",
+      "relative": "day4/bundle/671.bundle.js",
+      "bytes": 206,
+      "sha256": "bfedd49af7b766dd760011ff76d97cfbbc5c6f1d74da5ed26647e181f1f2438d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/671.bundle.js.map",
+      "relative": "day4/bundle/671.bundle.js.map",
+      "bytes": 294,
+      "sha256": "6aa9feded5ce2c3ffc40daa41e081528cb26cd6844b94bfc232c95985255df92",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/672.bundle.js",
+      "relative": "day4/bundle/672.bundle.js",
+      "bytes": 155184,
+      "sha256": "87d578ed55f094840f59c2f8e5a99c39064cc5bec8dbbea6f869e7bda3690df3",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/672.bundle.js.map",
+      "relative": "day4/bundle/672.bundle.js.map",
+      "bytes": 151821,
+      "sha256": "a3e967ba3c87e95a5ad7930223872977b4925116743347893b12405b1f14920c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/736.bundle.js",
+      "relative": "day4/bundle/736.bundle.js",
+      "bytes": 45444,
+      "sha256": "691df3deb63ae741b67f56e38404b84505193412d5304cc4af6d6f249c861951",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/736.bundle.js.map",
+      "relative": "day4/bundle/736.bundle.js.map",
+      "bytes": 53354,
+      "sha256": "c09d9d8d0888f1d18e27afdccac14a825df4440a44841c1cfa2e379f77f72b2d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/787.bundle.js",
+      "relative": "day4/bundle/787.bundle.js",
+      "bytes": 30727,
+      "sha256": "f61f8a614a3b0088e85ee104ace8e3b27935789a37d0024464a6edf135053759",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/787.bundle.js.map",
+      "relative": "day4/bundle/787.bundle.js.map",
+      "bytes": 27178,
+      "sha256": "a227b9f4b59bb878e2fc56a9546f5f1c9686eecc3386fabba476c6aa07832e1e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/798.bundle.js",
+      "relative": "day4/bundle/798.bundle.js",
+      "bytes": 206,
+      "sha256": "ee8f64e61897264050e37c3b22230fa4591765ae2ba38f4d80cd92d91795841b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/798.bundle.js.map",
+      "relative": "day4/bundle/798.bundle.js.map",
+      "bytes": 294,
+      "sha256": "97caee509497ed5096b1027ff03608903ca494f051b8960dd10f9ef36bd9c8bc",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/803.bundle.js",
+      "relative": "day4/bundle/803.bundle.js",
+      "bytes": 693922,
+      "sha256": "07782caede86b93ae69830d4fdb655f3910e2917d16083bd92353c6cf7de1ea4",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/803.bundle.js.map",
+      "relative": "day4/bundle/803.bundle.js.map",
+      "bytes": 759605,
+      "sha256": "f06a542a9805c5798c67af506201c82a07d8604e7f911c60b2a499996678e53f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/842.bundle.js",
+      "relative": "day4/bundle/842.bundle.js",
+      "bytes": 205,
+      "sha256": "41d3d666b469bae455501d3e72216117e2a113a00dcadc8e671a0dda3fe85971",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/842.bundle.js.map",
+      "relative": "day4/bundle/842.bundle.js.map",
+      "bytes": 295,
+      "sha256": "dbcff215760c0a59309631860738d63af996c4d31bad18d61a9009b8c99396fb",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/88.bundle.js",
+      "relative": "day4/bundle/88.bundle.js",
+      "bytes": 13601,
+      "sha256": "5b193b8ab9583781600b413d203cb29c86a8f72323f90bdbbc45d0ebd1d82fcf",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/88.bundle.js.map",
+      "relative": "day4/bundle/88.bundle.js.map",
+      "bytes": 12313,
+      "sha256": "e660ba1ab0fada73e13322e4742df431bb3c29e2da19cd6c44d5f923119124fc",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/900.bundle.js",
+      "relative": "day4/bundle/900.bundle.js",
+      "bytes": 7533,
+      "sha256": "c71308482e6ca359f2a20d7b2316be5363197c438634734ed4c71fead1a85c4b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/900.bundle.js.map",
+      "relative": "day4/bundle/900.bundle.js.map",
+      "bytes": 7290,
+      "sha256": "ec039a6eda5c54586d95fde189e120564bb696590afbe9227b26b2b45118bde8",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/bundle.js",
+      "relative": "day4/bundle/bundle.js",
+      "bytes": 1474726,
+      "sha256": "172055b4e0b15d63cc92a872d036e9ad688e626ebe115437c6093177837f8666",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/bundle.js.map",
+      "relative": "day4/bundle/bundle.js.map",
+      "bytes": 1622793,
+      "sha256": "641c9b0600ec7790a8f74b62184d0139c8a7e2ebe2dc1206e5e93fb29193628c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/favicon.ico",
+      "relative": "day4/bundle/favicon.ico",
+      "bytes": 104640,
+      "sha256": "4b00984723c2fed999967eebf9b59f88350f7ab38716f2faf3587829e0f9be77",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/index.html",
+      "relative": "day4/bundle/index.html",
+      "bytes": 5995,
+      "sha256": "c60522e4fbb7f6b70af4fd395ac1126476b34127772f84516bd3449aa2deba0e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/audio/day4-bgm.wav",
+      "relative": "day4/bundle/public/audio/day4-bgm.wav",
+      "bytes": 31834234,
+      "sha256": "925b48f041cdae71f458dd1289e7674586b1d351b10f6726ff653309ccd25724",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/audio/day4-sfx.wav",
+      "relative": "day4/bundle/public/audio/day4-sfx.wav",
+      "bytes": 16728044,
+      "sha256": "5f8944424c152619f2c26b9d196de9f5742e786b7b4ea4265c2c5802d715e79c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/audio/day4_semantic_caching_voiceover_clean.wav",
+      "relative": "day4/bundle/public/audio/day4_semantic_caching_voiceover_clean.wav",
+      "bytes": 16728044,
+      "sha256": "bb1018bedcb6c0f21d08a10a92b47d607bdef9a799ad8b4adcf6734b15a6f525",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/fonts/PROVENANCE.md",
+      "relative": "day4/bundle/public/fonts/PROVENANCE.md",
+      "bytes": 322,
+      "sha256": "1e7b199eef4e16356e9bc67f28da6d9221ea138274c69e26d2a5188134599e31",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/fonts/archivo-black-OFL.txt",
+      "relative": "day4/bundle/public/fonts/archivo-black-OFL.txt",
+      "bytes": 4492,
+      "sha256": "3173acd82f8c6159b5b1037b539fcbd4edff68e65c2ea8b9412b5a5ca97b08ff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/fonts/archivo-black.woff2",
+      "relative": "day4/bundle/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/fonts/inter-OFL.txt",
+      "relative": "day4/bundle/public/fonts/inter-OFL.txt",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/fonts/inter.woff2",
+      "relative": "day4/bundle/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/fonts/jetbrains-mono-OFL.txt",
+      "relative": "day4/bundle/public/fonts/jetbrains-mono-OFL.txt",
+      "bytes": 4399,
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/fonts/jetbrains-mono.ttf",
+      "relative": "day4/bundle/public/fonts/jetbrains-mono.ttf",
+      "bytes": 112204,
+      "sha256": "3386a05f6ece969e4537de6be894170d20558e82f7d56c8c5d332972ef172160",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/video/hook-v3.mp4",
+      "relative": "day4/bundle/public/video/hook-v3.mp4",
+      "bytes": 4953960,
+      "sha256": "dcd0a0e86fa54d5a0d1b3f0210f8d43bef81beace599a0840310112380c8acba",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/video/hook-v4.mp4",
+      "relative": "day4/bundle/public/video/hook-v4.mp4",
+      "bytes": 1470154,
+      "sha256": "94ce08211028b5653c31ea68bb73ad06670f8dc73885e55828976b3e138fa917",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/video/infra-v3.mp4",
+      "relative": "day4/bundle/public/video/infra-v3.mp4",
+      "bytes": 12533605,
+      "sha256": "52a9ddfbbad6d7c743ebd08cd44ffabc9a299251a83133a91cf6df656ae7765e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/video/server.mp4",
+      "relative": "day4/bundle/public/video/server.mp4",
+      "bytes": 12922141,
+      "sha256": "299fc9d2fc1c77928075a78c9bed8ac114ad18affec3ca76649f3e11b346ab36",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle/public/video/typing.mp4",
+      "relative": "day4/bundle/public/video/typing.mp4",
+      "bytes": 22954746,
+      "sha256": "8310334c418278edcc40c8f3171dc6cc8ae8f1f5b16eaf91ec66e7ecc2825c85",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle.log",
+      "relative": "day4/bundle.log",
+      "bytes": 213,
+      "sha256": "2cdb076ffb957c39858d03e4687acbfbad20ff159dc89e3f4aa2321828f0367a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/day4-instagram.mp4",
+      "relative": "day4/day4-instagram.mp4",
+      "bytes": 22930383,
+      "sha256": "cb41751f223aa65b55ee48f6b86c643fbd7de0c3cf75bed6938c0d7e43b5467b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-01-1.png",
+      "relative": "day4/encoded-01-1.png",
+      "bytes": 103311,
+      "sha256": "c3e5fe17733291e1d08ac64d614c7ebfff482a5125300597d0e314e5255b60ff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-02-8.png",
+      "relative": "day4/encoded-02-8.png",
+      "bytes": 23239,
+      "sha256": "1cc65a9f4f6c262e59116bb3b89b9a2049b5887de5991ef0ae21adfb47fc8c3c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-03-20.png",
+      "relative": "day4/encoded-03-20.png",
+      "bytes": 23430,
+      "sha256": "c7d3db4fa35189517af86c24867c74e64ae4bc6a285a8d9297ccdb0c6dbc334a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-04-45.png",
+      "relative": "day4/encoded-04-45.png",
+      "bytes": 23856,
+      "sha256": "1b0041c32ad584547f25cbfb110f8b0bfef912136aa04a04421295a4bb857b9e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-05-70.png",
+      "relative": "day4/encoded-05-70.png",
+      "bytes": 19532,
+      "sha256": "da48fce7e0b31febe9178ed807051da12551e398bb8839e9a7a5412e3d435485",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-06-95.png",
+      "relative": "day4/encoded-06-95.png",
+      "bytes": 24877,
+      "sha256": "5e09696ed93cababd602252db9fa3df8ffcdd53cde3c925ae2abfe939af249b2",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-07-120.png",
+      "relative": "day4/encoded-07-120.png",
+      "bytes": 17416,
+      "sha256": "8f86ddc7bd981cc354a3cced149ad8259157adee109c8a3cc7431254df9d965e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-08-150.png",
+      "relative": "day4/encoded-08-150.png",
+      "bytes": 11399,
+      "sha256": "576370a0c272fc297fc1ddaf3784e583521e9d2e9ce3dd007e30611f7b2daa6c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-09-173.5.png",
+      "relative": "day4/encoded-09-173.5.png",
+      "bytes": 19219,
+      "sha256": "e3756d670333e94d18a2816698dc71e4e178401ca21d55bfc80880e9d966e204",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/encoded-contact.jpg",
+      "relative": "day4/encoded-contact.jpg",
+      "bytes": 127938,
+      "sha256": "adfd82ed510ea41cc59ccc845bd4549902d369cf63c83423496f86c139574f10",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/ffprobe.json",
+      "relative": "day4/ffprobe.json",
+      "bytes": 3787,
+      "sha256": "5cc72e8baf30b5c5ae49de436c2227a323fb8df7b8263c2370e5b6c3aa021411",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/full-decode.log",
+      "relative": "day4/full-decode.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/lint.log",
+      "relative": "day4/lint.log",
+      "bytes": 61,
+      "sha256": "aef42f2461eaf5163f855b465a7dbccc50251eedb4e01fe7d9e966723e43f032",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/loudness.log",
+      "relative": "day4/loudness.log",
+      "bytes": 297452,
+      "sha256": "9f904c193a7f693d009a220fbfcf09f7b466ad15714a6bc41be2a1f1e9535da3",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/media-checks.json",
+      "relative": "day4/media-checks.json",
+      "bytes": 1310,
+      "sha256": "8a5307af10c39c6a150d38eab395d335eef7c6c788a1aa7652dc4d622db2d5aa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/render.log",
+      "relative": "day4/render.log",
+      "bytes": 266051,
+      "sha256": "54aa08ffc2737007dddc2d8dd761bc14c7de3d895c58365b89e19570ab7d0fd0",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/source-before.json",
+      "relative": "day4/source-before.json",
+      "bytes": 32527,
+      "sha256": "dc4faab94fe85c8522676af0a5df732e3e5932bc62cc01e107e5e865dbf44cb1",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/status.json",
+      "relative": "day4/status.json",
+      "bytes": 1504,
+      "sha256": "89ea9423ce76fb03d0dcfdf772ee37445857b984922dc220fb7697677313b7c5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/visual-review.json",
+      "relative": "day4/visual-review.json",
+      "bytes": 502,
+      "sha256": "6d2f1b404975263316eafdc2e8171a4f1131043713b6a25fa3dc582e30129cbd",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/121.bundle.js",
+      "relative": "day5/bundle/121.bundle.js",
+      "bytes": 210,
+      "sha256": "1b797a37812d16f6067d97e45b327b53e5a2e788a32d35e519ab5f0c9c9aa094",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/121.bundle.js.map",
+      "relative": "day5/bundle/121.bundle.js.map",
+      "bytes": 280,
+      "sha256": "66f4ecc8d64428ea235bc498da69c35c9adc6740157a2effbe2d7a7c578cda30",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/253.bundle.js",
+      "relative": "day5/bundle/253.bundle.js",
+      "bytes": 56944,
+      "sha256": "c19bd532c6032819aee08ee8352ff2f0793c1855f175296a3f88a428fd9f8f0d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/253.bundle.js.map",
+      "relative": "day5/bundle/253.bundle.js.map",
+      "bytes": 53029,
+      "sha256": "95e0cdf89ddcf6b94d017c1a6ac0801a463210db98c9a1e3b425459e4aaffc43",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/324.bundle.js",
+      "relative": "day5/bundle/324.bundle.js",
+      "bytes": 159688,
+      "sha256": "23bf107e854242cf8bae8b0944a14a32dcd9ba8e3d34d79ef1b5e082a5f0e7e4",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/324.bundle.js.map",
+      "relative": "day5/bundle/324.bundle.js.map",
+      "bytes": 178529,
+      "sha256": "11b89a483e55f3e8aa6e60531b6029b8b6682eb4d8254d362f296cb541befbbb",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/342.bundle.js",
+      "relative": "day5/bundle/342.bundle.js",
+      "bytes": 100604,
+      "sha256": "0df60e537da07917d2bbea016fb05676d673813d53e7681be89c83120da36ef6",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/342.bundle.js.map",
+      "relative": "day5/bundle/342.bundle.js.map",
+      "bytes": 106181,
+      "sha256": "ec359f7f54a02097cd822a162285ba65efcb31f45feb08a3b9126e3c3f4f4fd6",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/382.bundle.js",
+      "relative": "day5/bundle/382.bundle.js",
+      "bytes": 2009,
+      "sha256": "c886866f0965eed303f3eb6b6118e7ee4205af4a6b63a4e949d65498f4bfe683",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/382.bundle.js.map",
+      "relative": "day5/bundle/382.bundle.js.map",
+      "bytes": 1947,
+      "sha256": "92f6afb28213b781a0f56af222edc3c23d99b8910a2ab66fa5c6298b1a230129",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/411.bundle.js",
+      "relative": "day5/bundle/411.bundle.js",
+      "bytes": 524260,
+      "sha256": "faf6eb85ee1eca001eedcc18ed0ddec0dbcf478abc313d0f9c695382e60b232e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/411.bundle.js.map",
+      "relative": "day5/bundle/411.bundle.js.map",
+      "bytes": 616402,
+      "sha256": "43ccbbda083f9347cc3ccb953b083e1909b0c693d57bd6b096f3facb6e6c2faa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/502.bundle.js",
+      "relative": "day5/bundle/502.bundle.js",
+      "bytes": 8095,
+      "sha256": "079a156a679d8948c2326bc147f98f634a0c09f4b64b47b1bada4ec8bff1b6ab",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/502.bundle.js.map",
+      "relative": "day5/bundle/502.bundle.js.map",
+      "bytes": 8140,
+      "sha256": "2f48b17926896fbcf830ecbeae27c68c4acb0b70fd4245563025989ff8cd12e7",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/53.bundle.js",
+      "relative": "day5/bundle/53.bundle.js",
+      "bytes": 327329,
+      "sha256": "a2095dcaf83a6667cc6864562ef5754be112104d42dd237f6c42578e1cbfd27c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/53.bundle.js.map",
+      "relative": "day5/bundle/53.bundle.js.map",
+      "bytes": 654307,
+      "sha256": "87ec27b36a71688c8dc6ea9f92724f6a647afbbd3d92849249b4ddbe7828d6ac",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/537.bundle.js",
+      "relative": "day5/bundle/537.bundle.js",
+      "bytes": 6561388,
+      "sha256": "e868803d5d003e134df1e6b56dc8fde371e44ba933ffe0975cdfb6b1065bdb8c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/537.bundle.js.map",
+      "relative": "day5/bundle/537.bundle.js.map",
+      "bytes": 7456653,
+      "sha256": "e752e6d7573a5f79a0d0784670231c58b9a0e0fded0ac0a8660e0338a2825af8",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/539.bundle.js",
+      "relative": "day5/bundle/539.bundle.js",
+      "bytes": 722339,
+      "sha256": "6ca29dcbb22a20c2fcc3e0095e9b78d33d48ccf38641e35d56a9fdc99210de31",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/539.bundle.js.map",
+      "relative": "day5/bundle/539.bundle.js.map",
+      "bytes": 757083,
+      "sha256": "56423bbd2302603ead015eeaefe7776aaa27f49b7b244faa5db45a3bcf013b2c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/557.bundle.js",
+      "relative": "day5/bundle/557.bundle.js",
+      "bytes": 999425,
+      "sha256": "75299a81a161f0e2e0d579a75d4e083c0c259e667ba7f0e7893af572270a1d4f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/557.bundle.js.map",
+      "relative": "day5/bundle/557.bundle.js.map",
+      "bytes": 1917703,
+      "sha256": "7dd9025ac699db7dcefc0cafc24c1e8ba9ebb11ecfc9bcaca24441f714395608",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/573.bundle.js",
+      "relative": "day5/bundle/573.bundle.js",
+      "bytes": 500733,
+      "sha256": "437d636b8afe216ec7497c8a2195a49437ae80518468ad5992d2607f91333d2c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/573.bundle.js.map",
+      "relative": "day5/bundle/573.bundle.js.map",
+      "bytes": 540847,
+      "sha256": "de7d76c6938847d30574816d8b3b23760674261c85e7414f60d2a041132958b7",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/6.bundle.js",
+      "relative": "day5/bundle/6.bundle.js",
+      "bytes": 13455,
+      "sha256": "26856958df15c2a82e38c8444fdd62d66d028e3db100cb0b31ca55ac7b551b80",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/6.bundle.js.map",
+      "relative": "day5/bundle/6.bundle.js.map",
+      "bytes": 12313,
+      "sha256": "7f0aad5a4d46613e18a8665fcec6af2cf67e44ee1465baa7673e0b815d3c951f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/669.bundle.js",
+      "relative": "day5/bundle/669.bundle.js",
+      "bytes": 317336,
+      "sha256": "e73f65c8314f6538b3c6549406b2c6245fe463dea91ee56263424c86f6bfca00",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/669.bundle.js.map",
+      "relative": "day5/bundle/669.bundle.js.map",
+      "bytes": 319717,
+      "sha256": "a6c0a8ae10f282393e5b6712e3ba1fb2def0bc72422235cdb8374892d111fa9a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/671.bundle.js",
+      "relative": "day5/bundle/671.bundle.js",
+      "bytes": 210,
+      "sha256": "3fcfc15ca405762187dd2aa16ab5f070b9d1f624c1a08a0e0a9ded76b0ea3e97",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/671.bundle.js.map",
+      "relative": "day5/bundle/671.bundle.js.map",
+      "bytes": 294,
+      "sha256": "6aa9feded5ce2c3ffc40daa41e081528cb26cd6844b94bfc232c95985255df92",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/672.bundle.js",
+      "relative": "day5/bundle/672.bundle.js",
+      "bytes": 155188,
+      "sha256": "a97b4fd63238f416f62bd57b3d06f05371dd806b1995ca07f11eaf0a930fe8d2",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/672.bundle.js.map",
+      "relative": "day5/bundle/672.bundle.js.map",
+      "bytes": 151821,
+      "sha256": "a3e967ba3c87e95a5ad7930223872977b4925116743347893b12405b1f14920c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/736.bundle.js",
+      "relative": "day5/bundle/736.bundle.js",
+      "bytes": 45448,
+      "sha256": "6078a01266de7c5b1891fd3f11426378eb22671cbe7db425d5064f69eb8a491d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/736.bundle.js.map",
+      "relative": "day5/bundle/736.bundle.js.map",
+      "bytes": 53354,
+      "sha256": "c09d9d8d0888f1d18e27afdccac14a825df4440a44841c1cfa2e379f77f72b2d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/787.bundle.js",
+      "relative": "day5/bundle/787.bundle.js",
+      "bytes": 30731,
+      "sha256": "ed080f7b64647244fde0c0b58169609de6e7ab5e49e962bf6ea4d3de13cd78f5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/787.bundle.js.map",
+      "relative": "day5/bundle/787.bundle.js.map",
+      "bytes": 27178,
+      "sha256": "a227b9f4b59bb878e2fc56a9546f5f1c9686eecc3386fabba476c6aa07832e1e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/798.bundle.js",
+      "relative": "day5/bundle/798.bundle.js",
+      "bytes": 210,
+      "sha256": "d92aca3bf0efb97338b45b622cc8ad8418d1e0c9a7688baa6e746ea20681ab8b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/798.bundle.js.map",
+      "relative": "day5/bundle/798.bundle.js.map",
+      "bytes": 294,
+      "sha256": "97caee509497ed5096b1027ff03608903ca494f051b8960dd10f9ef36bd9c8bc",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/803.bundle.js",
+      "relative": "day5/bundle/803.bundle.js",
+      "bytes": 693926,
+      "sha256": "1e2d2f1ff6b8b6b12f63dfe3c760deff799f4f3ef265b7890b235ffbff7fcd50",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/803.bundle.js.map",
+      "relative": "day5/bundle/803.bundle.js.map",
+      "bytes": 759605,
+      "sha256": "f06a542a9805c5798c67af506201c82a07d8604e7f911c60b2a499996678e53f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/842.bundle.js",
+      "relative": "day5/bundle/842.bundle.js",
+      "bytes": 209,
+      "sha256": "a5a13fee81f937ce6c392badf1f080cd0c71a95efe5363bde8a42ba4b2b6bd9a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/842.bundle.js.map",
+      "relative": "day5/bundle/842.bundle.js.map",
+      "bytes": 295,
+      "sha256": "dbcff215760c0a59309631860738d63af996c4d31bad18d61a9009b8c99396fb",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/88.bundle.js",
+      "relative": "day5/bundle/88.bundle.js",
+      "bytes": 13605,
+      "sha256": "0cb713654052b50280b0ed3c6a7cffd5da55ddbf3b44f8db7502ae470506dd91",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/88.bundle.js.map",
+      "relative": "day5/bundle/88.bundle.js.map",
+      "bytes": 12313,
+      "sha256": "e660ba1ab0fada73e13322e4742df431bb3c29e2da19cd6c44d5f923119124fc",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/900.bundle.js",
+      "relative": "day5/bundle/900.bundle.js",
+      "bytes": 7537,
+      "sha256": "7ef045b2fa20894b94feb872d043689a2bd6477e8f941033f439e20e3f5960ff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/900.bundle.js.map",
+      "relative": "day5/bundle/900.bundle.js.map",
+      "bytes": 7290,
+      "sha256": "ec039a6eda5c54586d95fde189e120564bb696590afbe9227b26b2b45118bde8",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/bundle.js",
+      "relative": "day5/bundle/bundle.js",
+      "bytes": 1326393,
+      "sha256": "64211fc5b7383ab8d5f20524a5edcacfba7728831933ea6b764ed2b655548da9",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/bundle.js.map",
+      "relative": "day5/bundle/bundle.js.map",
+      "bytes": 1507521,
+      "sha256": "414c7a2ae664276bee80b9bf57dbc670a3c63bd5b23dfe4be914e6639e917389",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/favicon.ico",
+      "relative": "day5/bundle/favicon.ico",
+      "bytes": 104640,
+      "sha256": "4b00984723c2fed999967eebf9b59f88350f7ab38716f2faf3587829e0f9be77",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/index.html",
+      "relative": "day5/bundle/index.html",
+      "bytes": 5507,
+      "sha256": "984e7b98e232035e05e983ff043061adfccca807aabb2e5684ed75979c75ba5d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/audio/day5-bgm.wav",
+      "relative": "day5/bundle/public/audio/day5-bgm.wav",
+      "bytes": 20419322,
+      "sha256": "30c6ef5167cabf8beb4874407c52f2c8121e5176ea3d357afee4fb35917b2e94",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/audio/day5-mix.wav",
+      "relative": "day5/bundle/public/audio/day5-mix.wav",
+      "bytes": 20419278,
+      "sha256": "b618ba4f22254b501a936febf0bf31ccbd2d576d51720673ca89e889077e0b9a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/audio/day5-voice.wav",
+      "relative": "day5/bundle/public/audio/day5-voice.wav",
+      "bytes": 10209644,
+      "sha256": "29f9adb31ce969afca99c9ce7c8fe8ef2317903bf62abbb483a259f04a257c32",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/fonts/PROVENANCE.md",
+      "relative": "day5/bundle/public/fonts/PROVENANCE.md",
+      "bytes": 322,
+      "sha256": "1e7b199eef4e16356e9bc67f28da6d9221ea138274c69e26d2a5188134599e31",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/fonts/archivo-black-OFL.txt",
+      "relative": "day5/bundle/public/fonts/archivo-black-OFL.txt",
+      "bytes": 4492,
+      "sha256": "3173acd82f8c6159b5b1037b539fcbd4edff68e65c2ea8b9412b5a5ca97b08ff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/fonts/archivo-black.woff2",
+      "relative": "day5/bundle/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/fonts/inter-OFL.txt",
+      "relative": "day5/bundle/public/fonts/inter-OFL.txt",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/fonts/inter.woff2",
+      "relative": "day5/bundle/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/fonts/jetbrains-mono-OFL.txt",
+      "relative": "day5/bundle/public/fonts/jetbrains-mono-OFL.txt",
+      "bytes": 4399,
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/fonts/jetbrains-mono.ttf",
+      "relative": "day5/bundle/public/fonts/jetbrains-mono.ttf",
+      "bytes": 112204,
+      "sha256": "3386a05f6ece969e4537de6be894170d20558e82f7d56c8c5d332972ef172160",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle/public/video/burning-cash-18303.mp4",
+      "relative": "day5/bundle/public/video/burning-cash-18303.mp4",
+      "bytes": 41123777,
+      "sha256": "e88ff59250deeda4c963b77b1f3d3ad92de7484438f9049c7cd8ae2b0a00c65c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle.log",
+      "relative": "day5/bundle.log",
+      "bytes": 213,
+      "sha256": "0e1392a8ff39e3bcc7049dd3d771c3e46511db1cc7097ed35b7b63c1908e183e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/day5-instagram.mp4",
+      "relative": "day5/day5-instagram.mp4",
+      "bytes": 14356268,
+      "sha256": "a1fc48548765ec360ffd24b1f0649fc1eeaf3051fcd83c03f965ac7de1bfdc96",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-01-1.png",
+      "relative": "day5/encoded-01-1.png",
+      "bytes": 155606,
+      "sha256": "cd7a5ee4402f30c4bd4b6243a80dd1900f84638ac632a471c9183c9329c44402",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-02-8.png",
+      "relative": "day5/encoded-02-8.png",
+      "bytes": 29953,
+      "sha256": "2229463ac1cdddba73ed32f9ead472ec3ae0211ce65e96ee3714d11c0ed9dd6b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-03-20.png",
+      "relative": "day5/encoded-03-20.png",
+      "bytes": 24959,
+      "sha256": "d13d8c92f3ceda60eec0b2e9e96605acfdb594f06f42acd5fb97a324f64d0325",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-04-35.png",
+      "relative": "day5/encoded-04-35.png",
+      "bytes": 23502,
+      "sha256": "dec6751de257c3506eb973ecc068fb52601d30f065fbc2b7eaa57c08f59a2a24",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-05-50.png",
+      "relative": "day5/encoded-05-50.png",
+      "bytes": 16762,
+      "sha256": "f96fcca7993b8980781d6fdfdbb67a3ec9becd85ede72b71408d15e9c55b7b69",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-06-65.png",
+      "relative": "day5/encoded-06-65.png",
+      "bytes": 36982,
+      "sha256": "8fb0412e7391f2c16c452b24c0c738f5a41f74d003d57879edb31e18c4b52e0f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-07-80.png",
+      "relative": "day5/encoded-07-80.png",
+      "bytes": 24192,
+      "sha256": "613b49c5d46ab1d2db6ac28eee534ed134aff8152ff027023af147686e2a5ad7",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-08-99.png",
+      "relative": "day5/encoded-08-99.png",
+      "bytes": 36976,
+      "sha256": "0b47b06cd11ee3d260ab8bdb91093ae9ab0ac78baa8deadc5551a0b8ddda89a6",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-09-105.8.png",
+      "relative": "day5/encoded-09-105.8.png",
+      "bytes": 11927,
+      "sha256": "47d98bd95bd9b08d6e5d31d239e9c706b177a6b2d2e4632c3a5e24b346d5c336",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/encoded-contact.jpg",
+      "relative": "day5/encoded-contact.jpg",
+      "bytes": 130834,
+      "sha256": "e2edaf4d718c84e3fb98a7c8896fde245f088d1deeb1a18933878b062760e618",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/ffprobe.json",
+      "relative": "day5/ffprobe.json",
+      "bytes": 3786,
+      "sha256": "4533c9d34e179e363834cb3eb0a930fa4cc73e32cab929525d9f6b9701358ded",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/full-decode.log",
+      "relative": "day5/full-decode.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/lint.log",
+      "relative": "day5/lint.log",
+      "bytes": 63,
+      "sha256": "f419f1c296e2d106ab7db3e3b50e20ede296036e30af3171febe6fae8b2c617e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/loudness.log",
+      "relative": "day5/loudness.log",
+      "bytes": 182398,
+      "sha256": "3b65314a940b2e4fea9397be0e47ffde47769f5455916a4c0427fda4cddae630",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/media-checks.json",
+      "relative": "day5/media-checks.json",
+      "bytes": 1145,
+      "sha256": "82209c55cde9c38bc839d9c83e1583ef878198a987b6302c940f223b9e1fa2cc",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/render.log",
+      "relative": "day5/render.log",
+      "bytes": 161859,
+      "sha256": "43b6ba4663fd326875a72f5339e76ccf26887b57dc7bc85c8f48e8c57b428f44",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/source-before.json",
+      "relative": "day5/source-before.json",
+      "bytes": 30334,
+      "sha256": "f1ab2a3ee79303fdf5328bf0382aa1b5cacb36fda0ca7caf8216148dfbde2eca",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/status.json",
+      "relative": "day5/status.json",
+      "bytes": 1472,
+      "sha256": "5fa49bcd0f907ede461081ee02baa7180a88f0552033628c476a4f0cc0bb1263",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/visual-review.json",
+      "relative": "day5/visual-review.json",
+      "bytes": 542,
+      "sha256": "a6f69de92d97f5432b80f84da5585c6c24f3736122098da0d94469300086831c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/attempt1-render.log",
+      "relative": "day6/attempt1-render.log",
+      "bytes": 79268,
+      "sha256": "1f68681a259710aa1251f6d4de4349bc27e51e686f23364b5cbc19add2a5a9fa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/attempt1-status.json",
+      "relative": "day6/attempt1-status.json",
+      "bytes": 1245,
+      "sha256": "0d75051368ad5cfa8c02f7f560bcabb8c89cc9c454766c32c394581e515e2c01",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/121.bundle.js",
+      "relative": "day6/bundle/121.bundle.js",
+      "bytes": 48263,
+      "sha256": "acc228ff6df81b431338784c5e774c2d82a7262b9e22daf3a49fe236508d9a5d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/121.bundle.js.map",
+      "relative": "day6/bundle/121.bundle.js.map",
+      "bytes": 56597,
+      "sha256": "4110bc4d81326a6d7104ce6bb2df8c9fcb248a63fff3446a9680272ceea37d4e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/179.bundle.js",
+      "relative": "day6/bundle/179.bundle.js",
+      "bytes": 2560669,
+      "sha256": "53e21a0b08b1a0a26ebfe9c04e7e34abe79cbf4a1f48d335fca17c1b05429674",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/179.bundle.js.map",
+      "relative": "day6/bundle/179.bundle.js.map",
+      "bytes": 3010688,
+      "sha256": "383ed2c864b579fc2ae5a0eb4439f960d70a97be4c14379035f109c877940238",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/184.bundle.js",
+      "relative": "day6/bundle/184.bundle.js",
+      "bytes": 204,
+      "sha256": "fed50f06b32c273f8352a6d852a0f400debd73a638e7a1be47980171c8463c14",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/184.bundle.js.map",
+      "relative": "day6/bundle/184.bundle.js.map",
+      "bytes": 298,
+      "sha256": "52e73a673cb2b6be4a96dbd7b27b4f40b7f78d5e4857690fa2926e82abfcc32e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/244.bundle.js",
+      "relative": "day6/bundle/244.bundle.js",
+      "bytes": 204,
+      "sha256": "fdc007d8ce689a6810ec6a4d536a5d1889bdb72178a02f299e87fc8a0e6e3af1",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/244.bundle.js.map",
+      "relative": "day6/bundle/244.bundle.js.map",
+      "bytes": 299,
+      "sha256": "7ef81b8622eab9a6c069dec7f3a99e29b6ec039eaf85cdc89b30f7c5c42e9254",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/345.bundle.js",
+      "relative": "day6/bundle/345.bundle.js",
+      "bytes": 204,
+      "sha256": "6d3575321c87263bcf61750d6993c659339b4c2a307ae79ce7f0f6ed498e6168",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/345.bundle.js.map",
+      "relative": "day6/bundle/345.bundle.js.map",
+      "bytes": 298,
+      "sha256": "deba1927d17badc9796f9c4720a38974ba3191281389ff8db89620f7c1d64a58",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/369.bundle.js",
+      "relative": "day6/bundle/369.bundle.js",
+      "bytes": 13115,
+      "sha256": "6077b5dc308c956c5e9054cd3acd3fb6662bc6422bc0a62c4c45462db624e271",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/369.bundle.js.map",
+      "relative": "day6/bundle/369.bundle.js.map",
+      "bytes": 11930,
+      "sha256": "475aeb92dcf8c72ac046bd5a6a5670ac1dadd5a89d52524da310e2cbae8ecfe9",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/447.bundle.js",
+      "relative": "day6/bundle/447.bundle.js",
+      "bytes": 63449,
+      "sha256": "55573f03af4a7c3b49fe3ea8bb82b25d597a2292824cedf30510d488418fa244",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/447.bundle.js.map",
+      "relative": "day6/bundle/447.bundle.js.map",
+      "bytes": 59551,
+      "sha256": "c35050ea8650d7a733a3fc5b8e9451c08acefa1c3dcbfe9911b0192aeedccdff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/585.bundle.js",
+      "relative": "day6/bundle/585.bundle.js",
+      "bytes": 494162,
+      "sha256": "d504bdec48f28284e405e139d51a544ccf5a70cf7eb8cb6c929dd8ab7ec6fa13",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/585.bundle.js.map",
+      "relative": "day6/bundle/585.bundle.js.map",
+      "bytes": 535907,
+      "sha256": "01eb48cf79abce15f0b9af9375931dd01287197b9758dbbd341fb537d324d2e8",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/587.bundle.js",
+      "relative": "day6/bundle/587.bundle.js",
+      "bytes": 7533,
+      "sha256": "505089a4d94f0cc09f06a64daf25f98cd5ad0de8766724778bfe3dfa19633a47",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/587.bundle.js.map",
+      "relative": "day6/bundle/587.bundle.js.map",
+      "bytes": 7162,
+      "sha256": "4af85406edc3a68318eae1f9dbeb40194fbca70ac11f2233954c659b42fefce6",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/590.bundle.js",
+      "relative": "day6/bundle/590.bundle.js",
+      "bytes": 159032,
+      "sha256": "ef2945ee51bcc73311439b90b06f95ffb4d7fc4498ab5f2dc6e791803faed066",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/590.bundle.js.map",
+      "relative": "day6/bundle/590.bundle.js.map",
+      "bytes": 177944,
+      "sha256": "ba21a4c2cf0deaaae001eec0eadb1225ba280b4f4ffbc1f4f8346b82d2121464",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/621.bundle.js",
+      "relative": "day6/bundle/621.bundle.js",
+      "bytes": 5998807,
+      "sha256": "ed1e0e7254e115bfc4206683b8944e4ea0812a53c32dff69d1ab668b557211fe",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/621.bundle.js.map",
+      "relative": "day6/bundle/621.bundle.js.map",
+      "bytes": 6937074,
+      "sha256": "b426722a17f8d92c919217ef3f08d16184a53fdab2f63b027d2ed4e7169ab24a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/635.bundle.js",
+      "relative": "day6/bundle/635.bundle.js",
+      "bytes": 21081,
+      "sha256": "0a6a521a1490d789abc127552cf9efc2da9251b006fc7fb5c55b4b302efbfe3a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/635.bundle.js.map",
+      "relative": "day6/bundle/635.bundle.js.map",
+      "bytes": 27378,
+      "sha256": "d0a43a23014b7a042d109bf24069a878c505b3c9d9f2a890962116bc6bdcf597",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/644.bundle.js",
+      "relative": "day6/bundle/644.bundle.js",
+      "bytes": 151354,
+      "sha256": "e12116cf29d0b0729bd21005ab91b86e9d45a1137ac831ebb0b23c9a88e8e19d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/644.bundle.js.map",
+      "relative": "day6/bundle/644.bundle.js.map",
+      "bytes": 197063,
+      "sha256": "deb99a59e937d6882fe0a9721c2f33ebf936c8ffd636f2e024325cb80f9448af",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/656.bundle.js",
+      "relative": "day6/bundle/656.bundle.js",
+      "bytes": 8035,
+      "sha256": "4432ee616921fab170fda2df55be97f174501095709bdfc95dfae9901bb50c32",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/656.bundle.js.map",
+      "relative": "day6/bundle/656.bundle.js.map",
+      "bytes": 8084,
+      "sha256": "1a29a87ea1bfe34b0bd3e757e85f757777ceee7bc4b18caeb8284e11689bb08f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/682.bundle.js",
+      "relative": "day6/bundle/682.bundle.js",
+      "bytes": 105774,
+      "sha256": "4a74e2b2d3efccc09c5b64bdb605ca140e229ceeab35d09b336c213592eed396",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/682.bundle.js.map",
+      "relative": "day6/bundle/682.bundle.js.map",
+      "bytes": 113786,
+      "sha256": "a74540e0859378dc5c8f94132e23b116c3d27bfde5b475f0815a0b4d5d20651f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/689.bundle.js",
+      "relative": "day6/bundle/689.bundle.js",
+      "bytes": 999959,
+      "sha256": "aac80ae30551b3b9379490e28d81ed298f9626fc172c0d983a189434171776aa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/689.bundle.js.map",
+      "relative": "day6/bundle/689.bundle.js.map",
+      "bytes": 1918283,
+      "sha256": "0f6a6254e56509b5e70118d4955c1860e48e6ef3b2bfec92b8cc875c0d9882e8",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/700.bundle.js",
+      "relative": "day6/bundle/700.bundle.js",
+      "bytes": 155183,
+      "sha256": "6e429bbdfcd1f7407fdb91972e39b5fd5358ee8312b547dff1636a27b34678cc",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/700.bundle.js.map",
+      "relative": "day6/bundle/700.bundle.js.map",
+      "bytes": 151366,
+      "sha256": "4ab8305dad172710ca0474d2a7d1d2f58e734e926159250e07edeb2b3411edd1",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/71.bundle.js",
+      "relative": "day6/bundle/71.bundle.js",
+      "bytes": 1352489,
+      "sha256": "c78af3e5c4a35feb211b2f35c5b13c2fcb38a14bf91143b54886390e814c54a5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/71.bundle.js.map",
+      "relative": "day6/bundle/71.bundle.js.map",
+      "bytes": 1551522,
+      "sha256": "ed25e262e78f2c6749a75721aab366ead2bbc7bc07655ed3899080808e18d2cb",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/852.bundle.js",
+      "relative": "day6/bundle/852.bundle.js",
+      "bytes": 13261,
+      "sha256": "9ac09f24fe7182457d1fdda18e4595bbc75f9e78a469a47b11426406d6abc85a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/852.bundle.js.map",
+      "relative": "day6/bundle/852.bundle.js.map",
+      "bytes": 11925,
+      "sha256": "d6842e616f5158edd13eac58e6eb52518f4aac59c1ffb4d1ad4dc2a91ae4ffe0",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/881.bundle.js",
+      "relative": "day6/bundle/881.bundle.js",
+      "bytes": 317869,
+      "sha256": "2053f18b97adddb171f6118830d683e6ec6f9e815c0dc5f1157d308f0cfe1588",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/881.bundle.js.map",
+      "relative": "day6/bundle/881.bundle.js.map",
+      "bytes": 320297,
+      "sha256": "bc3e91a39e53fbc8c0502cb5be30cdfec21fdef764bae72c128d9f48f5e843fa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/897.bundle.js",
+      "relative": "day6/bundle/897.bundle.js",
+      "bytes": 327866,
+      "sha256": "8d1b9149a2915ebb2b424cca40753028594d32b5e244c0b1e28bd6b79b16a495",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/897.bundle.js.map",
+      "relative": "day6/bundle/897.bundle.js.map",
+      "bytes": 654889,
+      "sha256": "1e802238b5d60f7a68961e5f3fa3c986fb8d78597a7bd11aee9aeb7bde348ce5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/90.bundle.js",
+      "relative": "day6/bundle/90.bundle.js",
+      "bytes": 2001,
+      "sha256": "c078f1de750466d26d29a1a11eb94a27cd646008ab06622b774f2686ab592ee7",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/90.bundle.js.map",
+      "relative": "day6/bundle/90.bundle.js.map",
+      "bytes": 1881,
+      "sha256": "ce3a314ebfe5d633a9aaa8c3ae41a605fe43a82dc2f79af06ab3bf853487a203",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/916.bundle.js",
+      "relative": "day6/bundle/916.bundle.js",
+      "bytes": 29645,
+      "sha256": "7fd0fd816623f608c5ac66f594afc45cd3f56c94fe1d39123c155c33ed0c63a5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/916.bundle.js.map",
+      "relative": "day6/bundle/916.bundle.js.map",
+      "bytes": 26376,
+      "sha256": "17b8135a50b45d8cd62cb43ba21f17971d91cefb395388a3369d8cfa0865df86",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/921.bundle.js",
+      "relative": "day6/bundle/921.bundle.js",
+      "bytes": 525076,
+      "sha256": "b51d56fada08a049d03ed21a9656ea2371184f9de19cc2369c05f233cc680680",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/921.bundle.js.map",
+      "relative": "day6/bundle/921.bundle.js.map",
+      "bytes": 617229,
+      "sha256": "052e27c71f386385e0922fe1883e148bb70a29e67f8f30865220bfd1209d146d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/923.bundle.js",
+      "relative": "day6/bundle/923.bundle.js",
+      "bytes": 3781,
+      "sha256": "f4f57a2e86f3a4344ec4aafb5c5393cd63421c4071ab30dde731c66f45214a4f",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/923.bundle.js.map",
+      "relative": "day6/bundle/923.bundle.js.map",
+      "bytes": 4372,
+      "sha256": "3246dc57fecaa4108435f47df62b495fc7268878aed91fa9655d6cefb8ce5ebb",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/bundle.js",
+      "relative": "day6/bundle/bundle.js",
+      "bytes": 5871426,
+      "sha256": "54f9776db5e5f54162f700b9bc0669a27aa3b7750f2040f92efdcd335e34798a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/bundle.js.map",
+      "relative": "day6/bundle/bundle.js.map",
+      "bytes": 7098543,
+      "sha256": "572879fcd2c16623f404c1f57ef7852e151e7e1a70551c96e8efb47ec4f41852",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/favicon.ico",
+      "relative": "day6/bundle/favicon.ico",
+      "bytes": 104640,
+      "sha256": "4b00984723c2fed999967eebf9b59f88350f7ab38716f2faf3587829e0f9be77",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/index.html",
+      "relative": "day6/bundle/index.html",
+      "bytes": 7358,
+      "sha256": "548b63756a1b05f461dc2310374e4bf8349dd41f90eee6b0cff7afd9c3f14682",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/PROVENANCE.md",
+      "relative": "day6/bundle/public/artwork/PROVENANCE.md",
+      "bytes": 1251,
+      "sha256": "459e2cda0128072036c50b714674807a48392c0d05d86e953b83bc1563831fd2",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/VERIFICATION.md",
+      "relative": "day6/bundle/public/artwork/VERIFICATION.md",
+      "bytes": 1321,
+      "sha256": "729e805a210c619962f066de5343529373b77f8e5887d79d20080d3c720591e3",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/calendar-10.svg",
+      "relative": "day6/bundle/public/artwork/calendar-10.svg",
+      "bytes": 3198,
+      "sha256": "aeed1b9ad67f7685972990468570f90a6d0c1043fec14487542f7276d59e5adf",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/calendar-unknown.svg",
+      "relative": "day6/bundle/public/artwork/calendar-unknown.svg",
+      "bytes": 2855,
+      "sha256": "616155b1abb8d5659b95068aded80350d7de459be80a51628f2c56810c40c000",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/facts.svg",
+      "relative": "day6/bundle/public/artwork/facts.svg",
+      "bytes": 1253,
+      "sha256": "2df48a93a68852be80d82185154b26ca2aa5f62f85be0a4e1592da51c7c4c24c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/history.svg",
+      "relative": "day6/bundle/public/artwork/history.svg",
+      "bytes": 1492,
+      "sha256": "e8b92840db5b99ebd5c60ecd2ac0e6b186ccd438d8f6b2b3184ad23039208677",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/instructions.svg",
+      "relative": "day6/bundle/public/artwork/instructions.svg",
+      "bytes": 1577,
+      "sha256": "25b051566bdb756d8fc8db04ea1ee6c9ce2abeb0969c1aa5b52aca484866f15b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/parcel-face.svg",
+      "relative": "day6/bundle/public/artwork/parcel-face.svg",
+      "bytes": 1398,
+      "sha256": "e11a633ff836822bd6049548e96ce44dd1d6613c154f52401fee1cf037f73c3b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/policy-30.svg",
+      "relative": "day6/bundle/public/artwork/policy-30.svg",
+      "bytes": 3372,
+      "sha256": "7074fd2eda76a045d5e15124de14b4445e17f27c665cdbed91d3411e08e4a34e",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/provenance.json",
+      "relative": "day6/bundle/public/artwork/provenance.json",
+      "bytes": 3279,
+      "sha256": "56d377a367730230f5f23acbdba1aba40dc015ed8cbaa0a2aa6f104e3604bfd8",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/question.svg",
+      "relative": "day6/bundle/public/artwork/question.svg",
+      "bytes": 6400,
+      "sha256": "dd0c187700da78e8d74482c27912a823350b1f32dccaf9bbfb4ce39bae8d5676",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/artwork/tools.svg",
+      "relative": "day6/bundle/public/artwork/tools.svg",
+      "bytes": 1356,
+      "sha256": "3e945418282745c1b03d4d3ab3fabe8f2e6d23a9316dbb45166e10f139228b1a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/audio/day6-approved.wav",
+      "relative": "day6/bundle/public/audio/day6-approved.wav",
+      "bytes": 3118124,
+      "sha256": "fd2396925d578be2f4cadd360c8968c1600147ac431149e7136b30931ea9d983",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/audio/day6-bgm-v3.wav",
+      "relative": "day6/bundle/public/audio/day6-bgm-v3.wav",
+      "bytes": 13504122,
+      "sha256": "61c2f3fa97a87f4ca73c5065669d2b94ac9bf2d9817f67afc0d13c94216218cf",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/audio/day6-bgm-v4.wav",
+      "relative": "day6/bundle/public/audio/day6-bgm-v4.wav",
+      "bytes": 17292922,
+      "sha256": "90281af291fc392016b714069b20312f77e921e5081ef953c78fca0f97e024e5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/audio/day6-hook-v1.wav",
+      "relative": "day6/bundle/public/audio/day6-hook-v1.wav",
+      "bytes": 160044,
+      "sha256": "d5db5df8c72cc065f351c86e87516d6c990f2e5534a32ed2f7bf46679de97cf4",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/audio/day6-narration-v4.wav",
+      "relative": "day6/bundle/public/audio/day6-narration-v4.wav",
+      "bytes": 4247084,
+      "sha256": "df5b5cc4aba01277d6aa2774c7e951e9c21e3d9c690a300ad281431c1ddbf497",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/broll/mixkit-1711-texting-source.mp4",
+      "relative": "day6/bundle/public/broll/mixkit-1711-texting-source.mp4",
+      "bytes": 29531119,
+      "sha256": "dba8bed570204fd55714e7db22c409013033903d31f0b9d278908548cc7e8ce4",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/fonts/PROVENANCE.md",
+      "relative": "day6/bundle/public/fonts/PROVENANCE.md",
+      "bytes": 322,
+      "sha256": "1e7b199eef4e16356e9bc67f28da6d9221ea138274c69e26d2a5188134599e31",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/fonts/archivo-black-OFL.txt",
+      "relative": "day6/bundle/public/fonts/archivo-black-OFL.txt",
+      "bytes": 4492,
+      "sha256": "3173acd82f8c6159b5b1037b539fcbd4edff68e65c2ea8b9412b5a5ca97b08ff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/fonts/archivo-black.woff2",
+      "relative": "day6/bundle/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/fonts/inter-OFL.txt",
+      "relative": "day6/bundle/public/fonts/inter-OFL.txt",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/fonts/inter.woff2",
+      "relative": "day6/bundle/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/fonts/jetbrains-mono-OFL.txt",
+      "relative": "day6/bundle/public/fonts/jetbrains-mono-OFL.txt",
+      "bytes": 4399,
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle/public/fonts/jetbrains-mono.ttf",
+      "relative": "day6/bundle/public/fonts/jetbrains-mono.ttf",
+      "bytes": 112204,
+      "sha256": "3386a05f6ece969e4537de6be894170d20558e82f7d56c8c5d332972ef172160",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle.log",
+      "relative": "day6/bundle.log",
+      "bytes": 228,
+      "sha256": "80869613ecb8013d8fa30b37b8e34869570fab4f5da0526a3bcf3f480fb7f771",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/day6-instagram.mp4",
+      "relative": "day6/day6-instagram.mp4",
+      "bytes": 10265448,
+      "sha256": "35a6248efd38111dd9c9fd02c8d2472ca95676cf00242224a8e5b21725a5a0a2",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/diagnostic-frame1432.json",
+      "relative": "day6/diagnostic-frame1432.json",
+      "bytes": 706,
+      "sha256": "975d8456c513c69aeac748c6e3f14146f6f4a14b35abda9ea2238447c86983d5",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/diagnostic-frame1432.log",
+      "relative": "day6/diagnostic-frame1432.log",
+      "bytes": 461,
+      "sha256": "c165388d6d4e35a81ef8f597e55e8a368a73714548312076477392d94714f8a1",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/diagnostic-frame1432.png",
+      "relative": "day6/diagnostic-frame1432.png",
+      "bytes": 111032,
+      "sha256": "15bedcf679e0867323deca1e697e9296f031f82a502bdecea2afe71db53f99e9",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-01-1.png",
+      "relative": "day6/encoded-01-1.png",
+      "bytes": 122680,
+      "sha256": "ffb1c1722fd84cc20aa7d3893f29bc48023f748f9e70ef9c6bbeeaf5b230e8ac",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-02-8.png",
+      "relative": "day6/encoded-02-8.png",
+      "bytes": 16723,
+      "sha256": "db1267d74ac0301211c17fc4a99ea4ef6c37ab567f35800d99a11addda365434",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-03-18.png",
+      "relative": "day6/encoded-03-18.png",
+      "bytes": 14479,
+      "sha256": "3be8edd4fe676e467d938bd8df0bd30a8572f5d7cc1dbd75eaa3007c034f8f59",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-04-29.png",
+      "relative": "day6/encoded-04-29.png",
+      "bytes": 22425,
+      "sha256": "70bc0a5ae24706ad91faa27af6ea245a461952d2f137601257a88e32a412e167",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-05-40.png",
+      "relative": "day6/encoded-05-40.png",
+      "bytes": 25301,
+      "sha256": "34f8adbc79861c015c1a9cec991dec4b7a8d3fd06362050d94c06735cbb2f105",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-06-50.png",
+      "relative": "day6/encoded-06-50.png",
+      "bytes": 26601,
+      "sha256": "a27c1163ff7b981e668f615426978a814c07a9d14827564a198dcbf807ad9a7a",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-07-62.png",
+      "relative": "day6/encoded-07-62.png",
+      "bytes": 26414,
+      "sha256": "f9f0969c732dce941dba76906108b7a5d9a2b76996efb94ca6510d8d808f01ff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-08-76.png",
+      "relative": "day6/encoded-08-76.png",
+      "bytes": 31468,
+      "sha256": "180b67db555b254320bba26350b6cc2519ab24decbdcc2def8fcdc9e890ad53c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-09-89.5.png",
+      "relative": "day6/encoded-09-89.5.png",
+      "bytes": 12096,
+      "sha256": "e1f94bde0090ae1ef0076be2f3d3cee1372eab6787a6eade930a9cee3b47d006",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/encoded-contact.jpg",
+      "relative": "day6/encoded-contact.jpg",
+      "bytes": 126524,
+      "sha256": "a098033396231945422378dad0fbb2d9ef18fbd8598e40547cf4015d813a41a7",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/ffprobe.json",
+      "relative": "day6/ffprobe.json",
+      "bytes": 3782,
+      "sha256": "56d4dcceacbf32e1ba4a010b5a12f6a286b63f500a558f832e081617240c8ad1",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/full-decode.log",
+      "relative": "day6/full-decode.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/lint.log",
+      "relative": "day6/lint.log",
+      "bytes": 60,
+      "sha256": "cbcb79d4ddc8f0e1c446d34854e810a3134c1cc0ca1f680098b7c8bc96856f9c",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/loudness.log",
+      "relative": "day6/loudness.log",
+      "bytes": 154547,
+      "sha256": "3e2778c414ea643a1f7ff704546c56f78796b72c1140e46bfccb610c084b90fd",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/media-checks.json",
+      "relative": "day6/media-checks.json",
+      "bytes": 2046,
+      "sha256": "841da7a376e580deaf9303c4e4bc1e1ab23310021e0ef4eaec0b98541651382b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/render.log",
+      "relative": "day6/render.log",
+      "bytes": 126275,
+      "sha256": "6a38be91416126f8f415bfdfd51c5add47ef5f1b4f1f20970cfe7bd3b0522643",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/source-before.json",
+      "relative": "day6/source-before.json",
+      "bytes": 35448,
+      "sha256": "d0c1bed80a75a6ffa822af288472ab9b6f79e64cf92b3244ec6138c9b5f05f99",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/status.json",
+      "relative": "day6/status.json",
+      "bytes": 1488,
+      "sha256": "c966f593eeacb9242f25a71824b9aa07d0078bcaef8003cc8a2c265f7106d442",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/visual-review.json",
+      "relative": "day6/visual-review.json",
+      "bytes": 523,
+      "sha256": "256ea3c60dde70f8ea02c3fbf18088c02957e786db47d6fa73c45e6f12c114e3",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/published-hash-audit.json",
+      "relative": "published-hash-audit.json",
+      "bytes": 263,
+      "sha256": "6409308c27203c86c31ad503b7ee1a6b9c7512041c1139331c2f48ac816f903b",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/render_batch.py",
+      "relative": "render_batch.py",
+      "bytes": 3406,
+      "sha256": "05c9fdc6ff6789c2ed6e8ebc5ce6a8b8bd719d7caca8461eca95740091676594",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/verify_media.py",
+      "relative": "verify_media.py",
+      "bytes": 3680,
+      "sha256": "84a0879a92bdf5c02ddb83ea1a7e9bf4264dcbd564d678eab2a782ff2a24c1ff",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/write_manifest.py",
+      "relative": "write_manifest.py",
+      "bytes": 2623,
+      "sha256": "c1aeac63e0998ea3d3711bb06e99eda2ce2e8d9ca9bdf7941d9f3b81a30274be",
+      "reason": "Generated Instagram rerender, temporary bundle/review/log/helper; original editable production source is retained elsewhere"
+    }
+  ],
+  "candidateFiles": 279,
+  "candidateBytes": 429924892,
+  "retainedProof": [
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-day4-contact.jpg",
+      "bytes": 127938,
+      "sha256": "adfd82ed510ea41cc59ccc845bd4549902d369cf63c83423496f86c139574f10",
+      "purpose": "Compact nine-frame encoded visual review; unchanged approved edit"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-day5-contact.jpg",
+      "bytes": 130834,
+      "sha256": "e2edaf4d718c84e3fb98a7c8896fde245f088d1deeb1a18933878b062760e618",
+      "purpose": "Compact nine-frame encoded visual review; unchanged approved edit"
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-day6-contact.jpg",
+      "bytes": 126524,
+      "sha256": "a098033396231945422378dad0fbb2d9ef18fbd8598e40547cf4015d813a41a7",
+      "purpose": "Compact nine-frame encoded visual review; unchanged approved edit"
+    }
+  ],
+  "protectedOriginals": [
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-14-semantic-caching-short/cleanup-2026-10-17.json",
+      "files": 227,
+      "allHashesMatch": true
+    },
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-15-model-routing-short/cleanup-2026-10-17.json",
+      "files": 203,
+      "allHashesMatch": true
+    },
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-16-context-engineering-short/cleanup-2026-10-17.json",
+      "files": 399,
+      "allHashesMatch": true
+    }
+  ],
+  "note": "Logical file bytes of 279 original generated candidates actually purged; filesystem free-space change not attributed. Newly generated verification bundles excluded from reclaimed total.",
+  "precleanupProtectedOriginals": [
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-14-semantic-caching-short/cleanup-2026-10-17.json",
+      "files": 227,
+      "allHashesMatch": true
+    },
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-15-model-routing-short/cleanup-2026-10-17.json",
+      "files": 203,
+      "allHashesMatch": true
+    },
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-16-context-engineering-short/cleanup-2026-10-17.json",
+      "files": 399,
+      "allHashesMatch": true
+    }
+  ],
+  "postcleanupProtectedOriginals": [
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-14-semantic-caching-short/cleanup-2026-10-17.json",
+      "files": 227,
+      "allHashesMatch": true
+    },
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-15-model-routing-short/cleanup-2026-10-17.json",
+      "files": 203,
+      "allHashesMatch": true
+    },
+    {
+      "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-16-context-engineering-short/cleanup-2026-10-17.json",
+      "files": 399,
+      "allHashesMatch": true
+    }
+  ],
+  "checks": [
+    {
+      "day": 4,
+      "check": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "outputTail": "\n> semantic-caching-remotion@1.0.0 lint\n> eslint src && tsc\n\n"
+    },
+    {
+      "day": 4,
+      "check": "bundle",
+      "command": [
+        "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/semantic-caching-remotion/node_modules/.bin/remotion",
+        "bundle",
+        "src/index.ts",
+        "--out-dir=/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-cleanup-verification/bundle"
+      ],
+      "exitCode": 0,
+      "outputTail": "Bundling 8%\nBundling 21%\nBundling 69%\nBundling 75%\nBundling 81%\nBundling 87%\nBundling 93%\n+ /Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-cleanup-verification/bundle\n"
+    },
+    {
+      "day": 5,
+      "check": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "outputTail": "\n> day5-model-routing-remotion@1.0.0 lint\n> eslint src && tsc\n\n"
+    },
+    {
+      "day": 5,
+      "check": "bundle",
+      "command": [
+        "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/day5-model-routing-remotion/node_modules/.bin/remotion",
+        "bundle",
+        "src/index.ts",
+        "--out-dir=/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day5-cleanup-verification/bundle"
+      ],
+      "exitCode": 0,
+      "outputTail": "Bundling 8%\nBundling 21%\nBundling 69%\nBundling 75%\nBundling 81%\nBundling 87%\nBundling 93%\n+ /Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day5-cleanup-verification/bundle\n"
+    },
+    {
+      "day": 6,
+      "check": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "exitCode": 0,
+      "outputTail": "\n> day6-context-engineering@1.0.0 lint\n> eslint src && tsc\n\n"
+    },
+    {
+      "day": 6,
+      "check": "bundle",
+      "command": [
+        "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/.bin/remotion",
+        "bundle",
+        "src/index.ts",
+        "--out-dir=/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day6-cleanup-verification/bundle"
+      ],
+      "exitCode": 0,
+      "outputTail": "Bundling 8%\nBundling 21%\nBundling 65%\nBundling 70%\nBundling 75%\nBundling 81%\nBundling 87%\nBundling 93%\n+ /Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day6-cleanup-verification/bundle\n"
+    }
+  ],
+  "deletedFiles": 279,
+  "deletedLogicalBytes": 429924892,
+  "verificationGeneratedFilesRemoved": 205,
+  "verificationGeneratedBytesRemoved": 379542559,
+  "allCandidatesAbsent": true,
+  "completedUtc": "2026-10-17T13:01:58.895168+00:00",
+  "postPurgeAudit": {
+    "checkedUtc": "2026-10-17T13:02:10.300429+00:00",
+    "retainedHashesMatched": 829,
+    "proofHashesMatched": 3,
+    "allDeletedPathsAbsent": true,
+    "scopeDirectoryRemoved": true,
+    "stagingAbsent": true,
+    "verificationDirectoriesAbsent": true,
+    "leftovers": []
+  }
+}

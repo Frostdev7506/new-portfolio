@@ -1,0 +1,28 @@
+MCP, sandboxed code, or a direct API tool—which should an AI agent use?
+
+Day 10 compares three ways to connect an agent to real work:
+• Direct API tools for known actions, such as finding an invoice.
+• Isolated sandboxes when the work needs code, tests or retries.
+• MCP when compatible AI apps should share a standard tool interface.
+
+Examples: Decagon and Stripe, Lark and E2B, and Block’s Goose. The patterns can work together; the application still enforces permissions. The browser pages, invoice, tests and reporting screens are illustrative animations.
+
+Sources:
+Decagon: https://decagon.ai/product/integrations
+Decagon: https://decagon.ai/blog/ai-customer-service-agent-capabilities
+E2B / Lark: https://e2b.dev/customers/lark-case-study
+Block: https://block.xyz/documents/block-investor-day-2025-transcript-ai-and-engineering-excellence.pdf
+MCP: https://modelcontextprotocol.io/docs/learn/server-concepts
+
+Previous lesson — RAG vs Agentic RAG | Day 9:
+https://www.youtube.com/shorts/BLcwFprzpwE
+
+Music: Sleepy Cat — Alejandro Magaña (A. M.), Mixkit.
+Brief anime reaction excerpts: JoJo’s Bizarre Adventure, Witch Hat Atelier and Dr. STONE. Source links and rights remain with their respective owners.
+
+Portfolio: https://neerajbutola.in
+LinkedIn: https://www.linkedin.com/in/neeraj-butola/
+
+Follow for Day 11.
+
+#MCP #AIAgents #AIEngineering

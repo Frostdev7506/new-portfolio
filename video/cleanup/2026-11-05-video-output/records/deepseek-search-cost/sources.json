@@ -1,0 +1,440 @@
+{
+  "checked": "2026-10-21",
+  "facts": [
+    "https://api-docs.deepseek.com/guides/search/#billing",
+    "https://api-docs.deepseek.com/quick_start/pricing/"
+  ],
+  "assets": [
+    {
+      "id": "logo_001",
+      "type": "logo",
+      "path": "assets/deepseek.svg",
+      "source": "search",
+      "description": "DeepSeek logo (official mark)",
+      "entity": "deepseek",
+      "provenance": {
+        "provider": "thesvg",
+        "prompt": "DeepSeek logo",
+        "entity": "deepseek",
+        "slug": "deepseek",
+        "variant": "default",
+        "variants": [
+          "default",
+          "wordmark"
+        ],
+        "collection": "brands",
+        "license": "MIT",
+        "pinned": "glincker/thesvg@e5957fa742c1ebf6da07ac40665bdd01d8add35f"
+      }
+    },
+    {
+      "id": "bgm_001",
+      "type": "bgm",
+      "path": "assets/music.mp3",
+      "source": "ingested",
+      "description": "GxL - MONTAGEM INDIA; licensed NCS phonk",
+      "provenance": {
+        "provider": "NCS",
+        "url": "https://ncs.io/montagemindia",
+        "download_url": "https://ncsmusic.s3.eu-west-1.amazonaws.com/tracks/000/001/971/1758877915_gM1ELSAIAH_GxL---MONTAGEM-INDIA-NCS-Release.mp3",
+        "license_record": "assets/licenses/ncs-montagem-india-license.json",
+        "sha256": "d2a2d517de905088ffcb385c95323319b9c32aaa80739115d5e2d9382f8eacbb"
+      }
+    },
+    {
+      "id": "official-billing-capture",
+      "type": "image",
+      "path": "assets/official-search-billing.jpg",
+      "source": "cua browser screenshot",
+      "provenance": {
+        "url": "https://api-docs.deepseek.com/guides/search/#billing",
+        "date": "2026-10-21",
+        "publisher": "DeepSeek",
+        "purpose": "Commentary and source evidence",
+        "modification": "Original browser pixels; crop/zoom only in composition"
+      }
+    },
+    {
+      "id": "source-v4-pocketmaney-full",
+      "type": "image",
+      "path": "assets/posts/pocketmaney-full.png",
+      "source": "cua-browser-capture",
+      "description": "Frozen original source pixels for attributed commentary; framing only",
+      "provenance": {
+        "url": "https://www.reddit.com/r/DeepSeek/comments/1x8fbd6/i_built_a_perplexitystyle_search_on_deepseeks_new/",
+        "author": "u/PocketManey",
+        "captured": "2026-10-21",
+        "sha256": "c53f1986af90a9636940c54b5afeddb1dc81d8e16d4713d3ac2c494b5b49b734",
+        "scope": "Builder self-report; personal costs and latency",
+        "usage": "Attributed source excerpt; no licence to relicense the underlying post asserted"
+      }
+    },
+    {
+      "id": "source-v4-kraionix-full",
+      "type": "image",
+      "path": "assets/posts/kraionix-full.png",
+      "source": "cua-browser-capture",
+      "description": "Frozen original source pixels for attributed commentary; framing only",
+      "provenance": {
+        "url": "https://www.reddit.com/r/DeepSeek/comments/1x8dpnu/new_deepseek_searchfetch_api_vs_the_old_search/",
+        "author": "u/Kraionix",
+        "captured": "2026-10-21",
+        "sha256": "3ba39da971eb7b78fe7a824d33ff026226dd976d8ee4b1e27ca1905a64b33be0",
+        "scope": "Personal local logs / synthetic repricing; legacy vs new Search API",
+        "usage": "Attributed source excerpt; no licence to relicense the underlying post asserted"
+      }
+    },
+    {
+      "id": "source-v4-ranthishq-full",
+      "type": "image",
+      "path": "assets/posts/ranthishq-full.png",
+      "source": "cua-browser-capture",
+      "description": "Frozen original source pixels for attributed commentary; framing only",
+      "provenance": {
+        "url": "https://www.reddit.com/r/DeepSeek/comments/1x8wdp4/comment/phmkthl/",
+        "author": "u/ranthishq",
+        "captured": "2026-10-21",
+        "sha256": "16e7136e8716e41f302548627c1ee2b06e03b80718e9c5783781e2a24f8089f0",
+        "scope": "Personal 20-query API test; no production or universal benchmark claim",
+        "usage": "Attributed source excerpt; no licence to relicense the underlying post asserted"
+      }
+    },
+    {
+      "id": "source-v4-official-billing-full",
+      "type": "image",
+      "path": "assets/posts/official-billing-full.png",
+      "source": "cua-browser-capture",
+      "description": "Frozen original source pixels for attributed commentary; framing only",
+      "provenance": {
+        "url": "https://api-docs.deepseek.com/guides/search/#billing",
+        "author": "DeepSeek",
+        "captured": "2026-10-21",
+        "sha256": "74c52c9257a73ec538b9548ac9d2d6fe23069343cc6abcfa32012509218ed39b",
+        "scope": "Full native official Search & Fetch guide capture; active edit uses the short billing table excerpt",
+        "usage": "Attributed source excerpt; no licence to relicense the underlying post asserted"
+      }
+    },
+    {
+      "id": "source-v4-kraionix-query-cost-original",
+      "type": "image",
+      "path": "assets/posts/charts/kraionix-query-cost.png",
+      "source": "original-post-image",
+      "description": "Frozen original source pixels for attributed commentary; framing only",
+      "provenance": {
+        "url": "https://preview.redd.it/new-deepseek-search-fetch-api-vs-the-old-search-tool-2-4-v0-e7zep4h7u1wh1.png?width=1431&format=png&auto=webp&s=1be73953ac64f5e905421311b0a149b12998ba1f",
+        "author": "u/Kraionix",
+        "captured": "2026-10-21",
+        "sha256": "294e2e5c1e09f598e58dfd3c729d4833cbc818f548eb3ea1b6d2af51436798b4",
+        "scope": "Original chart uploaded in the source post; own-workload legacy vs new API comparison",
+        "usage": "Attributed source excerpt; no licence to relicense the underlying post asserted"
+      }
+    },
+    {
+      "id": "source-v4-kraionix-weekly-cost-original",
+      "type": "image",
+      "path": "assets/posts/charts/kraionix-weekly-cost.png",
+      "source": "original-post-image",
+      "description": "Frozen original source pixels for attributed commentary; framing only",
+      "provenance": {
+        "url": "https://preview.redd.it/new-deepseek-search-fetch-api-vs-the-old-search-tool-2-4-v0-qiezrqm9u1wh1.png?width=1431&format=png&auto=webp&s=5f20dbf835584bcbd50ed9c4a0c6025266003f0d",
+        "author": "u/Kraionix",
+        "captured": "2026-10-21",
+        "sha256": "690ebd04053b8dff693ff81cc6fce1ba8a37953bedbda0620206384557836b66",
+        "scope": "Original chart uploaded in the source post; personal logs and synthetic repricing",
+        "usage": "Attributed source excerpt; no licence to relicense the underlying post asserted"
+      }
+    }
+  ],
+  "broll": [
+    {
+      "id": "broll-coins",
+      "type": "video",
+      "path": "assets/broll/coins.mp4",
+      "source": "Pexels",
+      "description": "Illustrative coins B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "6197184",
+        "creator": "Please donation",
+        "url": "https://www.pexels.com/video/a-person-putting-coins-on-the-counter-6197184/",
+        "download_url": "https://videos.pexels.com/video-files/6197184/6197184-hd_1366_586_30fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "f600adece2a4494478a3a567b4c7591f975a1ae17521ecbc0545522cb87897c8"
+      }
+    },
+    {
+      "id": "broll-typing",
+      "type": "video",
+      "path": "assets/broll/typing.mp4",
+      "source": "Pexels",
+      "description": "Illustrative typing B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "7687970",
+        "creator": "Kindel Media",
+        "url": "https://www.pexels.com/video/person-typing-on-computer-7687970/",
+        "download_url": "https://videos.pexels.com/video-files/7687970/7687970-uhd_2560_1440_30fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "bf74ec8539492169dd3a3b13307e981d30b952bfe2109bb856d053c86705926c"
+      }
+    },
+    {
+      "id": "broll-servers",
+      "type": "video",
+      "path": "assets/broll/servers.mp4",
+      "source": "Pexels",
+      "description": "Illustrative servers B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "7140928",
+        "creator": "MrColo",
+        "url": "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+        "download_url": "https://videos.pexels.com/video-files/7140928/7140928-uhd_3840_2160_24fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "868a229245f1350e4231ea016c8969918d5d784cde3d99577ed03a0807000c17"
+      }
+    },
+    {
+      "id": "broll-network",
+      "type": "video",
+      "path": "assets/broll/network.mp4",
+      "source": "Pexels",
+      "description": "Illustrative network B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "1085656",
+        "creator": "Dima Krivoy",
+        "url": "https://www.pexels.com/video/blue-colored-cables-1085656/",
+        "download_url": "https://videos.pexels.com/video-files/1085656/1085656-uhd_3840_2160_25fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "cad30123977d318d0cba1f5573fa41f2083458615f5a6d55975ede0aa46f8765"
+      }
+    },
+    {
+      "id": "broll-coin-machine",
+      "type": "video",
+      "path": "assets/broll/coin-machine.mp4",
+      "source": "Pexels",
+      "description": "Illustrative coin-machine B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "31750573",
+        "creator": "Dominik Z\u00edtka",
+        "url": "https://www.pexels.com/video/close-up-of-coins-in-a-counting-machine-31750573/",
+        "download_url": "https://videos.pexels.com/video-files/31750573/13527135_1920_1080_25fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "33c7fa6d18f3a908cb688751017ed7d36681860eaca1244dea10ed0de2345a4b"
+      }
+    }
+  ],
+  "derived_assets": [
+    {
+      "id": "broll-editing-servers",
+      "type": "video",
+      "path": "assets/broll/editing/servers.mp4",
+      "source": "derived-local",
+      "description": "Portrait editing copy; center crop and Lanczos scaling; no audio; natural source speed",
+      "provenance": {
+        "parent": "broll-servers",
+        "original": "assets/broll/servers.mp4",
+        "sha256": "7efe429adf92bfb4b374393191861b426090b359aece5c957b60a5fa4445701b",
+        "derivation_record": "qa/broll-editing-copies.json",
+        "licence": "Inherited Pexels licence; no new rights claimed"
+      }
+    },
+    {
+      "id": "broll-editing-network",
+      "type": "video",
+      "path": "assets/broll/editing/network.mp4",
+      "source": "derived-local",
+      "description": "Portrait editing copy; center crop and Lanczos scaling; no audio; natural source speed",
+      "provenance": {
+        "parent": "broll-network",
+        "original": "assets/broll/network.mp4",
+        "sha256": "886bb3be3ed468e50f12ca6b163702f6a2c02f5432623dfee2b104c70a6d7718",
+        "derivation_record": "qa/broll-editing-copies.json",
+        "licence": "Inherited Pexels licence; no new rights claimed"
+      }
+    },
+    {
+      "id": "broll-editing-typing",
+      "type": "video",
+      "path": "assets/broll/editing/typing.mp4",
+      "source": "derived-local",
+      "description": "Portrait editing copy; center crop and Lanczos scaling; no audio; natural source speed",
+      "provenance": {
+        "parent": "broll-typing",
+        "original": "assets/broll/typing.mp4",
+        "sha256": "19085d29220c3273a16df18b4d6086d9be1b8bed4407fc186fc0f68f01d36a2d",
+        "derivation_record": "qa/broll-editing-copies.json",
+        "licence": "Inherited Pexels licence; no new rights claimed"
+      }
+    },
+    {
+      "id": "broll-editing-coin-machine",
+      "type": "video",
+      "path": "assets/broll/editing/coin-machine.mp4",
+      "source": "derived-local",
+      "description": "Portrait editing copy; center crop and Lanczos scaling; no audio; natural source speed",
+      "provenance": {
+        "parent": "broll-coin-machine",
+        "original": "assets/broll/coin-machine.mp4",
+        "sha256": "66d681fbf664bfe5a860717232cba0b3238705a87031a2a92da749a546f9232e",
+        "derivation_record": "qa/broll-editing-copies.json",
+        "licence": "Inherited Pexels licence; no new rights claimed"
+      }
+    },
+    {
+      "id": "broll-editing-coins",
+      "type": "video",
+      "path": "assets/broll/editing/coins.mp4",
+      "source": "derived-local",
+      "description": "Portrait editing copy; center crop and Lanczos scaling; no audio; natural source speed",
+      "provenance": {
+        "parent": "broll-coins",
+        "original": "assets/broll/coins.mp4",
+        "sha256": "9d6df5d9a11fab26ee1a780073aedf26b8ba5651019f0023ec1244b2c30044fd",
+        "derivation_record": "qa/broll-editing-copies.json",
+        "licence": "Inherited Pexels licence; no new rights claimed"
+      }
+    },
+    {
+      "id": "graphic-insert-price",
+      "type": "image",
+      "path": "assets/graphics/75-cent.png",
+      "source": "project-authored",
+      "description": "Generated graphic from archived graphic-first-v1 composition; official-rate-card includes genuine billing screenshot",
+      "provenance": {
+        "parent_revision": "archive/graphic-first-v1",
+        "source_capture": null,
+        "no_composed_video_export": true
+      }
+    },
+    {
+      "id": "graphic-insert-budget",
+      "type": "image",
+      "path": "assets/graphics/10k-search-budget.png",
+      "source": "project-authored",
+      "description": "Generated graphic from archived graphic-first-v1 composition; official-rate-card includes genuine billing screenshot",
+      "provenance": {
+        "parent_revision": "archive/graphic-first-v1",
+        "source_capture": null,
+        "no_composed_video_export": true
+      }
+    },
+    {
+      "id": "graphic-insert-source",
+      "type": "image",
+      "path": "assets/graphics/official-rate-card.png",
+      "source": "project-authored",
+      "description": "Generated graphic from archived graphic-first-v1 composition; official-rate-card includes genuine billing screenshot",
+      "provenance": {
+        "parent_revision": "archive/graphic-first-v1",
+        "source_capture": "official-billing-capture",
+        "no_composed_video_export": true
+      }
+    }
+  ],
+  "post_captures": [
+    {
+      "id": "source-post-pocketmaney-header",
+      "type": "image",
+      "path": "assets/posts/pocketmaney-header.png",
+      "source": "cua-browser-capture",
+      "description": "Genuine public post/release capture for attributed commentary; original pixels retained",
+      "provenance": {
+        "url": "https://www.reddit.com/r/DeepSeek/comments/1x8fbd6/i_built_a_perplexitystyle_search_on_deepseeks_new/",
+        "author": "u/PocketManey",
+        "captured": "2026-10-21",
+        "sha256": "1d9b4326df1fb158c06f628077bffbbb8a758a0e23cc97377672d3cbf9076ca7",
+        "scope": "Hands-on self-report; not independently reproduced",
+        "usage": "Brief attributed commentary excerpts; no licence to relicense the underlying post asserted; crop/framing only in composition"
+      }
+    },
+    {
+      "id": "source-post-pocketmaney-content",
+      "type": "image",
+      "path": "assets/posts/pocketmaney-content.png",
+      "source": "cua-browser-capture",
+      "description": "Genuine public post/release capture for attributed commentary; original pixels retained",
+      "provenance": {
+        "url": "https://www.reddit.com/r/DeepSeek/comments/1x8fbd6/i_built_a_perplexitystyle_search_on_deepseeks_new/",
+        "author": "u/PocketManey",
+        "captured": "2026-10-21",
+        "sha256": "38665f2d2edbc746e173d528a971983ad33252a8ed6fef920b13021d22f3ab22",
+        "scope": "Hands-on self-report; not independently reproduced",
+        "usage": "Brief attributed commentary excerpts; no licence to relicense the underlying post asserted; crop/framing only in composition"
+      }
+    },
+    {
+      "id": "source-post-kraionix-header",
+      "type": "image",
+      "path": "assets/posts/kraionix-header.png",
+      "source": "cua-browser-capture",
+      "description": "Genuine public post/release capture for attributed commentary; original pixels retained",
+      "provenance": {
+        "url": "https://www.reddit.com/r/DeepSeek/comments/1x8dpnu/new_deepseek_searchfetch_api_vs_the_old_search/",
+        "author": "u/Kraionix",
+        "captured": "2026-10-21",
+        "sha256": "42d72bc9f4b2d95c0a8f849b8aefe86df2be5eaa4b7132fe77984ac720f5a11f",
+        "scope": "Personal synthetic local-log comparison; not production benchmark",
+        "usage": "Brief attributed commentary excerpts; no licence to relicense the underlying post asserted; crop/framing only in composition"
+      }
+    },
+    {
+      "id": "source-post-kraionix-reason",
+      "type": "image",
+      "path": "assets/posts/kraionix-reason.png",
+      "source": "cua-browser-capture",
+      "description": "Genuine public post/release capture for attributed commentary; original pixels retained",
+      "provenance": {
+        "url": "https://www.reddit.com/r/DeepSeek/comments/1x8dpnu/new_deepseek_searchfetch_api_vs_the_old_search/",
+        "author": "u/Kraionix",
+        "captured": "2026-10-21",
+        "sha256": "a4bf8d062a511eb9ad0362faaebfe0cbbfd328e8715b8ce697a24969fde74363",
+        "scope": "Personal synthetic local-log comparison; not production benchmark",
+        "usage": "Brief attributed commentary excerpts; no licence to relicense the underlying post asserted; crop/framing only in composition"
+      }
+    },
+    {
+      "id": "source-post-pi-web-access-release",
+      "type": "image",
+      "path": "assets/posts/pi-web-access-release.png",
+      "source": "cua-browser-capture",
+      "description": "Genuine public post/release capture for attributed commentary; original pixels retained",
+      "provenance": {
+        "url": "https://github.com/nicobailon/pi-web-access/releases/tag/v0.42.0",
+        "author": "nicobailon",
+        "captured": "2026-10-21",
+        "sha256": "3d1c6c2175efee2c9ea118e0cfc5beb7e888f6f1b14a6a8fe923233ae68bf0ff",
+        "scope": "Shipped integration verified by release, merged source and tests",
+        "usage": "Brief attributed commentary excerpts; no licence to relicense the underlying post asserted; crop/framing only in composition"
+      }
+    },
+    {
+      "id": "source-post-pi-web-access-merged-pr",
+      "type": "image",
+      "path": "assets/posts/pi-web-access-merged-pr.png",
+      "source": "cua-browser-capture",
+      "description": "Genuine public post/release capture for attributed commentary; original pixels retained",
+      "provenance": {
+        "url": "https://github.com/nicobailon/pi-web-access/pull/579",
+        "author": "nicobailon",
+        "captured": "2026-10-21",
+        "sha256": "b3aa0591f0872f54f925dfdf99aba9b58a4f3409047ae042e9fa3abe33fc0147",
+        "scope": "Merged implementation; shown as implementation proof, not performance endorsement",
+        "usage": "Brief attributed commentary excerpts; no licence to relicense the underlying post asserted; crop/framing only in composition"
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "recorded_on": "2026-10-10",
+  "original_project_directory": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short",
+  "scope": "Historical evidence plus an artifact index. The production workspace now contains only the latest editable project and required media/configuration/provenance. All local rendered exports and obsolete build scripts were removed.",
+  "source_directories_not_copied": [
+    "assets/capture",
+    "assets/capture-v3",
+    "assets/footage-v3",
+    "compositions",
+    ".media"
+  ],
+  "artifacts": [
+    {
+      "path_in_original_project": "production-notes-v7.txt",
+      "copy_in_case_folder": "evidence/production-notes-v7.txt",
+      "bytes": 1961,
+      "sha256": "a149846cd2f26f724802ef214cedf58537a35fe55b9a5627aa6a356fde96af72",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "verification-v7.txt",
+      "copy_in_case_folder": "evidence/verification-v7.txt",
+      "bytes": 1179,
+      "sha256": "d3662b4e125b2a8f086358463c76dc8dd97446eeb1c04d1d42dce8ec2e788133",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "voice-sync-v7.json",
+      "copy_in_case_folder": "evidence/voice-sync-v7.json",
+      "bytes": 2237,
+      "sha256": "9b38e854920c1b1063f3f5252c8063cdb92626fde1f3d436893a7eeff0621fd0",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "check-v7.json",
+      "copy_in_case_folder": "evidence/check-v7.json",
+      "bytes": 1510,
+      "sha256": "c0223dc1330c4120c53f8f4783c730e652cc97ee63d66f860cb82bbf0c8df163",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "licenses/music-license.txt",
+      "copy_in_case_folder": "evidence/music-license.txt",
+      "bytes": 1420,
+      "sha256": "3497a4483ccbe991ab57f344fa7fac1866ba5bf7b6b5b79176186e8f0f371881",
+      "original_project_status_after_cleanup": "retained"
+    },
+    {
+      "path_in_original_project": "licenses/music-source.json",
+      "copy_in_case_folder": "evidence/music-source.json",
+      "bytes": 370,
+      "sha256": "16a61c88fe56ea9d056225f0ed716e27b7bcbdfce18fe6ea54617923decfd835",
+      "original_project_status_after_cleanup": "retained"
+    },
+    {
+      "path_in_original_project": "motion-references-v4.md",
+      "copy_in_case_folder": "evidence/motion-references-v4.md",
+      "bytes": 2096,
+      "sha256": "8b37e0fbf399ecb9252cf09e8b482203f017a1d84e6425b10c22f0ee7add46e2",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "youtube/thumbnail-prompt.txt",
+      "copy_in_case_folder": "evidence/thumbnail-prompt.txt",
+      "bytes": 1620,
+      "sha256": "620ed8ae86cf481dea8c5d3e65b012c22b7510d552a9cbce83a2e9650002889a",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "youtube/thumbnail-v1.png",
+      "copy_in_case_folder": "thumbnail.png",
+      "bytes": 2421996,
+      "sha256": "f08ee2083d3bfb200aa10b6899ced3bbbc81e90c8656412eb47785c4a73f5c32",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "youtube/youtube-details-saved.png",
+      "copy_in_case_folder": "evidence/youtube-details-saved.png",
+      "bytes": 91847,
+      "sha256": "26d13ee79b2503c62d370cbf2f7f9992fccfea837a857c00018a242ec15e571d",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "youtube/youtube-thumbnail-saved.png",
+      "copy_in_case_folder": "evidence/youtube-thumbnail-saved.png",
+      "bytes": 69313,
+      "sha256": "25424ad7596c65c8234776a43574d2a443f7e0df88d3c7c730a4551530b1d392",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "renders/godaddy-domain-short-v7-voiceover.mp4",
+      "copy_in_case_folder": null,
+      "bytes": 8853867,
+      "sha256": "442131b958815a5e99c22a1d74f70f441c1fffadab10938209078f5d7d264e33",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": ".media/audio/voice/voice_001.wav",
+      "copy_in_case_folder": null,
+      "bytes": 4735020,
+      "sha256": "e3e778d1871fa1381d5ebc7bb252ff15f74ae32140b996b0bef704951afc6cb6",
+      "original_project_status_after_cleanup": "removed_to_trash",
+      "preserved_original_elsewhere": "/Users/neeraj/Downloads/godaddy-voiceover-original.wav"
+    },
+    {
+      "path_in_original_project": "assets/audio/godaddy-voiceover-v7.wav",
+      "copy_in_case_folder": null,
+      "bytes": 6362406,
+      "sha256": "57a1e39b3982b39c4a6c9e1240e4212e82eef97914c4dcd6d1ed4886d444949b",
+      "original_project_status_after_cleanup": "retained"
+    },
+    {
+      "path_in_original_project": ".media/audio/bgm/bgm_001.mp3",
+      "copy_in_case_folder": null,
+      "bytes": 3232566,
+      "sha256": "71cd4ea39edcc7532672bd97311abadfd318d00e7a828310a88b4f57fad9cd48",
+      "original_project_status_after_cleanup": "retained"
+    },
+    {
+      "path_in_original_project": "index.html",
+      "copy_in_case_folder": null,
+      "bytes": 92256,
+      "sha256": "d32f13e1fc0362683d9fb870d2521f558433238ab15f305ffcd4b516c070cabf",
+      "original_project_status_after_cleanup": "retained"
+    },
+    {
+      "path_in_original_project": "build-v7.py",
+      "copy_in_case_folder": null,
+      "bytes": 7152,
+      "sha256": "323f98747fce8a281c28a1a2deb119e52113a71ead092a53afcb0e8fd9c29e9e",
+      "original_project_status_after_cleanup": "removed_to_trash"
+    },
+    {
+      "path_in_original_project": "package.json",
+      "copy_in_case_folder": null,
+      "bytes": 373,
+      "sha256": "8156989a266e29786d98629508f8f9eac9cc4571b4e9fbda0a669e314cde5ff4",
+      "original_project_status_after_cleanup": "retained"
+    }
+  ],
+  "cleanup_record": "cleanup-2026-10-10.json"
+}

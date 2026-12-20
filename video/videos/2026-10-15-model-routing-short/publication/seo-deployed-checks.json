@@ -1,0 +1,53 @@
+{
+  "base": "https://deploy-preview-9--neerajbutola.netlify.app",
+  "title": "LLM Model Routing Explained",
+  "canonical": "https://neerajbutola.in/blog/llm-model-routing",
+  "descriptionCharacters": 145,
+  "headings": [
+    [
+      "h1",
+      "LLM Model Routing Explained"
+    ],
+    [
+      "h2",
+      "How model routing works"
+    ],
+    [
+      "h2",
+      "Pre-call routing: choose a model"
+    ],
+    [
+      "h2",
+      "LLM cascading: check and escalate"
+    ],
+    [
+      "h2",
+      "Evaluate quality, cost and latency"
+    ],
+    [
+      "h2",
+      "Model routing interview answer"
+    ],
+    [
+      "h2",
+      "More to read"
+    ]
+  ],
+  "socialImageDimensions": [
+    1200,
+    630
+  ],
+  "imageAlt": "LLM model routing diagram: typo and payment-debugging requests enter one router, which selects a lightweight or capable model.",
+  "oldSlugRedirect": 308,
+  "wordCount": 576,
+  "routes": {
+    "/": 200,
+    "/blog": 200,
+    "/api/hello": 200,
+    "/api/github-repos": 200,
+    "/sitemap.xml": 200,
+    "/feed.xml": 200,
+    "/blog/semantic-caching-explained": 200
+  },
+  "checks": "passed"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "video_id": "W_5nOBNx1ss",
+    "old_title": "MCP Explained: Build a Server for Your API (TypeScript + OAuth)",
+    "new_title": "MCP Server Tutorial: Connect Your API with TypeScript + OAuth",
+    "verified_after_reload": true,
+    "description_unchanged": true,
+    "save_disabled": true,
+    "verified_at_ist": "2026-11-08T12:12:25.196357+05:30",
+    "screenshot": "evidence/W_5nOBNx1ss-saved.jpg"
+  },
+  {
+    "video_id": "BhYEjyvxyXo",
+    "old_title": "MCP vs Sandbox vs Direct APIs: Which Tool Should AI Agents Use? | Day 10",
+    "new_title": "MCP vs API vs Sandbox: How AI Agents Use Tools | Day 10",
+    "verified_after_reload": true,
+    "description_unchanged": true,
+    "save_disabled": true,
+    "verified_at_ist": "2026-11-08T12:12:43.216184+05:30",
+    "screenshot": "evidence/BhYEjyvxyXo-saved.jpg"
+  },
+  {
+    "video_id": "sbBbtV1DqYQ",
+    "old_title": "Production RAG Pipeline: Stop AI Guessing | Day 8",
+    "new_title": "RAG Pipeline Explained: Hybrid Search + Reranking | Day 8",
+    "verified_after_reload": true,
+    "description_unchanged": true,
+    "save_disabled": true,
+    "verified_at_ist": "2026-11-08T12:12:59.612547+05:30",
+    "screenshot": "evidence/sbBbtV1DqYQ-saved.jpg"
+  },
+  {
+    "video_id": "o20J-96a9RY",
+    "old_title": "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4",
+    "new_title": "Semantic Caching Explained: When Can AI Reuse an Answer? | Day 4",
+    "verified_after_reload": true,
+    "description_unchanged": true,
+    "save_disabled": true,
+    "verified_at_ist": "2026-11-08T12:13:11.887967+05:30",
+    "screenshot": "evidence/o20J-96a9RY-saved.jpg"
+  },
+  {
+    "video_id": "vXV51kD1LW0",
+    "old_title": "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5",
+    "new_title": "LLM Routing Explained: Choose the Right Model for Each Task | Day 5",
+    "verified_after_reload": true,
+    "description_unchanged": true,
+    "save_disabled": true,
+    "verified_at_ist": "2026-11-08T12:13:30.195869+05:30",
+    "screenshot": "evidence/vXV51kD1LW0-saved.jpg"
+  }
+]

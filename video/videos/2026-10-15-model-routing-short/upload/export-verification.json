@@ -1,0 +1,52 @@
+{
+  "export": "out/day5-model-routing-v4.mp4",
+  "download_copy": "/Users/neeraj/Downloads/ai-engineering-day-5-model-routing-v4.mp4",
+  "sha256": "a16b4ff175ad2c32c6fe4d24a7623b99cdca346753620914b7cac9d912220b93",
+  "bytes": 11118592,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 3191,
+    "duration_seconds": 106.36666666666666,
+    "codec": "h264"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_loudness_LUFS": -17.3,
+    "true_peak_dBFS": -1.3,
+    "master_sha256": "b618ba4f22254b501a936febf0bf31ccbd2d576d51720673ca89e889077e0b9a",
+    "zero_lag_correlation_to_master": 0.9999636835293085,
+    "comparison_samples": 5104800
+  },
+  "decode": "passed",
+  "blackdetect": {
+    "threshold": {
+      "minimum_duration_seconds": 0.2,
+      "pixel_threshold": 0.02,
+      "black_pixel_ratio": 0.98
+    },
+    "detections": []
+  },
+  "picture_review": {
+    "sample_times_seconds": [
+      0.2,
+      6.2,
+      8.5,
+      26.5,
+      39,
+      46.1,
+      61,
+      70.6,
+      82.5,
+      85.5,
+      95.37,
+      105.8
+    ],
+    "observed": "Correct burning-cash opening, router title, updated diagram states, full captions and separateCTA."
+  },
+  "subtitle_pages": 54,
+  "limits": "Sampled encoded frames and measured audio/decode review; no new subjective continuous listening claim."
+}

@@ -1,0 +1,27 @@
+Your AI support bot: “New question? Let me process the same store policy… again.”
+
+Bro, we just did that!
+
+Day three of the AI Engineering Interview Series: prompt caching.
+
+Prompt caching saves processing results for the instructions and documents you keep sending. The next request can reuse those results.
+
+Every request starts with the same instructions and long store policy. The customer’s question comes last.
+
+One customer asks, “Can I return these headphones?”
+
+The model processes the instructions, policy and question, then generates a reply. It can save processing results for the shared instructions and policy.
+
+Next, someone asks, “How long does a refund take?”
+
+The question changed. The instructions and policy didn’t.
+
+If the saved results are available, the model reuses them, processes the new question, and generates a fresh answer.
+
+For this to work, the shared beginning must match exactly.
+
+Keep shared content first and changing questions last.
+
+This can reduce the wait before the reply starts.
+
+That’s prompt caching: reuse the shared work, generate a fresh answer.

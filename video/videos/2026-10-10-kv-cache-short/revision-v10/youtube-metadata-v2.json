@@ -1,0 +1,41 @@
+{
+  "status": "suggested; not uploaded or published",
+  "title": "KV Caching Explained | AI Engineering Interview \u2014 Day 1",
+  "hashtags": [
+    "#KVCaching",
+    "#AIEngineering",
+    "#LLM",
+    "#AIInterview",
+    "#LLMInference",
+    "#Shorts"
+  ],
+  "thumbnail": {
+    "file": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/kv-caching-thumbnail-v2.png",
+    "width": 941,
+    "height": 1672,
+    "bytes": 1883285,
+    "sha256": "72c7ad847ee37c2857fd2a736e8bb3ae9a0289d365dafab4e04722c5856ddf07",
+    "method": "Built-in image_gen edit",
+    "prompt": "thumbnail-prompt-v2.txt",
+    "previous": "kv-caching-thumbnail-v1.png",
+    "changes": [
+      "Removed FASTER LLMs",
+      "Lifted and rebalanced memory illustration",
+      "Preserved KV CACHE, series label and DAY 01"
+    ],
+    "designSkill": "https://github.com/sergebulaev/youtube-skills/blob/main/skills/yt-thumbnail-brief/SKILL.md",
+    "skillUsage": "Read and applied design guidance; not installed. No publishing services used.",
+    "downloadsFile": "/Users/neeraj/Downloads/kv-caching-thumbnail-v2.png",
+    "checks": {
+      "textRemovalReviewed": true,
+      "mainTextReadableAt120Pixels": true,
+      "downloadsCopyHashVerified": true
+    },
+    "previousStatus": "Superseded v1 removed on 2026-10-11; current v2 retained."
+  },
+  "sources": [
+    "https://support.google.com/youtube/answer/6390658?hl=en",
+    "https://support.google.com/youtube/answer/72431"
+  ],
+  "date": "2026-10-11"
+}

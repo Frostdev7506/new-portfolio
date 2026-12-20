@@ -1,0 +1,397 @@
+{
+  "checkedAt": "2026-11-08T08:26:11.042Z",
+  "scope": "Actual post parser, Markdown heading rendering, diagram syntax, local SEO checks, metadata/JSON-LD, unique cover assets and script structure; no product execution, browser layout or audio listening.",
+  "reviewPasses": 4,
+  "records": [
+    {
+      "slug": "rea-reverse-engineer-anything",
+      "sha256": "072be7fb9e59739cd45b12e8a79a12cb123b01f8646c7fa9835508262af9ac84",
+      "articleWords": 1006,
+      "voiceoverWords": 147,
+      "headings": 6,
+      "diagrams": 1,
+      "titleCharacters": 54,
+      "descriptionCharacters": 149,
+      "cover": {
+        "path": "/illustrations/articles/rea-reverse-engineer-anything.png",
+        "width": 1200,
+        "height": 630
+      },
+      "seoChecks": [
+        {
+          "id": "content",
+          "status": "pass",
+          "label": "Article content",
+          "detail": "1006 words. Markdown and diagrams can render."
+        },
+        {
+          "id": "headings",
+          "status": "pass",
+          "label": "Heading outline",
+          "detail": "6 headings follow a sequential outline."
+        },
+        {
+          "id": "images",
+          "status": "pass",
+          "label": "Article images",
+          "detail": "No inline images to check."
+        },
+        {
+          "id": "references",
+          "status": "pass",
+          "label": "Markdown references",
+          "detail": "No unresolved explicit image or link references found."
+        },
+        {
+          "id": "links",
+          "status": "pass",
+          "label": "Local article links",
+          "detail": "0 local article links checked. External URLs and other pages’ anchors are not checked."
+        },
+        {
+          "id": "search-title",
+          "status": "pass",
+          "label": "Search title",
+          "detail": "54 characters. There is no fixed ranking limit, and search engines may rewrite it."
+        },
+        {
+          "id": "search-description",
+          "status": "pass",
+          "label": "Meta description",
+          "detail": "149 characters. Search engines choose snippets based on the query and display width."
+        },
+        {
+          "id": "unique-title",
+          "status": "pass",
+          "label": "Distinct search title",
+          "detail": "No duplicate effective search title in the local article index."
+        },
+        {
+          "id": "unique-description",
+          "status": "pass",
+          "label": "Distinct meta description",
+          "detail": "No duplicate effective meta description in the local article index."
+        },
+        {
+          "id": "social-image",
+          "status": "pass",
+          "label": "Social image format",
+          "detail": "Open Graph and X/Twitter use raster images. Check their crop and resolution in the social previews; platform previews can differ."
+        }
+      ],
+      "draft": true
+    },
+    {
+      "slug": "ui-ux-pro-max-explained",
+      "sha256": "512b28728b157842a21506d4aadb520a3d62293ba3b6caf5b60fa8a2fcc3c294",
+      "articleWords": 1021,
+      "voiceoverWords": 155,
+      "headings": 5,
+      "diagrams": 1,
+      "titleCharacters": 52,
+      "descriptionCharacters": 149,
+      "cover": {
+        "path": "/illustrations/articles/ui-ux-pro-max-explained.png",
+        "width": 1200,
+        "height": 630
+      },
+      "seoChecks": [
+        {
+          "id": "content",
+          "status": "pass",
+          "label": "Article content",
+          "detail": "1021 words. Markdown and diagrams can render."
+        },
+        {
+          "id": "headings",
+          "status": "pass",
+          "label": "Heading outline",
+          "detail": "5 headings follow a sequential outline."
+        },
+        {
+          "id": "images",
+          "status": "pass",
+          "label": "Article images",
+          "detail": "No inline images to check."
+        },
+        {
+          "id": "references",
+          "status": "pass",
+          "label": "Markdown references",
+          "detail": "No unresolved explicit image or link references found."
+        },
+        {
+          "id": "links",
+          "status": "pass",
+          "label": "Local article links",
+          "detail": "0 local article links checked. External URLs and other pages’ anchors are not checked."
+        },
+        {
+          "id": "search-title",
+          "status": "pass",
+          "label": "Search title",
+          "detail": "52 characters. There is no fixed ranking limit, and search engines may rewrite it."
+        },
+        {
+          "id": "search-description",
+          "status": "pass",
+          "label": "Meta description",
+          "detail": "149 characters. Search engines choose snippets based on the query and display width."
+        },
+        {
+          "id": "unique-title",
+          "status": "pass",
+          "label": "Distinct search title",
+          "detail": "No duplicate effective search title in the local article index."
+        },
+        {
+          "id": "unique-description",
+          "status": "pass",
+          "label": "Distinct meta description",
+          "detail": "No duplicate effective meta description in the local article index."
+        },
+        {
+          "id": "social-image",
+          "status": "pass",
+          "label": "Social image format",
+          "detail": "Open Graph and X/Twitter use raster images. Check their crop and resolution in the social previews; platform previews can differ."
+        }
+      ],
+      "draft": true
+    },
+    {
+      "slug": "claude-motion-explained",
+      "sha256": "fafb1079023536372817895d33066e22b768335ac2ccbfb3a9890ae456407ebf",
+      "articleWords": 985,
+      "voiceoverWords": 153,
+      "headings": 5,
+      "diagrams": 1,
+      "titleCharacters": 49,
+      "descriptionCharacters": 147,
+      "cover": {
+        "path": "/illustrations/articles/claude-motion-explained.png",
+        "width": 1200,
+        "height": 630
+      },
+      "seoChecks": [
+        {
+          "id": "content",
+          "status": "pass",
+          "label": "Article content",
+          "detail": "985 words. Markdown and diagrams can render."
+        },
+        {
+          "id": "headings",
+          "status": "pass",
+          "label": "Heading outline",
+          "detail": "5 headings follow a sequential outline."
+        },
+        {
+          "id": "images",
+          "status": "pass",
+          "label": "Article images",
+          "detail": "No inline images to check."
+        },
+        {
+          "id": "references",
+          "status": "pass",
+          "label": "Markdown references",
+          "detail": "No unresolved explicit image or link references found."
+        },
+        {
+          "id": "links",
+          "status": "pass",
+          "label": "Local article links",
+          "detail": "0 local article links checked. External URLs and other pages’ anchors are not checked."
+        },
+        {
+          "id": "search-title",
+          "status": "pass",
+          "label": "Search title",
+          "detail": "49 characters. There is no fixed ranking limit, and search engines may rewrite it."
+        },
+        {
+          "id": "search-description",
+          "status": "pass",
+          "label": "Meta description",
+          "detail": "147 characters. Search engines choose snippets based on the query and display width."
+        },
+        {
+          "id": "unique-title",
+          "status": "pass",
+          "label": "Distinct search title",
+          "detail": "No duplicate effective search title in the local article index."
+        },
+        {
+          "id": "unique-description",
+          "status": "pass",
+          "label": "Distinct meta description",
+          "detail": "No duplicate effective meta description in the local article index."
+        },
+        {
+          "id": "social-image",
+          "status": "pass",
+          "label": "Social image format",
+          "detail": "Open Graph and X/Twitter use raster images. Check their crop and resolution in the social previews; platform previews can differ."
+        }
+      ],
+      "draft": true
+    },
+    {
+      "slug": "matt-pocock-claude-skills",
+      "sha256": "604df7d609767bb556dabeb53bd87fb7225eab7121fdddf4e03281260ae3173e",
+      "articleWords": 986,
+      "voiceoverWords": 157,
+      "headings": 6,
+      "diagrams": 1,
+      "titleCharacters": 51,
+      "descriptionCharacters": 149,
+      "cover": {
+        "path": "/illustrations/articles/matt-pocock-claude-skills.png",
+        "width": 1200,
+        "height": 630
+      },
+      "seoChecks": [
+        {
+          "id": "content",
+          "status": "pass",
+          "label": "Article content",
+          "detail": "986 words. Markdown and diagrams can render."
+        },
+        {
+          "id": "headings",
+          "status": "pass",
+          "label": "Heading outline",
+          "detail": "6 headings follow a sequential outline."
+        },
+        {
+          "id": "images",
+          "status": "pass",
+          "label": "Article images",
+          "detail": "No inline images to check."
+        },
+        {
+          "id": "references",
+          "status": "pass",
+          "label": "Markdown references",
+          "detail": "No unresolved explicit image or link references found."
+        },
+        {
+          "id": "links",
+          "status": "pass",
+          "label": "Local article links",
+          "detail": "0 local article links checked. External URLs and other pages’ anchors are not checked."
+        },
+        {
+          "id": "search-title",
+          "status": "pass",
+          "label": "Search title",
+          "detail": "51 characters. There is no fixed ranking limit, and search engines may rewrite it."
+        },
+        {
+          "id": "search-description",
+          "status": "pass",
+          "label": "Meta description",
+          "detail": "149 characters. Search engines choose snippets based on the query and display width."
+        },
+        {
+          "id": "unique-title",
+          "status": "pass",
+          "label": "Distinct search title",
+          "detail": "No duplicate effective search title in the local article index."
+        },
+        {
+          "id": "unique-description",
+          "status": "pass",
+          "label": "Distinct meta description",
+          "detail": "No duplicate effective meta description in the local article index."
+        },
+        {
+          "id": "social-image",
+          "status": "pass",
+          "label": "Social image format",
+          "detail": "Open Graph and X/Twitter use raster images. Check their crop and resolution in the social previews; platform previews can differ."
+        }
+      ],
+      "draft": true
+    },
+    {
+      "slug": "die-a-rea-hardening-explained",
+      "sha256": "55be11de66e8c63b652ed3cf2cb80c76b38b30225b575b547c80257a39fda960",
+      "articleWords": 933,
+      "voiceoverWords": 168,
+      "headings": 5,
+      "diagrams": 1,
+      "titleCharacters": 46,
+      "descriptionCharacters": 155,
+      "cover": {
+        "path": "/illustrations/articles/die-a-rea-hardening-explained.png",
+        "width": 1200,
+        "height": 630
+      },
+      "seoChecks": [
+        {
+          "id": "content",
+          "status": "pass",
+          "label": "Article content",
+          "detail": "933 words. Markdown and diagrams can render."
+        },
+        {
+          "id": "headings",
+          "status": "pass",
+          "label": "Heading outline",
+          "detail": "5 headings follow a sequential outline."
+        },
+        {
+          "id": "images",
+          "status": "pass",
+          "label": "Article images",
+          "detail": "No inline images to check."
+        },
+        {
+          "id": "references",
+          "status": "pass",
+          "label": "Markdown references",
+          "detail": "No unresolved explicit image or link references found."
+        },
+        {
+          "id": "links",
+          "status": "pass",
+          "label": "Local article links",
+          "detail": "0 local article links checked. External URLs and other pages’ anchors are not checked."
+        },
+        {
+          "id": "search-title",
+          "status": "pass",
+          "label": "Search title",
+          "detail": "46 characters. There is no fixed ranking limit, and search engines may rewrite it."
+        },
+        {
+          "id": "search-description",
+          "status": "pass",
+          "label": "Meta description",
+          "detail": "155 characters. Search engines choose snippets based on the query and display width."
+        },
+        {
+          "id": "unique-title",
+          "status": "pass",
+          "label": "Distinct search title",
+          "detail": "No duplicate effective search title in the local article index."
+        },
+        {
+          "id": "unique-description",
+          "status": "pass",
+          "label": "Distinct meta description",
+          "detail": "No duplicate effective meta description in the local article index."
+        },
+        {
+          "id": "social-image",
+          "status": "pass",
+          "label": "Social image format",
+          "detail": "Open Graph and X/Twitter use raster images. Check their crop and resolution in the social previews; platform previews can differ."
+        }
+      ],
+      "draft": true
+    }
+  ]
+}

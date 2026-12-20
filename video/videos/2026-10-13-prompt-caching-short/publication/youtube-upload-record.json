@@ -1,0 +1,103 @@
+{
+  "status": "Published publicly; YouTube Video published confirmation observed",
+  "title": "Prompt Caching Explained: Same Context, Fresh Answers | Day 3",
+  "description": "Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question.\n\nMy website & blog: https://neerajbutola.netlify.app\nYou can also find the clickable link on my channel profile.\n\nImagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?”\n\nThe golden rule: shared content first. New questions last.\n\nReuse requires an exact matching, eligible prefix and an available cache entry. A changed word ends the match from that point; earlier work may still be reusable. Minimum lengths, cache boundaries, expiry and read/write pricing vary by provider and model. The saving is repeated input processing, which can reduce the wait before the reply starts and lower input costs.\n\nDay 2 — Prefill vs Decode:\nhttps://www.youtube.com/shorts/5rKn3R9MxU8\n\nOfficial references:\nhttps://developers.openai.com/api/docs/guides/prompt-caching\nhttps://platform.claude.com/docs/en/build-with-claude/prompt-caching\n\nMusic: “Sleepy Cat” by Alejandro Magaña (A. M.), via Mixkit. B-roll: ANTONI SHKRABA production, Felicity Tai and Alena Darmel, via Pexels.\n\nFollow for Day 4.\n\n#PromptCaching #AIEngineering #LLM",
+  "hashtags": [
+    "#PromptCaching",
+    "#AIEngineering",
+    "#LLM"
+  ],
+  "tags": [
+    "prompt caching",
+    "prompt caching explained",
+    "LLM prompt caching",
+    "AI engineering",
+    "AI engineering interview",
+    "AI Engineering Interview Series",
+    "LLM inference",
+    "AI agents",
+    "shared prompt prefix",
+    "cached input tokens",
+    "binary search",
+    "input token costs",
+    "prompt optimization",
+    "Day 3"
+  ],
+  "tags_csv": "prompt caching, prompt caching explained, LLM prompt caching, AI engineering, AI engineering interview, AI Engineering Interview Series, LLM inference, AI agents, shared prompt prefix, cached input tokens, binary search, input token costs, prompt optimization, Day 3",
+  "settings": {
+    "visibility": "Public",
+    "category": "Education",
+    "education_type_if_available": "Concept overview",
+    "video_language": "English",
+    "title_description_language": "English",
+    "made_for_kids": false,
+    "related_video_if_available": {
+      "id": "5rKn3R9MxU8",
+      "url": "https://www.youtube.com/shorts/5rKn3R9MxU8"
+    },
+    "playlist": "AI Engineer Interview Preperation",
+    "education_type": "Concept overview",
+    "paid_promotion": false,
+    "realistic_altered_content": false,
+    "license": "Standard YouTube License",
+    "english_subtitles": "English by you; uploaded out/day3-english.srt with timing",
+    "related_video": {
+      "id": "5rKn3R9MxU8",
+      "title": "Prefill vs Decode: How LLM Inference Works | Day 2"
+    }
+  },
+  "shorts_format": {
+    "width": 1080,
+    "height": 1920,
+    "duration_seconds": 98.16666666666667
+  },
+  "thumbnail_note": "Use the newly generated and inspected portrait cover: publication/day3-prompt-caching-thumbnail.png; actual941×1672 PNG. Provenance: publication/thumbnail-provenance.json.",
+  "lengths": {
+    "title_characters": 61,
+    "description_characters": 1378,
+    "description_utf8_bytes": 1393,
+    "tag_ui_characters": 281,
+    "linkedin_characters": 1407
+  },
+  "linkedin_youtube_url": "https://youtube.com/shorts/vNJjm7b1QDU",
+  "linkedin_status": "Draft successfully saved and reopened; unpublished; live video preview displayed",
+  "youtube_video_id": "vNJjm7b1QDU",
+  "youtube_studio_url": "https://studio.youtube.com/video/vNJjm7b1QDU/edit",
+  "youtube_url": "https://youtube.com/shorts/vNJjm7b1QDU",
+  "published_date": "2026-10-13",
+  "verified_at_utc": "2026-10-13T11:41:42.259158+00:00",
+  "linkedin_shortened_url": "https://lnkd.in/dinmbNpf",
+  "checks": {
+    "sd_processing": "complete",
+    "hd_processing": "complete",
+    "copyright": "No issues found",
+    "community_guidelines": "No issues found",
+    "tags_saved_count": 14,
+    "thumbnail_filename_confirmed": "day3-prompt-caching-thumbnail.png"
+  },
+  "proof": [
+    "publication/youtube-published.jpg",
+    "publication/linkedin-draft-saved.jpg",
+    "publication/linkedin-draft-preview.jpg"
+  ],
+  "export_verification": "review/export-v4/final-verification.json",
+  "cleanup_manifest": "review/cleanup-2026-10-13.json",
+  "website_followup": {
+    "date": "2026-10-13",
+    "verified_at_utc": "2026-10-13T12:18:02.662073+00:00",
+    "url": "https://neerajbutola.netlify.app",
+    "source": "src/data/resume.json portfolio; live browser homepage confirmed",
+    "description": "Saved; All changes saved observed; visibility Public retained",
+    "channel_link_title": "Website & Blog",
+    "channel_link_position": 4,
+    "channel_url": "https://www.youtube.com/@NeerajSSinghButola",
+    "channel_verification": "Changes published / All changes saved observed; public Links dialog shows Website & Blog and neerajbutola.netlify.app",
+    "shorts_limitation": "Description external URLs are non-clickable; profile links are clickable",
+    "official_source": "https://support.google.com/youtube/answer/13748639?hl=en",
+    "proof": [
+      "publication/youtube-website-description-saved.jpg",
+      "publication/youtube-channel-website-link.jpg"
+    ],
+    "other_changes": "Existing social links retained; LinkedIn draft not modified; no re-export"
+  }
+}

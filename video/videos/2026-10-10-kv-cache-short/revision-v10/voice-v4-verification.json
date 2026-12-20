@@ -1,0 +1,267 @@
+{
+  "status": "PASS_content_alignment_duration_and_peak_checks",
+  "candidate": "audio/final-v4/kv-cache-whistle-traffic-reduced-v4.wav",
+  "candidate_sha256": "6d9ffd9ae1abc9aafdf91e93b502f1dcb49a66f436eff9b3e757bfd226b58e9c",
+  "checked_duration_seconds": 92.6,
+  "sample_count_48khz": 4444800,
+  "asr_method": "Independent full final WAV transcription with whisper.cpp small.en CPU4 and isolated7.9\u201311.5s topic phrase.",
+  "asr_model": "/Users/neeraj/.cache/hyperframes/whisper/models/ggml-small.en.bin",
+  "comparisons": {
+    "v2": {
+      "baseline_normalized_word_count": 205,
+      "candidate_normalized_word_count": 206,
+      "raw_lexical_differences": [
+        {
+          "operation": "insert",
+          "baseline_words": [],
+          "candidate_words": [
+            "the"
+          ]
+        },
+        {
+          "operation": "replace",
+          "baseline_words": [
+            "kv",
+            "gashing"
+          ],
+          "candidate_words": [
+            "kiwi",
+            "caching"
+          ]
+        },
+        {
+          "operation": "replace",
+          "baseline_words": [
+            "gashing"
+          ],
+          "candidate_words": [
+            "caching"
+          ]
+        },
+        {
+          "operation": "replace",
+          "baseline_words": [
+            "gashing"
+          ],
+          "candidate_words": [
+            "caching"
+          ]
+        }
+      ],
+      "kv_spelling_normalized_differences": [
+        {
+          "operation": "insert",
+          "baseline_words": [],
+          "candidate_words": [
+            "the"
+          ]
+        }
+      ]
+    },
+    "v3": {
+      "baseline_normalized_word_count": 206,
+      "candidate_normalized_word_count": 206,
+      "raw_lexical_differences": [
+        {
+          "operation": "replace",
+          "baseline_words": [
+            "kiwi"
+          ],
+          "candidate_words": [
+            "kv"
+          ]
+        },
+        {
+          "operation": "replace",
+          "baseline_words": [
+            "kiwi"
+          ],
+          "candidate_words": [
+            "kv"
+          ]
+        }
+      ],
+      "kv_spelling_normalized_differences": []
+    }
+  },
+  "difference_assessment": "All recorded phrases remain. After documented KV spelling normalization the full transcript matches v3 exactly. Relative to v2, only the before concept is added by ASR, a previously observed variation. No new substantive word substitution or deletion detected.",
+  "opening_confirmed": "Welcome to the AI Engineering interview series.",
+  "with_repair_confirmed": true,
+  "ending_confirmed": "As the cache stores keys and values for more tokens, it takes up more space.",
+  "whistle_window_content_checks": [
+    {
+      "seconds": [
+        15,
+        21
+      ],
+      "result": "The end of the email setup, Can we meet tomorrow, and model processing/generating the first token remain in full ASR."
+    },
+    {
+      "seconds": [
+        56,
+        62
+      ],
+      "result": "Processes only the newest token using the cached keys and values to attend to earlier contexts remains in full ASR."
+    }
+  ],
+  "softer_phrases_12_15_and_57_60_preserved": true,
+  "intro_protection_check": {
+    "window": [
+      7.9,
+      11.5
+    ],
+    "v3_isolated_asr": "Let's for now discuss kv caching.",
+    "final_isolated_asr": "Let's for now discuss kb caching.",
+    "final_full_asr": "Let\u2019s for now discuss Kiwi Caching.",
+    "signal_comparison_to_v3": [
+      {
+        "seconds": [
+          7.98,
+          11.0
+        ],
+        "correlation": 0.9999997071087751,
+        "fitted_gain_db": -0.00010785404859886986,
+        "residual_rms_db_relative": -62.32263667685376
+      },
+      {
+        "seconds": [
+          8.3,
+          10.6
+        ],
+        "correlation": 0.9999999997206374,
+        "fitted_gain_db": -7.772328353269712e-05,
+        "residual_rms_db_relative": -92.52597140016421
+      },
+      {
+        "seconds": [
+          7.9,
+          11.5
+        ],
+        "correlation": 0.9999730137178485,
+        "fitted_gain_db": 0.009368538316923702,
+        "residual_rms_db_relative": -42.67832627311564
+      }
+    ],
+    "assessment": "The previous direct-stronger candidate decoded as EV caching/Eevee Cashew. Final protected phrase physically retains the v3 foreground: correlation0.9999997 and effectively0dB gain difference within7.98\u201311.0s. Final isolated kb versus v3 kv is disclosed ASR variability; source preservation resolves the new stronger-processing flag without broadly restoring dry audio."
+  },
+  "alignment_result": "Zero waveform and2ms-envelope lag at all five standard speech anchors, protected intro, and both whistle windows. Existing video cue timing is preserved.",
+  "alignment_anchors": [
+    {
+      "anchor": "opening",
+      "seconds": [
+        0.3,
+        2.8
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.9946,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.9838
+    },
+    {
+      "anchor": "earlier-context",
+      "seconds": [
+        30.0,
+        33.7
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.9834,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.9845
+    },
+    {
+      "anchor": "with-word-repair",
+      "seconds": [
+        44.0,
+        47.5
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.9886,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.9886
+    },
+    {
+      "anchor": "newest-token",
+      "seconds": [
+        55.1,
+        58.7
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.9888,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.9956
+    },
+    {
+      "anchor": "ending",
+      "seconds": [
+        88.7,
+        92.25
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.9829,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.9833
+    },
+    {
+      "anchor": "protected-topic",
+      "seconds": [
+        7.9,
+        11.5
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.99,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.9934
+    },
+    {
+      "anchor": "whistle-window-one",
+      "seconds": [
+        15.0,
+        21.0
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.9811,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.9916
+    },
+    {
+      "anchor": "whistle-window-two",
+      "seconds": [
+        56.0,
+        62.0
+      ],
+      "waveform_lag_ms": 0.0,
+      "waveform_correlation": 0.9886,
+      "envelope_lag_ms": 0.0,
+      "envelope_correlation": 0.994
+    }
+  ],
+  "sample_peak_dbfs": -1.937,
+  "true_peak_dbtp": -1.9,
+  "integrated_lufs": -17.7,
+  "loudness_range_lu": 4.7,
+  "clipped_samples_abs_ge_1": 0,
+  "nonfinite_samples": 0,
+  "evidence_files": [
+    "audio/work/v4/verification/final-transcript.json",
+    "audio/work/v4/verification/final-transcript.srt",
+    "audio/work/v4/verification/final-transcript.txt",
+    "audio/work/v4/verification/final-topic-transcript.json",
+    "audio/work/v4/verification/final-topic-transcript.txt",
+    "audio/work/v4/verification/final-protected-topic-signal.json",
+    "audio/work/v4/verification/final-alignment.json",
+    "audio/work/v4/verification/final-targeted-alignment.json",
+    "audio/work/v4/verification/final-loudness.log"
+  ],
+  "auditory_review_performed": false,
+  "audio_src_or_docs_modified_by_verifier": false,
+  "limits": [
+    "ASR timestamps are not reliable for measuring drift; direct signal alignment was used.",
+    "These checks establish content preservation, alignment and numeric levels. They do not certify subjective sound quality or complete removal of whistle/traffic. Root performs separate frequency-band noise measurements."
+  ],
+  "revision": 4,
+  "processing_settings": "audio/work/v4/settings.json",
+  "noise_bands": "audio/final-v4/noise-band-verification.json",
+  "previous_voice": "audio/final-v3/kv-cache-background-reduced-v3.wav",
+  "preview": "audio/final-v4/whistle-sections-cleaned-preview.mp3",
+  "no_external_voice_upload": true
+}

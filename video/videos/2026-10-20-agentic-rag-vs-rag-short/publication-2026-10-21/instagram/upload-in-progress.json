@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-21",
+  "account": "jareenforthewin",
+  "file": "output/day9-agentic-rag-video/out/day9-agentic-rag-rev9.mp4",
+  "sha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8",
+  "portraitCrop": "9:16",
+  "fullTrim": "0\u2013121 seconds in composer",
+  "sound": "on",
+  "cover": "cover/day9-agentic-rag-cover.png",
+  "caption": "instagram/caption.txt",
+  "aiLabelToggle": "off and untouched by parent in latest composer",
+  "autoCaptions": "off in latest observed composer",
+  "lastUi": "Sharing; final submission happened before parent clicked Share; do not resubmit",
+  "facebook": "Parent attempted to turn crossposting off; confirmation changed before follow-up; final state needs evidence and must not be asserted off"
+}

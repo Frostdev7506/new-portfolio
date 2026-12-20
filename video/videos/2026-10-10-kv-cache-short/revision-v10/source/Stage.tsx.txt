@@ -1,0 +1,14 @@
+import type { ReactNode } from "react";
+import { AbsoluteFill } from "remotion";
+import "./fonts";
+
+export const Stage = ({ children, showHeader = true }: { children: ReactNode; showHeader?: boolean }) => (
+  <AbsoluteFill style={{ background: "#15171C", color: "#F2F0E9", fontFamily: "Inter, sans-serif", overflow: "hidden" }}>
+    {showHeader && <><div style={{ position: "absolute", left: 84, top: 100, fontSize: 39, fontWeight: 720, lineHeight: 1.24, letterSpacing: -1 }}>
+      AI ENGINEERING
+      <div style={{ fontWeight: 450, color: "#ACADB5", marginTop: 8 }}>INTERVIEW SERIES</div>
+    </div>
+    <div style={{ position: "absolute", right: 84, top: 105, padding: "14px 19px", border: "2px solid #F08B50", borderRadius: 12, color: "#F08B50", fontSize: 39, fontWeight: 650 }}>DAY 01</div></>}
+    {children}
+  </AbsoluteFill>
+);

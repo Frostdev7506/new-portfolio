@@ -1,0 +1,157 @@
+{
+  "preparedOn": "2026-10-17",
+  "timezone": "Asia/Calcutta",
+  "purpose": "Instagram publication copy for approved existing Days1–6; no creative video edits",
+  "styleEvidence": "User-supplied Day6 LinkedIn explanation and explicit plain-language preferences. No callable Write Like Me search/retrieve actions were available. No retrieved style match claimed.",
+  "discoveryNote": "Precise topic wording and 3–4 relevant hashtags are editorial choices, not proof of improved reach.",
+  "profileLinkLine": "Additional material is available through the profile links. No repeated non-clickable URL block is added to Reel captions.",
+  "reels": [
+    {
+      "day": 1,
+      "topic": "KV caching",
+      "caption": "Why recalculate earlier tokens every time an LLM adds to a reply?\n\nA KV cache keeps the key and value states already computed for earlier tokens. The model can reuse them while generating the next token. It still uses the earlier context; it avoids repeating that part of the work.\n\nThe tradeoff: a longer sequence needs more cache memory.\n\nDay 1 of the AI Engineering Interview Series.\nSave this for your next inference revision. Follow for the next concept.\n\nMusic: “Pilates and Yoga” — Arulo, Mixkit.\n\n#KVCache #LLMInference #AIEngineering",
+      "captionCharacters": 542,
+      "hashtags": [
+        "#KVCache",
+        "#LLMInference",
+        "#AIEngineering"
+      ],
+      "youtubeUrl": "https://youtube.com/shorts/fdulpDUOA_E",
+      "durationSeconds": 92.6,
+      "durationFrames": 2778,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "under180Seconds": true,
+      "coverPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-1-clean-thumbnail.png",
+      "publicationStatus": "prepared_not_published_by_research_agent",
+      "aiDisclosure": {
+        "recommended": false,
+        "reason": "Recorded human narration; stylized animation and generated nonphotorealistic covers. Inspect actual upload question rather than copying YouTube settings."
+      }
+    },
+    {
+      "day": 2,
+      "topic": "Prefill vs decode",
+      "caption": "Why does an LLM pause before the first word, then stream the rest?\n\nPrefill processes the prompt and produces the first token. Decode continues the reply one token at a time, reusing the KV cache.\n\nThe first-token wait and the speed of the remaining reply are different things to measure. Prompt processing is one contributor to that initial wait.\n\nDay 2 of the AI Engineering Interview Series.\nSave this distinction for interview prep. Follow for more LLM examples.\n\nMusic: “Pilates and Yoga” — Arulo, Mixkit.\n\n#PrefillVsDecode #LLMInference #AIEngineering",
+      "captionCharacters": 557,
+      "hashtags": [
+        "#PrefillVsDecode",
+        "#LLMInference",
+        "#AIEngineering"
+      ],
+      "youtubeUrl": "https://youtube.com/shorts/5rKn3R9MxU8",
+      "durationSeconds": 127.6,
+      "durationFrames": 3828,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "under180Seconds": true,
+      "coverPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-2-clean-thumbnail-v2.png",
+      "publicationStatus": "prepared_not_published_by_research_agent",
+      "aiDisclosure": {
+        "recommended": false,
+        "reason": "Recorded human narration; stylized animation and generated nonphotorealistic covers. Inspect actual upload question rather than copying YouTube settings."
+      }
+    },
+    {
+      "day": 3,
+      "topic": "Prompt caching",
+      "caption": "Why process the same instructions for every new question?\n\nPrompt caching can reuse eligible processing for an identical prompt prefix. The answer is still generated fresh.\n\nIn this example, the study agent keeps the same instructions and algorithms context, then asks a new binary-search question.\n\nShared content first. New questions last. Cache availability, minimum lengths, expiry and pricing depend on the provider and model.\n\nDay 3 of the AI Engineering Interview Series.\nSave this before designing a repeated-prompt workflow.\n\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\nB-roll: ANTONI SHKRABA production, Felicity Tai and Alena Darmel, Pexels.\n\n#PromptCaching #LLM #AIEngineering",
+      "captionCharacters": 700,
+      "hashtags": [
+        "#PromptCaching",
+        "#LLM",
+        "#AIEngineering"
+      ],
+      "youtubeUrl": "https://youtube.com/shorts/vNJjm7b1QDU",
+      "durationSeconds": 98.166666667,
+      "durationFrames": 2945,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "under180Seconds": true,
+      "coverPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-3-clean-thumbnail.png",
+      "publicationStatus": "prepared_not_published_by_research_agent",
+      "aiDisclosure": {
+        "recommended": false,
+        "reason": "Recorded human narration; stylized animation and generated nonphotorealistic covers. Inspect actual upload question rather than copying YouTube settings."
+      }
+    },
+    {
+      "day": 4,
+      "topic": "Semantic caching",
+      "caption": "“What is binary search?” and “Explain binary search.” Could one saved answer serve both?\n\nSemantic caching can reuse a suitable answer when a new question has a similar meaning. Prompt caching reuses eligible input processing and still generates a fresh answer.\n\nSimilarity alone is not enough. Check context, permissions and freshness before reusing a response, especially when the answer depends on changing facts.\n\nThe video's 90% line is not a measured result. Its 0.7 similarity cutoff is illustrative, not a universal setting or confidence score. Savings depend on the workload and lookup costs.\n\nDay 4 of the AI Engineering Interview Series.\nSave this comparison for your next caching design discussion.\n\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\nB-roll: cottonbro studio and ALL IZ Well, Pexels.\n\n#SemanticCaching #PromptCaching #AIEngineering #LLM",
+      "captionCharacters": 870,
+      "hashtags": [
+        "#SemanticCaching",
+        "#PromptCaching",
+        "#AIEngineering",
+        "#LLM"
+      ],
+      "youtubeUrl": "https://youtube.com/shorts/o20J-96a9RY",
+      "durationSeconds": 174.266666667,
+      "durationFrames": 5228,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "under180Seconds": true,
+      "coverPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-4-clean-thumbnail.png",
+      "publicationStatus": "prepared_not_published_by_research_agent",
+      "aiDisclosure": {
+        "recommended": false,
+        "reason": "Recorded human narration; stylized animation and generated nonphotorealistic covers. Inspect actual upload question rather than copying YouTube settings."
+      }
+    },
+    {
+      "day": 5,
+      "topic": "Model routing",
+      "caption": "Should a README typo and a difficult payment bug use the same LLM?\n\nModel routing chooses a model for each request using the task and tested capability.\n\nChoose before the call with rules or a router, or try a cheaper model, check the output and escalate when the check fails. A validator can miss an error, so a cascade needs evaluation too.\n\nCompare quality, cost per successful task and total latency on held-out requests. Include routing, validation and retries.\n\nDay 5 of the AI Engineering Interview Series.\nSave these three metrics for your next model-selection discussion.\n\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\nB-roll: “Tower of 100 dollars being burned with a flame” — Mixkit 18303.\n\n#ModelRouting #LLMEvaluation #AIEngineering #LLM",
+      "captionCharacters": 760,
+      "hashtags": [
+        "#ModelRouting",
+        "#LLMEvaluation",
+        "#AIEngineering",
+        "#LLM"
+      ],
+      "youtubeUrl": "https://youtube.com/shorts/vXV51kD1LW0",
+      "durationSeconds": 106.366666667,
+      "durationFrames": 3191,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "under180Seconds": true,
+      "coverPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-5-clean-thumbnail.png",
+      "publicationStatus": "prepared_not_published_by_research_agent",
+      "aiDisclosure": {
+        "recommended": false,
+        "reason": "Recorded human narration; stylized animation and generated nonphotorealistic covers. Inspect actual upload question rather than copying YouTube settings."
+      }
+    },
+    {
+      "day": 6,
+      "topic": "Context engineering",
+      "caption": "You type one sentence into ChatGPT or Claude. Is that all the AI sees?\n\nThe app can add instructions, earlier messages, relevant facts and tools. Context engineering is deciding what the model receives at each step.\n\nA customer asks: “Can I return it?”\n\nThe app identifies the order. The model can request a lookup; your backend checks ownership and fetches the order and policy. The app includes those results in the next model request.\n\nNow the assistant can connect the unopened headphones, delivery 10 days ago and the applicable 30-day policy. For predictable workflows, the backend can fetch those facts before the first call.\n\nDay 6 of the AI Engineering Interview Series.\nSave this example for explaining the tool loop. Follow for Day 7.\n\nVoice-over generated locally from my own voice.\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\nB-roll: “A person texting on a smartphone” — Mixkit 1711.\n\n#ContextEngineering #LLMTools #AIEngineering #LLM",
+      "captionCharacters": 959,
+      "hashtags": [
+        "#ContextEngineering",
+        "#LLMTools",
+        "#AIEngineering",
+        "#LLM"
+      ],
+      "youtubeUrl": "https://youtube.com/shorts/UjbE681aoXY",
+      "durationSeconds": 90.066666667,
+      "durationFrames": 2702,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920,
+      "under180Seconds": true,
+      "coverPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-16-context-engineering-short/upload/day6-thumbnail.png",
+      "publicationStatus": "prepared_not_published_by_research_agent",
+      "aiDisclosure": {
+        "recommended": true,
+        "reason": "Day6 narration is locally synthesized from the creator’s own voice; inspect and use Instagram’s realistic-audio disclosure control. Days1–5 use creator recordings; generated nonphotorealistic covers remain intact."
+      }
+    }
+  ]
+}

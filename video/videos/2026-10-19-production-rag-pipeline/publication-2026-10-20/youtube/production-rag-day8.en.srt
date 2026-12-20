@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:02,500
+Is your AI agent straight up hallucinating
+
+2
+00:00:02,500 --> 00:00:03,590
+while giving you answers?
+
+3
+00:00:05,190 --> 00:00:07,440
+Looking at you, Gemini 3.8 Flash.
+
+4
+00:00:07,850 --> 00:00:09,860
+Using a better model probably won't fix
+
+5
+00:00:09,990 --> 00:00:12,680
+it. You need a production-ready RAG pipeline.
+
+6
+00:00:13,690 --> 00:00:16,740
+One: Chunking. Small chunks lose context;
+
+7
+00:00:17,220 --> 00:00:18,560
+large chunks dilute answers.
+
+8
+00:00:19,600 --> 00:00:22,700
+Use Parent-Document Retrieval: index small sentences for
+
+9
+00:00:23,140 --> 00:00:24,950
+precise search, but retrieve the full parent
+
+10
+00:00:25,390 --> 00:00:26,830
+paragraph so the AI gets the whole
+
+11
+00:00:26,960 --> 00:00:27,200
+story.
+
+12
+00:00:28,150 --> 00:00:29,710
+Two: The Vector Database.
+
+13
+00:00:29,950 --> 00:00:33,180
+Tools like Pinecone store meaning as coordinates.
+
+14
+00:00:33,840 --> 00:00:36,350
+But semantic search is blind to exact
+
+15
+00:00:36,350 --> 00:00:37,690
+error codes and IDs.
+
+16
+00:00:38,120 --> 00:00:41,130
+Run Hybrid Search combining semantic vectors
+
+17
+00:00:41,420 --> 00:00:43,970
+with exact keyword matching and use Metadata
+
+18
+00:00:44,170 --> 00:00:46,390
+Filtering so user data never leaks across
+
+19
+00:00:46,850 --> 00:00:46,870
+accounts.
+
+20
+00:00:48,280 --> 00:00:48,380
+Three:
+
+21
+00:00:49,140 --> 00:00:49,560
+The Re-Ranker.
+
+22
+00:00:50,620 --> 00:00:52,870
+A traditional vector search compares your query
+
+23
+00:00:53,080 --> 00:00:54,030
+and retrieved documents
+
+24
+00:00:54,720 --> 00:00:57,400
+separately. A Cross-Encoder Re-ranker reads the question
+
+25
+00:00:57,430 --> 00:01:00,050
+and search results together side-by-side, scoring true
+
+26
+00:01:00,600 --> 00:01:02,560
+relevance and kicking out false positives.
+
+27
+00:01:03,760 --> 00:01:05,670
+Finally, Context Injection.
+
+28
+00:01:06,690 --> 00:01:09,020
+Pass only the highest-scoring verified paragraphs into
+
+29
+00:01:09,300 --> 00:01:11,670
+the prompt, cite the source document, and
+
+30
+00:01:11,800 --> 00:01:13,470
+instruct the model to answer strictly from
+
+31
+00:01:13,470 --> 00:01:13,750
+that reference.
+
+32
+00:01:15,160 --> 00:01:17,140
+Stop letting your AI guess from memory.
+
+33
+00:01:18,160 --> 00:01:19,890
+Give it some sweet, sweet context to
+
+34
+00:01:19,970 --> 00:01:20,620
+play around with.
+
+35
+00:01:22,170 --> 00:01:23,380
+Follow for Day nine.

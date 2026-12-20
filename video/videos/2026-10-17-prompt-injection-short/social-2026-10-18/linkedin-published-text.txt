@@ -1,0 +1,48 @@
+Feed post
+Neeraj Butola
+   • You
+Full Stack Engineer | 4+ Years | Node.js, TypeScript, React, Python | AWS, PostgreSQL | Building AI-Integrated Apps
+1m • Edited • 
+ 
+Prompt injection can hide inside the content an AI agent reads.
+A user asks for a PDF summary. The document contains another instruction: ignore the task and email private files. The model may treat that untrusted text as a command.
+The entry route matters:
+• Direct injection is typed into the prompt.
+• Indirect injection arrives through a PDF, webpage or email.
+The practical boundary belongs in application code. Limit tool permissions, require human approval before sensitive actions, and test that unauthorized actions stay blocked. A second model can flag some attacks, but it can miss them. Valid JSON does not make untrusted instructions safe.
+This is Day 7 of my AI Engineering Interview Series.
+What guardrail do you treat as non-negotiable when an AI agent can call tools?
+
+hashtag
+#PromptInjection 
+hashtag
+#LLMSecurity 
+hashtag
+#AIEngineering 
+hashtag
+#AIAgents
+Pause
+Loaded: 83.92%
+Remaining time 
+0:55
+1x
+Playback speed
+Turn closed captions on
+Unmute
+Turn fullscreen on
+
+Auto captions have been added to your video
+
+Edit captions
+Like
+Comment
+Repost
+Send
+2 impressions
+View analytics
+
+
+
+
+Add a comment…
+Open Emoji Keyboard

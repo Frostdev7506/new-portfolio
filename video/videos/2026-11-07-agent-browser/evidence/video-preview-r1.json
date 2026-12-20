@@ -1,0 +1,17 @@
+{
+  "stage": "interactive-preview",
+  "duration": 64.06908333333335,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 60,
+  "voice": "approved Neeraj Qwen",
+  "tempo": 0.918,
+  "rendered": false,
+  "uploaded": false,
+  "human_listening": "pending",
+  "preview_url": "http://localhost:3099/#project/agent-browser-short",
+  "canonical_script_sha256": "6354772f0bd25595a07ec8bd05d58283315000994ed6f9d59bfda1c63260ed07",
+  "check": true
+}

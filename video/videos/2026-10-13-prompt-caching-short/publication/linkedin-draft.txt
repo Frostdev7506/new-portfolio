@@ -1,0 +1,27 @@
+Imagine reading the entire cookbook every time you bake a cake.
+
+That’s what your agent does without prompt caching.
+
+Day 3 of the AI Engineering Interview Series: prompt caching.
+
+Here’s the setup. Your prompt has three parts: agent instructions, context on algorithms, and a question: “What is binary search?”
+
+The AI processes the input and answers. It can save the computed work for an eligible prompt beginning.
+
+Now you follow up. Same instructions. Same context. New question: “When would I use binary search?”
+
+If that identical beginning matches an available cache entry, the AI reuses the saved work and processes the new part fresh. The context stays. The answer comes out fresh.
+
+So what gets cached? Processing state for the reusable beginning of the prompt, rather than the answer.
+
+What improves? Less repeated input processing, less waiting before the reply starts, and potentially lower input costs. Cached input is usually cheaper, but check your vendor’s read/write pricing and rules.
+
+What causes a cache miss? A word change ends the match from that point. It doesn’t wipe the whole cache. An eligible matching prefix before the change may still be reused; minimum lengths, cache boundaries and expiry vary by provider.
+
+The golden rule: shared content first. New questions last.
+
+Watch Day 3: https://youtube.com/shorts/vNJjm7b1QDU
+
+Follow for Day 4.
+
+#PromptCaching #AIEngineering #LLM

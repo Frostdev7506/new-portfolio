@@ -1,0 +1,19 @@
+Production RAG Pipeline: From Retrieval to Grounded Answers
+
+A stronger model can still answer from the wrong context.
+
+1. Parent retrieval: search small chunks; return enough context.
+2. Hybrid search: combine meaning and keywords within the user’s access scope.
+3. Cross-encoder reranking: score the question with each candidate.
+4. Context injection: pass sourced passages; cite or abstain.
+
+Reranking finds relevant context; it does not verify truth.
+
+Day 8 of the AI Engineering Interview Series.
+Save this for your next RAG design review. Follow for Day 9.
+
+Full guide: https://neerajbutola.in/blog/production-rag-pipeline
+
+Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+
+#RAG #RetrievalAugmentedGeneration #AIEngineering #LLM

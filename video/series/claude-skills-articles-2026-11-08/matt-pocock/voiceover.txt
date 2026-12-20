@@ -1,0 +1,17 @@
+Imagine your cart hits fifty dollars. The banner promises free shipping. Checkout adds five dollars anyway. Apparently, those two aren't speaking.
+
+Matt Pocock's skills collection gives a coding agent a process for investigating that argument.
+
+This is a hypothetical example, not a recorded test.
+
+First, agree where to test the real checkout calculation. Write the rule: shipping is free at fifty dollars or more before discounts.
+
+Now write a test that expects zero shipping at exactly fifty. That answer comes from the requirement, independently of the code.
+
+Run it and confirm it catches the wrong fee. Minimize the cart, compare possible causes, and inspect the values.
+
+If the cause is a greater-than comparison, change it to greater-than-or-equal. Rerun the same test and the original cart, then check the neighboring amounts.
+
+Finally, review the change against repository standards and the written requirement separately. A tidy patch can still implement the wrong rule.
+
+Follow for the next Claude skill.

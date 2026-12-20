@@ -1,0 +1,1134 @@
+Browser tab: 643167686, Title: "model context protocol, agentic RAG, llm evaluation, AI guardrails, structured outputs - Explore - Google Trends", URL: "https://trends.google.com/trends/explore?geo=IN&gprop=youtube&q=model%20context%20protocol,agentic%20RAG,llm%20evaluation,AI%20guardrails,structured%20outputs".
+1 AXWebArea model context protocol, agentic RAG, llm evaluation, AI guardrails, structured outputs - Explore - Google Trends, URL: trends.google.com/trends/explore?geo=IN&gprop=youtube&q=model%20context%20protocol,agentic%20RAG,llm%20evaluation,AI%20guardrails,structured%20outputs
+	2 container
+		3 container
+			4 button sidenav-menu-btn
+			5 link trends.google.com/trends?geo=IN&hl=en-US
+			6 link Description: Home, Value: trends.google.com/trends/?geo=IN&hl=en-US
+			7 link Description: Explore, Value: trends.google.com/trends/explore?geo=IN&hl=en-US
+			8 link Description: Trending Now, Value: trends.google.com/trends/trendingsearches/daily?geo=IN&hl=en-US
+			9 container onebar-container
+				10 button Share
+					11 text share
+				12 button feedback
+					13 text feedback
+				14 container
+					15 button (collapsed) Description: Google apps, Secondary Actions: Expand
+			17 text info
+			18 text Try the new experience! Explore search trends with Gemini. A quick and easy way to find search terms and discover trends.
+			19 link Description: Go to new Explore, Value: trends.google.com/explore
+			20 button Dismiss
+				21 text close_24px
+			23 container explorepage-content-header
+				24 container
+					25 container
+						26 text •
+						27 list
+							28 search text field (settable) Description: Add a search term, Value: model context protocol, ID: input-28
+						29 pop up button (collapsed) Secondary Actions: Expand
+						30 text Search term
+					31 container
+						32 text •
+						33 list
+							34 search text field (settable) Description: Add a search term, Value: agentic RAG, ID: input-29
+						35 pop up button (collapsed) Secondary Actions: Expand
+						36 text Search term
+					37 container
+						38 text •
+						39 list
+							40 search text field (settable) Description: Add a search term, Value: llm evaluation, ID: input-30
+						41 pop up button (collapsed) Secondary Actions: Expand
+						42 text Search term
+					43 container
+						44 text •
+						45 list
+							46 search text field (settable) Description: Add a search term, Value: AI guardrails, ID: input-31
+						47 pop up button (collapsed) Secondary Actions: Expand
+						48 text Search term
+					49 container
+						50 text •
+						51 list
+							52 search text field (settable) Description: Add a search term, Value: structured outputs, ID: input-32
+						53 pop up button (collapsed) Secondary Actions: Expand
+						54 text Search term
+				55 container
+					56 button India
+						57 text India
+					58 list Description: Select time period: Past 12 months , ID: select_10
+						59 text Past 12 months
+					60 button All categories
+						61 text All categories
+					62 list Description: Select stories location: YouTube Search , ID: select_1
+						63 text YouTube Search
+			22 container
+				64 text model context protocol
+				65 text agentic RAG
+				66 text llm evaluation
+				67 text AI guardrails
+				68 text structured outputs
+				69 text India, Past 12 months , YouTube Search
+		70 container
+			71 container
+				72 text Interest over time 
+				73 button help_outline, Help: Help
+					74 text help_outline
+				75 button file_download, Help: CSV
+					76 text file_download
+				77 button code, Help: Embed
+					78 text code
+				79 button share, Help: Share
+					80 text share
+			81 container
+				82 container A chart.
+					83 image A chart.
+						84 text Average
+					85 container A tabular representation of the data in the chart.
+						86 table
+							87 row
+								88 cell
+									89 text x1
+								90 cell
+									91 text model context protocol
+								92 cell
+									93 text agentic RAG
+								94 cell
+									95 text llm evaluation
+								96 cell
+									97 text AI guardrails
+								98 cell
+									99 text structured outputs
+							100 row
+								101 cell
+									102 text Average
+								103 cell
+									104 text 10
+								105 cell
+									106 text 50
+								107 cell
+									108 text 12
+								109 cell
+									110 text 3
+								111 cell
+									112 text 0
+				113 container
+					114 container A chart.
+						115 image A chart.
+							116 text ‪Oct 12, 2025‬
+							117 text ‪Feb 22, 2026‬
+							118 text ‪Jul 5, 2026‬
+							119 text 25
+							120 text 50
+							121 text 75
+							122 text 100
+						123 container A tabular representation of the data in the chart.
+							124 table
+								125 row
+									126 cell
+										127 text x
+									128 cell
+										129 text y1
+									130 cell
+										131 text y2
+									132 cell
+										133 text y3
+									134 cell
+										135 text y4
+									136 cell
+										137 text y5
+								138 row
+									139 cell
+										140 text ‪Oct 12, 2025‬
+									141 cell
+										142 text 0
+									143 cell
+										144 text 36
+									145 cell
+										146 text 0
+									147 cell
+										148 text 0
+									149 cell
+										150 text 0
+								151 row
+									152 cell
+										153 text ‪Oct 19, 2025‬
+									154 cell
+										155 text 0
+									156 cell
+										157 text 31
+									158 cell
+										159 text 0
+									160 cell
+										161 text 0
+									162 cell
+										163 text 0
+								164 row
+									165 cell
+										166 text ‪Oct 26, 2025‬
+									167 cell
+										168 text 0
+									169 cell
+										170 text 58
+									171 cell
+										172 text 0
+									173 cell
+										174 text 0
+									175 cell
+										176 text 0
+								177 row
+									178 cell
+										179 text ‪Nov 2, 2025‬
+									180 cell
+										181 text 32
+									182 cell
+										183 text 31
+									184 cell
+										185 text 0
+									186 cell
+										187 text 0
+									188 cell
+										189 text 0
+								190 row
+									191 cell
+										192 text ‪Nov 9, 2025‬
+									193 cell
+										194 text 0
+									195 cell
+										196 text 46
+									197 cell
+										198 text 0
+									199 cell
+										200 text 0
+									201 cell
+										202 text 0
+								203 row
+									204 cell
+										205 text ‪Nov 16, 2025‬
+									206 cell
+										207 text 46
+									208 cell
+										209 text 34
+									210 cell
+										211 text 0
+									212 cell
+										213 text 0
+									214 cell
+										215 text 0
+								216 row
+									217 cell
+										218 text ‪Nov 23, 2025‬
+									219 cell
+										220 text 0
+									221 cell
+										222 text 51
+									223 cell
+										224 text 0
+									225 cell
+										226 text 0
+									227 cell
+										228 text 0
+								229 row
+									230 cell
+										231 text ‪Nov 30, 2025‬
+									232 cell
+										233 text 0
+									234 cell
+										235 text 33
+									236 cell
+										237 text 0
+									238 cell
+										239 text 0
+									240 cell
+										241 text 0
+								242 row
+									243 cell
+										244 text ‪Dec 7, 2025‬
+									245 cell
+										246 text 0
+									247 cell
+										248 text 44
+									249 cell
+										250 text 32
+									251 cell
+										252 text 0
+									253 cell
+										254 text 0
+								255 row
+									256 cell
+										257 text ‪Dec 14, 2025‬
+									258 cell
+										259 text 0
+									260 cell
+										261 text 45
+									262 cell
+										263 text 0
+									264 cell
+										265 text 0
+									266 cell
+										267 text 0
+								268 row
+									269 cell
+										270 text ‪Dec 21, 2025‬
+									271 cell
+										272 text 0
+									273 cell
+										274 text 0
+									275 cell
+										276 text 0
+									277 cell
+										278 text 0
+									279 cell
+										280 text 0
+								281 row
+									282 cell
+										283 text ‪Dec 28, 2025‬
+									284 cell
+										285 text 0
+									286 cell
+										287 text 43
+									288 cell
+										289 text 0
+									290 cell
+										291 text 0
+									292 cell
+										293 text 0
+								294 row
+									295 cell
+										296 text ‪Jan 4, 2026‬
+									297 cell
+										298 text 28
+									299 cell
+										300 text 29
+									301 cell
+										302 text 0
+									303 cell
+										304 text 0
+									305 cell
+										306 text 0
+								307 row
+									308 cell
+										309 text ‪Jan 11, 2026‬
+									310 cell
+										311 text 0
+									312 cell
+										313 text 0
+									314 cell
+										315 text 0
+									316 cell
+										317 text 0
+									318 cell
+										319 text 0
+								320 row
+									321 cell
+										322 text ‪Jan 18, 2026‬
+									323 cell
+										324 text 0
+									325 cell
+										326 text 31
+									327 cell
+										328 text 0
+									329 cell
+										330 text 0
+									331 cell
+										332 text 0
+								333 row
+									334 cell
+										335 text ‪Jan 25, 2026‬
+									336 cell
+										337 text 0
+									338 cell
+										339 text 0
+									340 cell
+										341 text 0
+									342 cell
+										343 text 0
+									344 cell
+										345 text 0
+								346 row
+									347 cell
+										348 text ‪Feb 1, 2026‬
+									349 cell
+										350 text 0
+									351 cell
+										352 text 32
+									353 cell
+										354 text 0
+									355 cell
+										356 text 0
+									357 cell
+										358 text 0
+								359 row
+									360 cell
+										361 text ‪Feb 8, 2026‬
+									362 cell
+										363 text 49
+									364 cell
+										365 text 33
+									366 cell
+										367 text 0
+									368 cell
+										369 text 0
+									370 cell
+										371 text 0
+								372 row
+									373 cell
+										374 text ‪Feb 15, 2026‬
+									375 cell
+										376 text 0
+									377 cell
+										378 text 46
+									379 cell
+										380 text 0
+									381 cell
+										382 text 0
+									383 cell
+										384 text 0
+								385 row
+									386 cell
+										387 text ‪Feb 22, 2026‬
+									388 cell
+										389 text 31
+									390 cell
+										391 text 59
+									392 cell
+										393 text 0
+									394 cell
+										395 text 0
+									396 cell
+										397 text 0
+								398 row
+									399 cell
+										400 text ‪Mar 1, 2026‬
+									401 cell
+										402 text 30
+									403 cell
+										404 text 0
+									405 cell
+										406 text 0
+									407 cell
+										408 text 0
+									409 cell
+										410 text 0
+								411 row
+									412 cell
+										413 text ‪Mar 8, 2026‬
+									414 cell
+										415 text 0
+									416 cell
+										417 text 43
+									418 cell
+										419 text 0
+									420 cell
+										421 text 0
+									422 cell
+										423 text 0
+								424 row
+									425 cell
+										426 text ‪Mar 15, 2026‬
+									427 cell
+										428 text 32
+									429 cell
+										430 text 43
+									431 cell
+										432 text 0
+									433 cell
+										434 text 0
+									435 cell
+										436 text 0
+								437 row
+									438 cell
+										439 text ‪Mar 22, 2026‬
+									440 cell
+										441 text 29
+									442 cell
+										443 text 33
+									444 cell
+										445 text 0
+									446 cell
+										447 text 0
+									448 cell
+										449 text 0
+								450 row
+									451 cell
+										452 text ‪Mar 29, 2026‬
+									453 cell
+										454 text 0
+									455 cell
+										456 text 53
+									457 cell
+										458 text 0
+									459 cell
+										460 text 0
+									461 cell
+										462 text 0
+								463 row
+									464 cell
+										465 text ‪Apr 5, 2026‬
+									466 cell
+										467 text 30
+									468 cell
+										469 text 40
+									470 cell
+										471 text 0
+									472 cell
+										473 text 0
+									474 cell
+										475 text 0
+								476 row
+									477 cell
+										478 text ‪Apr 12, 2026‬
+									479 cell
+										480 text 0
+									481 cell
+										482 text 35
+									483 cell
+										484 text 0
+									485 cell
+										486 text 0
+									487 cell
+										488 text 0
+								489 row
+									490 cell
+										491 text ‪Apr 19, 2026‬
+									492 cell
+										493 text 30
+									494 cell
+										495 text 49
+									496 cell
+										497 text 0
+									498 cell
+										499 text 0
+									500 cell
+										501 text 0
+								502 row
+									503 cell
+										504 text ‪Apr 26, 2026‬
+									505 cell
+										506 text 0
+									507 cell
+										508 text 64
+									509 cell
+										510 text 0
+									511 cell
+										512 text 0
+									513 cell
+										514 text 0
+								515 row
+									516 cell
+										517 text ‪May 3, 2026‬
+									518 cell
+										519 text 0
+									520 cell
+										521 text 52
+									522 cell
+										523 text 0
+									524 cell
+										525 text 0
+									526 cell
+										527 text 0
+								528 row
+									529 cell
+										530 text ‪May 10, 2026‬
+									531 cell
+										532 text 0
+									533 cell
+										534 text 39
+									535 cell
+										536 text 0
+									537 cell
+										538 text 0
+									539 cell
+										540 text 0
+								541 row
+									542 cell
+										543 text ‪May 17, 2026‬
+									544 cell
+										545 text 0
+									546 cell
+										547 text 45
+									548 cell
+										549 text 0
+									550 cell
+										551 text 0
+									552 cell
+										553 text 0
+								554 row
+									555 cell
+										556 text ‪May 24, 2026‬
+									557 cell
+										558 text 0
+									559 cell
+										560 text 80
+									561 cell
+										562 text 28
+									563 cell
+										564 text 0
+									565 cell
+										566 text 0
+								567 row
+									568 cell
+										569 text ‪May 31, 2026‬
+									570 cell
+										571 text 0
+									572 cell
+										573 text 62
+									574 cell
+										575 text 0
+									576 cell
+										577 text 0
+									578 cell
+										579 text 0
+								580 row
+									581 cell
+										582 text ‪Jun 7, 2026‬
+									583 cell
+										584 text 0
+									585 cell
+										586 text 48
+									587 cell
+										588 text 0
+									589 cell
+										590 text 0
+									591 cell
+										592 text 0
+								593 row
+									594 cell
+										595 text ‪Jun 14, 2026‬
+									596 cell
+										597 text 0
+									598 cell
+										599 text 65
+									600 cell
+										601 text 35
+									602 cell
+										603 text 0
+									604 cell
+										605 text 0
+								606 row
+									607 cell
+										608 text ‪Jun 21, 2026‬
+									609 cell
+										610 text 0
+									611 cell
+										612 text 49
+									613 cell
+										614 text 0
+									615 cell
+										616 text 0
+									617 cell
+										618 text 0
+								619 row
+									620 cell
+										621 text ‪Jun 28, 2026‬
+									622 cell
+										623 text 0
+									624 cell
+										625 text 87
+									626 cell
+										627 text 0
+									628 cell
+										629 text 0
+									630 cell
+										631 text 0
+								632 row
+									633 cell
+										634 text ‪Jul 5, 2026‬
+									635 cell
+										636 text 0
+									637 cell
+										638 text 75
+									639 cell
+										640 text 36
+									641 cell
+										642 text 0
+									643 cell
+										644 text 0
+								645 row
+									646 cell
+										647 text ‪Jul 12, 2026‬
+									648 cell
+										649 text 0
+									650 cell
+										651 text 50
+									652 cell
+										653 text 0
+									654 cell
+										655 text 0
+									656 cell
+										657 text 0
+								658 row
+									659 cell
+										660 text ‪Jul 19, 2026‬
+									661 cell
+										662 text 0
+									663 cell
+										664 text 79
+									665 cell
+										666 text 0
+									667 cell
+										668 text 0
+									669 cell
+										670 text 0
+								671 row
+									672 cell
+										673 text ‪Jul 26, 2026‬
+									674 cell
+										675 text 30
+									676 cell
+										677 text 47
+									678 cell
+										679 text 48
+									680 cell
+										681 text 43
+									682 cell
+										683 text 0
+								684 row
+									685 cell
+										686 text ‪Aug 2, 2026‬
+									687 cell
+										688 text 0
+									689 cell
+										690 text 66
+									691 cell
+										692 text 59
+									693 cell
+										694 text 0
+									695 cell
+										696 text 0
+								697 row
+									698 cell
+										699 text ‪Aug 9, 2026‬
+									700 cell
+										701 text 0
+									702 cell
+										703 text 67
+									704 cell
+										705 text 59
+									706 cell
+										707 text 0
+									708 cell
+										709 text 0
+								710 row
+									711 cell
+										712 text ‪Aug 16, 2026‬
+									713 cell
+										714 text 33
+									715 cell
+										716 text 80
+									717 cell
+										718 text 49
+									719 cell
+										720 text 0
+									721 cell
+										722 text 0
+								723 row
+									724 cell
+										725 text ‪Aug 23, 2026‬
+									726 cell
+										727 text 0
+									728 cell
+										729 text 100
+									730 cell
+										731 text 34
+									732 cell
+										733 text 0
+									734 cell
+										735 text 0
+								736 row
+									737 cell
+										738 text ‪Aug 30, 2026‬
+									739 cell
+										740 text 44
+									741 cell
+										742 text 66
+									743 cell
+										744 text 66
+									745 cell
+										746 text 0
+									747 cell
+										748 text 0
+								749 row
+									750 cell
+										751 text ‪Sep 6, 2026‬
+									752 cell
+										753 text 41
+									754 cell
+										755 text 77
+									756 cell
+										757 text 0
+									758 cell
+										759 text 43
+									760 cell
+										761 text 0
+								762 row
+									763 cell
+										764 text ‪Sep 13, 2026‬
+									765 cell
+										766 text 0
+									767 cell
+										768 text 80
+									769 cell
+										770 text 72
+									771 cell
+										772 text 0
+									773 cell
+										774 text 0
+								775 row
+									776 cell
+										777 text ‪Sep 20, 2026‬
+									778 cell
+										779 text 0
+									780 cell
+										781 text 72
+									782 cell
+										783 text 0
+									784 cell
+										785 text 0
+									786 cell
+										787 text 0
+								788 row
+									789 cell
+										790 text ‪Sep 27, 2026‬
+									791 cell
+										792 text 0
+									793 cell
+										794 text 79
+									795 cell
+										796 text 71
+									797 cell
+										798 text 38
+									799 cell
+										800 text 0
+								801 row
+									802 cell
+										803 text ‪Oct 4, 2026‬
+									804 cell
+										805 text 24
+									806 cell
+										807 text 70
+									808 cell
+										809 text 30
+									810 cell
+										811 text 28
+									812 cell
+										813 text 4
+								814 row
+									815 cell
+										816 text ‪Oct 11, 2026‬
+									817 cell
+										818 text 22
+									819 cell
+										820 text 62
+									821 cell
+										822 text 38
+									823 cell
+										824 text 25
+									825 cell
+										826 text 2
+								827 row
+									828 cell
+										829 text ‪Oct 18, 2026‬
+									830 cell
+										831 text 0
+									832 cell
+										833 text 64
+									834 cell
+										835 text 0
+									836 cell
+										837 text 0
+									838 cell
+										839 text 0
+		840 container
+			841 container
+				842 text Compared breakdown by subregion
+				843 list Description: Select resolution: Subregion , ID: select_60
+					844 text Subregion
+				845 button file_download, Help: CSV
+					846 text file_download
+				847 button code, Help: Embed
+					848 text code
+				849 button share, Help: Share
+					850 text share
+			851 container
+				852 container fe-multi-heat-map-legends#1792310389642
+					853 text model context protocol
+					854 text agentic RAG
+					855 text llm evaluation
+					856 text AI guardrails
+					857 text structured outputs
+				858 image A chart.
+				859 text Color intensity represents percentage of searches 
+				860 link Description: LEARN MORE, Value: support.google.com/trends/answer/4355212
+			861 container
+				862 text Sort:
+				863 list Description: Sort by term: Interest for model context protocol , ID: select_105
+					864 text Interest for model context protocol
+				865 button 1 Punjab
+					866 text 1
+					867 text Punjab
+				868 button 2 Kerala
+					869 text 2
+					870 text Kerala
+				871 button 3 Tamil Nadu
+					872 text 3
+					873 text Tamil Nadu
+				874 button 4 Rajasthan
+					875 text 4
+					876 text Rajasthan
+				877 button 5 Gujarat
+					878 text 5
+					879 text Gujarat
+				880 button (disabled) Previous
+				881 text Showing 1-5 of 19 subregions 
+				882 button Next
+		883 container
+			884 text model context protocol
+		885 container
+			886 container
+				887 text Interest by subregion
+				888 button help_outline, Help: Help
+					889 text help_outline
+				890 list Description: Select resolution: Subregion , ID: select_40
+					891 text Subregion
+				892 button List view
+				893 button file_download, Help: CSV
+					894 text file_download
+				895 button code, Help: Embed
+					896 text code
+				897 button share, Help: Share
+					898 text share
+			899 image A chart.
+		900 container
+			901 container
+				902 text Related queries
+				903 button help_outline, Help: Help
+					904 text help_outline
+				905 list Description: Select bullets view: Rising , ID: select_92
+					906 text Rising
+				907 button file_download, Help: CSV
+					908 text file_download
+				909 button code, Help: Embed
+					910 text code
+				911 button share, Help: Share
+					912 text share
+			913 container Explore llm gateway
+				914 link Description: 1 llm gateway Breakout, Value: trends.google.com/trends/explore?q=llm+gateway&date=today+12-m&geo=IN
+				915 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					916 text more_vert
+			917 container Explore fastapi
+				918 link Description: 2 fastapi Breakout, Value: trends.google.com/trends/explore?q=fastapi&date=today+12-m&geo=IN
+				919 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					920 text more_vert
+			921 container Explore loop engineering
+				922 link Description: 3 loop engineering Breakout, Value: trends.google.com/trends/explore?q=loop+engineering&date=today+12-m&geo=IN
+				923 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					924 text more_vert
+			925 container Explore llm evaluation
+				926 link Description: 4 llm evaluation Breakout, Value: trends.google.com/trends/explore?q=llm+evaluation&date=today+12-m&geo=IN
+				927 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					928 text more_vert
+			929 container Explore llm guardrails
+				930 link Description: 5 llm guardrails Breakout, Value: trends.google.com/trends/explore?q=llm+guardrails&date=today+12-m&geo=IN
+				931 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					932 text more_vert
+			933 container
+				934 button (disabled) Previous
+				935 text Showing 1-5 of 6 queries 
+				936 button Next
+		937 container
+			938 text agentic RAG
+		939 container
+			940 container
+				941 text Interest by subregion
+				942 button help_outline, Help: Help
+					943 text help_outline
+				944 list Description: Select resolution: Subregion , ID: select_45
+					945 text Subregion
+				946 button List view
+				947 button file_download, Help: CSV
+					948 text file_download
+				949 button code, Help: Embed
+					950 text code
+				951 button share, Help: Share
+					952 text share
+			953 image A chart.
+		954 container
+			955 container
+				956 text Related queries
+				957 button help_outline, Help: Help
+					958 text help_outline
+				959 list Description: Select bullets view: Rising , ID: select_115
+					960 text Rising
+				961 button file_download, Help: CSV
+					962 text file_download
+				963 button code, Help: Embed
+					964 text code
+				965 button share, Help: Share
+					966 text share
+			967 container Explore machine learning
+				968 link Description: 1 machine learning Breakout, Value: trends.google.com/trends/explore?q=machine+learning&date=today+12-m&geo=IN
+				969 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					970 text more_vert
+			971 container Explore ai engineer
+				972 link Description: 2 ai engineer Breakout, Value: trends.google.com/trends/explore?q=ai+engineer&date=today+12-m&geo=IN
+				973 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					974 text more_vert
+			975 container Explore fastapi
+				976 link Description: 3 fastapi Breakout, Value: trends.google.com/trends/explore?q=fastapi&date=today+12-m&geo=IN
+				977 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					978 text more_vert
+			979 container Explore rag pipeline
+				980 link Description: 4 rag pipeline Breakout, Value: trends.google.com/trends/explore?q=rag+pipeline&date=today+12-m&geo=IN
+				981 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					982 text more_vert
+			983 container Explore model context protocol
+				984 link Description: 5 model context protocol Breakout, Value: trends.google.com/trends/explore?q=model+context+protocol&date=today+12-m&geo=IN
+				985 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					986 text more_vert
+			987 container
+				988 button (disabled) Previous
+				989 text Showing 1-5 of 19 queries 
+				990 button Next
+		991 container
+			992 text llm evaluation
+		993 container
+			994 container
+				995 text Interest by subregion
+				996 button help_outline, Help: Help
+					997 text help_outline
+				998 list Description: Select resolution: Subregion , ID: select_55
+					999 text Subregion
+				1000 button List view
+				1001 button file_download, Help: CSV
+					1002 text file_download
+				1003 button code, Help: Embed
+					1004 text code
+				1005 button share, Help: Share
+					1006 text share
+			1007 image A chart.
+		1008 container
+			1009 container
+				1010 text Related queries
+				1011 button help_outline, Help: Help
+					1012 text help_outline
+				1013 list Description: Select bullets view: Rising , ID: select_72
+					1014 text Rising
+				1015 button file_download, Help: CSV
+					1016 text file_download
+				1017 button code, Help: Embed
+					1018 text code
+				1019 button share, Help: Share
+					1020 text share
+			1021 container Explore agent evaluation
+				1022 link Description: 1 agent evaluation Breakout, Value: trends.google.com/trends/explore?q=agent+evaluation&date=today+12-m&geo=IN
+				1023 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1024 text more_vert
+			1025 container Explore llm guardrails
+				1026 link Description: 2 llm guardrails Breakout, Value: trends.google.com/trends/explore?q=llm+guardrails&date=today+12-m&geo=IN
+				1027 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1028 text more_vert
+			1029 container Explore agentic ai
+				1030 link Description: 3 agentic ai Breakout, Value: trends.google.com/trends/explore?q=agentic+ai&date=today+12-m&geo=IN
+				1031 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1032 text more_vert
+			1033 container Explore llm evals
+				1034 link Description: 4 llm evals Breakout, Value: trends.google.com/trends/explore?q=llm+evals&date=today+12-m&geo=IN
+				1035 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1036 text more_vert
+			1037 container Explore llm gateway
+				1038 link Description: 5 llm gateway Breakout, Value: trends.google.com/trends/explore?q=llm+gateway&date=today+12-m&geo=IN
+				1039 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1040 text more_vert
+			1041 container
+				1042 button (disabled) Previous
+				1043 text Showing 1-5 of 11 queries 
+				1044 button Next
+		1045 container
+			1046 text AI guardrails
+		1047 container
+			1048 container
+				1049 text Interest by subregion
+				1050 button help_outline, Help: Help
+					1051 text help_outline
+				1052 list Description: Select resolution: Subregion , ID: select_35
+					1053 text Subregion
+				1054 button List view
+				1055 button file_download, Help: CSV
+					1056 text file_download
+				1057 button code, Help: Embed
+					1058 text code
+				1059 button share, Help: Share
+					1060 text share
+			1061 image A chart.
+		1062 container
+			1063 container
+				1064 text Related queries
+				1065 button help_outline, Help: Help
+					1066 text help_outline
+				1067 list Description: Select bullets view: Rising , ID: select_82
+					1068 text Rising
+				1069 button file_download, Help: CSV
+					1070 text file_download
+				1071 button code, Help: Embed
+					1072 text code
+				1073 button share, Help: Share
+					1074 text share
+			1075 container Explore mcp
+				1076 link Description: 1 mcp Breakout, Value: trends.google.com/trends/explore?q=mcp&date=today+12-m&geo=IN
+				1077 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1078 text more_vert
+			1079 container Explore llm evaluation
+				1080 link Description: 2 llm evaluation Breakout, Value: trends.google.com/trends/explore?q=llm+evaluation&date=today+12-m&geo=IN
+				1081 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1082 text more_vert
+			1083 container Explore llm gateway
+				1084 link Description: 3 llm gateway Breakout, Value: trends.google.com/trends/explore?q=llm+gateway&date=today+12-m&geo=IN
+				1085 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1086 text more_vert
+			1087 container Explore llm rag evaluation
+				1088 link Description: 4 llm rag evaluation Breakout, Value: trends.google.com/trends/explore?q=llm+rag+evaluation&date=today+12-m&geo=IN
+				1089 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1090 text more_vert
+			1091 container Explore model context protocol
+				1092 link Description: 5 model context protocol Breakout, Value: trends.google.com/trends/explore?q=model+context+protocol&date=today+12-m&geo=IN
+				1093 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1094 text more_vert
+			1095 container
+				1096 button (disabled) Previous
+				1097 text Showing 1-5 of 6 queries 
+				1098 button Next
+		1099 container
+			1100 text structured outputs
+		1101 container
+			1102 container
+				1103 text Interest by subregion
+				1104 button help_outline, Help: Help
+					1105 text help_outline
+				1106 list Description: Select resolution: Subregion , ID: select_50
+					1107 text Subregion
+				1108 button List view
+				1109 button file_download, Help: CSV
+					1110 text file_download
+				1111 button code, Help: Embed
+					1112 text code
+				1113 button share, Help: Share
+					1114 text share
+			1115 image A chart.
+		1116 container
+			1117 container
+				1118 text Related queries
+				1119 button help_outline, Help: Help
+					1120 text help_outline
+				1121 list Description: Select bullets view: Top , ID: select_66
+					1122 text Top
+				1123 button file_download, Help: CSV
+					1124 text file_download
+				1125 button code, Help: Embed
+					1126 text code
+				1127 button share, Help: Share
+					1128 text share
+			1129 container Explore structured outputs in deep learning
+				1130 link Description: 1 structured outputs in deep learning 100, Value: trends.google.com/trends/explore?q=structured+outputs+in+deep+learning&date=today+12-m&geo=IN
+				1131 pop up button (collapsed) more_vert, Secondary Actions: Expand
+					1132 text more_vert
+
+The focused UI element is 1 AXWebArea model context protocol, agentic RAG, llm evaluation, AI guardrails, structured outputs - Explore - Google Trends, URL: trends.google.com/trends/explore?geo=IN&gprop=youtube&q=model%20context%20protocol,agentic%20RAG,llm%20evaluation,AI%20guardrails,structured%20outputs

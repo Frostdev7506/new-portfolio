@@ -1,0 +1,114 @@
+- generic: Channel analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - button "Search":
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola"
+  - generic: Your channel
+  - generic: Neeraj Butola
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel analytics" [level=1]
+  - button "How did viewers find my content?":
+    - generic: How did viewers find my content?
+  - button "How many new viewers did I reach?":
+    - generic: How many new viewers did I reach?
+  - button "Summarize my latest video performance":
+    - generic: Summarize my latest video performance
+  - generic "Open overflow menu to dismiss suggestions":
+    - button "Open overflow menu to dismiss suggestions":
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Content":
+      - generic: Content
+    - tab "Audience":
+      - generic: Audience
+    - tab "Trends" [selected]:
+      - generic: Trends
+  - button "Back":
+  - searchbox "Search": kv cache
+  - button "Clear":
+  - text: kv cache
+  - button "Brainstorm video ideas":
+    - generic: Brainstorm video ideas
+  - button "Save":
+  - button "More options":
+  - generic: Top searches for this topic
+  - button "Show all":
+    - generic: Show all
+  - link "what is caching":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=what%20is%20caching
+    - generic: Medium volume
+    - paragraph: what is caching
+    - button "Save":
+  - link "kvik recharge":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=kvik%20recharge
+    - generic: Low volume
+    - paragraph: kvik recharge
+    - button "Save":
+  - link "kv fees":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=kv%20fees
+    - generic: Medium volume
+    - paragraph: kv fees
+    - button "Save":
+  - generic: What people are watching
+  - button "Show all":
+    - generic: Show all
+  - link "KV Cache Explained | LLM Inference System Design and GPU Memory":
+    - /url: https://www.youtube.com/watch?v=-kiOWUJQk6w
+    - 'img "Video thumbnail: KV Cache Explained | LLM Inference System Design and GPU Memory"'
+    - generic: 18:21
+    - generic: KV Cache Explained | LLM Inference System Design and GPU Memory
+    - generic: Think Software
+    - generic: 2.7K views • 5 months ago
+  - link "KV cache explained in 20 seconds":
+    - /url: https://www.youtube.com/watch?v=-hv0a_EXWuQ
+    - 'img "Premiere thumbnail: KV cache explained in 20 seconds"'
+    - generic: 0:22
+    - generic: KV cache explained in 20 seconds
+    - generic: DigitalOcean
+    - generic: 6.3K views • 7 months ago
+  - link "How KV Cache Speeds Up LLMs for Faster AI Models on GPUs":
+    - /url: https://www.youtube.com/watch?v=o0gkdZBtwEg
+    - 'img "Premiere thumbnail: How KV Cache Speeds Up LLMs for Faster AI Models on GPUs"'
+    - generic: 11:15
+    - generic: How KV Cache Speeds Up LLMs for Faster AI Models on GPUs
+    - generic: IBM Technology
+    - generic: 207.0K views • 3 months ago

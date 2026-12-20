@@ -1,0 +1,62 @@
+{
+  "verifiedOn": "2026-10-17",
+  "videoId": "uDV2LcIh6k8",
+  "publicUrl": "https://youtube.com/shorts/uDV2LcIh6k8",
+  "studioUrl": "https://studio.youtube.com/video/uDV2LcIh6k8/edit",
+  "visibility": "Public",
+  "publishedOn": "2026-10-17",
+  "processing": {
+    "standardDefinition": "complete",
+    "highDefinition": "complete"
+  },
+  "platformChecks": {
+    "copyright": "No issues found",
+    "communityGuidelines": "No issues found"
+  },
+  "savedMetadata": {
+    "titleExactMatch": true,
+    "descriptionExactMatch": true,
+    "saveDisabledAfterReload": true,
+    "orderedTags": 13,
+    "playlist": "AI Engineer Interview Preperation",
+    "relatedVideo": "vXV51kD1LW0",
+    "language": "English",
+    "category": "Education",
+    "educationType": "Concept overview",
+    "madeForKids": false,
+    "paidPromotion": false,
+    "alteredContentDisclosureAnswer": "No"
+  },
+  "subtitles": {
+    "language": "English",
+    "source": "day6-context-engineering-v3.en.srt",
+    "studioLabel": "English by you",
+    "publishedToastObserved": true
+  },
+  "cover": {
+    "studioPreviewReviewed": true,
+    "publicGridReviewed": true,
+    "essentialHeadlineAndDiagramEndpointsVisible": true,
+    "observation": "Small secondary Day 6 mark is cropped on the public grid; essential topic and diagram remain visible."
+  },
+  "evidence": [
+    "youtube-published.png",
+    "youtube-published.txt",
+    "studio-public-reloaded.txt",
+    "studio-public-advanced.txt",
+    "metadata-readback-public.json",
+    "pre-publication-checks.txt",
+    "subtitles-imported.txt",
+    "youtube-public-grid.png",
+    "youtube-public-grid.txt"
+  ],
+  "linkedin": {
+    "status": "saved unpublished draft",
+    "body": "../publication/linkedin-draft.txt",
+    "proof": "../publication/linkedin-draft-saved.png"
+  },
+  "limits": [
+    "No post-publication Day 6 performance or retention result is claimed.",
+    "Saved metadata and sampled visual/audio checks do not establish viewer comprehension or reach gains."
+  ]
+}

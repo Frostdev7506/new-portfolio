@@ -1,0 +1,182 @@
+{
+  "version": 10,
+  "updatedAt": "2026-10-11T11:18:22.522089+00:00",
+  "durationSeconds": 92.6,
+  "durationInFrames": 2778,
+  "fps": 30,
+  "audio": {
+    "voice": "public/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+    "music": "public/audio/kv-cache-bgm-v9-ducked.wav",
+    "voiceSha256": "6d9ffd9ae1abc9aafdf91e93b502f1dcb49a66f436eff9b3e757bfd226b58e9c",
+    "musicSha256": "731c101944304511b72be9fe22c8a4205744cacfc3e23bc24378ef042acc2284",
+    "playbackRate": 1,
+    "combinedLufs": -17.7,
+    "combinedTruePeakDb": -1.8,
+    "voiceVerification": "audio/final-v4/verification.json",
+    "noiseBandVerification": "audio/final-v4/noise-band-verification.json",
+    "musicProvenance": "audio/music-v9/provenance.json"
+  },
+  "cues": {
+    "email": 11.4,
+    "prompt": 18.1,
+    "firstToken": 26.35,
+    "context": 27.32,
+    "withoutCache": 35.28,
+    "withCache": 44.14,
+    "nameResults": 47.01,
+    "promptIncluded": 50.2,
+    "memory": 52.36,
+    "newestToken": 54.44,
+    "attend": 59,
+    "append": 63.04,
+    "repeat": 68.8,
+    "sameContext": 69.46,
+    "benefit": 77.18,
+    "tradeoff": 84.56,
+    "end": 92.6
+  },
+  "decodeSteps": [
+    {
+      "start": 54.44,
+      "read": 59,
+      "append": 66.08,
+      "emit": 67.65
+    },
+    {
+      "start": 68.8,
+      "read": 69.1,
+      "append": 69.5,
+      "emit": 70
+    },
+    {
+      "start": 70.15,
+      "read": 70.55,
+      "append": 70.95,
+      "emit": 71.45
+    },
+    {
+      "start": 71.6,
+      "read": 72,
+      "append": 72.4,
+      "emit": 72.9
+    },
+    {
+      "start": 73.05,
+      "read": 73.45,
+      "append": 73.85,
+      "emit": 74.35
+    },
+    {
+      "start": 74.5,
+      "read": 74.9,
+      "append": 75.3,
+      "emit": 75.8
+    }
+  ],
+  "scope": "Motion redesign of calculated results under the anchored email. Voice v4, music v9 and narration timing are byte-identical to the preceding revision.",
+  "graphics": {
+    "changedFiles": [
+      "src/EmailNarration.tsx",
+      "src/InferenceTradeoff.tsx"
+    ],
+    "sourceHashes": {
+      "src/narration.ts": "acf2396e82f4f78e3fbf180a458ad83219c2ee3f5149c695541fc09e042911fe",
+      "src/fonts.ts": "f4721576fea9896882bf6dfbf7bd93a560951d5dc9874b1f105ee6cd60b4ea76",
+      "src/InferenceTradeoff.tsx": "05b98173b68d3bce3fe95d94159e055015b25c3c26de8ba02607bcdb50490f15",
+      "src/IntroMotion.tsx": "7089fd5e7da571d9bed433fa4a6b9f3b6155fc01204674c48cada141a895d14a",
+      "src/timing.ts": "605e8aafc673da90eb4edc005069c6d9a60464c04119315865d3648dc85b6025",
+      "src/Composition.tsx": "06ca3d2e3489eb6928cbf2e8e890a548a426f2f9a166de035da196efa1c4de94",
+      "src/Root.tsx": "7989669de8801ac90f2b40b57bbf4494c775a4fa15e556bcb4949d98fcbd6bbe",
+      "src/EmailNarration.tsx": "69dc5ba9da0e531ad5927cdb1098050b8abed3e6c321eee75c9b29c8e8cfc3a2",
+      "src/index.ts": "957e481dd33a29b4a55ae0e95dbf763b7e48c37c427ca4bd1275faf34bc07a74",
+      "src/Stage.tsx": "aaa874823edd1b890f3de0673952e1baac914ab0a42d103274439e1a3c4d3f1d"
+    },
+    "principles": [
+      "Fixed result identity instead of progress-bar width",
+      "Erase and redraw the same earlier results without cache",
+      "Keep and highlight only previously cached results during reuse",
+      "Add newest-token results before revealing the next generated reply piece",
+      "One anchored example with labels revealed at narration cues"
+    ],
+    "skill": "motion-graphics, adapted to the existing Remotion composition",
+    "previousSourceArchive": "archive/v9-motion-source",
+    "previousSourceArchiveStatus": "Removed during authorized cleanup on 2026-10-11; path records history only."
+  },
+  "checks": {
+    "lintPassed": true,
+    "buildPassed": true,
+    "allFrameVerification": "motion-prep/verify-v10.cjs",
+    "allFramesPassed": 2778,
+    "audioHashesMatchV9": true,
+    "narrationTimingMatchesV9": true,
+    "studio": {
+      "freshLoadAt": "2026-10-11T11:16:36.407Z",
+      "errors": [],
+      "playbackStart": [
+        {
+          "duration": 92.6,
+          "paused": false,
+          "rate": 1,
+          "ready": 4,
+          "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+          "time": 36.223996
+        },
+        {
+          "duration": 92.6,
+          "paused": false,
+          "rate": 1,
+          "ready": 4,
+          "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-bgm-v9-ducked.wav",
+          "time": 36.223981
+        }
+      ],
+      "playbackEnd": [
+        {
+          "duration": 92.6,
+          "paused": true,
+          "rate": 1,
+          "ready": 4,
+          "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+          "time": 60.5
+        },
+        {
+          "duration": 92.6,
+          "paused": true,
+          "rate": 1,
+          "ready": 4,
+          "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-bgm-v9-ducked.wav",
+          "time": 60.5
+        }
+      ],
+      "appendPlaybackEnd": [
+        {
+          "paused": true,
+          "time": 89.366666
+        },
+        {
+          "paused": true,
+          "time": 89.366666
+        }
+      ],
+      "screenshots": [
+        "out/studio-motion-v10.png",
+        "out/motion-v10-append.png",
+        "out/motion-v10-memory.png"
+      ],
+      "finalFrame": 2004
+    },
+    "auditoryQualityAccepted": false,
+    "fullVideoExported": true,
+    "exportVerified": true
+  },
+  "export": {
+    "status": "verified and copied to Downloads",
+    "projectPath": "out/ai-engineering-day-1-kv-caching-v10.mp4",
+    "downloadsPath": "/Users/neeraj/Downloads/ai-engineering-day-1-kv-caching-v10.mp4",
+    "verification": "out/export-v10-verification.json",
+    "sha256": "12456e359a6af6e5b9c8b661ea79fdbd99a56b5d4077446abadc75f2193e05b1",
+    "bytes": 6719410,
+    "command": "npx remotion render src/index.ts KVCacheMotion out/ai-engineering-day-1-kv-caching-v10.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=320k --concurrency=4 --browser-executable='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'"
+  },
+  "cleanupRecord": "../cleanup-2026-10-11.json"
+}

@@ -1,0 +1,114 @@
+- generic: Channel analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - button "Search":
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola"
+  - generic: Your channel
+  - generic: Neeraj Butola
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel analytics" [level=1]
+  - button "How did viewers find my content?":
+    - generic: How did viewers find my content?
+  - button "How many new viewers did I reach?":
+    - generic: How many new viewers did I reach?
+  - button "Summarize my latest video performance":
+    - generic: Summarize my latest video performance
+  - generic "Open overflow menu to dismiss suggestions":
+    - button "Open overflow menu to dismiss suggestions":
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Content":
+      - generic: Content
+    - tab "Audience":
+      - generic: Audience
+    - tab "Trends" [selected]:
+      - generic: Trends
+  - button "Back":
+  - searchbox "Search" [active]: prompt caching
+  - button "Clear":
+  - text: prompt caching
+  - button "Brainstorm video ideas":
+    - generic: Brainstorm video ideas
+  - button "Save":
+  - button "More options":
+  - generic: Top searches for this topic
+  - button "Show all":
+    - generic: Show all
+  - link "chatgpt english learning prompt":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=chatgpt%20english%20learning%20prompt
+    - generic: Medium volume
+    - paragraph: chatgpt english learning prompt
+    - button "Save":
+  - link "chatgpt ruthless mentor prompt":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=chatgpt%20ruthless%20mentor%20prompt
+    - generic: Low volume
+    - paragraph: chatgpt ruthless mentor prompt
+    - button "Save":
+  - link "chatgpt amazing prompts":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=chatgpt%20amazing%20prompts
+    - generic: Medium volume
+    - paragraph: chatgpt amazing prompts
+    - button "Save":
+  - generic: What people are watching
+  - button "Show all":
+    - generic: Show all
+  - link "What is Prompt Caching? Optimize LLM Latency with AI Transformers":
+    - /url: https://www.youtube.com/watch?v=u57EnkQaUTY
+    - 'img "Premiere thumbnail: What is Prompt Caching? Optimize LLM Latency with AI Transformers"'
+    - generic: 9:06
+    - generic: What is Prompt Caching? Optimize LLM Latency with AI Transformers
+    - generic: IBM Technology
+    - generic: 120.8K views • 8 months ago
+  - link "Prompt Caching Reduced My Agent Costs by 90%":
+    - /url: https://www.youtube.com/watch?v=eBB0dBqfvuQ
+    - 'img "Premiere thumbnail: Prompt Caching Reduced My Agent Costs by 90%"'
+    - generic: 6:24
+    - generic: Prompt Caching Reduced My Agent Costs by 90%
+    - generic: Mastra
+    - generic: 2.9K views • 5 months ago
+  - 'link "Prompt Caching Explained: Stop Overpaying for AI Agents"':
+    - /url: https://www.youtube.com/watch?v=SkM4k4SKvCM
+    - 'img "Premiere thumbnail: Prompt Caching Explained: Stop Overpaying for AI Agents"'
+    - generic: 17:16
+    - generic: "Prompt Caching Explained: Stop Overpaying for AI Agents"
+    - generic: Hugging Face
+    - generic: 24.5K views • 2 months ago

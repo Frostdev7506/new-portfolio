@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-17",
+  "selected_revision": 2,
+  "master": "day6-thumbnail.png",
+  "dimensions": [
+    940,
+    1673
+  ],
+  "bytes": 1282747,
+  "sha256": "0a19855c32a30d8de35bb5871f802c7789e83c7f3eb9971db81976adf82a8b60",
+  "native_output_preserved": true,
+  "compression_or_visual_postprocessing": "None; final master is byte-identical to native imagegen output.",
+  "checks": {
+    "full_size": "Viewed: exact spelling CONTEXT ENGINEERING, More than a prompt, DAY 6, AI. Flat charcoal/white/cyan hierarchy matches selected series direction.",
+    "width_120": "Viewed at native preview size: topic reads; context container and destination remain distinct; individual icon details are secondary.",
+    "width_180": "Viewed at native preview size: topic, support line, message/context icons and AI handoff visible.",
+    "centered_2x3_crop": "Viewed rectangle [0,131,940,1541]: complete headline, support line, context boundary, arrow and model box preserved. Secondary DAY 6 is clipped, acceptable per series guidance.",
+    "technical_meaning": "One user message plus instruction/history/tool symbols share an input boundary, then reach AI through a connected arrow. Diagram is illustrative and non-exhaustive; it does not depict retrieval output or imply access to private device data.",
+    "file_size": "1,282,747 bytes, below 2 MB.",
+    "copies": "Repository master, production metadata and Downloads copy hashes match."
+  },
+  "review_sheet": "thumbnail-review/thumbnail-review-sheet.png",
+  "prompt_record": "thumbnail-prompts.json",
+  "scope_limits": {
+    "narration_motion_audio": "Not applicable to this still-cover task; media unchanged.",
+    "studio_preview": "Pending parent upload review.",
+    "public_grid": "Not reviewed in this task.",
+    "performance": "No reach or retention improvement claimed."
+  },
+  "copies": [
+    "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-16-context-engineering-short/upload/day6-thumbnail.png",
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/metadata/day6-thumbnail.png",
+    "/Users/neeraj/Downloads/ai-engineering-day-6-thumbnail.png"
+  ]
+}

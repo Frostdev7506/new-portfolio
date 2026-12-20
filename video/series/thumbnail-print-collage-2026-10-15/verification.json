@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-15",
+  "authorization": "User explicitly selected Use Print collage for Days 1\u20133 and confirmed AI Engineering Days 1\u20135 scope.",
+  "receipts": [
+    {
+      "day": 1,
+      "videoId": "fdulpDUOA_E",
+      "verifiedAt": "2026-10-15T10:57:01.676Z",
+      "title": "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1",
+      "titleDescriptionTagsUnchanged": true,
+      "publicVisibilityVerified": true,
+      "savedAfterReload": true,
+      "thumbnailFilename": "option-3-day-1.png",
+      "publicGridVisuallyVerified": true
+    },
+    {
+      "day": 2,
+      "videoId": "5rKn3R9MxU8",
+      "verifiedAt": "2026-10-15T10:59:27.306Z",
+      "title": "Prefill vs Decode: How LLM Inference Works | Day 2",
+      "titleDescriptionTagsUnchanged": true,
+      "publicVisibilityVerified": true,
+      "savedAfterReload": true,
+      "thumbnailFilename": "option-3-day-2.png",
+      "publicGridVisuallyVerified": true
+    },
+    {
+      "day": 3,
+      "videoId": "vNJjm7b1QDU",
+      "verifiedAt": "2026-10-15T11:00:35.531Z",
+      "title": "Prompt Caching Explained: Same Context, Fresh Answers | Day 3",
+      "titleDescriptionTagsUnchanged": true,
+      "publicVisibilityVerified": true,
+      "savedAfterReload": true,
+      "thumbnailFilename": "option-3-day-3.png",
+      "publicGridVisuallyVerified": true
+    }
+  ],
+  "assetReceipt": "print-collage-assets.json",
+  "publicProof": "print-collage-public-channel.jpg",
+  "verification": "Selected file names were visible before Save. Each details page was reloaded; selected covers visually persisted, Save was disabled, and titles/descriptions/tags/Public state matched baseline. All three replacements were then visually confirmed on the public Shorts grid.",
+  "reviewLimits": "Static full-master and public-grid visual review only; no video, narration or audio edit and no new playback/listening review. No measured reach improvement.",
+  "preserved": "Day 4\u20135 covers and all recordings/exports retained.",
+  "evidence": [
+    {
+      "file": "cover-day1-after.json",
+      "sha256": "21ea592368ccfe2f33492d4d0f895c6197e61556fb71d796b831b6d956682a39"
+    },
+    {
+      "file": "cover-day1-before.json",
+      "sha256": "6708284c3effb62cdc64fc518f00266d47364b2aa7e2eb167d3c563da19f5f1b"
+    },
+    {
+      "file": "cover-day1-saved.jpg",
+      "sha256": "75193d6d45c2a866e97192b3f252dda05fc66ff853485a50cb944f3002a162cc"
+    },
+    {
+      "file": "cover-day1-upload.txt",
+      "sha256": "93d9e47ad5070f4bbdfe83a1fa9c7485a94b78d2fff4b5f46dc89bc417124421"
+    },
+    {
+      "file": "cover-day2-after.json",
+      "sha256": "a8ca6185b93282ebae28cb26b168e614b1df8b19fdcff65f8cb310d891c2060b"
+    },
+    {
+      "file": "cover-day2-before.json",
+      "sha256": "1eca1c8c31eacd7675d8da39ddffc0919185c76d51a2fb1f3d7dace77422d8ba"
+    },
+    {
+      "file": "cover-day2-saved.jpg",
+      "sha256": "ad037b2668af57333b615ed7b6aa8efddafc2ea6365a4a74e2cec97f954317e3"
+    },
+    {
+      "file": "cover-day2-upload.txt",
+      "sha256": "a2bb51fb0bff5cc79c01c09196bf736c18a3053872030d55e661b2101525978a"
+    },
+    {
+      "file": "cover-day3-after.json",
+      "sha256": "d1671b33a6a0fca277847fb217dabe003585fbc853bddb61b3b3b421767336b4"
+    },
+    {
+      "file": "cover-day3-before.json",
+      "sha256": "fe121623308097c513ef63cb6d9b47be2f77dda0367e1984e48c06c34dead5a9"
+    },
+    {
+      "file": "cover-day3-saved.jpg",
+      "sha256": "554a7e5fb3bd9e50bb5334a6882e85d123aa7d146ecccac23a6c595ab11b2242"
+    },
+    {
+      "file": "cover-day3-upload.txt",
+      "sha256": "199543ef4c1514492fff8538b9cdfac5ee24ef72a07d2cfc06390872d03a00b3"
+    },
+    {
+      "file": "print-collage-assets.json",
+      "sha256": "3c80c587d7f589030bab72f19bae3c8115ae7461de9afb30f891542a1d3b5441"
+    },
+    {
+      "file": "print-collage-public-channel.jpg",
+      "sha256": "34a2dee97ef3701299be7c8047241bacf95f070da8592d3f5ab52fbbe3600c8a"
+    }
+  ]
+}

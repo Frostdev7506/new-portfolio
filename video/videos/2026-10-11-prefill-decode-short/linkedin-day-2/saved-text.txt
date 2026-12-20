@@ -1,0 +1,71 @@
+Day 2 of my AI Engineering Interview Series: Prefill vs Decode.
+
+
+
+
+Yesterday we covered KV cache. Today, lets cover Prefill and decode.
+
+
+
+
+Suppose you ask an LLM to reply to: “Can we meet tomorrow?” message or email. 
+
+
+
+
+1. Prefill: Process the request
+
+The model processes your instruction and the email. These input tokens are already available, so it can process them in parallel. It builds the KV cache and generates the first reply token—say, “Yes.”
+
+
+
+
+2. Decode: Continue the reply
+
+The model processes the newest token, uses the cached keys and values, and generates the next token. It also adds the newest token’s keys and values to the cache.
+
+
+
+
+This repeats one token at a time until the reply is complete: “Yes, tomorrow works for me.”
+
+
+
+
+The interview takeaway:
+
+• Prefill is often compute-bound.
+
+• Decode is often limited by memory bandwidth, especially at small batch sizes.
+
+
+
+
+Prefill contributes to the wait for the first token. Decode affects the time between subsequent tokens.
+
+
+
+
+I made a short animation showing both stages:
+
+https://lnkd.in/dJsJhNDS
+
+
+
+
+Continuing to learn and share one concept at a time.
+
+
+
+
+For more on system design, visit my site:
+
+https://neerajbutola.in
+
+
+
+
+
+
+
+#AIEngineering #LLM #LearningInPublic

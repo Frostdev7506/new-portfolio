@@ -1,0 +1,170 @@
+{
+  "baseline_input": "audio/final-v2/kv-cache-natural-voice-v2.wav",
+  "padded_input": "audio/work/v3/voice-input.wav",
+  "model": "Official DeepFilterNet3 bundled with deep-filter 0.5.6",
+  "attenuation_cap_db": 35,
+  "postfilter": true,
+  "postfilter_beta": 0.02,
+  "delay_compensated": true,
+  "padding_seconds": 0.5,
+  "original_signal_restore_after_model": false,
+  "reason": "The previous 45% dry foreground guard restored broadband whistle noise; the stronger candidate is not mixed back with that noisy signal.",
+  "user_identified_whistle_seconds": [
+    [
+      15,
+      21
+    ],
+    [
+      56,
+      62
+    ]
+  ],
+  "protected_phrase": {
+    "source": "audio/final-v3/kv-cache-background-reduced-v3.wav",
+    "seconds": [
+      7.9,
+      11.5
+    ],
+    "crossfade_ms": 80,
+    "pre_master_gain_db": -2,
+    "reason": "Identical-crop ASR preserves KV in v3 but misrecognizes the stronger candidate; retain the accepted topic phrase locally."
+  },
+  "master": {
+    "static_gain_db": 2,
+    "limiter_amplitude": 0.8,
+    "attack_ms": 5,
+    "release_ms": 110,
+    "oversampling_hz": 192000,
+    "latency_compensated": true
+  },
+  "diagnosed_additional_burst_seconds": [
+    55,
+    61
+  ],
+  "additional_notch_or_broadband_eq": false,
+  "quiet_attenuation_db": 6,
+  "quiet_fades_ms": 45,
+  "quiet_windows": [
+    [
+      0.0,
+      0.11
+    ],
+    [
+      3.11,
+      3.67
+    ],
+    [
+      7.77,
+      7.91
+    ],
+    [
+      7.91,
+      8.05
+    ],
+    [
+      10.93,
+      11.07
+    ],
+    [
+      11.07,
+      11.21
+    ],
+    [
+      34.73,
+      34.87
+    ],
+    [
+      34.87,
+      35.01
+    ],
+    [
+      39.51,
+      39.65
+    ],
+    [
+      39.65,
+      39.79
+    ],
+    [
+      43.83,
+      43.97
+    ],
+    [
+      43.97,
+      44.11
+    ],
+    [
+      51.9,
+      52.04
+    ],
+    [
+      52.04,
+      52.18
+    ],
+    [
+      53.98,
+      54.12
+    ],
+    [
+      54.12,
+      54.26
+    ],
+    [
+      62.66,
+      62.8
+    ],
+    [
+      62.8,
+      62.94
+    ],
+    [
+      65.04,
+      65.18
+    ],
+    [
+      65.18,
+      65.32
+    ],
+    [
+      69.02,
+      69.16
+    ],
+    [
+      69.16,
+      69.3
+    ],
+    [
+      76.7,
+      76.84
+    ],
+    [
+      76.84,
+      76.98
+    ],
+    [
+      83.88,
+      84.02
+    ],
+    [
+      84.02,
+      84.16
+    ],
+    [
+      88.08,
+      88.22
+    ],
+    [
+      88.22,
+      88.36
+    ],
+    [
+      92.38,
+      92.6
+    ]
+  ],
+  "samples": 4444800,
+  "duration_seconds": 92.6,
+  "pitch_speed_or_cuts_changed": false,
+  "output": "audio/final-v4/kv-cache-whistle-traffic-reduced-v4.wav",
+  "listening_acceptance": "pending"
+}

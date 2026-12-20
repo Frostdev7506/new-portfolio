@@ -1,0 +1,14 @@
+
+> day7-prompt-injection@1.0.0 lint
+> eslint src && tsc
+
+Bundling 8%
+Bundling 21%
+Bundling 65%
+Bundling 70%
+Bundling 75%
+Bundling 81%
+Bundling 87%
+Bundling 93%
++ /var/folders/55/s4vfr3_53_s4cs4bb1c4zgtr0000gn/T/day7-social-check-nfeirrri/after-cli/bundle
+PASS 11 representative frames, 2002 frames composition

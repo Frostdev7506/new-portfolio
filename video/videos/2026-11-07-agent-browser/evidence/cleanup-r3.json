@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "project": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short",
+  "recovery_dir": "/var/folders/55/s4vfr3_53_s4cs4bb1c4zgtr0000gn/T/agent-browser-r3-cleanup-96298ot5",
+  "candidate_regular_bytes": 156955050,
+  "scope": "Only exact paths inside agent-browser-short; global hyperframes clean rejected because dry-run included unrelated projects. All original voice/music references and shared assets retained.",
+  "dependencies": "HTML/CSS mounted assets retained. restore-approved-pace.py dependencies (R2 raw takes, cue/word maps, revisions/r2 source, shared profile) retained; R3 tracks/captions/fonts/form captures retained.",
+  "completed_at": "2026-11-07T18:53:30.753041+05:30",
+  "actual_removed_regular_bytes": 156955050,
+  "removed_files_and_links": 684,
+  "recovery": "Task-only recovery staging removed after successful full check, inspected stills and protected-file hash verification.",
+  "post_cleanup_checks": {
+    "runtime_layout_contrast_craft": "passed; no findings",
+    "stills": "4 source frames captured and visually inspected",
+    "protected_sources_assets_downloads_hashes_verified": 157,
+    "new_video_rendered_for_cleanup": false
+  },
+  "free_disk_change": "Not measured; removed byte count is exact logical regular-file sizes, not a disk-free claim.",
+  "full_manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/evidence/cleanup-r3.json"
+}

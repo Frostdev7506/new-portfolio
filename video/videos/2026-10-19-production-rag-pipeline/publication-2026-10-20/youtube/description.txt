@@ -1,0 +1,17 @@
+A production RAG pipeline retrieves useful, authorized context before an AI model answers, then keeps the source attached so the answer can be checked.
+
+Read the full guide: https://neerajbutola.in/blog/production-rag-pipeline
+
+Day 8 of the AI Engineering Interview Series follows one support error through parent-document retrieval, a vector database, hybrid search for distinctive codes, scoped metadata, cross-encoder reranking and context injection. It also shows the limits: a relevance score does not make a passage true, and retrieved text still needs access controls and source validation.
+
+Previous lesson: Day 7 — Prompt Injection
+https://youtube.com/shorts/RYmhrVb4BZg
+
+Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+
+Portfolio: https://neerajbutola.in
+LinkedIn: https://www.linkedin.com/in/neeraj-butola/
+
+Follow for Day 9.
+
+#RAG #AIEngineering #RetrievalAugmentedGeneration

@@ -26,7 +26,7 @@ Run `npm run dev` and open [Blog Studio](http://127.0.0.1:3000/dev/blog), or use
 - Malformed article files are listed with their filenames and validation errors while healthy articles remain editable. Repair those files outside Studio and refresh the library.
 - **Article details** edits titles, descriptions, dates, tags, category, takeaway, draft status, cover and alt text, optional cover width/height, original LinkedIn source, and YouTube video ID. Existing article URLs remain fixed.
 - **SEO** edits search title and meta description, shared social cards, independent X/Twitter cards, canonical URL, and indexing/preview controls. Live search/social previews and copyable JSON-LD use the same generator as the public page. Blank overrides inherit article details; SEO titles are used exactly as entered. Content checks flag heading gaps, missing image descriptions, unsupported images, unresolved references, missing/draft article links, and duplicate metadata without assigning a ranking score.
-- Preview uses the site's Markdown renderer. **Save changes** or **Cmd/Ctrl+S** validates and writes to `content/posts/<slug>.md`. Typing alone does not modify the article file. Browser recovery keeps the latest unsaved copy per article when storage is available; resolve the recovery banner before continuing. A clean tab does not erase another tab’s copy. Browser Back uses recovery without a confirmation prompt.
+- Preview uses the site's Markdown renderer. **Save changes** or **Cmd/Ctrl+S** validates and writes to `blog/posts/<slug>.md`. Typing alone does not modify the article file. Browser recovery keeps the latest unsaved copy per article when storage is available; resolve the recovery banner before continuing. A clean tab does not erase another tab’s copy. Browser Back uses recovery without a confirmation prompt.
 - Upload PNG, JPEG, WebP, or GIF files up to 10 MB. Images are immediately saved under `public/illustrations/blog/`; include them when committing article changes. Unused uploads are retained so another article's image cannot be accidentally removed.
 - If a file changes externally, saving stops with a conflict. Export your current edits, reload the latest file, and merge your changes. Export contains the visible article fields; saves preserve additional existing frontmatter fields.
 - Drafts stay excluded from public routes, lists, RSS, and sitemap. Marking an article as published updates the local file; publishing the site still requires your normal Git/deployment workflow.
@@ -71,7 +71,7 @@ Article Markdown can embed a hosted MP3 player with a link such as `[Juno · 25 
 - About copy, experience, education, article artwork: `src/data/notebook.ts`
 - Toolkit skills, icons, and homepage selection: `src/data/toolkit.ts`
 - Project content and destinations: `src/data/projects.ts`
-- Markdown articles: `content/posts/*.md`
+- Markdown articles: `blog/posts/*.md`
 - Full résumé: `src/data/resume.json`
 - Shared shell: `src/components/layout/`
 - Page sections: `src/components/about/`, `blog/`, `contact/`, and `projects/`
@@ -79,7 +79,7 @@ Article Markdown can embed a hosted MP3 player with a link such as `[Juno · 25 
 - Existing Button primitive: `src/components/ui/button.tsx`
 - Style entrypoint and import order: `src/app/globals.css`
 - Theme, layout, page sections, and responsive rules: `src/styles/`
-- Illustration sources and prompts: `docs/illustrations.md`
+- Illustration sources and prompts: `blog/illustrations.md`
 
 The homepage uses `NotebookHero`, `ProjectIndex`, `AboutSummary`, the existing toolkit and career timeline, and `ArticleUpdates`. Homepage styles live in `src/styles/home.css`; other routes keep their shared styles. Unused legacy homepage modules and their private helpers have been removed; Git history retains earlier implementations.
 
@@ -117,7 +117,7 @@ Supporting endpoints: `/api/hello`, `/api/github-repos`, `/robots.txt`, `/sitema
 | `/llms-full.md` | The same content bundle served as `text/markdown` |
 | `/blog/[slug]/index.md` | One complete article, with publication metadata and its canonical HTML URL |
 
-These static routes use the existing public site data and `content/posts/*.md`; they exclude drafts and regenerate when the site is built/deployed. The index and aggregate bundle also exclude posts with a different canonical URL or restrictive indexing, following, or preview settings, so a permissive duplicate does not bypass those settings. Individual Markdown responses retain the article's exact canonical and robots directives in HTTP headers. `.txt` responses use `text/plain`, and all successful responses allow one hour of caching. Internal article links resolve against the original article permalink using `NEXT_PUBLIC_SITE_URL` (or the site's default domain), even when its citation canonical points elsewhere.
+These static routes use the existing public site data and `blog/posts/*.md`; they exclude drafts and regenerate when the site is built/deployed. The index and aggregate bundle also exclude posts with a different canonical URL or restrictive indexing, following, or preview settings, so a permissive duplicate does not bypass those settings. Individual Markdown responses retain the article's exact canonical and robots directives in HTTP headers. `.txt` responses use `text/plain`, and all successful responses allow one hour of caching. Internal article links resolve against the original article permalink using `NEXT_PUBLIC_SITE_URL` (or the site's default domain), even when its citation canonical points elsewhere.
 
 HTML pages advertise `/llms.txt` with a `rel="describedby"` link, and the text/Markdown endpoints provide the equivalent HTTP `Link` header. Article HTML also advertises its Markdown version with `rel="alternate" type="text/markdown"`; article Markdown responses link back to the canonical HTML URL. Unknown or draft article slugs return 404. The content bundle covers the profile, projects, and blog; it links to the canonical pages for the full résumé and site policies.
 

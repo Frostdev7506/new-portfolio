@@ -1,0 +1,78 @@
+{
+  "platform": "LinkedIn",
+  "publicationState": "published-and-verified",
+  "publishedAtObservedUtc": "2026-10-19T19:32:20Z",
+  "publishedAtObservedTimezone": "2026-10-20 Asia/Kolkata",
+  "account": {
+    "name": "Neeraj Butola",
+    "profile": "https://www.linkedin.com/in/neeraj-butola/",
+    "headlineObserved": "Full Stack Engineer | 4+ Years | Node.js, TypeScript, React, Python | AWS, PostgreSQL | Building AI-Integrated Apps"
+  },
+  "post": {
+    "activityId": "7518030843366404097",
+    "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7518030843366404097/",
+    "copyFile": "linkedin-post.txt",
+    "visibility": "Anyone",
+    "comments": "Anyone",
+    "hashtags": [
+      "RAG",
+      "AIEngineering",
+      "LLM",
+      "RetrievalAugmentedGeneration"
+    ],
+    "scheduled": false,
+    "blogUrlIncluded": false,
+    "locationAdded": false,
+    "accountTagsAdded": false,
+    "paidPartnership": false
+  },
+  "sourceMedia": {
+    "path": "/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/out/production-rag-day8.mp4",
+    "sha256": "bef5a863700b12117f8e66fd3d38995026670dd38f20855b0d8ee9c619122430",
+    "bytes": 10153939,
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "durationSeconds": 85.15,
+    "integratedLufs": -21.3,
+    "truePeakDbfs": -3.6
+  },
+  "cover": {
+    "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-19-production-rag-pipeline/publication-2026-10-20/cover/day8-production-rag-cover.png",
+    "filenameObservedInComposer": "day8-production-rag-cover.png",
+    "sha256": "c998b84e4437c3b09a8715d4ec1e953c29b4eb1cea1fdaa4b08249be46fb6660",
+    "bytes": 97858,
+    "acceptedInComposer": true,
+    "publishedPosterObserved": true
+  },
+  "publishedMediaVerification": {
+    "nativeVideo": true,
+    "durationSeconds": 85.166,
+    "platformWidth": 720,
+    "platformHeight": 1280,
+    "readyState": 4,
+    "playbackAdvancedFromSeconds": 7.271659,
+    "playbackAdvancedToSeconds": 21.500848,
+    "unmutedObserved": true,
+    "volumeObserved": 1,
+    "burnedInCaptionsPreserved": true,
+    "composerCaptionsEnabled": false,
+    "platformAutoCaptionBannerObserved": true,
+    "platformCaptionControlObserved": "Turn closed captions on",
+    "singleDay8PostInRecentActivity": true
+  },
+  "successEvidence": {
+    "statusText": "Post successful.",
+    "viewPostLinkObserved": true,
+    "reopenedPermalink": true,
+    "copyVerified": true,
+    "fourHashtagLinksVerified": true
+  },
+  "parentVerification": {
+    "reopenedPermalink": true,
+    "completeCopyAndFourHashtagsObserved": true,
+    "nativeVideoObserved": true,
+    "proof": "linkedin-published.png",
+    "publicGlobeVisible": true
+  }
+}
