@@ -1,11 +1,11 @@
 # Video production playbook
 
-For video work, use the [production workflow](video-production.md) as the single source of defaults. Updated **20 December 2026**. Current user requests and approved episode decisions take precedence; dated episode history is evidence, not another set of defaults.
+For video work, use the [production workflow](video-production.md) as the single source of defaults. Updated **21 December 2026**. Current user requests and approved episode decisions take precedence; dated episode history is evidence, not another set of defaults.
 
 ## Start here
 
 1. **New video:** read the workflow's [defaults](video-production.md#short-form-defaults), [script patterns](video-production.md#structure-technical-explainer-scripts) and [motion rules](video-production.md#asset-led-motion-graphics). Create a short [brief](templates/video-brief.md) from known decisions. Use the [series register](series/ai-engineering-interview-series.md) to resolve the day and topic.
-2. **Specific edit:** read the current episode README/brief and only the affected workflow or [troubleshooting](troubleshooting.md) sections. Preserve approved script, voice, media and renderer outside the change.
+2. **Specific edit:** read the current episode README/brief and only the affected workflow or [troubleshooting](troubleshooting.md) sections. Preserve approved script, narration recording, media and renderer outside the change.
 3. **Preview/export:** run the [preview review](preview-review.md) (full independent pass for new cuts or timing/audio edits; scoped frame check for small visual/text tweaks). Follow the [preview-before-render gate](video-production.md#preview-before-rendering) and record [verification evidence](video-production.md#7-verify-the-export).
 4. **Topic research, performance analysis or publishing:** read only the matching reference below. These are distinct tasks, not mandatory preliminary work for an already selected script.
 

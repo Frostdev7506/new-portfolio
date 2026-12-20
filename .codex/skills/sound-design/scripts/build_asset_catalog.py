@@ -2,8 +2,8 @@
 """Build output/shared/ASSETS.md from live shared manifests and folders.
 
 Creates one compact, copy-paste-ready catalog so a director or worker agent can
-reference exact SFX, music, meme GIFs, voice profile, fonts, brand/tech SVG logos,
-and standing production rules without guessing paths.
+reference exact SFX, music, meme GIFs, fonts, brand/tech SVG logos, and
+standing production rules without guessing paths.
 """
 
 from __future__ import annotations
@@ -81,30 +81,19 @@ def main() -> None:
     lines.append("")
 
     # 2. Voices
-    lines.append("## Voices (`output/shared/voices/`)")
+    lines.append("## Narration (`output/shared/voices/`)")
     lines.append("")
-    voice_prof = ROOT / "voices/neeraj-2026-10-25/profile.json"
-    if voice_prof.exists():
-        vp = json.loads(voice_prof.read_text())
-        tempo = vp.get("delivery_settings", {}).get("tempo_from_unprocessed_take", 0.918)
-        lines.append(
-            f"Default narration model: `{vp.get('model')}` (`{vp.get('runtime', '—')}`). "
-            f"Generate at natural speed, then apply **`{tempo}×`** pitch-preserving tempo **once** to the raw take."
-        )
-        lines.append("")
+    lines.append(
+        "The user records all narration in their own voice; do not generate synthetic voiceover or apply a tempo shift. "
+        "The historical voice-cloning assets below remain only as a pronunciation reference."
+    )
+    lines.append("")
     lines.append("| Path | Role |")
     lines.append("| --- | --- |")
     voice_entries = [
-        (ROOT / "voices/neeraj-2026-10-25/profile.json", "Approved Neeraj voice profile, generation settings, and `0.918×` delivery spec"),
-        (ROOT / "voices/neeraj-2026-10-25/reference.wav", "Conditioning input audio (`24 kHz`) for voice cloning"),
-        (ROOT / "voices/neeraj-2026-10-25/approved-sample.wav", "Approved voice identity reference sample"),
-        (ROOT / "voices/neeraj-2026-10-25/approved-pace-2026-11-07.wav", "Approved `0.918×` delivery pace target (lossless WAV)"),
-        (ROOT / "voices/neeraj-2026-10-25/approved-pace-2026-11-07.mp3", "Approved `0.918×` delivery pace target (listening MP3)"),
-        (ROOT / "voices/neeraj-2026-10-25/provenance.json", "Original recording provenance and SHA-256 records"),
-        (ROOT / "voices/rag-pronunciation-2026-10-21/reference-word-24k.wav", "Contextual pronunciation reference for spoken `RAG` (`24 kHz`)"),
-        (ROOT / "voices/rag-pronunciation-2026-10-21/recording-0843-cleaned-2.wav", "Full cleaned source recording for `RAG` pronunciation"),
-        (ROOT / "voices/rag-pronunciation-2026-10-21/repair-plan.json", "Edit plan for `RAG` pronunciation splice reference"),
-        (ROOT / "voices/rag-pronunciation-2026-10-21/repair-report.json", "Verification report for `RAG` pronunciation reference"),
+        (ROOT / "voices/rag-pronunciation-2026-10-21/recording-0843-cleaned-2.wav", "Reference recording for pronouncing `RAG`"),
+        (ROOT / "voices/rag-pronunciation-2026-10-21/reference-word-24k.wav", "Isolated `RAG` pronunciation reference (`24 kHz`)"),
+        (ROOT / "voices/neeraj-2026-10-25/provenance.json", "Historical synthetic-voice provenance (superseded by user-recorded narration)"),
     ]
     for path, role in voice_entries:
         _add_file_row(lines, path, role)

@@ -1,6 +1,6 @@
 # Reusable video workflow
 
-Updated **20 December 2026**. This is the source of production defaults for new videos.
+Updated **21 December 2026**. This is the source of production defaults for new videos.
 
 Apply the user's current request and approved episode decisions first. For a specific edit, read the current brief and change the affected stage; reuse completed work. A new script needs a brief and source checks, not a repeat of every historical research or review exercise. Record only applicable checks in the [brief template](templates/video-brief.md).
 
@@ -9,7 +9,7 @@ Apply the user's current request and approved episode decisions first. For a spe
 - **Format:** follow the [fixed visual standard](#fixed-visual-standard) (`1080×1920` @ `30fps` unless requested otherwise). Fit duration to the explanation and the natural recording.
 - **Captions:** full English narration on a transparent background using the [fixed caption tokens](#fixed-visual-standard) (`Outfit` `56px` / `700`, `#F5F5F0`, active word `#48D7E8`, max 2 lines). Remove punctuation only from display; preserve canonical spelling, wording and the punctuated script. The separate ending card can caption its own spoken line.
 - **Music:** reuse Sleepy Cat below the voice, with fades and speech-following ducking. Rebuild the envelope when narration timing or level changes. Use the verified source and provenance below rather than a new download when available.
-- **Voice:** use the [approved shared profile and `0.918×` tempo](#approved-voice-for-future-videos) for new narration. Generate coherent passages at natural speed, apply `0.918×` pitch-preserving tempo once, then align the edit to the resulting audio. Keep existing recordings unchanged unless their edit is requested.
+- **Voice:** the user records all narration and CTAs in their own voice at a natural pace. Do not generate synthetic voiceover, clone a voice, or apply a voice-profile tempo shift. Align captions, cues and the edit to the actual recording's timing. Keep existing recordings unchanged unless their edit is requested.
 - **Visuals:** sparse causal graphics, one dominant action per spoken beat, readable examples and recognizable objects. Use reaction footage where it contributes a joke or consequence after the explanation has landed. Keep full captions separate from graphic labels.
 
 Music dependency: [`output/shared/music/sleepy-cat-source.mp3`](../output/shared/music/sleepy-cat-source.mp3) (SHA-256 `fc15a57f37b711f746e523bc89ee7311e2081cd4b25a6a89db0da33c3c42f64c`), with [license](../output/shared/music/sleepy-cat-license.txt) and [provenance](../output/shared/music/sleepy-cat-provenance.json). Recovery: [original asset](https://assets.mixkit.co/music/135/135.mp3), [license](https://mixkit.co/license/modal/musicFree/). Retain `output/shared/music/` during cleanup.
@@ -119,13 +119,11 @@ Use conversational English, concrete actors and clear actions. Read the complete
 
 Completion: the script follows the selected story direction, each sentence contributes, the technical explanation remains accurate and the writing voice is grounded in samples or clearly identified as the approved target style.
 
-### Approved voice for future videos
+### Recorded narration
 
-Read [the shared voice profile](../output/shared/voices/neeraj-2026-10-25/profile.json), including `settings` for generation and `delivery_settings` for tempo, pitch and style. The approved default for future narration and CTAs is the original Neeraj Qwen voice at **`0.918×` tempo** (8.2% slower than the raw generated take). Resolve relative audio paths from the profile directory: `reference.wav` conditions the voice, `approved-sample.wav` remains the identity reference, and `delivery_settings.listening_sample` is the approved pace target. Retain `output/shared/voices/` during cleanup. Check local model availability before downloading.
+The user records narration and CTAs in their own voice. Do not generate synthetic speech, clone a voice, or apply a tempo shift from the retired voice profile. Preserve the user's natural pace and delivery; align captions, scene cues, chapters and the music envelope to the actual recording.
 
-Generate continuous sentences or coherent teaching passages at the model's natural speed, then apply `delivery_settings.tempo_from_unprocessed_take` (`0.918`) once with pitch preserved. Do not re-apply it to already-processed audio. Keep the original voice character, conversational emphasis and pauses between ideas. For a new voice/style or a material pace change, review voice-only samples before rebuilding video timing.
-
-Compare likeness, pronunciation, joins and pace against the retained identity and delivery samples; objective levels and ASR cannot establish naturalness. Preserve original takes and regenerate a coherent passage rather than splicing isolated output words. For RAG, use the user's contextual pronunciation reference retained in `output/shared/voices/rag-pronunciation-2026-10-21/` when available, while keeping **RAG** in writing and captions. Rebuild timing and the music envelope after an authorized audio change.
+Keep original takes and re-record a passage when wording must change rather than splicing isolated words. For RAG and other technical terms, keep the written spelling **RAG** and pronunciation natural to the recording. Rebuild timing and the music envelope after any authorized narration change.
 
 ### Structure technical explainer scripts
 
@@ -188,7 +186,7 @@ Record one current revision at the top of the episode README: project/compositio
 
 ## 11. Design Shorts for attention and understanding
 
-Use one familiar problem, distinction or useful result, with a first-frame action that matches the opening promise. Give an early useful answer, build visible progress through the examples, and deliver a saveable selection rule or concise interview answer before the ending. Use the approved narration delivery pace. Fit duration, cut rhythm and reactions to the lesson rather than fixed quotas.
+Use one familiar problem, distinction or useful result, with a first-frame action that matches the opening promise. Give an early useful answer, build visible progress through the examples, and deliver a saveable selection rule or concise interview answer before the ending. Use the user's natural recorded delivery pace. Fit duration, cut rhythm and reactions to the lesson rather than fixed quotas.
 
 For a new opening, compare alternatives when useful; an approved opening needs no compulsory three-option exercise. Consult [the dated audience audit](series/social-reach-audit-2026-10-21/README.md) only when analyzing performance or planning a packaging experiment.
 
