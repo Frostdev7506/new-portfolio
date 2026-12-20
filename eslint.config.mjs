@@ -14,6 +14,8 @@ const eslintConfig = defineConfig([
     "next-env.d.ts",
     // Generated video projects include vendored JavaScript.
     "output/**",
+    // Vendored agent skills include third-party scripts and examples.
+    ".codex/**",
   ]),
 ]);
 

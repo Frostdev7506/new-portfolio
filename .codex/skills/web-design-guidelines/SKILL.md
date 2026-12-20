@@ -13,20 +13,14 @@ Review files for compliance with Web Interface Guidelines.
 
 ## How It Works
 
-1. Fetch the latest guidelines from the source URL below
+1. Read the repository-local [command.md](command.md) snapshot (no network fetch is needed)
 2. Read the specified files (or prompt user for files/pattern)
-3. Check against all rules in the fetched guidelines
+3. Check against all rules in the local guidelines
 4. Output findings in the terse `file:line` format
 
 ## Guidelines Source
 
-Fetch fresh guidelines before each review:
-
-```
-https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md
-```
-
-Use WebFetch to retrieve the latest rules. The fetched content contains all the rules and output format instructions.
+The vendored snapshot is [command.md](command.md), committed from `vercel-labs/web-interface-guidelines` at `434b7f91364665f2f733b310ec54809bf8f37937`. It contains all the rules and output format instructions. Refresh the snapshot only when explicitly updating this skill, not during a review.
 
 ## Usage
 
