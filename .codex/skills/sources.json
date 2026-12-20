@@ -7,11 +7,339 @@
   "web-design-guidelines": {
     "repository": "https://github.com/vercel-labs/agent-skills",
     "path": "skills/web-design-guidelines",
-    "commit": "063bee94c3f4df8453406c830b0a7df0f2860278"
+    "commit": "063bee94c3f4df8453406c830b0a7df0f2860278",
+    "guidelines": {
+      "repository": "https://github.com/vercel-labs/web-interface-guidelines",
+      "path": "command.md",
+      "commit": "434b7f91364665f2f733b310ec54809bf8f37937",
+      "license": "MIT"
+    }
   },
   "ui-landingpage-generator": {
     "repository": "https://github.com/felix-huber/ui-landingpage-generator-skill",
     "path": ".",
     "commit": "8dc143767218bc884b502a054b5d3fc401411a4b"
+  },
+  "ask-matt": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/ask-matt",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "code-review": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/code-review",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "codebase-design": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/codebase-design",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "diagnosing-bugs": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/diagnosing-bugs",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "domain-modeling": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/domain-modeling",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "grill-with-docs": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/grill-with-docs",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "implement": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/implement",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "implement-spec": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/implement-spec",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "improve-codebase-architecture": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/improve-codebase-architecture",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "pr": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/pr",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "prototype": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/prototype",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "research": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/research",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "retro": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/retro",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "setup-matt-pocock-skills": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/setup-matt-pocock-skills",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "tdd": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/tdd",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "to-spec": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/to-spec",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "to-tickets": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/to-tickets",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "triage": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/triage",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "wayfinder": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/wayfinder",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "wizard": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/engineering/wizard",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "grill-me": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/productivity/grill-me",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "grilling": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/productivity/grilling",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "handoff": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/productivity/handoff",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "teach": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/productivity/teach",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "to-questionnaire": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/productivity/to-questionnaire",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "wait-what": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/productivity/wait-what",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "writing-for-agents": {
+    "repository": "https://github.com/mattpocock/skills",
+    "path": "skills/productivity/writing-for-agents",
+    "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+    "version": "1.3.2",
+    "license": "MIT"
+  },
+  "figma": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/figma",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "hyperframes": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "hyperframes-cli": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-cli",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "hyperframes-registry": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-registry",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "media-use": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/media-use",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "remotion-to-hyperframes": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/remotion-to-hyperframes",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "reverse-any-video": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/reverse-any-video",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "slideshow": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/slideshow",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "style-sampling": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/style-sampling",
+    "commit": "58686a74c6a82c13cec05c67a76cc7555cea509b",
+    "ref": "v0.9.28",
+    "license": "Apache-2.0"
+  },
+  "general-video": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/general-video",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "hyperframes-animation": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-animation",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "hyperframes-audio": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-audio",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "hyperframes-core": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-core",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "hyperframes-creative": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-creative",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "hyperframes-keyframes": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-keyframes",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "hyperframes-studio": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/hyperframes-studio",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "motion-graphics": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/motion-graphics",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "music-to-video": {
+    "repository": "https://github.com/heygen-com/hyperframes",
+    "path": "skills/music-to-video",
+    "commit": "852f6f9f6386fa88b434504233449a9babf995dc",
+    "license": "Apache-2.0",
+    "note": "Snapshot before upstream retired the workflow skills in commit 688229314fb219c4317351c25483ecc3c56a519b."
+  },
+  "remotion-best-practices": {
+    "repository": "https://github.com/remotion-dev/skills",
+    "path": "skills/remotion-best-practices",
+    "commit": "1441a11e95db35443bd76bb318386c0d3ca00053",
+    "version": "4.0.536",
+    "license": "MIT (Codex plugin manifest); Remotion License copied from remotion-dev/remotion v4.0.536 as LICENSE-remotion.md"
   }
 }

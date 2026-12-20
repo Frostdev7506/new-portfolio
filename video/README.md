@@ -11,15 +11,15 @@ For video work, use the [production workflow](video-production.md) as the single
 
 ## Skills to check
 
-Discover current skill availability and paths in the session; an old installation record is not proof a capability is installed now.
+The skills below are vendored in this repository under [`.codex/skills`](../.codex/skills); use those copies rather than global installations (provenance: [`sources.json`](../.codex/skills/sources.json)). Host tools such as `node`, `python3`, `ffmpeg`, and the project's pinned CLI still come from the environment.
 
 | Stage | Read |
 | --- | --- |
 | Script | [Required script-writing skills](video-production.md#script-writing-skills), then conversational narration and script patterns |
-| Layout/motion | Repository-local frontend-design (for UI mockups), then the runtime's relevant animation guidance |
-| HyperFrames | Current entry skill, then only the selected creative/core/animation/media/audio/CLI stage |
+| Layout/motion | [frontend-design](../.codex/skills/frontend-design/SKILL.md) for UI mockups, then the runtime's relevant animation guidance ([hyperframes-animation](../.codex/skills/hyperframes-animation/SKILL.md) or [remotion-best-practices](../.codex/skills/remotion-best-practices/SKILL.md)) |
+| HyperFrames | [hyperframes](../.codex/skills/hyperframes/SKILL.md) entry skill, then only the selected [creative](../.codex/skills/hyperframes-creative/SKILL.md) / [core](../.codex/skills/hyperframes-core/SKILL.md) / [animation](../.codex/skills/hyperframes-animation/SKILL.md) / [media-use](../.codex/skills/media-use/SKILL.md) / [audio](../.codex/skills/hyperframes-audio/SKILL.md) / [CLI](../.codex/skills/hyperframes-cli/SKILL.md) stage |
 | Sound/SFX/mastering | Repository-local [sound-design](../.codex/skills/sound-design/SKILL.md) (`output/shared/sfx/`, two-pass `-14 LUFS` mastering) |
-| Remotion | Current remotion-best-practices router and the relevant markup, media, captions or Studio reference |
+| Remotion | [remotion-best-practices](../.codex/skills/remotion-best-practices/SKILL.md) router and the relevant markup, media, captions or Studio reference |
 | Review | [Verification](video-production.md#7-verify-the-export); retain evidence and limitations |
 
 ## References by task

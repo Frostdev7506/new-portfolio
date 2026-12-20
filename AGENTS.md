@@ -34,14 +34,16 @@
 *   *Stack:* Modern (React/Vue/Svelte), Tailwind/Custom CSS, semantic HTML5.
 *   *Visuals:* Focus on micro-interactions, perfect spacing, and "invisible" UX.
 
-### Repository-local frontend skills
+### Repository-local skills
 
-Use these copies from this repository's `.codex/skills` directory, rather than global installations:
+All active skill guidance is vendored in this repository's `.codex/skills` directory; use those copies rather than global installations. Provenance and upstream revisions are recorded in [sources.json](.codex/skills/sources.json).
 
 - For frontend implementation or visual redesign, read [frontend-design](.codex/skills/frontend-design/SKILL.md) for creative direction, typography, and layout.
-- Before delivering frontend changes, review the changed UI with [web-design-guidelines](.codex/skills/web-design-guidelines/SKILL.md) for accessibility, interaction, and visual consistency. This skill fetches the current upstream guidelines when reviewing.
+- Before delivering frontend changes, review the changed UI with [web-design-guidelines](.codex/skills/web-design-guidelines/SKILL.md) for accessibility, interaction, and visual consistency. It reads the vendored guidelines snapshot, so no network fetch is needed.
+- For engineering work, use the relevant vendored Matt Pocock skills under `.codex/skills` (for example [codebase-design](.codex/skills/codebase-design/SKILL.md), [tdd](.codex/skills/tdd/SKILL.md), [code-review](.codex/skills/code-review/SKILL.md), and [diagnosing-bugs](.codex/skills/diagnosing-bugs/SKILL.md)); [ask-matt](.codex/skills/ask-matt/SKILL.md) routes across the collection.
+- For video work, follow the [video playbook](video/README.md) and the repository-local runtime skills it links.
 
-Apply these alongside the relevant `mattpocock/skills` engineering guidance. The user's approved design and explicit requirements take precedence over stylistic defaults.
+The user's approved design and explicit requirements take precedence over stylistic defaults.
 
 ## 5. RESPONSE FORMAT
 

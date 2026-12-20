@@ -91,9 +91,9 @@ Use these fixed tokens across all new videos. Copy font files and OFL licenses f
 
 ## Tools we used
 
-Keep the existing project's renderer, lockfile, assets and build scripts when revising it. For a new project, use the current video entry skill to select a supported workflow; discover installed capabilities in the session. Use [tool references](video-editing-skills.md) only for runtime selection or integration.
+Keep the existing project's renderer, lockfile, assets and build scripts when revising it. For a new project, use the repository-local [HyperFrames](../.codex/skills/hyperframes/SKILL.md) or [Remotion](../.codex/skills/remotion-best-practices/SKILL.md) entry skill to select a supported workflow; host CLIs and project packages still come from the environment. Use [tool references](video-editing-skills.md) only for runtime selection or integration.
 
-Remotion animation follows its frame clock. HyperFrames animation uses its seekable paused-timeline contract. Read the relevant installed runtime skill before implementation. Read package scripts and current CLI help instead of reusing another episode's commands or version pins. Delegate only when the user or an applicable instruction calls for it; supply the current brief and verify returned artifacts.
+Remotion animation follows its frame clock. HyperFrames animation uses its seekable paused-timeline contract. Read the relevant repository-local runtime skill ([remotion-best-practices](../.codex/skills/remotion-best-practices/SKILL.md) or [hyperframes](../.codex/skills/hyperframes/SKILL.md) and its stage references) before implementation. Read package scripts and current CLI help instead of reusing another episode's commands or version pins. Delegate only when the user or an applicable instruction calls for it; supply the current brief and verify returned artifacts.
 
 ## 1. Agree on a short, concrete brief
 
@@ -111,7 +111,7 @@ Use conversational English, concrete actors and clear actions. Read the complete
 
 ### Script-writing skills
 
-**Standing user instruction, 8 November 2026:** use these three installed skills for future scripts and rewrites. Read their `SKILL.md` files and the references needed for the current task:
+**Standing user instruction, 8 November 2026:** use these three repository-local skills for future scripts and rewrites. Read their `SKILL.md` files and the references needed for the current task:
 
 1. [Voice Builder](../.codex/skills/voice-builder/SKILL.md): load an existing writing voice guide, or develop one from genuine speech/writing samples using the episode brief for audience and constraints. Until suitable samples are available, use the approved playful storytelling direction; distinguish that target style from evidence of Neeraj's natural speech.
 2. [Viral Short-Form](../.codex/skills/viral-short-form/SKILL.md): draft the story, explore opening angles as needed and deliver the promised payoff. Apply the user's approved format, ending and episode decisions when generic skill suggestions differ.
