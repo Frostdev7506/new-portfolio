@@ -2,21 +2,74 @@
 
 A small, model-agnostic version of the [claude-blog](https://github.com/AgriciDaniel/claude-blog) workflow for this notebook. It writes, repairs and audits posts in `blog/posts/` against the rules in [`blog/writing-articles.md`](../writing-articles.md).
 
-No Python, no Claude Code, no vendor lock-in. You need Node.js and one model.
+No Python, no Claude Code, no vendor lock-in. You need Node.js.
+
+There are two ways to use it:
+
+1. **As MCP tools (no API key).** Any agent that supports MCP calls the checker itself. The agent is the model: it reads the rules, writes or fixes the post, calls `blog_score` until the post passes, then calls `blog_save`. No model adapter and no key.
+2. **As a CLI with a model.** For unattended runs (`write`, `rewrite`, `loop`), the pipeline calls a logged-in CLI or an API. See [Configure a model](#configure-a-model-cli-only).
+
+## Use it as tools (MCP)
+
+Start the server with `npm run blog:mcp`. It speaks MCP over stdio and uses the repo's `blog/posts/` and `blog/writing-articles.md` directly.
+
+Add it to your agent. Claude Code:
+
+```sh
+claude mcp add blog -- node "$PWD/blog/pipeline/mcp.mjs"
+```
+
+Any MCP client with a JSON config (opencode, Cursor, Codex, ...):
+
+```json
+{
+  "mcpServers": {
+    "blog": {
+      "command": "node",
+      "args": ["blog/pipeline/mcp.mjs"]
+    }
+  }
+}
+```
+
+Tools:
+
+| Tool | What it does |
+| --- | --- |
+| `blog_rules` | Returns the writing rules and scoring rubric. Pass `skill` (`write`, `review`, `rewrite`, `research`, `audit`) to include a workflow skill. |
+| `blog_list` | Lists slugs in `blog/posts/` and marks drafts. |
+| `blog_read` | Reads one post by slug. |
+| `blog_score` | Scores markdown (or an existing slug) from 0 to 100 and lists issues with P0/P1/P2 levels. |
+| `blog_audit` | Scores every post and lists the posts below the gate. |
+| `blog_save` | Writes `blog/posts/<slug>.md` only if the post passes at 90+ with no P0 issues. Needs `force: true` to overwrite. |
+
+A typical agent loop:
+
+```text
+blog_rules(skill: "write")  -> read the rules and the skill
+blog_list                   -> see posts you can link to
+blog_score(markdown)        -> check the draft
+... fix issues, score again ...
+blog_save(slug, markdown)   -> write to blog/posts/ only when it passes
+```
+
+An agent that can run shell commands can also use the CLI directly (`npm run blog -- score ...`, `audit`). The MCP tools give the same checks as structured calls.
 
 ## Parts
 
 | Part | What it does |
 | --- | --- |
 | `blog.mjs` | CLI: `score`, `audit`, `write`, `rewrite`, `loop` |
+| `mcp.mjs` | MCP server over stdio: `blog_rules`, `blog_list`, `blog_read`, `blog_score`, `blog_audit`, `blog_save` |
 | `lib/checks.mjs` | Deterministic 100-point checker and format gate (P0 blocks) |
+| `lib/mcp.mjs` | MCP protocol handler and tool implementations |
 | `lib/model.mjs` | Model adapters: any CLI command or any OpenAI-compatible API |
 | `lib/pipeline.mjs` | Runs research, writing, scoring and repair, up to 3 drafts per post |
 | `skills/*.md` | Plain-markdown instructions any agent or model can follow by hand |
 
-## Configure a model
+## Configure a model (CLI only)
 
-Pick one way and put it in `.env.local` or your shell. No API key is needed if a CLI is already logged in.
+Skip this for MCP tools. The `write`, `rewrite` and `loop` CLI commands call a model themselves, so they need one of the options below. Pick one way and put it in `.env.local` or your shell. No API key is needed if a CLI is already logged in.
 
 **Option A: a logged-in CLI.** Built-in adapters for coding-agent CLIs:
 
@@ -105,7 +158,7 @@ Limits to know: each post uses 1 to 4 model calls plus one research call, so hou
 
 ## Use the skills with an agent by hand
 
-Open any file in `skills/` and paste it into your agent, filling the `{{PLACEHOLDER}}` fields. There are no vendor-specific tool names: `audit.md` explains the manual loop. The agent needs only file read/write and, if available, web search.
+Open any file in `skills/` and paste it into your agent, filling the `{{PLACEHOLDER}}` fields. There are no vendor-specific tool names: `audit.md` explains the manual loop. The agent needs only file read/write and, if available, web search. With the MCP server the agent can also call `blog_rules(skill)` to read the same files itself.
 
 ## Artifacts
 

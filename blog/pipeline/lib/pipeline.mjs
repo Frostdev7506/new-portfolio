@@ -55,12 +55,15 @@ export function listSlugs() {
 export function extractPost(text) {
   if (typeof text !== "string") return null;
   const trimmed = text.trim();
+  if (trimmed.startsWith("---")) return trimmed;
+  // A whole post inside one outer fence may contain inner code fences.
+  const whole = trimmed.match(/^```[a-zA-Z-]*\s*\n([\s\S]*)\n```\s*$/);
+  if (whole && whole[1].trim().startsWith("---")) return whole[1].trim();
   const fenced = [...trimmed.matchAll(/```[a-zA-Z-]*\s*\n([\s\S]*?)\n```/g)].map((match) =>
     match[1].trim(),
   );
   const fromFence = fenced.find((block) => block.startsWith("---"));
   if (fromFence) return fromFence;
-  if (trimmed.startsWith("---")) return trimmed;
   const start = trimmed.indexOf("\n---\n");
   if (start !== -1) return trimmed.slice(start + 1).trim();
   return null;

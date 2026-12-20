@@ -13,6 +13,8 @@ import {
 
 const HELP = `Blog pipeline - write, repair and score posts with any model.
 
+MCP tools (no API key, the agent is the model): npm run blog:mcp
+
 Usage:
   npm run blog -- score <file>                      Score one post (0-100)
   npm run blog -- audit [postsDir] [--json]        Score every post
