@@ -2,7 +2,7 @@
 
 Articles live in `blog/posts/<slug>.md`. The filename becomes `/blog/<slug>`. The index, RSS feed, sitemap, metadata, reading time, and related articles derive from these files.
 
-This doc is the single source of truth for blog work. Video rules live in [`video/`](../video/README.md) and do not apply here.
+This doc is the single source of truth for blog work. Video rules live in [`video/`](../video/README.md) and do not apply here. The model-agnostic writer and checker lives in [`pipeline/`](pipeline/README.md) (`npm run blog`).
 
 ## Editorial rules
 

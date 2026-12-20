@@ -50,3 +50,6 @@ next-env.d.ts
 /output/
 .env.local
 .env
+
+# blog pipeline runs (drafts, score reports, queue logs)
+/blog/pipeline/runs/
