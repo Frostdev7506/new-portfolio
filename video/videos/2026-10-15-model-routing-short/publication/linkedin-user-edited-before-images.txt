@@ -1,0 +1,61 @@
+Sending every coding task to Claude OPUS 5.5(expensive) model can be waste money.
+
+
+
+
+Fixing a  README typo may fit a cheaper model. Investigating a payment that sometimes runs twice may need a model evaluated for that work. Price alone does not establish capability.
+
+
+
+
+Day 5 of the AI Engineering Interview Series covers model routing.
+
+
+
+
+Two common designs:
+
+
+
+
+>Pre-call routing chooses a model before generation, using rules or a trained router.
+
+
+
+
+>Cascading generates with a cheaper model, checks the output, then escalates if the check fails.
+
+
+
+
+To check if model router works for your usecase ->
+
+
+
+
+Start with offline evaluation on representative requests held out from training and tuning. Compare the router with a base that always uses the more capable model. An online A/B test is a separate experiment with live traffic.
+
+
+
+
+Measure answer quality, cost per successful task, and end-to-end latency. Include routing, validation and retries in the accounting. Define success before comparing costs.
+
+
+
+
+A validator can accept a wrong answer. That missed error may be served; it does not automatically trigger another call. Retries depend on the application's policy.
+
+
+
+
+The goal of using model router is to meet quality and latency targets while controlling total cost.
+
+
+
+
+Watch Day 5: https://lnkd.in/dGt-7N-v
+
+
+
+
+#AIEngineering #LLM #ModelRouting

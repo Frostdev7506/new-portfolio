@@ -1,6 +1,6 @@
 # Woof article evidence
 
-Article: `content/posts/underdog-woof-review.md`.
+Article: `blog/posts/underdog-woof-review.md`.
 
 The latest voice-specific files found in the user's local Woof folder were used as the paired recordings:
 

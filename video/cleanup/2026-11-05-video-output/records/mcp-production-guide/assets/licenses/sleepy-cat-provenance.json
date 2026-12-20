@@ -1,0 +1,124 @@
+{
+  "retrieved_date": "2026-10-13",
+  "title": "Sleepy Cat",
+  "artist": "Alejandro Magaña (A. M.)",
+  "provider": "Mixkit",
+  "provider_id": "135",
+  "source_path": "/Users/neeraj/.codex/visualizations/2026/10/13/01a13484-bc36-7300-a61e-a59bd1ecafcc/prompt-caching-remotion/audio/music/lofi-source.mp3",
+  "asset_listing_url": "https://mixkit.co/free-stock-music/lo-fi-beats/",
+  "observed_source_url": "https://assets.mixkit.co/music/135/135.mp3",
+  "download_link_evidence": "Exact source URL found in official page JSON-LD MusicRecording entry",
+  "official_genre_category": "Lo-Fi Beats",
+  "official_tags": [
+    "Chillout",
+    "Downtempo",
+    "Atmospheric",
+    "Sensual",
+    "Bass",
+    "Drums",
+    "City"
+  ],
+  "official_display_duration": "1:59",
+  "official_recording_jsonld": [
+    {
+      "@id": "Sleepy Cat",
+      "@type": "MusicRecording",
+      "name": "Sleepy Cat",
+      "genre": "Chillout",
+      "byArtist": "Alejandro Magaña (A. M.)",
+      "duration": "PT1M59S",
+      "url": "https://assets.mixkit.co/music/135/135.mp3",
+      "waveformUrl": "https://assets.mixkit.co/music/135/135-waveform.json",
+      "copyrightNotice": "Mixkit Stock Music Free License",
+      "encodingFormat": "audio/mpeg",
+      "isAccessibleForFree": true,
+      "license": "https://mixkit.co/license/#musicFree",
+      "publisher": {
+        "@id": "https://mixkit.co/#organization"
+      },
+      "datePublished": "2020-01-28"
+    }
+  ],
+  "source_sha256": "fc15a57f37b711f746e523bc89ee7311e2081cd4b25a6a89db0da33c3c42f64c",
+  "source_bytes": 3813190,
+  "actual_duration_s": 119.16,
+  "ffprobe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "mp3",
+        "codec_long_name": "MP3 (MPEG audio layer 3)",
+        "codec_type": "audio",
+        "codec_tag_string": "[0][0][0][0]",
+        "codec_tag": "0x0000",
+        "mime_codec_string": "mp4a.40.34",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/14112000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 1681585920,
+        "duration": "119.160000",
+        "bit_rate": "256000",
+        "disposition": {
+          "default": 0,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        }
+      }
+    ],
+    "format": {
+      "filename": "/Users/neeraj/.codex/visualizations/2026/10/13/01a13484-bc36-7300-a61e-a59bd1ecafcc/prompt-caching-remotion/audio/music/lofi-source.mp3",
+      "nb_streams": 1,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mp3",
+      "format_long_name": "MP2/3 (MPEG audio layer 2/3)",
+      "start_time": "0.000000",
+      "duration": "119.160000",
+      "size": "3813190",
+      "bit_rate": "256004",
+      "probe_score": 51,
+      "tags": {
+        "TBPM": "135",
+        "encoded_by": "LAME in FL Studio 12",
+        "date": "2018"
+      }
+    }
+  },
+  "license_name": "Mixkit Stock Music Free License",
+  "license_url": "https://mixkit.co/license/modal/musicFree/",
+  "license_checked_date": "2026-10-13",
+  "license_text": "Close\nStock Music Free License\nAllowed\nPodcasts\nSocial Media video posts\nOnline marketing ads\nEducational Purposes\nYouTube videos\n*\nNot Allowed\nCDs & DVDs\nTV & Radio Broadcasts\nVideo Games\nItems under the\nMixkit Stock Music Free License\ncan be used in your commercial and non-commercial projects for free.\nYou’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.\nYou’re not allowed to use them in CDs or DVDs, video games or tv or radio broadcast. You’re also not allowed to remix them (or incorporate in a music-only track), claim them as your own or register them on any rights management service.\nThere are some important limits to these rights, described in our\nUser Terms\n.\n*\nIf you receive a claim, please forward the details to\nteam@mixkit.co\nfor assistance.",
+  "license_html_sha256": "723e4bd4673eeb125480d8d44c11eb591a0391332838485783c9e9928d487177",
+  "full_decode": {
+    "exit_code": 0,
+    "decoded_audio_sha256": "SHA256=07a17b75f6e24319dd8a0733c6933d860ecb01385df679f363b2da36277cd77e",
+    "stderr": ""
+  },
+  "candidate_status": "Downloaded candidate; parent decides and mixes. Existing music bed and scripts unchanged.",
+  "vocal_status": "Official track tags do not include Vocals, but absence of vocals has not been confirmed by listening. Do not label it verified vocal-free until reviewed.",
+  "subjective_listening": "Not performed or claimed."
+}

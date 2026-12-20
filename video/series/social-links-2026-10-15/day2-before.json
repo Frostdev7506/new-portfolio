@@ -1,0 +1,6 @@
+{
+  "capturedAt": "2026-10-15T01:26:34.282Z",
+  "videoId": "5rKn3R9MxU8",
+  "title": "Prefill vs Decode: How LLM Inference Works | Day 2",
+  "description": "Prefill vs decode explained with an animated LLM email-reply example.\n\nDay 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache.\n\nLearn the interview essentials:\n• Prefill and time to first token (TTFT)\n• Decode and inter-token latency (ITL)\n• Compute-bound vs memory-bandwidth-bound work\n• Why a growing KV cache uses more GPU memory\n\nPrefill is often compute-bound; decode is often memory-bandwidth-bound, especially at small batch sizes.\n\nNext: Prompt Caching — Day 3. Tap the related video in this Short to learn how repeated prompt prefixes can reuse computation.\n\nDay 1: KV caching — https://www.youtube.com/shorts/fdulpDUOA_E\nMusic: “Pilates and Yoga” by Arulo, via Mixkit.\n\n#AIEngineering #LLM #PrefillVsDecode"
+}

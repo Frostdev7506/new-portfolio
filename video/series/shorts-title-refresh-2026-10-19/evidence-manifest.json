@@ -1,0 +1,198 @@
+{
+  "verified_at": "2026-10-19T17:42:21.176705+05:30",
+  "scope": "YouTube title-only changes; retained browser DOM snapshots and original/final copy",
+  "checks": [
+    "Four title values match saved/reloaded UI",
+    "All four Save controls disabled after reload",
+    "All four retained Public visibility",
+    "All four descriptions unchanged",
+    "Final Shorts inventory contains all four new titles"
+  ],
+  "files": [
+    {
+      "path": "channel-audience.txt",
+      "bytes": 14418,
+      "sha256": "84d48cf9b541acd4923d8c7a066fbc3b982e016e9945d0db23de40b12041cf83"
+    },
+    {
+      "path": "channel-baseline.txt",
+      "bytes": 12010,
+      "sha256": "da6f932a73fcf8398a3e86391f30d84cad441acf2fa038283a02b58eee941ca9"
+    },
+    {
+      "path": "channel-search-terms.txt",
+      "bytes": 12071,
+      "sha256": "144c0fb6f813ff04283d060fda2d6629334d87809a046a6670a72f010b21f9cc"
+    },
+    {
+      "path": "day2-overview.txt",
+      "bytes": 5431,
+      "sha256": "d11a79494f68c4d79a4bb094965c8e497ef6db95fc09f71d81516225c67677de"
+    },
+    {
+      "path": "day2-reach.txt",
+      "bytes": 9943,
+      "sha256": "2c0882559248c006d565164f6a85b5abfbdbad5bc94616c744d4fc5a1dc4b21b"
+    },
+    {
+      "path": "day3-after.json",
+      "bytes": 1807,
+      "sha256": "ddc15a297ecf92757524d589bd302004d537ecb0b5282c499ccd042caacdf805"
+    },
+    {
+      "path": "day3-before.json",
+      "bytes": 1782,
+      "sha256": "b6648afd76eaf2c77f2a143d6856d060c38ef9c8596bf4ae8cd8b68160f660d1"
+    },
+    {
+      "path": "day3-engagement.txt",
+      "bytes": 8445,
+      "sha256": "6cb7be5c4f3fe4279d4376718b3e56a65f62a6dd60494129bdfbb0b40e1cd333"
+    },
+    {
+      "path": "day3-overview.txt",
+      "bytes": 5164,
+      "sha256": "2bc43e36ceb67c5976b576af15789f3d56a085cca48fd32e8a5eb0f950ff44d2"
+    },
+    {
+      "path": "day3-reach.txt",
+      "bytes": 9348,
+      "sha256": "17b572fd34d04d33913c8fbe10155b847b9838737fb7ae4ba92aa142107b99a7"
+    },
+    {
+      "path": "day3-saved.txt",
+      "bytes": 6001,
+      "sha256": "d9384ccb779185cc9376a2356df52fa5016b864526f62d4d8f036c6feb2ac7a6"
+    },
+    {
+      "path": "day4-after.json",
+      "bytes": 2140,
+      "sha256": "df80beb6808198e2af3116223c0e99962757df5a52ee8371f98b90b2a08fcb58"
+    },
+    {
+      "path": "day4-before.json",
+      "bytes": 2109,
+      "sha256": "6a66c1197c2981d6ffcfad90c8f5ec505d602d0a9fc573f18dfc94a71a83f5e0"
+    },
+    {
+      "path": "day4-engagement.txt",
+      "bytes": 8747,
+      "sha256": "6ec5187e24e2c4a9037b4e16fea98ab6cd39543615342e80cb9c98162d92f65d"
+    },
+    {
+      "path": "day4-overview.txt",
+      "bytes": 5451,
+      "sha256": "201c9064b762c718c0221ccedf7faba2d17941b128c1a7e29a3b1c46041d78f9"
+    },
+    {
+      "path": "day4-reach.txt",
+      "bytes": 9461,
+      "sha256": "b3a3388dec7802baa20bf749fd85237bbbda27ef0f85dbc2543e1a1f285b027f"
+    },
+    {
+      "path": "day4-saved.txt",
+      "bytes": 6028,
+      "sha256": "5a010a19f325f15a54f00036511f5fbc4108613ed7ea4b3b6827789aa36cde1e"
+    },
+    {
+      "path": "day5-after.json",
+      "bytes": 1349,
+      "sha256": "1406ab9d0b43b69bae10d7b8b8d7bdef5a3aee64bd079122e7ea9df80725299f"
+    },
+    {
+      "path": "day5-before.json",
+      "bytes": 1320,
+      "sha256": "87d479ccc6c4e40590408c113b9a0f7957f379d20d1ad7e3692721c8ce935853"
+    },
+    {
+      "path": "day5-engagement.txt",
+      "bytes": 8508,
+      "sha256": "db91e7c482d279bec446b0d0fb2165094c1ec19e5a361a22e730f6eded05ac5b"
+    },
+    {
+      "path": "day5-overview.txt",
+      "bytes": 5350,
+      "sha256": "4f330aec7792555f73e1c117e7d2efdc0c1bdfadc121247a5d640cd607e75826"
+    },
+    {
+      "path": "day5-reach.txt",
+      "bytes": 8889,
+      "sha256": "e772078cf9dd9cc49561ef7f253c345598907e6878ed826ba0b2e1eb67a4716c"
+    },
+    {
+      "path": "day5-saved.txt",
+      "bytes": 5978,
+      "sha256": "a345b339d3e1979ebff71ead27f60793fc08685240c155d1bcb41a448db0ca25"
+    },
+    {
+      "path": "day7-after.json",
+      "bytes": 1161,
+      "sha256": "9af32a51001ad5deb1e0345201b886ced30ae5ebfe11a9be0731dfafc35871df"
+    },
+    {
+      "path": "day7-before.json",
+      "bytes": 1139,
+      "sha256": "29c99c25e44b87d1af875a51a2d4f4d03ea94566a85ab85e9524de389ba6d3ae"
+    },
+    {
+      "path": "day7-engagement.txt",
+      "bytes": 7809,
+      "sha256": "890f7a8d415c9cddb52ec6f9828c1309dc24bba7aef5b6a63d737dd629409d3b"
+    },
+    {
+      "path": "day7-overview.txt",
+      "bytes": 4682,
+      "sha256": "f68ff8a06b29a1db0e16c73b104f3a8fb2925ab77c7e15c3a90cda1e4aa7114a"
+    },
+    {
+      "path": "day7-reach.txt",
+      "bytes": 8675,
+      "sha256": "05814048a1be3d7a40918719cc0a609e64c1a994d051d4f34c266bb210809797"
+    },
+    {
+      "path": "day7-saved.txt",
+      "bytes": 5996,
+      "sha256": "89d4ce5ebf44d95284ca0ce11360f9dab87398fb0d1b0a42d49041c0c521db9a"
+    },
+    {
+      "path": "shorts-after.txt",
+      "bytes": 31051,
+      "sha256": "16c28e4aecc76583956b1157fb96281e9bfaead3a3ee2b9ece3dfa7ef22b8b30"
+    },
+    {
+      "path": "shorts-before.txt",
+      "bytes": 30847,
+      "sha256": "2b16972dd629b1b4953260f0678ff3ffe2b7c894f4add2dbcfa60c035a6d9b4d"
+    },
+    {
+      "path": "studio-trends-prompt-caching.txt",
+      "bytes": 4230,
+      "sha256": "a9c4369632cc18ff6526c60077e2de38ce31dabc46110b8b5070ad968729c6a5"
+    },
+    {
+      "path": "titles-saved.png",
+      "bytes": 116671,
+      "sha256": "acc857f7c711bc332f1dd85f4cd5ed25d6105e956e6dfb13bd82e90fe2c303ea"
+    },
+    {
+      "path": "trends-india-12m.txt",
+      "bytes": 20701,
+      "sha256": "058474b090966374df91d09666b393f62c185fe84250e764e067a0cf4ab71edc"
+    },
+    {
+      "path": "trends-india-90d.txt",
+      "bytes": 25205,
+      "sha256": "2b956617838fe9f47e785faf369241ad1f89b4877412f24d0a4652508fe56158"
+    },
+    {
+      "path": "trends-worldwide-12m.txt",
+      "bytes": 21655,
+      "sha256": "08f82b7581689fde1df0212ddbaa0e886592c7ecc870c7ab5183f4d00839f963"
+    },
+    {
+      "path": "trends-worldwide-90d.txt",
+      "bytes": 27359,
+      "sha256": "8e6ac46042d81e05aafcc52ab712630843f2ab45d5cf617e78995a332714537f"
+    }
+  ]
+}

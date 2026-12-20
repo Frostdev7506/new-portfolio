@@ -1,0 +1,98 @@
+{
+  "canonical": "https://neerajbutola.in/blog/llm-model-routing-explained",
+  "description": "LLM model routing picks a model for each task. Compare pre-call routing and cascading, then evaluate answer quality, cost per success, and latency.",
+  "documentWidth": 390,
+  "images": [
+    {
+      "alt": "",
+      "loaded": true,
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FvXV51kD1LW0%2Fmaxresdefault.jpg&w=3840&q=75",
+      "width": 346
+    },
+    {
+      "alt": "A request enters a router before generation. The router selects either a lightweight or a more capable eligible model, and the selected model produces the answer.",
+      "loaded": true,
+      "src": "/_next/image?url=%2Fillustrations%2Farticles%2Fmodel-routing-pre-call.png&w=3840&q=75",
+      "width": 346
+    },
+    {
+      "alt": "A cheaper model generates an answer before validation. A passing check returns it; a failed check escalates to a more capable model. A final check either returns that answer or stops for review.",
+      "loaded": true,
+      "src": "/_next/image?url=%2Fillustrations%2Farticles%2Fmodel-routing-cascade.png&w=3840&q=75",
+      "width": 346
+    }
+  ],
+  "openGraph": "https://neerajbutola.in/illustrations/articles/model-routing.png",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "author": {
+        "@type": "Person",
+        "name": "Neeraj Butola"
+      },
+      "description": "Neeraj Butola’s portfolio and blog: web applications, cloud systems, projects, and what I learn along the way.",
+      "inLanguage": "en",
+      "name": "DevelopedByNeeraj",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "query-input": "required name=search_term_string",
+        "target": "https://neerajbutola.in/blog?query={search_term_string}"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Neeraj Butola"
+      },
+      "url": "https://neerajbutola.in"
+    },
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "articleSection": "Practical AI",
+        "author": {
+          "@type": "Person",
+          "name": "Neeraj Butola",
+          "url": "https://neerajbutola.in/about"
+        },
+        "dateModified": "2026-10-15T00:00:00.000Z",
+        "datePublished": "2026-10-15T00:00:00.000Z",
+        "description": "LLM model routing picks a model for each task. Compare pre-call routing and cascading, then evaluate answer quality, cost per success, and latency.",
+        "headline": "LLM Model Routing Explained",
+        "image": [
+          "https://neerajbutola.in/illustrations/articles/model-routing.png"
+        ],
+        "keywords": "Model Routing, LLMs, AI Engineering, LLM Evaluation",
+        "mainEntityOfPage": "https://neerajbutola.in/blog/llm-model-routing-explained",
+        "wordCount": 591
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "item": "https://neerajbutola.in",
+            "name": "Home",
+            "position": 1
+          },
+          {
+            "@type": "ListItem",
+            "item": "https://neerajbutola.in/blog",
+            "name": "Blog",
+            "position": 2
+          },
+          {
+            "@type": "ListItem",
+            "item": "https://neerajbutola.in/blog/llm-model-routing-explained",
+            "name": "LLM Model Routing Explained",
+            "position": 3
+          }
+        ]
+      }
+    ]
+  ],
+  "title": "LLM Model Routing Explained",
+  "twitterCard": "summary_large_image",
+  "viewport": 390
+}

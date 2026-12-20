@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-07",
+  "revision": "cover-v1",
+  "article": "blog/posts/agent-browser-explained.md",
+  "article_sha256": "d4374c0fa8499151104b1ae4f5754e1c78cdbc99c357313f966f652d0a34d1c0",
+  "cover": "public/illustrations/articles/agent-browser.png",
+  "editable_source": "public/illustrations/articles/agent-browser.svg",
+  "width": 1200,
+  "height": 630,
+  "creation": "Native SVG illustration exported to PNG with sharp; no image-generation API used.",
+  "checks": {
+    "metadata": "passed; cover dimensions, meaningful alt text and draft status verified",
+    "lint": "passed",
+    "build": "passed",
+    "preview": "Inspected full-resolution PNG and observed the new artwork in the article reader preview using CUA.",
+    "guidelines": "Image alt text and explicit dimensions checked against current Web Interface Guidelines."
+  },
+  "http_checks": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/prefill-vs-decode-explained",
+      "status": 200
+    },
+    {
+      "route": "/api/hello",
+      "status": 200
+    },
+    {
+      "route": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    },
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200
+    },
+    {
+      "route": "/illustrations/articles/agent-browser.png",
+      "status": 200
+    }
+  ]
+}

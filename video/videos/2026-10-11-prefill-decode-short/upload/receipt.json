@@ -1,0 +1,22 @@
+{
+  "verified_at": "2026-10-11T14:12:13.769224+00:00",
+  "video_id": "5rKn3R9MxU8",
+  "url": "https://www.youtube.com/shorts/5rKn3R9MxU8",
+  "studio_url": "https://studio.youtube.com/video/5rKn3R9MxU8/edit",
+  "visibility": "private",
+  "saved": true,
+  "title": "Prefill vs Decode: How LLM Inference Works | Day 2",
+  "description_and_tags": "metadata.json",
+  "thumbnail": "../thumbnail/prefill-decode-thumbnail-v1.png",
+  "related_video": "fdulpDUOA_E",
+  "copyright_check": "No issues found",
+  "community_guidelines_check": "No issues found",
+  "sd_processing": "complete",
+  "hd_processing": "complete",
+  "observation": "YouTube Studio upload save returned to Shorts list showing Private. Reopened details retained title, description, custom thumbnail and related video. Tags confirmed as 17 individual chips before save. After refresh, Studio shows Standard Definition complete and High Definition complete. Private visibility retained. All 17 tags, English, Education and Concept overview verified after save.",
+  "metadata_persisted": true,
+  "evidence": [
+    "youtube-details.png",
+    "youtube-private-hd.png"
+  ]
+}

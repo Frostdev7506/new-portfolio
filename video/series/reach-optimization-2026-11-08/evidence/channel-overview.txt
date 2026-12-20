@@ -1,0 +1,222 @@
+- generic: Channel analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola | AI & Engineering"
+  - generic: Your channel
+  - generic: Neeraj Butola | AI & Engineering
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel analytics" [level=1]
+  - link "Advanced mode":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-overview/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - button "Advanced mode":
+      - generic: Advanced mode
+  - button "How did viewers find my content?":
+    - generic: How did viewers find my content?
+  - button "How many new viewers did I reach?":
+    - generic: How many new viewers did I reach?
+  - button "Summarize my latest video performance":
+    - generic: Summarize my latest video performance
+  - generic "Open overflow menu to dismiss suggestions":
+    - button "Open overflow menu to dismiss suggestions":
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Content":
+      - generic: Content
+    - tab "Audience":
+      - generic: Audience
+    - tab "Trends":
+      - generic: Trends
+  - button "Oct 10 – Nov 6, 2026 Last 28 days":
+    - button "Oct 10 – Nov 6, 2026 Last 28 days":
+      - generic: Oct 10 – Nov 6, 2026
+      - generic: Last 28 days
+  - heading "Your channel got 1,908 views in the last 28 days" [level=2]
+  - generic: Views
+  - listbox:
+    - option "Views 1.9K Views 1,908 Compared to the previous 28 days >999% more Channel views compared with the previous period. Over time, this can help you spot high-performing videos, anticipate seasonal changes, and determine when to upload new videos. This includes public, private, unlisted, and deleted videos. >999% more than previous 28 days Channel views compared with the previous period. Over time, this can help you spot high-performing videos, anticipate seasonal changes, and determine when to upload new videos. This includes public, private, unlisted, and deleted videos." [selected]:
+      - generic: Views
+      - generic: 1.9K
+      - generic "Views 1,908 Compared to the previous 28 days >999% more Channel views compared with the previous period. Over time, this can help you spot high-performing videos, anticipate seasonal changes, and determine when to upload new videos. This includes public, private, unlisted, and deleted videos.":
+      - generic: ">999% more than previous 28 days"
+      - generic: Channel views compared with the previous period. Over time, this can help you spot high-performing videos, anticipate seasonal changes, and determine when to upload new videos. This includes public, private, unlisted, and deleted videos.
+    - option "Watch time (hours) 6.4 Watch time (hours) 6.4 Compared to the previous 28 days >999% more Channel watch time compared with the previous period. This includes public, private, unlisted, and deleted videos. Please press L to learn more. >999% more than previous 28 days Channel watch time compared with the previous period. This includes public, private, unlisted, and deleted videos.":
+      - generic: Watch time (hours)
+      - generic: "6.4"
+      - generic "Watch time (hours) 6.4 Compared to the previous 28 days >999% more Channel watch time compared with the previous period. This includes public, private, unlisted, and deleted videos. Please press L to learn more.":
+      - generic: ">999% more than previous 28 days"
+      - generic: Channel watch time compared with the previous period. This includes public, private, unlisted, and deleted videos.
+    - option "Subscribers +13 The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.":
+      - generic: Subscribers
+      - generic: "+13"
+      - generic: The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.
+  - generic: Views
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-overview/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&v_metrics=EXTERNAL_VIEWS&v_metrics=EXTERNAL_WATCH_TIME&v_metrics=SUBSCRIBERS_NET_CHANGE&v_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&v_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Your top content in this period" [level=2]
+  - generic: Content
+  - generic: Average view duration
+  - generic: Views
+  - generic: "1"
+  - generic: "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"
+  - generic: Oct 10, 2026
+  - generic: 0:25
+  - generic: (55.9%)
+  - generic: "349"
+  - generic: "2"
+  - generic: DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit
+  - generic: Oct 21, 2026
+  - generic: 0:18
+  - generic: (86.9%)
+  - generic: "261"
+  - generic: "3"
+  - generic: "Context Engineering: What Your AI Needs to Answer Well | Day 6"
+  - generic: Oct 17, 2026
+  - generic: 0:25
+  - generic: (28.6%)
+  - generic: "186"
+  - generic: "4"
+  - generic: "Prefill vs Decode: How LLM Inference Works | Day 2"
+  - generic: Oct 12, 2026
+  - generic: 1:11
+  - generic: (56.1%)
+  - generic: "183"
+  - generic: "5"
+  - generic: "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"
+  - generic: Oct 11, 2026
+  - generic: 0:23
+  - generic: (25.4%)
+  - generic: "148"
+  - generic: "6"
+  - generic: "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"
+  - generic: Oct 14, 2026
+  - generic: 0:38
+  - generic: (22.2%)
+  - generic: "120"
+  - generic: "7"
+  - generic: "Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"
+  - generic: Oct 13, 2026
+  - generic: 0:53
+  - generic: (54.1%)
+  - generic: "113"
+  - generic: "8"
+  - generic: "Production RAG Pipeline: Stop AI Guessing | Day 8"
+  - generic: Oct 20, 2026
+  - generic: 0:28
+  - generic: (33.1%)
+  - generic: "106"
+  - generic: "9"
+  - generic: "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"
+  - generic: Oct 15, 2026
+  - generic: 0:28
+  - generic: (26.6%)
+  - generic: "103"
+  - generic: "10"
+  - generic: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7
+  - generic: Oct 18, 2026
+  - generic: 0:21
+  - generic: (31.9%)
+  - generic: "83"
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-overview/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=HYPES&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Realtime" [level=2]
+  - generic: Updating live
+  - separator
+  - generic: "33"
+  - generic: Subscribers
+  - link "See live count":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-overview/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=SUBSCRIBERS
+    - button "See live count":
+      - generic: See live count
+  - separator
+  - generic: "112"
+  - generic: Views · Last 48 hours
+  - generic: "Latest activity, Views: Last 48 hours, 112."
+  - generic: Top content
+  - generic: Views
+  - 'link "Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"':
+    - /url: /video/-8zRKHt9_SI/analytics/tab-overview/period-default
+    - 'img "Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"'
+    - generic: "Alpine Linux OpenSSH Bug: A Long Password Can Bypass Login"
+  - generic: "64"
+  - 'link "Prefill vs Decode: How LLM Inference Works | Day 2 Prefill vs Decode: How LLM Inference Works | Day 2"':
+    - /url: /video/5rKn3R9MxU8/analytics/tab-overview/period-default
+    - 'img "Prefill vs Decode: How LLM Inference Works | Day 2"'
+    - generic: "Prefill vs Decode: How LLM Inference Works | Day 2"
+  - generic: "12"
+  - 'link "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+    - /url: /video/U6Hxz7cQIY4/analytics/tab-overview/period-default
+    - 'img "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"'
+    - generic: "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"
+  - generic: "7"
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-overview/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=LATEST_ACTIVITY
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - generic: Latest content
+  - 'img "Video thumbnail: Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"'
+  - heading [level=2]: "Give Claude Code a Real Browser | agent-browser | Claude Skill of the Week #1"
+  - generic: First 8 minutes
+  - button "Views 0":
+    - generic: Views
+    - generic: "0"
+  - button "Average percentage viewed —":
+    - generic: Average percentage viewed
+    - generic: —
+  - button "Likes —":
+    - generic: Likes
+    - generic: —
+  - generic: See comparisons with previous videos in 22 minutes.
+  - link "See video analytics":
+    - /url: /video/Y1sdih8Ay3M/analytics/tab-overview/period-default
+    - button "See video analytics":
+      - generic: See video analytics
+  - button "Previous Item" [disabled]:
+  - generic: 1 of 10
+  - button "Next Item":

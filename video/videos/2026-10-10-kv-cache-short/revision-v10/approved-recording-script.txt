@@ -1,0 +1,23 @@
+Welcome to the AI Engineering Interview Series. We’ll explore concepts you should know before your next AI engineering interview. Let’s discuss KV caching.
+
+Suppose we ask an AI model to reply to this email: “Can we meet tomorrow?”
+
+The model processes the prompt and generates the first token of its reply. Let’s say it starts with “Yes.”
+
+To generate the next token, it needs information from the prompt and the reply generated so far.
+
+Without KV caching, the model processes that whole sequence again, repeating earlier calculations and using extra compute.
+
+With KV caching, it saves the keys and values calculated for earlier tokens—including the prompt.
+
+At the next step, it processes only the newest token, using the cached keys and values to attend to earlier context.
+
+The newest token’s keys and values are added to the cache, and the process repeats.
+
+So the model still uses earlier context. It just avoids recalculating its keys and values.
+
+This reduces repeated computation during inference and speeds up generation.
+
+The tradeoff is memory. As the cache stores keys and values for more tokens, it takes up more space.
+
+KV caching trades memory for less repeated computation.

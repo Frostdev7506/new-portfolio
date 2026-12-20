@@ -1,0 +1,89 @@
+{
+  "status": "proposed locally; parent handles YouTube Studio",
+  "preparedOn": "2026-10-18",
+  "schedule": {
+    "localTime": "2026-10-18T14:00:00+05:30",
+    "timezone": "Asia/Kolkata"
+  },
+  "title": "Prompt Injection Explained: Direct vs Indirect Attacks | Day 7",
+  "titleCharacters": 62,
+  "descriptionFile": "description.txt",
+  "descriptionCharacters": 924,
+  "language": "English",
+  "titleDescriptionLanguage": "English",
+  "category": "Education",
+  "madeForKids": false,
+  "playlist": "AI Engineer Interview Preperation",
+  "tags": [
+    "prompt injection",
+    "prompt injection explained",
+    "direct prompt injection",
+    "indirect prompt injection",
+    "LLM security",
+    "AI agent security",
+    "AI engineering",
+    "AI engineering interview",
+    "LLM tool calling",
+    "least privilege",
+    "human approval",
+    "large language models"
+  ],
+  "tagCount": 12,
+  "hashtags": [
+    "#PromptInjection",
+    "#AIEngineering",
+    "#LLMSecurity"
+  ],
+  "relatedVideo": {
+    "id": "UjbE681aoXY",
+    "url": "https://youtube.com/shorts/UjbE681aoXY",
+    "title": "Context Engineering Explained: What the AI Sees | Day 6"
+  },
+  "verifiedProfiles": {
+    "portfolio": "https://neerajbutola.in",
+    "linkedin": "https://www.linkedin.com/in/neeraj-butola/"
+  },
+  "profileEvidence": "playbook/series/social-links-2026-10-15/verified-links.json",
+  "profileVerificationDate": "2026-10-18",
+  "profileVerification": "Portfolio and LinkedIn destinations were reopened and verified live by the parent upload task.",
+  "credits": {
+    "music": "Sleepy Cat — Alejandro Magaña (A. M.), Mixkit track 135",
+    "bRoll": "Working on a Macbook Pro — Mixkit 41183",
+    "bRollUrl": "https://mixkit.co/free-stock-video/working-on-a-macbook-pro-41183/"
+  },
+  "alteredContent": {
+    "recommendedAnswer": "No",
+    "reason": "The creator's own locally cloned voice and non-realistic explanatory graphics fall under YouTube's listed examples that do not require disclosure.",
+    "source": "https://support.google.com/youtube/answer/14328491?hl=en",
+    "checkedOn": "2026-10-18"
+  },
+  "contentEvidence": {
+    "script": "../script.md",
+    "handoff": "../video-handoff-v4.md",
+    "durationSeconds": 66.733,
+    "frames": 2002,
+    "fps": 30
+  },
+  "thumbnail": {
+    "master": "thumbnail/day7-prompt-injection-cover.png",
+    "source": "thumbnail/day7-prompt-injection-cover.svg",
+    "sha256": "390743b0b46f653c8d0572c258d095888c2a65c2c1ea7e71e505699719f46102",
+    "dimensions": "941x1672",
+    "reference": "playbook/series/thumbnail-clean-2026-10-15/day-2-clean-thumbnail-v2.png",
+    "style": "clean charcoal, warm white and cyan",
+    "diagramMeaning": "Untrusted instructions remain visibly inside the PDF and flow to an AI reader; no successful tool action is shown.",
+    "review": {
+      "fullSize": "passed",
+      "width120": "passed; topic remains readable and diagram identities remain distinguishable",
+      "width180": "passed; supporting line and injection source remain legible",
+      "center2x3": "passed; headline, supporting line and both diagram endpoints remain visible; small Day 7 identifier is intentionally cropped like the approved Day 2 reference",
+      "files": [
+        "thumbnail/review/full-width-120.png",
+        "thumbnail/review/full-width-180.png",
+        "thumbnail/review/center-2x3.png",
+        "thumbnail/review/center-2x3-width-180.png",
+        "thumbnail/review/review-strip.png"
+      ]
+    }
+  }
+}

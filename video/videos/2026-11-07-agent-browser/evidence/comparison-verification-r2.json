@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-07",
+  "revision": "comparison-r2",
+  "article": "blog/posts/agent-browser-explained.md",
+  "sha256": "1255cdf1bf87064fa710d6e5392315d01513a119db76c5120dd832ef28d85741",
+  "title": "agent-browser vs Playwright MCP: What Actually Changes?",
+  "word_count": 2250,
+  "headings": 13,
+  "draft": true,
+  "checks": {
+    "tests": {
+      "passed": 90,
+      "failed": 0
+    },
+    "lint": "passed",
+    "build": "passed",
+    "metadata": "Repository parser passed; both description fields are 149 characters.",
+    "preview": "Observed new title/date/Draft label, four-factor comparison table, new comparison prose, and 12-minute estimate in local reader preview using CUA."
+  },
+  "http_checks": [
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    }
+  ],
+  "limits": [
+    "No local browser-tool/model comparison was run.",
+    "Published benchmark is external, versioned and competitor-maintained.",
+    "Existing notebook cover is temporary.",
+    "Initial Reload file view remained stale; a full browser refresh followed by Preview displayed the new content. No cause was established for the stale view."
+  ]
+}

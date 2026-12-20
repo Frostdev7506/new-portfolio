@@ -1,0 +1,25 @@
+{
+  "capturedAt": "2026-10-15T01:11:51.944Z",
+  "videoId": "o20J-96a9RY",
+  "title": "Semantic Caching Explained: Fewer LLM Calls | Day 4",
+  "description": "Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching.\n\n“What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval.\n\nDay 4 of the AI Engineering Interview Series covers:\n• Semantic caching vs prompt caching\n• Similarity thresholds and approximate nearest-neighbor (ANN) search\n• Embedding overhead, wrong matches and cache invalidation\n\nPrompt caching can reuse eligible identical-prefix processing while generating a fresh response. Semantic caching can reuse an answer when meaning, context, scope and freshness match. Validate critical responses against the source of truth.\n\nWatch Day 3 using the related-video link on this Short:\nhttps://youtube.com/shorts/vNJjm7b1QDU\n\nWebsite & blog (also linked on my channel profile):\nhttps://neerajbutola.netlify.app\n\nNotes on the recording: The opening 90% line is not based on supplied measured workload data. Provider prompt caching may reuse an eligible identical prefix even when later wording changes. The 0.7 cutoff is illustrative, not confidence or a universal setting. ANN does not guarantee the true nearest result; embedding overhead and cost/p99 benefits depend on deployment and workload.\n\nTechnical references:\nPrompt-prefix reuse: https://developers.openai.com/api/docs/guides/prompt-caching\nSemantic-cache thresholds: https://docs.redisvl.com/en/latest/user_guide/03_llmcache.html\nVector search: https://docs.pinecone.io/guides/search/semantic-search\n\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\nStock footage: cottonbro studio and ALL IZ Well, Pexels.\n\n#SemanticCaching #AIEngineering #LLM",
+  "tags": [
+    "semantic caching",
+    "semantic caching explained",
+    "what is semantic caching",
+    "semantic cache",
+    "LLM caching",
+    "LLM response caching",
+    "semantic caching vs prompt caching",
+    "prompt caching",
+    "AI engineering interview",
+    "embeddings",
+    "cosine similarity",
+    "vector search",
+    "cache invalidation",
+    "similarity threshold"
+  ],
+  "relatedVideo": "vNJjm7b1QDU",
+  "visibility": "Public",
+  "changesThisReview": false
+}

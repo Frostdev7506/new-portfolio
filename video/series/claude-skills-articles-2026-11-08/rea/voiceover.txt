@@ -1,0 +1,13 @@
+Imagine rebuilding a delivery app from compiled files. The map looks right. Close the bridge. Does it still choose the same deliveries?
+
+REA, Reverse Engineer Anything, gives an agent investigation instructions and tools for examining shipped software. The report helps it investigate; the agent writes the replacement.
+
+In the existing Dispatch Lab experiment, a coding-agent harness used REA and direct inspection to rebuild the app. That wasn't Claude Code. We supplied compiled server files too, so this wasn't recovering a private backend from a website.
+
+The original-artifact reconstruction matched all 312 dispatch cases. That's one app checked against 312 scenarios, not 312 rebuilds.
+
+Both trial scans produced usable reports, then hit a shared Node and sandbox cleanup issue. Later scans in a supported environment passed.
+
+So close the bridge and compare the decisions. The vans deserve better than a convincing screenshot.
+
+Follow for the next Claude skill.

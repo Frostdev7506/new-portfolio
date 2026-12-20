@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-07",
+  "revision": "explainer-r4",
+  "article": "blog/posts/agent-browser-explained.md",
+  "sha256": "10df6784bc4fddd79508431f783289459139d8c1d0445f0abd6f05cfa0431d57",
+  "title": "agent-browser Explained: Let Your AI Use a Browser",
+  "word_count": 1690,
+  "headings": 10,
+  "draft": true,
+  "editorial_changes": [
+    "Kept the main contact-form explainer unchanged.",
+    "Added a six-row comparison inside the late Playwright section.",
+    "Compared interface, snapshot output, login reuse, action controls, code reuse and browsers; acknowledged overlap and official Playwright CLI."
+  ],
+  "checks": {
+    "parser": "passed; valid metadata, draft status, cover and six comparison rows verified",
+    "lint": "passed",
+    "build": "passed",
+    "preview": "CUA verified the final comparison table in reader preview and working horizontal scrolling at the existing narrow viewport. Tab retained at the Playwright section.",
+    "tests": "Automated suite not rerun for this editorial-only revision."
+  },
+  "http_checks": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/prefill-vs-decode-explained",
+      "status": 200
+    },
+    {
+      "route": "/api/hello",
+      "status": 200
+    },
+    {
+      "route": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    },
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200
+    }
+  ],
+  "research": "docs/research/agent-browser-table-check-2026-11-07.md",
+  "limits": [
+    "Documentation review, not a browser tool performance benchmark.",
+    "The contact form remains illustrative; the existing notebook cover remains temporary."
+  ]
+}

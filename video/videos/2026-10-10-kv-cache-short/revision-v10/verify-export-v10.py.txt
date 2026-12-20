@@ -1,0 +1,79 @@
+"""Check the delivered MP4; measurements do not certify subjective voice quality."""
+import array
+import concurrent.futures
+import datetime
+import hashlib
+import json
+import math
+from pathlib import Path
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[1]
+VIDEO = ROOT / "out/ai-engineering-day-1-kv-caching-v10.mp4"
+MANIFEST = json.loads((ROOT / "audio-prep/video-sync-v10.json").read_text())
+
+
+def run(args):
+    return subprocess.run(args, check=True, capture_output=True)
+
+
+def pcm(args):
+    data = run(["ffmpeg", "-v", "error", *args, "-ac", "1", "-ar", "4000", "-f", "f32le", "pipe:1"])
+    samples = array.array("f")
+    samples.frombytes(data.stdout)
+    return samples
+
+
+def cosine(x, y):
+    xy = sum(a * b for a, b in zip(x, y))
+    return xy / math.sqrt(sum(a * a for a in x) * sum(b * b for b in y))
+
+
+probe = json.loads(run(["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(VIDEO)]).stdout)
+video = next(s for s in probe["streams"] if s["codec_type"] == "video")
+audio = next(s for s in probe["streams"] if s["codec_type"] == "audio")
+assert (video["width"], video["height"]) == (1080, 1920)
+# ffprobe names full-range 8-bit 4:2:0 from Remotion's JPEG frames yuvj420p.
+assert video["codec_name"] == "h264" and video["pix_fmt"] in ("yuv420p", "yuvj420p")
+assert video["r_frame_rate"] == "30/1" and int(video["nb_frames"]) == 2778
+assert abs(float(video["duration"]) - 92.6) < 0.001
+assert audio["codec_name"] == "aac" and int(audio["channels"]) == 2
+assert abs(float(audio["duration"]) - 92.6) < 0.03
+
+with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+    decoded = pool.submit(run, ["ffmpeg", "-v", "error", "-xerror", "-i", str(VIDEO), "-f", "null", "-"])
+    measured = pool.submit(run, ["ffmpeg", "-hide_banner", "-i", str(VIDEO), "-vn", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
+    export_pcm = pool.submit(pcm, ["-i", str(VIDEO), "-vn"])
+    reference = pcm(["-i", str(ROOT / MANIFEST["audio"]["voice"]), "-i", str(ROOT / MANIFEST["audio"]["music"]), "-filter_complex", "[0:a]aformat=channel_layouts=stereo[v];[v][1:a]amix=inputs=2:normalize=0:duration=first[m]", "-map", "[m]"])
+    actual = export_pcm.result()
+    decode_result = decoded.result()
+    loudness_log = measured.result().stderr.decode()
+
+loudness, _ = json.JSONDecoder().raw_decode(loudness_log[loudness_log.rfind("{"):])
+assert float(loudness["input_tp"]) < 0, "Encoded output clips"
+assert not decode_result.stderr.strip(), "Decoder reported errors"
+windows = []
+for start, end in [(0, 10), (15, 21), (35, 44), (56, 62), (82, 91)]:
+    left, right = int(start * 4000), int(end * 4000)
+    score = cosine(reference[left:right], actual[left:right])
+    windows.append({"startSeconds": start, "endSeconds": end, "zeroLagWaveformCosine": round(score, 6)})
+    assert score > 0.99, f"Audio differs or is shifted at {start}s: {score}"
+
+result = {
+    "verifiedAt": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+    "projectFile": str(VIDEO), "bytes": VIDEO.stat().st_size,
+    "sha256": hashlib.sha256(VIDEO.read_bytes()).hexdigest(),
+    "resolution": [1080, 1920], "fps": 30, "frames": 2778,
+    "videoDurationSeconds": float(video["duration"]),
+    "audioDurationSeconds": float(audio["duration"]),
+    "videoCodec": video["codec_name"], "pixelFormat": video["pix_fmt"],
+    "audioCodec": audio["codec_name"], "audioChannels": audio["channels"],
+    "audioSampleRate": audio["sample_rate"], "loudness": loudness,
+    "fullDecodePassed": True, "audioMatchesApprovedMixAtZeroLag": windows,
+    "sourceAudio": MANIFEST["audio"],
+    "renderLog": "out/render-v10.log", "visualContactSheet": "out/export-v10-contact-sheet.jpg",
+    "subjectiveAudioQualityCertified": False,
+    "downloadCopyVerified": False,
+}
+(ROOT / "out/export-v10-verification.json").write_text(json.dumps(result, indent=2) + "\n")
+print(json.dumps({k: result[k] for k in ["resolution", "fps", "frames", "videoDurationSeconds", "audioDurationSeconds", "bytes", "fullDecodePassed", "audioMatchesApprovedMixAtZeroLag"]}, indent=2))

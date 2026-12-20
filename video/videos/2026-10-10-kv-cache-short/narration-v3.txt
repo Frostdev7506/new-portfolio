@@ -1,0 +1,15 @@
+AI engineering interview series. Day one: KV caching.
+
+An AI writes its reply a small piece at a time.
+
+First, it does calculations using the email.
+
+Without caching, it repeats earlier calculations.
+
+Let’s replay that same moment.
+
+With caching, it keeps those results and uses them again. Only the new piece adds new results. Both versions still use the earlier text.
+
+Those saved results are called keys and values. Keeping them is KV caching.
+
+Less repeated calculation helps generate replies faster. But storing those results uses memory.

@@ -1,0 +1,56 @@
+{
+  "freshLoadAt": "2026-10-11T11:16:36.407Z",
+  "errors": [],
+  "playbackStart": [
+    {
+      "duration": 92.6,
+      "paused": false,
+      "rate": 1,
+      "ready": 4,
+      "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+      "time": 36.223996
+    },
+    {
+      "duration": 92.6,
+      "paused": false,
+      "rate": 1,
+      "ready": 4,
+      "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-bgm-v9-ducked.wav",
+      "time": 36.223981
+    }
+  ],
+  "playbackEnd": [
+    {
+      "duration": 92.6,
+      "paused": true,
+      "rate": 1,
+      "ready": 4,
+      "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+      "time": 60.5
+    },
+    {
+      "duration": 92.6,
+      "paused": true,
+      "rate": 1,
+      "ready": 4,
+      "src": "http://localhost:3110/static-3b1841b8b332/audio/kv-cache-bgm-v9-ducked.wav",
+      "time": 60.5
+    }
+  ],
+  "appendPlaybackEnd": [
+    {
+      "paused": true,
+      "time": 89.366666
+    },
+    {
+      "paused": true,
+      "time": 89.366666
+    }
+  ],
+  "screenshots": [
+    "out/studio-motion-v10.png",
+    "out/motion-v10-append.png",
+    "out/motion-v10-memory.png"
+  ],
+  "finalFrame": 2004
+}

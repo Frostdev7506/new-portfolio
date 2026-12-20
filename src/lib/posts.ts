@@ -6,7 +6,7 @@ import { parsePost } from "./post-content";
 export { toPostSummary, selectRelatedPosts } from "./post-content";
 export type { BlogPost, PostSummary } from "./post-content";
 
-const postsDirectory = path.join(process.cwd(), "content", "posts");
+const postsDirectory = path.join(process.cwd(), "blog", "posts");
 
 export const getAllPosts = cache(async () => {
   const files = (await fs.readdir(postsDirectory)).filter((file) =>

@@ -1,0 +1,81 @@
+{
+  "createdAt": "2026-10-15T11:36:59.877Z",
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "day": 4,
+      "file": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day-4-clean-thumbnail.png",
+      "source": "/Users/neeraj/.codex/generated_images/01a13ecd-673b-7342-b4f3-465efc132a1a/exec-c532d944-810d-4f61-ba2b-32685ab868ed.png",
+      "width": 940,
+      "height": 1672,
+      "format": "png",
+      "bytes": 1338072,
+      "sha256": "f7c72045cb9b851dd8dd1b72d72746c50a397da0a18c23d82857ad6cc5ddcc1b",
+      "status": "uploaded, saved, reloaded and verified on public Shorts grid"
+    },
+    {
+      "day": 5,
+      "file": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day-5-clean-thumbnail.png",
+      "source": "/Users/neeraj/.codex/generated_images/01a13ecd-673b-7342-b4f3-465efc132a1a/exec-d62245e7-8efc-45f9-b2be-fac01f5d1e27.png",
+      "width": 941,
+      "height": 1672,
+      "format": "png",
+      "bytes": 1247348,
+      "sha256": "49b49383b0ead09156f65fd5eb87c2eb30551e4228bf8c4c8a99a624b79564a3",
+      "status": "uploaded, saved, reloaded and verified on public Shorts grid"
+    }
+  ],
+  "review": {
+    "status": "pass for preview",
+    "reviewers": [
+      "parent",
+      "cover_audit"
+    ],
+    "sizesReviewed": [
+      120,
+      180,
+      360
+    ],
+    "findings": [
+      "Topic titles readable at120px",
+      "Day4 supporting query text readable at180px; small at120px",
+      "Day4 shows two phrasings pointing to one saved answer",
+      "Day5 shows one selected model and one alternate without price/capability claim",
+      "No observed text clipping or collision; arrows point to intended destinations"
+    ],
+    "limitations": [
+      "No reach improvement established; no mobile-app review"
+    ],
+    "audioMotion": "Not applicable: still thumbnails",
+    "uploaded": true
+  },
+  "publication": {
+    "verifiedAt": "2026-10-15T11:48:20.889Z",
+    "authorization": "User: add to youtube",
+    "receipts": [
+      {
+        "day": 4,
+        "videoId": "o20J-96a9RY",
+        "title": "Semantic Caching Explained: Fewer LLM Calls | Day 4",
+        "tagCount": 15,
+        "metadataUnchanged": true,
+        "saveDisabledAfterReload": true,
+        "publicVisibility": true,
+        "studioScreenshot": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day4-saved.jpg"
+      },
+      {
+        "day": 5,
+        "videoId": "vXV51kD1LW0",
+        "title": "LLM Model Routing: When to Use a Cheaper Model | Day 5",
+        "tagCount": 14,
+        "metadataUnchanged": true,
+        "saveDisabledAfterReload": true,
+        "publicVisibility": true,
+        "studioScreenshot": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/day5-saved.jpg"
+      }
+    ],
+    "publicScreenshot": "/Users/neeraj/.codex/visualizations/2026/10/15/01a13ecd-673b-7342-b4f3-465efc132a1a/shorts-clean-covers/youtube-public-covers.jpg",
+    "channelUrl": "https://www.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/shorts",
+    "publicVisualReview": "Both new covers visible. Main topic and central diagram retained in desktop channel-grid crop."
+  }
+}

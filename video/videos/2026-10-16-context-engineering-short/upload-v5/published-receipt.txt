@@ -1,0 +1,241 @@
+- generic: All changes saved.
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6"'
+  - generic: 1:11
+  - generic: Your video
+  - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips and Shorts":
+      - generic: Clips and Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video details" [level=1]
+  - button "Undo changes" [disabled]:
+    - generic: Undo changes
+  - button "Save" [disabled]:
+    - generic: Save
+  - button "Options":
+  - generic "Video sync state dialog"
+  - text: Title (required)
+  - generic "A catchy title can help you hook viewers. When you create video titles, it’s a good idea to include keywords your audience is likely to use when looking for videos like yours. Learn more":
+  - textbox "Add a title that describes your video (type @ to mention a channel)"
+  - text: Suggested hashtags
+  - text: Description
+  - generic "Writing descriptions with keywords can help viewers find your videos more easily through search. You can give an overview of your video and place keywords in the beginning of the description. Learn more":
+  - textbox "Tell viewers about your video (type @ to mention a channel)"
+  - generic: Thumbnail
+  - text: Set a thumbnail that stands out and draws viewers' attention.
+  - link "Learn more about thumbnails":
+    - /url: https://support.google.com/youtube/answer/72431?hl=en
+    - text: Learn more
+  - button "Uploaded thumbnail":
+  - button "Options":
+  - button "Get suggestions":
+    - generic: Get suggestions
+  - generic: Playlists
+  - text: Add your video to one or more playlists to organize your content for viewers.
+  - link "Learn more about playlists":
+    - /url: https://support.google.com/youtube/answer/57792
+    - text: Learn more
+  - generic "Add to playlist":
+    - button "Select playlists":
+      - button "AI Engineer Interview Preperation":
+        - generic: AI Engineer Interview Preperation
+  - generic: Audience
+  - text: This video is set to not made for kids
+  - generic: Set by you
+  - text: Regardless of your location, you're legally required to comply with the Children's Online Privacy Protection Act (COPPA) and/or other laws. You're required to tell us whether your videos are made for kids.
+  - link "What's content made for kids?":
+    - /url: https://support.google.com/youtube/answer/9528076?hl=en
+  - text: Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos.
+  - link "Learn more about video's audience settings":
+    - /url: https://support.google.com/youtube/answer/9527654?hl=en
+    - text: Learn more
+  - radiogroup:
+    - radio "Yes, it's made for kids . Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos. Learn more":
+      - text: Yes, it's made for kids
+      - generic: .
+      - text: Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos.
+      - link "Learn more":
+        - /url: https://support.google.com/youtube/answer/9527654?hl=en
+    - radio "No, it's not made for kids" [checked]:
+      - generic: No, it's not made for kids
+  - button "Age restriction":
+    - heading "Age restriction" [level=3]
+  - generic "Show advanced settings":
+    - button "Show advanced settings":
+      - generic: Show more
+  - generic: Paid promotion, collaboration, and more
+  - status
+  - region "Video player":
+    - button "Play":
+    - button "Mute":
+    - slider "volume"
+    - generic: 0:00 / 1:11
+    - button "Full screen":
+  - generic: Video link
+  - link "https://youtube.com/shorts/uDV2LcIh6k8":
+    - /url: https://youtube.com/shorts/uDV2LcIh6k8
+  - button "Copy video link":
+  - generic: Filename
+  - generic: day6-context-engineering-v3.mp4
+  - generic: Video quality
+  - img "Standard Definition complete":
+  - img "High Definition complete":
+  - generic: Notices
+  - generic: —
+  - generic: Visibility
+  - generic: Public
+  - button "Edit video visibility status":
+  - 'button "Related video Guide your audience to a piece of your content related to this video. LLM Model Routing: When to Use a Cheaper Model | Day 5"':
+    - 'button "Related video Guide your audience to a piece of your content related to this video. LLM Model Routing: When to Use a Cheaper Model | Day 5"':
+      - generic: Related video
+      - generic "Guide your audience to a piece of your content related to this video.":
+      - generic: "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+      - button:
+  - button "Subtitles":
+    - button "Subtitles":
+      - button "Subtitles":
+        - generic: Subtitles
+  - button "Files":
+    - button "Files":
+      - generic: Files
+- dialog:
+  - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+  - button "Send Feedback":
+  - button "Save and close" [disabled]:
+  - tablist:
+    - tab "Details":
+      - generic: Details
+    - tab "Video elements":
+      - generic: Video elements
+    - tab "Initial check":
+      - generic: Initial check
+    - tab "Visibility" [selected]:
+      - generic: Visibility
+  - progressbar
+  - heading "Visibility" [level=1]
+  - generic: Choose when to publish and who can see your video
+  - paragraph: Save or publish
+  - paragraph:
+    - generic: Make your video public, unlisted, or private
+  - radiogroup:
+    - radio "Private":
+      - generic: Private
+    - paragraph: Only you and people you choose can watch your video
+    - radio "Unlisted":
+      - generic: Unlisted
+    - generic: Anyone with the video link can watch your video
+    - radio "Public" [checked]:
+      - generic: Public
+    - paragraph: Everyone can watch your video
+  - paragraph: Schedule
+  - paragraph:
+    - generic: Select a date to make your video public.
+  - button "Click to expand":
+  - heading "Before you publish, check the following:" [level=2]
+  - heading "Do kids appear in this video?" [level=3]
+  - text: Make sure you follow our policies to protect minors from harm, exploitation, bullying, and violations of labor law.
+  - link "Learn more":
+    - /url: https://support.google.com/youtube/answer/2801999?hl=en
+  - heading "Looking for overall content guidance?" [level=3]
+  - text: Our Community Guidelines can help you avoid trouble and ensure that YouTube remains a safe and vibrant community.
+  - link "Learn more":
+    - /url: https://www.youtube.com/yt/about/policies#community-guidelines
+  - status
+  - region "Video player":
+    - button "Play":
+    - button "Mute":
+    - slider "volume"
+    - generic: 0:00 / 1:31
+    - button "Full screen":
+  - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+  - generic: Video link
+  - link "https://youtube.com/shorts/UjbE681aoXY":
+    - /url: https://youtube.com/shorts/UjbE681aoXY
+  - button "Copy video link":
+  - generic "Copyright check complete No issues found Community Guidelines":
+  - generic: Checks complete. No issues found.
+  - button "Back" [disabled]:
+    - generic: Back
+  - button "Publish" [disabled]:
+    - generic: Publish
+- generic "Select the details you would like to reuse"
+- generic "Video published":
+  - dialog "Video published" [active]:
+    - heading "Video published" [level=1]
+    - button "Close":
+    - 'img "Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6"'
+    - generic: 1:31
+    - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+    - generic: Published Oct 17, 2026
+    - heading "Share a link" [level=2]
+    - toolbar:
+      - button "WhatsApp":
+        - button "WhatsApp":
+          - generic: WhatsApp
+      - button "Facebook":
+        - button "Facebook":
+          - generic: Facebook
+      - button "X":
+        - button "X":
+          - generic: X
+      - button "Email":
+        - button "Email":
+          - generic: Email
+      - button "Reddit":
+        - button "Reddit":
+          - generic: Reddit
+      - button "Pinterest":
+        - button "Pinterest":
+          - generic: Pinterest
+      - button "LinkedIn":
+        - button "LinkedIn":
+          - generic: LinkedIn
+    - button "HORIZONTAL_LIST_PREVIOUS_LABEL":
+    - button "HORIZONTAL_LIST_NEXT_LABEL":
+    - generic: Video link
+    - link "https://youtube.com/shorts/UjbE681aoXY?feature=share":
+      - /url: https://youtube.com/shorts/UjbE681aoXY?feature=share
+    - button "Copy video link":
+    - heading "Promote this video" [level=2]
+    - generic: Promote video to increase views, subscribers, or website visits.
+    - button "Promote":
+      - generic: Promote
+    - button "Close":
+      - generic: Close

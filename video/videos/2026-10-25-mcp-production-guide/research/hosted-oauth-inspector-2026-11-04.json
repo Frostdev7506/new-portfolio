@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-04",
+  "seam": "Real provider OAuth followed by hosted MCP HTTP tool calls through official Inspector 2.12.0",
+  "identity": "Synthetic Maya, Acme",
+  "resource": "https://mcp-support-server.vercel.app/mcp",
+  "action": {
+    "source": "examples/mcp-support/auth0/post-login.cjs",
+    "runtime": "Node 22",
+    "deployed": true,
+    "boundToPostLogin": true,
+    "uiStatus": "All changes are live",
+    "syntaxCheck": "passed"
+  },
+  "checks": [
+    {
+      "name": "Auth0 token issuance",
+      "status": 200
+    },
+    {
+      "name": "Refresh grant with exact MCP resource",
+      "status": 200
+    },
+    {
+      "name": "MCP rejection before company Action",
+      "status": 401
+    },
+    {
+      "name": "Authenticated connection after Action",
+      "passed": true,
+      "toolCount": 4
+    },
+    {
+      "name": "Acme T104 actual read",
+      "passed": true,
+      "id": "T104",
+      "title": "Checkout fails on mobile"
+    },
+    {
+      "name": "Maya cannot read Northstar T204",
+      "passed": true,
+      "error": "not_found"
+    },
+    {
+      "name": "Bounded company-scoped list",
+      "passed": true,
+      "limit": 2,
+      "ids": [
+        "T104",
+        "T105"
+      ],
+      "nextCursor": "VDEwNQ"
+    },
+    {
+      "name": "Private ChatGPT real CIMD sign-in and read",
+      "passed": true,
+      "id": "T104",
+      "title": "Checkout fails on mobile",
+      "status": "open",
+      "priority": "high",
+      "activity": "Retrieved Ticket T104 details"
+    },
+    {
+      "name": "Missing company assignment refuses a fresh sign-in",
+      "passed": true,
+      "reason": "Account has no valid company assignment.",
+      "originalAssignmentRestored": true
+    },
+    {
+      "name": "Successful Inspector recovery after Acme restoration",
+      "passed": true,
+      "id": "T104"
+    }
+  ],
+  "limits": {
+    "initialRead": {
+      "error": "backend_unavailable",
+      "durationMs": 5508,
+      "rootCauseProved": false
+    },
+    "readAfterReadinessCheckMs": 597,
+    "nullableCursorSchemaWarning": "Legal JSON Schema type array; less portable to some single-type dialects.",
+    "chatgptToolCallVerified": true,
+    "writeConfirmationVerifiedInChatgpt": false,
+    "finalHostedFootageCaptured": true,
+    "videoExported": false,
+    "chatgptRawToolJsonShown": false,
+    "chatgptFirstFrontendResponseNeededReload": true,
+    "chatgptFreshRecordedRequestSucceededDirectly": true
+  },
+  "screenshots": [
+    "/private/tmp/mcp-company-action-live.png",
+    "/private/tmp/mcp-hosted-maya-t104.png",
+    "/private/tmp/mcp-hosted-maya-isolation.png"
+  ],
+  "sourceRecordingLedger": "output/mcp-production-guide/data/hosted-assets.json",
+  "editMap": "output/mcp-production-guide/data/hosted-edit-map.json"
+}

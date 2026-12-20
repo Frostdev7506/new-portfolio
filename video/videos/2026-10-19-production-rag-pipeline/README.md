@@ -1,0 +1,31 @@
+# Day 8 — Production RAG pipeline
+
+19 October 2026; publishing update 20 October. Status: **Published and verified on YouTube, Instagram and LinkedIn; scoped cleanup complete**. The user supplied a production-pipeline script, requested their existing voice sample, Remotion and vector graphics, then requested “raaag” pronunciation, actual opening/ending meme B-roll and a Day 9 ending banner. On 20 October the user approved the edit and authorized all three public uploads, using three platform agents and tailored copy from the narration and companion blog PR.
+
+- [Brief and defaults](BRIEF.md)
+- [Export and platform publication](publication-2026-10-20/README.md)
+- [Blog links updated on all three platforms, 21 October](blog-links-2026-10-21/README.md)
+- [YouTube](https://www.youtube.com/shorts/sbBbtV1DqYQ) · [Instagram](https://www.instagram.com/jareenforthewin/reel/DesBHrrOUwJ/) · [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7518030843366404097/)
+- [Technical fact-check](fact-check-2026-10-19.md)
+- [Editable project and reproducible commands](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/README.md)
+- [Live Studio preview](http://localhost:3138/ProductionRAG)
+- [Final narration](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/public/audio/narration.wav)
+- [Meme and Day 9 proof](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/review/meme-and-day9-preview.png)
+
+85.140 seconds, 1080 × 1920, 60 fps. Latest edit, 20 October: the opening is entirely meme footage (Chloe, Math Lady and Leo), with Gemini’s logo at its spoken cue. Additional cutaways cover the better-model claim, missed exact codes, false positives and guessing; eight cuts total 18.73 seconds. The full motion pass uses the same warm-white runbook through every teaching step, replacing the rejected generic icon/box systems. The false-positive cut now contains an actual visible kick. Salt Bae: 78.92–81.74s. Separate Day 9 card: 81.74–85.14s; matching voiced “Follow for Day nine” at 82.17–83.38s. The body remains the user's exact 180-word script, with only the requested RAG pronunciation alias; 182 aligned caption tokens split the two em-dash boundaries. The protected 81.74-second body is sample-identical in the final narration.
+
+Passed lint, TypeScript, bundle, text/timing/cue checks, five audio decodes, seven integrated B-roll decodes and sampled actual composition frames. Actual phone-size artwork, both memes and the Day 9 card were visually reviewed. Final mix: −21.3 LUFS integrated / −3.6 dBFS true peak. Full subjective listening/watch-through and exact technical-term pronunciation remain user review; no such acceptance is claimed from ASR. Meme source/provenance is retained, with reuse/publication rights unverified.
+
+The previous [RAG vs agentic RAG demo/script/blog](../2026-10-19-rag-vs-agentic-rag-short/README.md) remains a separate draft; this supplied script is the current video production. Day 9's topic has not been selected.
+
+
+Latest visual proof: [meme revision](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/review/meme-revision-preview.png), [cut boundaries](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/review/meme-cut-boundaries.png), [edit decisions](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/review/meme-edit-review.md).
+
+Companion blog: [Production RAG Explained](https://neerajbutola.in/blog/production-rag-pipeline), developed in [PR #18](https://github.com/Frostdev7506/new-portfolio/pull/18). The public article was verified in Chrome on 21 October: it shows the latest 20 October clarity pass, a 24-minute reading time, nine editable diagrams and the correct Day 8 YouTube link. It follows one fictional support question through parent-child retrieval, hybrid search, step-by-step RRF calculations, permissions, reranking, evidence assembly and evaluation. GPT-6.1 Sol authored the initial draft; the parent expanded it with independent GPT-5.6 Sol technical, editorial and diagram reviews. Final local checks passed lint, 92 tests, the standard build and production editor/metadata checks. [Earlier revision evidence](blog-revision-2026-10-20/README.md).
+
+
+Full-video motion redesign: [review and decisions](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/review/motion-redesign/review.md), [current graphics overview](/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/review/motion-redesign/new-graphics-preview.png). Earlier overview images document superseded previews.
+
+Final full-motion verification: lint, TypeScript, bundle, canonical narration/cues and protected audio/timing hashes passed. Seven integrated footage assets decode and cover their cuts. The whole timeline (one sample per second) and dense transition windows produced 280 primary frames; 9 targeted merge recaptures verified corrected identities and retirement of traveling thumbnails. Two independent rendered-frame reviews informed the final fixes. The original voice/music mix and Day 9 timing are unchanged. Full subjective listening and a continuous every-frame watch-through are not claimed.
+
+After all three live posts were reopened and verified, the standing cleanup rule removed 784 delivery/build/review files totaling 531,782,115 logical bytes, including the uploaded MP4 and temporary outputs generated by cleanup validation. Actual free-disk change was not measured. The editable project, source media, original voice, cue data, fonts, music/licenses, selected cover and compact proof remain. Lint/typecheck, canonical/media verification, bundle and a representative frame passed; that frame matched byte for byte before/after staging. [Cleanup receipt](publication-2026-10-20/cleanup-receipt.json) and [exact manifest](publication-2026-10-20/cleanup-manifest.json). Removed raw review batches and MP4 paths in earlier records are historical.

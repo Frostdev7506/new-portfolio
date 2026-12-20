@@ -1,0 +1,49 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/blog",
+      "status": 200
+    },
+    {
+      "path": "/blog/production-rag-pipeline",
+      "status": 200
+    },
+    {
+      "path": "/api/hello",
+      "status": 200
+    },
+    {
+      "path": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "path": "/feed.xml",
+      "status": 200
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200
+    },
+    {
+      "path": "/llms-full.md",
+      "status": 200
+    },
+    {
+      "path": "/blog/production-rag-pipeline/index.md",
+      "status": 200
+    }
+  ],
+  "canonical": true,
+  "updatedDate": true,
+  "correctYoutubeButtonAndLink": true,
+  "offlineDiagramLabel": true,
+  "latestPseudocode": true,
+  "markdownVideoLink": true,
+  "tests": 92,
+  "lintExit": 0,
+  "buildExit": 0
+}

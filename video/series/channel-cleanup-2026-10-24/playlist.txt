@@ -1,0 +1,112 @@
+- banner:
+  - button "Guide" [pressed]:
+  - link "YouTube Home":
+    - /url: /
+  - generic: IN
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - search:
+    - combobox "Search" [expanded]
+    - button "Search":
+  - button "Search with your voice"
+  - tooltip "tooltip"
+  - button "Create":
+    - generic: Create
+  - button "Notifications"
+  - tooltip "tooltip"
+  - button "Account menu":
+    - img "Avatar image"
+- navigation
+- main:
+  - text: ••
+  - img "Play all"
+  - button "Play all":
+    - generic: Play all
+  - button "Edit Thumbnail"
+  - heading "AI Engineering Fundamentals | Start Here" [level=1]
+  - button "by Neeraj Butola":
+    - link "by Neeraj Butola":
+      - /url: /@NeerajSSinghButola
+  - generic: Playlist
+  - generic: •
+  - generic: Public
+  - generic: •
+  - generic: 9 videos
+  - generic: •
+  - generic: No views
+  - generic: "Start here for practical AI engineering fundamentals. Watch Day 1 to Day 9 in order: KV cache, prefill and decode, prompt caching, semantic caching, model routing, context engineering, prompt injection, production RAG, and RAG vs agentic RAG."
+  - button "Description. Start here for practical AI engineering fundamentals. Watch ...tap for more.":
+    - generic: ...more
+  - link "Play all":
+    - /url: /shorts/fdulpDUOA_E
+    - generic: Play all
+  - button "Add videos"
+  - button "Edit playlist"
+  - button "Share"
+  - button "More actions"
+  - button "Ordering":
+    - generic: Sort
+  - link:
+    - /url: /shorts/fdulpDUOA_E
+  - 'heading "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1" [level=3]':
+    - 'link "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+      - /url: /shorts/fdulpDUOA_E
+  - generic: 137 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/5rKn3R9MxU8
+  - 'heading "Prefill vs Decode: How LLM Inference Works | Day 2" [level=3]':
+    - 'link "Prefill vs Decode: How LLM Inference Works | Day 2"':
+      - /url: /shorts/5rKn3R9MxU8
+  - generic: 102 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/vNJjm7b1QDU
+  - 'heading "Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3" [level=3]':
+    - 'link "Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"':
+      - /url: /shorts/vNJjm7b1QDU
+  - generic: 95 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/o20J-96a9RY
+  - 'heading "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4" [level=3]':
+    - 'link "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"':
+      - /url: /shorts/o20J-96a9RY
+  - generic: 107 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/vXV51kD1LW0
+  - 'heading "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5" [level=3]':
+    - 'link "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"':
+      - /url: /shorts/vXV51kD1LW0
+  - generic: 98 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/UjbE681aoXY
+  - 'heading "Context Engineering Explained: What the AI Sees | Day 6" [level=3]':
+    - 'link "Context Engineering Explained: What the AI Sees | Day 6"':
+      - /url: /shorts/UjbE681aoXY
+  - generic: 168 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/RYmhrVb4BZg
+  - heading "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7" [level=3]:
+    - link "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7":
+      - /url: /shorts/RYmhrVb4BZg
+  - generic: 79 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/sbBbtV1DqYQ
+  - 'heading "Production RAG Pipeline: Stop AI Guessing | Day 8" [level=3]':
+    - 'link "Production RAG Pipeline: Stop AI Guessing | Day 8"':
+      - /url: /shorts/sbBbtV1DqYQ
+  - generic: 96 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/BLcwFprzpwE
+  - 'heading "RAG vs Agentic RAG: When to Use Each | Day 9" [level=3]':
+    - 'link "RAG vs Agentic RAG: When to Use Each | Day 9"':
+      - /url: /shorts/BLcwFprzpwE
+  - generic: 64 views
+  - button "More actions"
+  - generic "loading"

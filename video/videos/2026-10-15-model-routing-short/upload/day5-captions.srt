@@ -1,0 +1,215 @@
+1
+00:00:00,133 --> 00:00:02,067
+If your AI agent uses
+
+2
+00:00:02,067 --> 00:00:03,733
+its most expensive model
+
+3
+00:00:03,733 --> 00:00:04,800
+for every request,
+
+4
+00:00:04,800 --> 00:00:06,267
+you could be wasting money.
+
+5
+00:00:07,167 --> 00:00:09,900
+The fix? Model routing.
+
+6
+00:00:10,133 --> 00:00:12,000
+A cheaper model may be enough
+
+7
+00:00:12,000 --> 00:00:13,267
+for simple tasks
+
+8
+00:00:13,267 --> 00:00:14,800
+like fixing a typo.
+
+9
+00:00:14,967 --> 00:00:16,300
+Choose based on task
+
+10
+00:00:16,300 --> 00:00:18,200
+and tested model capability.
+
+11
+00:00:19,700 --> 00:00:21,167
+README typos could go
+
+12
+00:00:21,167 --> 00:00:22,733
+to a lightweight model,
+
+13
+00:00:23,233 --> 00:00:25,833
+and complex debugging task
+
+14
+00:00:25,833 --> 00:00:27,167
+can go to a model
+
+15
+00:00:27,167 --> 00:00:28,233
+which is evaluated
+
+16
+00:00:28,233 --> 00:00:29,167
+for that work.
+
+17
+00:00:29,967 --> 00:00:31,200
+There are two types
+
+18
+00:00:31,200 --> 00:00:32,433
+of model routing.
+
+19
+00:00:33,800 --> 00:00:36,000
+First, pre-call routing,
+
+20
+00:00:36,000 --> 00:00:38,467
+that is deciding before generating
+
+21
+00:00:38,467 --> 00:00:40,733
+using rules or a trained router.
+
+22
+00:00:41,733 --> 00:00:43,400
+Second, cascading,
+
+23
+00:00:43,767 --> 00:00:45,633
+trying a cheap model first,
+
+24
+00:00:45,633 --> 00:00:46,967
+checking its output,
+
+25
+00:00:46,967 --> 00:00:47,933
+and escalating
+
+26
+00:00:47,933 --> 00:00:49,467
+if that check fails.
+
+27
+00:00:49,600 --> 00:00:51,633
+So how do you validate
+
+28
+00:00:51,633 --> 00:00:53,100
+if your model routing
+
+29
+00:00:53,100 --> 00:00:54,167
+works properly?
+
+30
+00:00:55,333 --> 00:00:56,600
+Run an A/B test
+
+31
+00:00:56,600 --> 00:00:59,867
+on held-out production traffic.
+
+32
+00:01:00,067 --> 00:01:02,433
+Compare your router against baseline
+
+33
+00:01:02,433 --> 00:01:03,333
+of always using
+
+34
+00:01:03,333 --> 00:01:04,433
+the most expensive
+
+35
+00:01:04,433 --> 00:01:05,833
+and capable model.
+
+36
+00:01:07,300 --> 00:01:08,633
+Here you need to track
+
+37
+00:01:08,633 --> 00:01:10,133
+three metrics:
+
+38
+00:01:10,133 --> 00:01:11,200
+answer quality,
+
+39
+00:01:11,867 --> 00:01:13,933
+cost per successful task,
+
+40
+00:01:14,133 --> 00:01:16,067
+and end-to-end latency.
+
+41
+00:01:16,333 --> 00:01:18,433
+But be careful with cascading.
+
+42
+00:01:19,500 --> 00:01:21,600
+Validators can have edge cases
+
+43
+00:01:21,700 --> 00:01:22,800
+or misses,
+
+44
+00:01:23,133 --> 00:01:24,800
+resulting in extra model calls
+
+45
+00:01:24,800 --> 00:01:27,333
+which adds cost and latency.
+
+46
+00:01:28,033 --> 00:01:29,800
+You can combine both,
+
+47
+00:01:29,800 --> 00:01:31,500
+route to an initial model,
+
+48
+00:01:31,633 --> 00:01:32,500
+and then escalate
+
+49
+00:01:32,500 --> 00:01:33,633
+to a better model
+
+50
+00:01:33,633 --> 00:01:35,333
+when validation fails.
+
+51
+00:01:35,433 --> 00:01:36,833
+The goal of model routing
+
+52
+00:01:36,833 --> 00:01:37,833
+here is to meet
+
+53
+00:01:37,833 --> 00:01:40,367
+your quality and latency target
+
+54
+00:01:40,367 --> 00:01:43,667
+at lowest cost.

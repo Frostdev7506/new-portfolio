@@ -1,0 +1,141 @@
+{
+  "status": "published Public; SD and HD complete; old upload unlisted",
+  "preparedOn": "2026-10-17",
+  "title": "Context Engineering Explained: What the AI Sees | Day 6",
+  "titleCharacters": 55,
+  "description": "Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input.\n\nDay 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bigger context window does not guarantee a better answer.\n\nPrevious lesson: Day 5 — LLM Model Routing\nhttps://youtube.com/shorts/vXV51kD1LW0\nUse the related-video link in the Shorts player.\n\nFurther reading: Anthropic's context-engineering guide\nhttps://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents\n\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\nB-roll: “A person texting on a smartphone” — Mixkit 1711.\nhttps://mixkit.co/free-stock-video/a-person-texting-on-a-smartphone-1711/\n\nFind my work and profiles (clickable links are on my channel profile):\nPortfolio: https://neerajbutola.in\nGitHub: https://github.com/Frostdev7506\nLinkedIn: https://www.linkedin.com/in/neeraj-butola/\nInstagram: https://www.instagram.com/jareenforthewin/\n\nFollow for Day 7.\n\n#ContextEngineering #AIEngineering #LLM",
+  "descriptionCharacters": 1176,
+  "tags": [
+    "context engineering",
+    "context engineering explained",
+    "what is context engineering",
+    "context engineering ai",
+    "llm context",
+    "llm context management",
+    "llm context window",
+    "ai engineering",
+    "ai engineering interview",
+    "conversation memory",
+    "conversation summarization",
+    "llm tool calling",
+    "large language models"
+  ],
+  "tagCount": 13,
+  "tagsCommaSeparatedCharacters": 292,
+  "hashtags": [
+    "#ContextEngineering",
+    "#AIEngineering",
+    "#LLM"
+  ],
+  "language": "English",
+  "titleDescriptionLanguage": "English",
+  "category": "Education",
+  "madeForKids": false,
+  "audienceRationale": "Technical AI engineering explainer for developers and learners; not directed at children.",
+  "playlist": "AI Engineer Interview Preperation",
+  "relatedVideo": {
+    "id": "vXV51kD1LW0",
+    "url": "https://youtube.com/shorts/vXV51kD1LW0",
+    "title": "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+  },
+  "verifiedProfiles": {
+    "portfolio": "https://neerajbutola.in",
+    "github": "https://github.com/Frostdev7506",
+    "linkedin": "https://www.linkedin.com/in/neeraj-butola/",
+    "instagram": "https://www.instagram.com/jareenforthewin/"
+  },
+  "profileEvidence": "playbook/series/social-links-2026-10-15/verified-links.json",
+  "profileVerificationDate": "2026-10-15",
+  "alteredContent": {
+    "recommendedAnswer": "No",
+    "reason": "The narrator is the creator’s own locally cloned voice. YouTube explicitly lists cloning one’s own voice for narration or dubs among examples that do not require disclosure. The remaining visuals are non-realistic explanatory graphics and licensed stock footage, with licensed stock music.",
+    "source": "https://support.google.com/youtube/answer/14328491?hl=en",
+    "checkedOn": "2026-10-17",
+    "appliedInStudio": true
+  },
+  "contentEvidence": {
+    "script": "playbook/videos/2026-10-16-context-engineering-short/script-backend-v6.md",
+    "handoff": "playbook/videos/2026-10-16-context-engineering-short/video-handoff-v5.md",
+    "durationSeconds": 90.06666666666666,
+    "frames": 2702,
+    "fps": 30
+  },
+  "researchEvidence": [
+    "../upload/metadata-research.md",
+    "../upload/title-options.md",
+    "../upload/youtube-autocomplete-2026-10-17.json",
+    "../upload/google-trends-youtube-2026-10-17.txt",
+    "../upload/day5-analytics-overview-2026-10-17.txt",
+    "../upload/day5-analytics-reach-2026-10-17.txt",
+    "../upload/day5-analytics-engagement-2026-10-17.txt"
+  ],
+  "officialGuidanceCheckedOn": "2026-10-17",
+  "officialSources": [
+    {
+      "title": "Thumbnail & title tips",
+      "url": "https://support.google.com/youtube/answer/12340300?hl=en"
+    },
+    {
+      "title": "Video description tips",
+      "url": "https://support.google.com/youtube/answer/12948449?hl=en"
+    },
+    {
+      "title": "Add tags to YouTube videos",
+      "url": "https://support.google.com/youtube/answer/146402?hl=en"
+    },
+    {
+      "title": "Search & discovery tips — Shorts",
+      "url": "https://support.google.com/youtube/answer/11914225?co=YOUTUBE._YTVideoType%3Dshorts&hl=en"
+    },
+    {
+      "title": "Sharing links with your audiences",
+      "url": "https://support.google.com/youtube/answer/13748639?hl=en"
+    },
+    {
+      "title": "Disclosing use of GenAI content",
+      "url": "https://support.google.com/youtube/answer/14328491?hl=en"
+    },
+    {
+      "title": "FAQ about Google Trends data",
+      "url": "https://support.google.com/trends/answer/4365533?hl=en"
+    }
+  ],
+  "rationale": [
+    "Lead with the exact topic; what the AI sees matches the opening question and its immediate answer. Day 6 stays at the end.",
+    "Describe the fictional return example and context-window limitation without promising guaranteed correctness.",
+    "Keep 13 relevant tags, with no claimed ranking or distribution advantage.",
+    "Preserve all four previously verified personal URLs and propose Day 5 as the dedicated related video.",
+    "Credit the preserved Sleepy Cat music and the current Mixkit 1711 B-roll."
+  ],
+  "limits": [
+    "Google Trends indices are normalized relative interest, not search volume; this three-term comparison is not directly comparable with other charts.",
+    "Autocomplete supplies wording suggestions, not volume, competition or rank estimates.",
+    "Day 5 Studio data is a small, early sample; retention curves are unavailable and no metadata-caused growth is established.",
+    "No query-specific Ahrefs or Keyword Tool report, authenticated Google Ads report, vidIQ or Metricool estimate was obtained."
+  ],
+  "replacesVideoId": "uDV2LcIh6k8",
+  "titleAndDescription": "Preserved exactly from live prior upload",
+  "subtitle": {
+    "file": "day6-context-engineering-v5.en.srt",
+    "cueCount": 52,
+    "spokenWords": 224,
+    "studioStatus": "Uploaded with timing, saved as English by you, reopened and published in English subtitle editor."
+  },
+  "replacementPolicy": "New upload is required; after successful public publication, retain old video unlisted with a link/related video to the revision and remove old video from the series playlist.",
+  "publishedOn": "2026-10-17",
+  "videoId": "UjbE681aoXY",
+  "url": "https://youtube.com/shorts/UjbE681aoXY",
+  "visibility": "Public",
+  "publicationEvidence": [
+    "published-receipt.png",
+    "metadata-readback-public.json",
+    "studio-public.txt",
+    "studio-public-advanced.txt",
+    "subtitles-readback.txt",
+    "old-upload-after.json",
+    "public-grid.png",
+    "public-grid.txt",
+    "public-short.png"
+  ],
+  "thumbnailPublicGrid": "Verified visible headline and both diagram endpoints; secondary Day 6 mark cropped as in approved prior cover."
+}

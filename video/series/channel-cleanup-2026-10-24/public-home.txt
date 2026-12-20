@@ -1,0 +1,206 @@
+- banner:
+  - button "Guide" [pressed]
+  - link "YouTube Home":
+    - /url: /
+  - generic: IN
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - search:
+    - combobox "Search" [expanded]
+    - button "Search"
+  - button "Search with your voice"
+  - tooltip "tooltip"
+- navigation
+- main:
+  - button "Update channel banner":
+    - generic: Edit
+  - button "Update profile photo":
+  - heading "Neeraj Butola" [level=1]
+  - generic: "@NeerajSSinghButola"
+  - generic: •
+  - generic "27 subscribers"
+  - generic: •
+  - generic: 15 videos
+  - generic: Practical AI for developers. I’m Neeraj, a software engineer sharing clear explanations, hands-on demos, and lessons from building with AI.
+  - button "Description. Practical AI for developers. I’m Neeraj, a software engineer...tap for more.":
+    - generic: ...more
+  - link "neerajbutola.in/blog":
+    - /url: https://www.youtube.com/redirect?event=channel_header&redir_token=QUlxb01IYU9zeDhWVjdUSDdVVDNVZUU3eWdKenxBSTVJdTV0LXhWWnhWY2VvelRWUGVRUTc5Q0hXcThVb2RPbG5kX0NlR0FSOXplakM3TV9BZ1B3MUFjb0pXYWNiTU1sQmNCSUpUMFVuWXdjejJwZkJveWs0QXNuc29rc0d0b21y&q=https%3A%2F%2Fneerajbutola.in%2Fblog
+    - text: neerajbutola.in/blog
+  - button "and 3 more links"
+  - link "Customize channel":
+    - /url: https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/editing
+    - generic: Customize channel
+  - link "Manage videos":
+    - /url: https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/content
+    - generic: Manage videos
+  - link "Community":
+    - /url: /@NeerajSSinghButola/community
+    - generic: Community
+  - tablist:
+    - tablist:
+      - tab "Home" [selected]:
+        - generic: Home
+      - tab "Videos":
+        - generic: Videos
+      - tab "Shorts":
+        - generic: Shorts
+      - tab "Playlists":
+        - generic: Playlists
+      - tab "Posts":
+        - generic: Posts
+      - button "Search"
+  - heading "Shorts" [level=2]:
+    - generic: Shorts
+  - button "More actions"
+  - link:
+    - /url: /shorts/06ic5DURpl0
+  - heading "DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit" [level=3]:
+    - link "DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit":
+      - /url: /shorts/06ic5DURpl0
+  - generic: 223 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/BLcwFprzpwE
+  - 'heading "RAG vs Agentic RAG: When to Use Each | Day 9" [level=3]':
+    - 'link "RAG vs Agentic RAG: When to Use Each | Day 9"':
+      - /url: /shorts/BLcwFprzpwE
+  - generic: 64 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/sbBbtV1DqYQ
+  - 'heading "Production RAG Pipeline: Stop AI Guessing | Day 8" [level=3]':
+    - 'link "Production RAG Pipeline: Stop AI Guessing | Day 8"':
+      - /url: /shorts/sbBbtV1DqYQ
+  - generic: 96 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/RYmhrVb4BZg
+  - heading "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7" [level=3]:
+    - link "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7":
+      - /url: /shorts/RYmhrVb4BZg
+  - generic: 79 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/UjbE681aoXY
+  - 'heading "Context Engineering Explained: What the AI Sees | Day 6" [level=3]':
+    - 'link "Context Engineering Explained: What the AI Sees | Day 6"':
+      - /url: /shorts/UjbE681aoXY
+  - generic: 168 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/vXV51kD1LW0
+  - 'heading "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5" [level=3]':
+    - 'link "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"':
+      - /url: /shorts/vXV51kD1LW0
+  - generic: 98 views
+  - button "More actions"
+  - button "Next"
+  - heading "AI Engineering Fundamentals | Start Here" [level=2]:
+    - link "AI Engineering Fundamentals | Start Here":
+      - /url: /playlist?list=PLcsCHuvwFnXw
+      - generic: AI Engineering Fundamentals | Start Here
+  - generic: "Start here for practical AI engineering fundamentals. Watch Day 1 to Day 9 in order: KV cache, prefill and decode, prompt caching, semantic caching, model routing, context engineering, prompt injection, production RAG, and RAG vs agentic RAG."
+  - link:
+    - /url: /shorts/fdulpDUOA_E
+  - 'heading "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1" [level=3]':
+    - 'link "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+      - /url: /shorts/fdulpDUOA_E
+  - generic: 137 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/5rKn3R9MxU8
+  - 'heading "Prefill vs Decode: How LLM Inference Works | Day 2" [level=3]':
+    - 'link "Prefill vs Decode: How LLM Inference Works | Day 2"':
+      - /url: /shorts/5rKn3R9MxU8
+  - generic: 102 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/vNJjm7b1QDU
+  - 'heading "Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3" [level=3]':
+    - 'link "Prompt Caching Explained: Cut Repeated LLM Input Costs | Day 3"':
+      - /url: /shorts/vNJjm7b1QDU
+  - generic: 95 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/o20J-96a9RY
+  - 'heading "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4" [level=3]':
+    - 'link "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"':
+      - /url: /shorts/o20J-96a9RY
+  - generic: 107 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/vXV51kD1LW0
+  - 'heading "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5" [level=3]':
+    - 'link "LLM Model Routing: Stop Overpaying for Simple Tasks | Day 5"':
+      - /url: /shorts/vXV51kD1LW0
+  - generic: 98 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/UjbE681aoXY
+  - 'heading "Context Engineering Explained: What the AI Sees | Day 6" [level=3]':
+    - 'link "Context Engineering Explained: What the AI Sees | Day 6"':
+      - /url: /shorts/UjbE681aoXY
+  - generic: 168 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/RYmhrVb4BZg
+  - heading "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7" [level=3]:
+    - link "What Is Prompt Injection? Direct vs Indirect Attacks | Day 7":
+      - /url: /shorts/RYmhrVb4BZg
+  - generic: 79 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/sbBbtV1DqYQ
+  - 'heading "Production RAG Pipeline: Stop AI Guessing | Day 8" [level=3]':
+    - 'link "Production RAG Pipeline: Stop AI Guessing | Day 8"':
+      - /url: /shorts/sbBbtV1DqYQ
+  - generic: 96 views
+  - button "More actions"
+  - link:
+    - /url: /shorts/BLcwFprzpwE
+  - 'heading "RAG vs Agentic RAG: When to Use Each | Day 9" [level=3]':
+    - 'link "RAG vs Agentic RAG: When to Use Each | Day 9"':
+      - /url: /shorts/BLcwFprzpwE
+  - generic: 64 views
+  - button "More actions"
+  - button "Next"
+  - heading "Posts" [level=2]:
+    - link "Posts":
+      - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/posts
+      - generic: Posts
+  - link "Neeraj Butola • 10 days ago Like this post tooltip Dislike this post tooltip Share tooltip Comment tooltip":
+    - link:
+      - /url: /@NeerajSSinghButola
+    - link "Neeraj Butola":
+      - /url: /@NeerajSSinghButola
+    - generic: •
+    - link "10 days ago":
+      - /url: /post/Ugkx5yvUAroFv168z_vQVYb9TJkAqJ6NfEDc
+    - button "Like this post"
+    - tooltip "tooltip"
+    - button "Dislike this post"
+    - tooltip "tooltip"
+    - button "Share"
+    - tooltip "tooltip"
+    - link "Comment":
+      - /url: /post/Ugkx5yvUAroFv168z_vQVYb9TJkAqJ6NfEDc
+    - tooltip "tooltip"
+  - link "Neeraj Butola • 2 weeks ago Trying out video generation workflow End-to-end with Chatgpt Like this post tooltip Dislike this post tooltip Share tooltip Comment tooltip":
+    - link:
+      - /url: /@NeerajSSinghButola
+    - link "Neeraj Butola":
+      - /url: /@NeerajSSinghButola
+    - generic: •
+    - link "2 weeks ago":
+      - /url: /post/Ugkx5xiBNKPNlAaLmblRO_yooutzE0kUokv9
+    - generic: Trying out video generation workflow End-to-end with Chatgpt
+    - button "Like this post"
+    - tooltip "tooltip"
+    - button "Dislike this post"
+    - tooltip "tooltip"
+    - button "Share"
+    - tooltip "tooltip"
+    - link "Comment":
+      - /url: /post/Ugkx5xiBNKPNlAaLmblRO_yooutzE0kUokv9
+    - tooltip "tooltip"

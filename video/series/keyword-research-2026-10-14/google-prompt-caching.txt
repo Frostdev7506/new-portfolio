@@ -1,0 +1,345 @@
+URL: https://www.google.com/search?q=prompt+caching
+Observed: 2026-10-14
+
+- link "Skip to main content"
+- link "Accessibility help":
+  - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+- search:
+  - link "Go to Google Home":
+    - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQPHoECAYQBA
+  - combobox "Search": prompt caching prompt caching
+  - button "Clear":
+  - button "Search by voice":
+  - button "Search by image":
+- button "Share":
+- button "Google apps":
+- navigation:
+  - list:
+    - link "AI Mode":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYSIu8Q64jU5EwQ-803VaKbdipNP9IdSJPNW0dZW-vtpfaswOEsivmYdYATbl6Z44RwK8v_WUA6Pb_pL_p3dlL44p25neWv9Io4wX7Kzvc6Zyrap813ohlrEtpC5iZDMrO7eHiNkRgm6PBmtPez0UBxyBBjpSA&vsint=&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ2J8OegQIFhAD
+      - generic: AI Mode
+    - link "All" [disabled]:
+      - generic: All
+    - link "Images":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYSIu8Q64jU5EwQ-803VaKbdipNP9IdSJPNW0dZW-vtpfaswOEsivmYdYATbl6Z44RwK8v_WUA6Pb_pL_p3dlL44p25neWv9Io4wX7Kzvc6Zyrap813ohlrEtpC5iZDMrO7eHiNkRgm6PBmtPez0UBxyBBjpSA&q=prompt+caching&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQtKgLegQIGhAB
+      - generic: Images
+    - link "Shopping":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYSIu8Q64jU5EwQ-803VaKbdipNP9IdSJPNW0dZW-vtpfaswOEsivmYdYATbl6Z44RwK8v_WUA6Pb_pL_p3dlL44p25neWv9Io4wX7Kzvc6Zyrap813ohlrEtpC5iZDMrO7eHiNkRgm6PBmtPez0UBxyBBjpSA&q=prompt+caching&ved=1t:220175&ictx=111
+      - generic: Shopping
+    - link "Videos":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYSIu8Q64jU5EwQ-803VaKbdipNP9IdSJPNW0dZW-vtpfaswOEsivmYdYATbl6Z44RwK8v_WUA6Pb_pL_p3dlL44p25neWv9Io4wX7Kzvc6Zyrap813ohlrEtpC5iZDMrO7eHiNkRgm6PBmtPez0UBxyBBjpSA&q=prompt+caching&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQtKgLegQIHBAB
+      - generic: Videos
+    - link "Forums":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&udm=forums&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYSIu8Q64jU5EwQ-803VaKbdipNP9IdSJPNW0dZW-vtpfaswOEsivmYdYATbl6Z44RwK8v_WUA6Pb_pL_p3dlL44p25neWv9Io4wX7Kzvc6Zyrap813ohlrEtpC5iZDMrO7eHiNkRgm6PBmtPez0UBxyBBjpSA&q=prompt+caching&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQs6gLegQIGRAB
+      - generic: Forums
+    - link "News":
+      - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=prompt+caching&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832SMIiTl3t-JZ4hGJOxPbHYSIu8Q64jU5EwQ-803VaKbdipNP9IdSJPNW0dZW-vtpfaswOEsivmYdYATbl6Z44RwK8v_WUA6Pb_pL_p3dlL44p25neWv9Io4wX7Kzvc6Zyrap813ohlrEtpC5iZDMrO7eHiNkRgm6PBmtPez0UBxyBBjpSA&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ0pQJegQIGBAB
+      - generic: News
+    - button "More filters":
+      - generic "More filters":
+        - generic: More
+  - button "Tools":
+    - generic: Tools
+- heading "Search Results" [level=1]
+- heading "AI Overview" [level=2]
+- button "Listen":
+- 'button "Prompt Caching in LLM Systems. Table of Contents: - Caching ..."':
+  - 'img "Prompt Caching in LLM Systems. Table of Contents: - Caching ..."'
+- text: Prompt caching is
+- mark: a technique that stores and reuses the internal key-value (KV) states of an AI model's attention layers for unchanging prompt prefixes
+- text: ", saving you up to 90% on input token costs and significantly reducing time-to-first-token latency. Learn more via the"
+- link "OpenAI API Prompt Caching Guide":
+  - /url: https://developers.openai.com/api/docs/guides/prompt-caching
+- text: .
+- button "Related results":
+- heading "How It Works" [level=3]
+- list:
+  - strong: "Prefix Re-use:"
+  - text: Instead of re-processing a massive block of text from scratch on every request, the model checks if the beginning of your prompt matches a recently computed state.
+  - link:
+    - /url: https://www.digitalocean.com/community/tutorials/prompt-caching-explained
+  - button:
+    - generic: DigitalOcean
+  - strong: "Exact Matching:"
+  - text: Caching requires a strict, token-for-token prefix match (including system instructions, tools, and context). Even a single character or parameter change breaks the hit.
+  - link:
+    - /url: https://developers.openai.com/api/docs/guides/prompt-caching
+  - button:
+    - generic: OpenAI Developers
+    - generic: "+1"
+  - strong: "Time-to-Live (TTL):"
+  - text: Cached states are stored temporarily in memory (typically lasting from 5 minutes up to 24 hours depending on the provider and configuration) before expiring.
+  - link:
+    - /url: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+  - button:
+    - generic: Claude Platform
+    - generic: "+2"
+- heading [level=3]: Best Practices for Prompt Design
+- list:
+  - strong: "Static First, Dynamic Last:"
+  - text: Place unchanging elements (system prompts, large reference documents, tool definitions, few-shot examples) at the very beginning of the prompt.
+  - link:
+    - /url: https://www.youtube.com/watch?v=u57EnkQaUTY&t=1
+  - button:
+    - generic: YouTube
+    - generic: ·IBM Technology
+    - generic: "+1"
+  - strong: "Put Variable Data at the End:"
+  - text: Keep user-specific queries, live parameters, or dynamic conversation turns at the tail end of the prompt to maximize prefix hits.
+  - link:
+    - /url: https://redis.io/blog/what-is-prompt-caching/
+  - button:
+    - generic: Redis
+    - generic: "+1"
+  - strong: "Check Minimum Lengths:"
+  - text: Most providers require a minimum threshold of tokens (such as 1,024 tokens) before automatic or explicit caching kicks in.
+  - link:
+    - /url: https://developers.openai.com/api/docs/guides/prompt-caching
+  - button:
+    - generic: OpenAI Developers
+    - generic: "+1"
+- heading [level=3]: Provider Implementations
+- list:
+  - strong: "OpenAI:"
+  - text: Automatically applies prompt caching to qualifying long prompts and models like GPT-4o and o1-series, returning usage stats in
+  - code: cached_tokens
+  - text: .
+  - strong: "Anthropic (Claude):"
+  - text: Uses explicit cache breakpoints via
+  - code: cache_control
+  - text: fields to control where prefixes are stored.
+  - strong: "Amazon Bedrock & Groq:"
+  - text: Support a mix of implicit and explicit caching mechanisms to lower inference overhead across supported LLMs.
+  - link:
+    - /url: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html
+  - button:
+    - generic: Amazon AWS Documentation
+    - generic: "+4"
+- list:
+  - link "Prompt caching - Claude Platform Docs. Opens in new tab.":
+    - /url: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+  - generic: Claude Platform
+  - button "About this result":
+  - generic: Prompt caching - Claude Platform Docs
+  - generic: Prompt caching. Copy page.. Cache prompt prefixes with cache_control to cut costs and latency, using automatic caching or explicit...
+  - link "Prompt caching | OpenAI API. Opens in new tab.":
+    - /url: https://developers.openai.com/api/docs/guides/prompt-caching
+  - generic: OpenAI Developers
+  - button "About this result":
+  - generic: Prompt caching | OpenAI API
+  - generic: "Benefits: Compute-efficient avoidance of recalculating processed prefixes; cheaper input tokens with up to 95% discount; faster in..."
+  - link:
+    - /url: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html
+  - generic: Amazon AWS Documentation
+  - button:
+  - generic: Prompt caching for faster model inference - Amazon Bedrock
+  - generic: On this page. Types of prompt caching; Supported models, Regions, and explicit caching limits; Prompt caching for models from Anth...
+- button:
+  - generic: Show all
+- button "Show more AI Overview":
+  - generic: Show more
+- main:
+  - heading "Web results" [level=2]
+  - link "Prompt caching - Claude Platform Docs Claude Platform https://platform.claude.com › docs › build-with-claude":
+    - /url: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+    - heading "Prompt caching - Claude Platform Docs" [level=3]
+    - generic: Claude Platform
+    - generic: https://platform.claude.com › docs › build-with-claude
+  - button "About this result":
+  - emphasis: Prompt caching optimizes your API usage
+  - text: by allowing resuming from specific prefixes in your prompts. This significantly reduces processing time and costs for ...
+  - link "Prompt caching | OpenAI API OpenAI Developers https://developers.openai.com › api › docs › guides › pr...":
+    - /url: https://developers.openai.com/api/docs/guides/prompt-caching
+    - heading "Prompt caching | OpenAI API" [level=3]
+    - generic: OpenAI Developers
+    - generic: https://developers.openai.com › api › docs › guides › pr...
+  - button "About this result":
+  - emphasis: Prompt caching is enabled by default for supported OpenAI models
+  - text: . Use the Prompt Caching Dashboard to monitor cache read hit rates and use the Prompt Cache ...
+  - link "Read more":
+    - /url: https://developers.openai.com/api/docs/guides/prompt-caching#:~:text=Prompt%20caching%20is%20enabled%20by,misses%20and%20improve%20cache%20reuse.
+  - 'link "Prompt Caching: What It Is, What It Is Not Medium · Michael Hannecke 10+ likes · 8 months ago"':
+    - /url: https://medium.com/@michael.hannecke/prompt-caching-explained-what-it-is-what-it-isnt-and-when-to-use-it-9f5c6fce7bdb
+    - 'heading "Prompt Caching: What It Is, What It Is Not" [level=3]'
+    - generic: Medium · Michael Hannecke
+    - generic: 10+ likes · 8 months ago
+  - button "About this result":
+  - emphasis: Prompt caching
+  - text: stores the model's internal computation (KV tensors) for stable
+  - emphasis: prompt
+  - text: prefixes. It cuts costs by 50–90% and latency by up to 80 ...
+  - list:
+    - link "What Is Prompt Caching?":
+      - /url: https://medium.com/@michael.hannecke/prompt-caching-explained-what-it-is-what-it-isnt-and-when-to-use-it-9f5c6fce7bdb#f323
+      - generic: What Is Prompt Caching?
+    - link "Provider Comparison...":
+      - /url: https://medium.com/@michael.hannecke/prompt-caching-explained-what-it-is-what-it-isnt-and-when-to-use-it-9f5c6fce7bdb#457b
+      - generic: Provider Comparison...
+    - link "When NOT to Use Prompt...":
+      - /url: https://medium.com/@michael.hannecke/prompt-caching-explained-what-it-is-what-it-isnt-and-when-to-use-it-9f5c6fce7bdb#5cb6
+      - generic: When NOT to Use Prompt...
+  - link "What is Prompt Caching? IBM https://www.ibm.com › Home › Think › Topics":
+    - /url: https://www.ibm.com/think/topics/prompt-caching
+    - heading "What is Prompt Caching?" [level=3]
+    - generic: IBM
+    - generic: https://www.ibm.com › Home › Think › Topics
+  - button "About this result":
+  - text: Prompt caching is an
+  - emphasis: intelligent caching strategy that enhances the performance of AI-driven systems
+  - text: such as chatbots, coding assistants and RAG pipelines
+  - link "How prompt caching works - Paged Attention and ... sankalp's blog https://sankalp.bearblog.dev › how-prompt-caching-works":
+    - /url: https://sankalp.bearblog.dev/how-prompt-caching-works/
+    - heading "How prompt caching works - Paged Attention and ..." [level=3]
+    - generic: sankalp's blog
+    - generic: https://sankalp.bearblog.dev › how-prompt-caching-works
+  - button "About this result":
+  - generic: 30 Nov 2025 —
+  - text: Prompt caching is
+  - emphasis: when LLM providers reuse previously computed key-value tensors
+  - text: for identical prompt prefixes, skipping redundant computation.
+  - link "Read more":
+    - /url: https://sankalp.bearblog.dev/how-prompt-caching-works/#:~:text=Prompt%20caching%20is%20when%20LLM,prompt%20prefixes%2C%20skipping%20redundant%20computation.
+  - 'link "Prompt Caching breakdown: Cut token spend in 2026 Flexera https://www.flexera.com › Blog › AI"':
+    - /url: https://www.flexera.com/blog/ai/prompt-caching-breakdown/
+    - 'heading "Prompt Caching breakdown: Cut token spend in 2026" [level=3]'
+    - generic: Flexera
+    - generic: https://www.flexera.com › Blog › AI
+  - button "About this result":
+  - generic: 20 Jul 2026 —
+  - emphasis: Prompt caching
+  - text: takes that same key-value cache and ...
+  - link "Prompt Caching with Deep Agents LangChain https://www.langchain.com › blog › deep-agents-prom...":
+    - /url: https://www.langchain.com/blog/deep-agents-prompt-caching
+    - heading "Prompt Caching with Deep Agents" [level=3]
+    - generic: LangChain
+    - generic: https://www.langchain.com › blog › deep-agents-prom...
+  - button "About this result":
+  - emphasis: Deep Agents uses prompt caching
+  - text: to cut LLM token costs by up to 80% across every major model provider - no extra config required.
+  - heading "Videos" [level=2]
+  - button "About this result":
+  - 'link "Prompt Caching Explained: Stop Overpaying for AI Agents YouTube Hugging Face 10 Aug 2026"':
+    - /url: https://www.youtube.com/watch?v=SkM4k4SKvCM&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+    - 'heading "Prompt Caching Explained: Stop Overpaying for AI Agents YouTube Hugging Face 10 Aug 2026" [level=3]':
+      - generic: "Prompt Caching Explained: Stop Overpaying for AI Agents"
+      - text: YouTube
+      - generic: · Hugging Face
+      - generic: 10 Aug 2026
+  - text: YouTube
+  - generic: · Hugging Face
+  - button "About this result":
+  - 'button "Prompt Caching Explained: Stop Overpaying for AI Agents by Hugging Face on YouTube. Play on Google. 17:16"':
+    - generic: 17:16
+  - button "5 key moments in this video":
+    - generic: 5 key moments in this video
+  - link "What is Prompt Caching? YouTube KodeKloud 1 week ago":
+    - /url: https://www.youtube.com/shorts/0E8kDTW10HQ?xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+    - heading "What is Prompt Caching? YouTube KodeKloud 1 week ago" [level=3]:
+      - generic: What is Prompt Caching?
+      - text: YouTube
+      - generic: · KodeKloud
+      - generic: 1 week ago
+  - text: YouTube
+  - generic: · KodeKloud
+  - button "About this result":
+  - button "What is Prompt Caching? by KodeKloud on YouTube. Play on Google. 1:46":
+    - generic: 1:46
+  - button "Prompt caching stores the model's internal working state (KV cache) for 5 minutes by default, or 1 hour with Claude Code, to avoid re-reading full conversations.":
+    - generic: Prompt caching stores the model's internal working state (KV cache) for 5 minutes by default, or 1 hour with Claude Code, to avoid re-reading full conversations.
+  - link "What is Prompt Caching? Optimize LLM Latency with AI ... YouTube IBM Technology 7 Feb 2026":
+    - /url: https://www.youtube.com/watch?v=u57EnkQaUTY&xstg=CAMSEBUJ_b-oH-PhF0yjBgbwzzE%3D
+    - heading "What is Prompt Caching? Optimize LLM Latency with AI ... YouTube IBM Technology 7 Feb 2026" [level=3]:
+      - generic: What is Prompt Caching? Optimize LLM Latency with AI ...
+      - text: YouTube
+      - generic: · IBM Technology
+      - generic: 7 Feb 2026
+  - text: YouTube
+  - generic: · IBM Technology
+  - button "About this result":
+  - button "What is Prompt Caching? Optimize LLM Latency with AI ... by IBM Technology on YouTube. Play on Google. 9:06":
+    - generic: 9:06
+  - button "Prompt caching stores precomputed key-value pairs of the input prompt, saving LLMs from reprocessing it, reducing latency & cost.":
+    - generic: Prompt caching stores precomputed key-value pairs of the input prompt, saving LLMs from reprocessing it, reducing latency & cost.
+  - link "View all videos":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&udm=vids&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=prompt+caching&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8ccDKAJ6BAhEEAU
+    - separator
+    - generic: View all
+  - heading "Web results" [level=2]
+  - link "Prompt caching for faster model inference - Amazon Bedrock Amazon AWS Documentation https://docs.aws.amazon.com › latest › userguide › prom...":
+    - /url: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html
+    - heading "Prompt caching for faster model inference - Amazon Bedrock" [level=3]
+    - generic: Amazon AWS Documentation
+    - generic: https://docs.aws.amazon.com › latest › userguide › prom...
+  - button "About this result":
+  - emphasis: Prompt caching
+  - text: is an optional feature that you can use with supported models on Amazon Bedrock to reduce inference response latency and input token costs.
+  - link "Read more":
+    - /url: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html#:~:text=Prompt%20caching%20is%20an%20optional,latency%20and%20input%20token%20costs.
+  - list:
+    - link "Types of prompt caching":
+      - /url: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html#prompt-caching-overview
+      - generic: Types of prompt caching
+    - link "Supported models, Regions...":
+      - /url: https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html#prompt-caching-models
+      - generic: Supported models, Regions...
+  - heading "People also search for" [level=2]
+  - link "Prompt caching python":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+caching+python&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAgsEAE
+    - generic: Prompt caching python
+  - link "Prompt caching OpenAI":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+caching+OpenAI&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAgyEAE
+    - generic: Prompt caching OpenAI
+  - link "Prompt caching - Claude":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+caching+-+Claude&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAg3EAE
+    - generic: Prompt caching - Claude
+  - link "Prompt caching langchain":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+caching+langchain&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAg-EAE
+    - generic: Prompt caching langchain
+  - link "Prompt caching OpenRouter":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+caching+OpenRouter&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAg9EAE
+    - generic: Prompt caching OpenRouter
+  - link "Prompt Caching - vLLM":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+Caching+-+vLLM&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAg4EAE
+    - generic: Prompt Caching - vLLM
+  - link "Prompt caching Anthropic":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+caching+Anthropic&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAg0EAE
+    - generic: Prompt caching Anthropic
+  - link "Prompt caching codex":
+    - /url: /search?sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&q=Prompt+caching+codex&sa=X&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ1QJ6BAgxEAE
+    - generic: Prompt caching codex
+  - navigation:
+    - heading "Page navigation" [level=1]
+    - text: "1"
+    - link "Page 2":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=10&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAE
+      - text: "2"
+    - link "Page 3":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=20&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAG
+      - text: "3"
+    - link "Page 4":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=30&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAI
+      - text: "4"
+    - link "Page 5":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=40&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAK
+      - text: "5"
+    - link "Page 6":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=50&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAM
+      - text: "6"
+    - link "Page 7":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=60&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAO
+      - text: "7"
+    - link "Page 8":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=70&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAQ
+      - text: "8"
+    - link "Page 9":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=80&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAS
+      - text: "9"
+    - link "Page 10":
+      - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=90&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8tMDegQIKhAU
+      - text: "10"
+    - heading "Next" [level=2]:
+      - link "Next":
+        - /url: /search?q=prompt+caching&sca_esv=ec89609dbb59da0a&biw=1470&bih=779&sxsrf=APpeQnuRspkb2eU29Cp7ubRbacalgyuUAw:1791972504986&ei=mFTPaqHFO4CyhvcPsYiCoA4&start=10&sa=N&sstk=AS6-VmIMaiTwUEAcLt3_R39AQ-rMJ16fjkenFI7gAfJpNTWOCimS2c8pYCDJBhV0DYJSV174an5_zp6wSNQAHOQ_y00Fc16Y-cTgGg&ved=2ahUKEwih8ezkobmXAxUAmeEIHTGEAOQQ8NMDegQIKhAW
+        - generic: Next
+  - navigation
+- contentinfo:

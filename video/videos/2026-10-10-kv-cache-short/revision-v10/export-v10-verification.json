@@ -1,0 +1,77 @@
+{
+  "verifiedAt": "2026-10-11T11:22:12.970427+00:00",
+  "projectFile": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/out/ai-engineering-day-1-kv-caching-v10.mp4",
+  "bytes": 6719410,
+  "sha256": "12456e359a6af6e5b9c8b661ea79fdbd99a56b5d4077446abadc75f2193e05b1",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frames": 2778,
+  "videoDurationSeconds": 92.6,
+  "audioDurationSeconds": 92.608,
+  "videoCodec": "h264",
+  "pixelFormat": "yuvj420p",
+  "audioCodec": "aac",
+  "audioChannels": 2,
+  "audioSampleRate": "48000",
+  "loudness": {
+    "input_i": "-17.77",
+    "input_tp": "-4.74",
+    "input_lra": "4.60",
+    "input_thresh": "-28.45",
+    "output_i": "-16.10",
+    "output_tp": "-2.72",
+    "output_lra": "4.60",
+    "output_thresh": "-26.75",
+    "normalization_type": "dynamic",
+    "target_offset": "0.10"
+  },
+  "fullDecodePassed": true,
+  "audioMatchesApprovedMixAtZeroLag": [
+    {
+      "startSeconds": 0,
+      "endSeconds": 10,
+      "zeroLagWaveformCosine": 0.999978
+    },
+    {
+      "startSeconds": 15,
+      "endSeconds": 21,
+      "zeroLagWaveformCosine": 0.999979
+    },
+    {
+      "startSeconds": 35,
+      "endSeconds": 44,
+      "zeroLagWaveformCosine": 0.999981
+    },
+    {
+      "startSeconds": 56,
+      "endSeconds": 62,
+      "zeroLagWaveformCosine": 0.999986
+    },
+    {
+      "startSeconds": 82,
+      "endSeconds": 91,
+      "zeroLagWaveformCosine": 0.999984
+    }
+  ],
+  "sourceAudio": {
+    "voice": "public/audio/kv-cache-whistle-traffic-reduced-v4.wav",
+    "music": "public/audio/kv-cache-bgm-v9-ducked.wav",
+    "voiceSha256": "6d9ffd9ae1abc9aafdf91e93b502f1dcb49a66f436eff9b3e757bfd226b58e9c",
+    "musicSha256": "731c101944304511b72be9fe22c8a4205744cacfc3e23bc24378ef042acc2284",
+    "playbackRate": 1,
+    "combinedLufs": -17.7,
+    "combinedTruePeakDb": -1.8,
+    "voiceVerification": "audio/final-v4/verification.json",
+    "noiseBandVerification": "audio/final-v4/noise-band-verification.json",
+    "musicProvenance": "audio/music-v9/provenance.json"
+  },
+  "renderLog": "out/render-v10.log",
+  "visualContactSheet": "out/export-v10-contact-sheet.jpg",
+  "subjectiveAudioQualityCertified": false,
+  "downloadCopyVerified": true,
+  "downloadsFile": "/Users/neeraj/Downloads/ai-engineering-day-1-kv-caching-v10.mp4",
+  "contactSheetVisuallyReviewed": true
+}

@@ -1,0 +1,18 @@
+Standard RAG or agentic RAG? The practical difference is who decides the next retrieval step.
+
+A product manager asks Slack AI why a launch is blocked. It searches the messages they are allowed to access and returns a cited answer: checkout is still failing, so the launch is on hold. This is a standard RAG use case with a predictable retrieval path.
+
+An employee asks Dropbox Dash for tomorrow's all-hands notes. Dash resolves the date, finds the meeting, then follows its attachment to the notes. This illustrates model-planned, dependent retrieval.
+
+The production rule:
+
+• Use standard RAG when your application can define the retrieval path.
+• Use agentic RAG when the model needs to choose later lookups from earlier results.
+• Let the application validate tools, inputs and permissions before execution.
+• Cap calls, tokens and time. Measure accuracy, citations, latency and cost.
+
+Day 9 of my AI Engineering Interview Series.
+
+Which path does your current use case need?
+
+#RAG #AgenticRAG #AIEngineering #LLM

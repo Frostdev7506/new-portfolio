@@ -1,0 +1,13 @@
+# GoDaddy domain Short — revision 7
+
+45 seconds, 1080×1920, 30fps. User-recorded English voice-over exported from AudioMass in Chrome; original preserved as .media/audio/voice/voice_001.wav. No voice synthesis, pitch change or speed change.
+
+The picture follows the recording: start on the spoken ₹1 headline; the three calendars collect into one upfront receipt during that explanation. The approved ₹99 price-tag animation appears on “Instead”, followed by actual fixed-frame GoDaddy footage. No website zooms or pans. The existing ending graphic accompanies the spoken closing recap.
+
+Voice edit: trim 2.02s of recording lead-in. Trim the overbroad clause claiming a phone number must never have been registered with any GoDaddy account. The verified restriction concerns details shared with an account that has already redeemed this offer. Exact source ranges and scene cue mapping are in voice-sync-v7.json. The final take runs 44.183s, leaving a short music tail.
+
+Native HyperFrames audio controls provide gentle 2.2:1 compression, makeup gain and a -2.5dB peak limiter on the voice. Music uses the same licensed Digital Clouds track by Alejandro Magaña. The native voiceover carve follows this actual take, with a volume fade at each end. No speculative tonal EQ, aggressive denoising, or hard gating.
+
+Keep .in/.co.in, one-year term, GOINDIA, ₹99 before tax and eligible-new-customer conditions accurate. End at checkout; no payment-success claim. No personal branding, subtitles, KYC, DNS, hosting, Netlify or SEO content.
+
+Original v6 preserved in index-v6.html.bak. Earlier composition files and exports remain. build-v7.py reconstructs the cut; then run the skill audio carve command, since generated carve envelopes are derived rather than hand-authored. HyperFrames pin upgraded from 0.8.144 to 0.8.145, verified by a passing browser check. Usage reporting remained unavailable (invalid_usage_response). Telemetry remains disabled.

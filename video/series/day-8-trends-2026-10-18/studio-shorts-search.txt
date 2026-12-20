@@ -1,0 +1,245 @@
+Browser tab: 643167689, Title: "Channel analytics - YouTube Studio", URL: "https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default".
+0 AXWebArea Channel analytics - YouTube Studio, URL: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default
+	1 container html-body
+		2 container
+			3 text Channel analytics
+			4 container main-container
+				5 container
+					6 button Collapse menu
+					7 link Description: YouTube Studio dashboard, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ, ID: home-button
+					8 button Skip navigation
+						9 text Skip navigation
+					105 container search-layer
+						106 text field (settable) query-input
+					12 button Help
+					13 button Notifications
+					14 button Ask Studio
+						15 text Ask Studio
+					16 button Create
+						17 text Create
+					18 container Account
+						19 pop up button Description: Account, ID: avatar-btn
+				20 container
+					21 container left-nav
+						22 container
+							23 image Neeraj Butola
+							24 container entity-label-container
+								25 text Your channel
+								26 text Neeraj Butola
+						27 menu main-menu
+							328 text • 
+							29 Dashboard, ID: menu-item-0
+								30 container menu-paper-icon-item-0
+									31 text Dashboard
+							329 text • 
+							33 Content, ID: menu-item-1
+								34 container menu-paper-icon-item-1
+									35 text Content
+							330 text • 
+							37 Analytics, ID: menu-item-2
+								38 container menu-paper-icon-item-2
+									39 text Analytics
+							331 text • 
+							41 Community, ID: menu-item-3
+								42 container menu-paper-icon-item-3
+									43 text Community
+							332 text • 
+							45 Languages, ID: menu-item-4
+								46 container menu-paper-icon-item-4
+									47 text Languages
+							333 text • 
+							49 Content detection, ID: menu-item-5
+								50 container menu-paper-icon-item-5
+									51 text Content detection
+							334 text • 
+							53 Earn, ID: menu-item-6
+								54 container menu-paper-icon-item-6
+									55 text Earn
+							335 text • 
+							57 Customization, ID: menu-item-7
+								58 container menu-paper-icon-item-7
+									59 text Customization
+							336 text • 
+							61 Audio library, ID: menu-item-8
+								62 container menu-paper-icon-item-8
+									63 text Audio library
+						64 content list
+							65 button Settings, ID: settings-item
+								66 text Settings
+							67 button Send feedback, ID: send-feedback-item
+								68 text Send feedback
+					69 container main
+						116 container page-title-container
+							117 heading Channel analytics, Value: 1
+								118 text Channel analytics
+							119 link Description: Advanced mode, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+						83 container background
+							84 container
+								85 button How did viewers find my content?
+									86 text How did viewers find my content?
+								87 button How many new viewers did I reach?
+									88 text How many new viewers did I reach?
+								89 button Summarize my latest video performance
+									90 text Summarize my latest video performance
+								91 container Open overflow menu to dismiss suggestions
+									92 button Open overflow menu to dismiss suggestions
+								93 tab group
+									94 container tabsContent
+										95 tab (selectable, settable, boolean) Overview, ID: overview, Value: 0
+Overview
+										96 tab (selected, settable, boolean) Content, ID: content, Value: 1
+Content
+										97 tab (selectable, settable, boolean) Audience, ID: build_audience, Value: 0
+Audience
+										98 tab (selectable, settable, boolean) Trends, ID: research, Value: 0
+Trends
+								121 container yta-time-picker
+									122 button Sep 19 – Oct 16, 2026 Last 28 days
+										123 button Sep 19 – Oct 16, 2026 Last 28 days
+											124 text Sep 19 – Oct 16, 2026
+											125 text Last 28 days
+								104 container content
+									337 radio button All, Value: 0, ID: analysis-chip-All
+										338 text All
+									339 radio button Videos, Value: 0, ID: analysis-chip-Videos
+										340 text Videos
+									341 radio button Shorts, Value: 1, ID: analysis-chip-Shorts
+										342 text Shorts
+									343 radio button Posts, Value: 0, ID: analysis-chip-Posts
+										344 text Posts
+									345 radio button Playlists, Value: 0, ID: analysis-chip-Playlists
+										346 text Playlists
+									347 container
+										348 text Views
+										349 list key-metric-blocks
+											350 (selected) Value: Views 756 Total views for the selected date range, region and other filters., ID: EXTERNAL_VIEWS-tab
+												351 container
+													352 container container
+														353 text Views
+														354 text 756
+														355 text Total views for the selected date range, region and other filters.
+											356 Value: Engaged views 324 How many times viewers stay to watch past the initial seconds., ID: ENGAGED_VIEWS-tab
+												357 container container
+													358 text Engaged views
+													359 text 324
+													360 text How many times viewers stay to watch past the initial seconds.
+											361 ID: RATINGS_LIKES-tab, Value: Likes 10 The change in total likes found by subtracting "likes removed" from "likes added" for the selected date range, region and other filters. Prior to September 1, 2012, "likes removed" were not subtracted.
+												362 container container
+													363 text Likes
+													364 text 10
+													365 text The change in total likes found by subtracting "likes removed" from "likes added" for the selected date range, region and other filters. Prior to September 1, 2012, "likes removed" were not subtracted.
+											366 ID: SUBSCRIBERS_NET_CHANGE-tab, Value: Subscribers +9 The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.
+												367 container
+													368 container container
+														369 text Subscribers
+														370 text +9
+														371 text The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.
+										484 text Views
+										373 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=4_weeks&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=ENGAGED_VIEWS&t_metrics=RATINGS_LIKES&t_metrics=SHARINGS&t_metrics=SUBSCRIBERS_NET_CHANGE&v_metrics=EXTERNAL_VIEWS&v_metrics=ENGAGED_VIEWS&v_metrics=RATINGS_LIKES&v_metrics=SHARINGS&v_metrics=SUBSCRIBERS_NET_CHANGE&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+									374 container
+										375 container container
+											376 container title-container
+												377 heading How viewers find your Shorts, Value: 2, ID: title
+													378 text How viewers find your Shorts
+											379 text Views · Last 28 days
+										380 radio button Overall, Value: 0, ID: chip-0
+											381 text Overall
+										382 radio button External, Value: 0, ID: chip-1
+											383 text External
+										384 radio button YouTube search, Value: 1, ID: chip-2
+											477 container Description: YouTube search, ID: chip-text
+												478 text YouTube search
+										386 radio button Suggested videos, Value: 0, ID: chip-3
+											387 text Suggested videos
+										388 radio button Playlists, Value: 0, ID: chip-4
+											389 text Playlists
+										390 container
+											479 text Proportion of your total traffic:
+											480 text 49.9%
+											391 container table-row-0
+												392 container godaddy website review
+													393 text godaddy website review
+												394 container 1.3%
+													395 text 1.3%
+											396 container table-row-1
+												397 container godaddy promo code
+													398 text godaddy promo code
+												399 container 1.1%
+													400 text 1.1%
+											401 container table-row-2
+												402 container kv cache
+													403 text kv cache
+												404 container 0.8%
+													405 text 0.8%
+											406 container table-row-3
+												407 container what is llm and how it works
+													408 text what is llm and how it works
+												409 container 0.8%
+													410 text 0.8%
+											411 container table-row-4
+												412 container caching
+													413 text caching
+												414 container 0.5%
+													415 text 0.5%
+											421 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_SEARCH&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+									196 container right-section
+										422 container
+											423 container container
+												424 container title-container
+													425 heading How viewers engaged, Value: 2, ID: title
+														426 text How viewers engaged
+												427 text Last 28 days
+											428 container
+												429 container 44.1%, ID: legend-value
+													430 text 44.1%
+												431 container 55.9%, ID: legend-value
+													432 text 55.9%
+											433 container
+												434 text Stayed to watch
+												435 text Swiped away
+											436 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=SHORTS_FEED_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+										437 container
+											438 container container
+												439 container title-container
+													440 heading Top Shorts, Value: 2, ID: title
+														441 text Top Shorts
+												442 text Views · Last 28 days
+											443 container table-row-0
+												444 container GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)
+													445 link Description: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India), Value: studio.youtube.com/video/U6Hxz7cQIY4/analytics/tab-overview/period-default
+												446 container 298
+													447 text 298
+											448 container table-row-1
+												449 container KV Cache Explained: How LLMs Avoid Repeated Work | Day 1
+													450 link Description: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1, Value: studio.youtube.com/video/fdulpDUOA_E/analytics/tab-overview/period-default
+												451 container 134
+													452 text 134
+											453 container table-row-2
+												454 container Semantic Caching Explained: Fewer LLM Calls | Day 4
+													455 link Description: Semantic Caching Explained: Fewer LLM Calls | Day 4, Value: studio.youtube.com/video/o20J-96a9RY/analytics/tab-overview/period-default
+												456 container 101
+													457 text 101
+											458 container table-row-3
+												459 container Prompt Caching Explained: Same Context, Fresh Answers | Day 3
+													460 link Description: Prompt Caching Explained: Same Context, Fresh Answers | Day 3, Value: studio.youtube.com/video/vNJjm7b1QDU/analytics/tab-overview/period-default
+												461 container 90
+													462 text 90
+											463 container table-row-4
+												464 container LLM Model Routing: When to Use a Cheaper Model | Day 5
+													465 link Description: LLM Model Routing: When to Use a Cheaper Model | Day 5, Value: studio.youtube.com/video/vXV51kD1LW0/analytics/tab-overview/period-default
+												466 container 75
+													467 text 75
+											468 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+										469 container
+											470 container container
+												471 container title-container
+													472 heading Top Remixed, Value: 2, ID: title
+														473 text Top Remixed
+												474 text Your content used to create Shorts · Last 28 days
+											475 text Nothing to show for these dates
+											476 link Description: See more, ID: see-more-link, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-content/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&ur_dimensions=CREATOR_CONTENT_TYPE&ur_values=%27SHORTS%27&ur_inclusive_starts=&ur_exclusive_ends=&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=SHORTS_REMIX_VIEWS&granularity=DAY&t_metrics=SHORTS_REMIX_VIEWS&t_metrics=SHORTS_REMIX_COUNT&dimension=VIDEO&o_column=SHORTS_REMIX_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+		481 container YouTube search terms, ID: goog_545092076
+			482 container tooltip
+				483 text YouTube search terms
+
+The focused UI element is 477 container Description: YouTube search, ID: chip-text

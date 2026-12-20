@@ -1,0 +1,19 @@
+{
+  "verifiedAt": "2026-10-15T01:29:19.296748+00:00",
+  "videos": [
+    "fdulpDUOA_E",
+    "5rKn3R9MxU8",
+    "vNJjm7b1QDU",
+    "o20J-96a9RY"
+  ],
+  "checks": [
+    "All4 descriptions saved and reloaded",
+    "All4 verified profile URLs occur exactly once in each final description",
+    "Titles unchanged; exact unrelated text preserved",
+    "Save disabled and Public present in all4 final Studio captures",
+    "SQLite verifier passed:140 findings,10 keywords,47 evidence files",
+    "All132 prior findings and10 prior keywords hash-identical",
+    "README links resolve"
+  ],
+  "limit": "Shorts description URLs are non-clickable; existing channel-profile links provide clickable destinations."
+}

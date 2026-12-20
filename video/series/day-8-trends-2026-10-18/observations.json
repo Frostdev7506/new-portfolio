@@ -1,0 +1,97 @@
+{
+  "checkedAt": "2026-10-18T08:01:20.155416+00:00",
+  "observations": [
+    {
+      "region": "Worldwide",
+      "displayedWindow": "Past 90 days",
+      "property": "YouTube Search",
+      "category": "All categories",
+      "queryType": "Search terms",
+      "averageIndices": {
+        "model context protocol": 23,
+        "agentic RAG": 12,
+        "llm evaluation": 4,
+        "AI guardrails": 5,
+        "structured outputs": 1
+      },
+      "firstChartLabel": "Jul 18",
+      "lastChartLabel": "Oct 18",
+      "includesIncompleteCurrentPeriod": true,
+      "tableCapture": "worldwide-90d-tables.json",
+      "pageCapture": "worldwide-90d-youtube.txt"
+    },
+    {
+      "region": "India",
+      "displayedWindow": "Past 90 days",
+      "property": "YouTube Search",
+      "category": "All categories",
+      "queryType": "Search terms",
+      "averageIndices": {
+        "model context protocol": 1,
+        "agentic RAG": 8,
+        "llm evaluation": 2,
+        "AI guardrails": 3,
+        "structured outputs": 1
+      },
+      "firstChartLabel": "Jul 18",
+      "lastChartLabel": "Oct 18",
+      "includesIncompleteCurrentPeriod": true,
+      "tableCapture": "india-90d-tables.json",
+      "pageCapture": "india-90d-youtube.txt"
+    },
+    {
+      "region": "Worldwide",
+      "displayedWindow": "Past 12 months",
+      "property": "YouTube Search",
+      "category": "All categories",
+      "queryType": "Search terms",
+      "averageIndices": {
+        "model context protocol": 26,
+        "agentic RAG": 22,
+        "llm evaluation": 8,
+        "AI guardrails": 6,
+        "structured outputs": 1
+      },
+      "firstChartLabel": "Oct 12, 2025",
+      "lastChartLabel": "Oct 18, 2026",
+      "includesIncompleteCurrentPeriod": true,
+      "tableCapture": "worldwide-12m-tables.json",
+      "pageCapture": "worldwide-12m-youtube.txt"
+    },
+    {
+      "region": "India",
+      "displayedWindow": "Past 12 months",
+      "property": "YouTube Search",
+      "category": "All categories",
+      "queryType": "Search terms",
+      "averageIndices": {
+        "model context protocol": 10,
+        "agentic RAG": 50,
+        "llm evaluation": 12,
+        "AI guardrails": 3,
+        "structured outputs": 0
+      },
+      "firstChartLabel": "Oct 12, 2025",
+      "lastChartLabel": "Oct 18, 2026",
+      "includesIncompleteCurrentPeriod": true,
+      "tableCapture": "india-12m-tables.json",
+      "pageCapture": "india-12m-youtube.txt"
+    }
+  ],
+  "channelGeography": {
+    "window": "Sep 19\u2013Oct 16, 2026, Last 28 days",
+    "metric": "Views",
+    "scope": "Whole channel; not an AI-series-only audience segment",
+    "IndiaPercent": 71.3,
+    "UnitedStatesPercent": 2.4,
+    "evidence": "studio-audience.txt"
+  },
+  "limits": [
+    "Each Google Trends comparison normalizes independently; compare ranks within a column, not raw index changes across columns.",
+    "Averages are not monthly search volumes, growth rates or predicted views.",
+    "Narrow terms and sparse daily data; zero can mean insufficient data or statistical noise.",
+    "Current October 18 period is incomplete.",
+    "Studio exposed topic searches and watched-video suggestions but no audience-interest rating or Shorts content-gap metric for inspected topics.",
+    "Recommendations belong in README and are editorial judgments."
+  ]
+}

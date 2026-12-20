@@ -1,0 +1,253 @@
+{
+  "title": "AI Engineering Interview Series — Day 1: KV caching",
+  "episode": 1,
+  "date": "2026-10-10",
+  "status": "remotion_sample_preview_ready_full_episode_proposed",
+  "tool_requested": "Remotion",
+  "confirmed": {
+    "topic": "KV cache",
+    "narrator": "user",
+    "language": "English",
+    "series_intro": "Identify AI Engineering Interview Series, Day 1, and KV caching.",
+    "tone": "Direct, intuitive, plain English; avoid bookish definitions.",
+    "motion_method": "Preserve the latest GoDaddy video’s physical object choreography and causal transformations. That reference used HyperFrames + GSAP; the current implementation trial uses Remotion.",
+    "background": "Dark, for a developer audience; exact colors are not confirmed.",
+    "text_treatment": "Short diagram labels only; no synchronized subtitle overlay.",
+    "audio_bed": "Very quiet instrumental music with subtle sound cues.",
+    "implementation_framework": "Remotion, explicitly requested for setup and trial."
+  },
+  "proposal": {
+    "approved": false,
+    "concept": "One evolving stage: the illustrative sentence The sky is blue. produces numeric K/V packets that persist, are accessed, append, form a memory stack and resolve into the takeaway.",
+    "audience": "developers learning AI fundamentals",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 55,
+    "palette": {
+      "charcoal": "#15171C",
+      "warm_white": "#F2F0E9",
+      "orange": "#F08B50"
+    },
+    "motion": "Continuous object transformations and meaningful read pauses within one evolving sentence/cache stage. Cue rows are actions, not separate full-screen slides. No cards entering then sitting through narration; no unrelated shader effects.",
+    "music_and_sound": "Confirmed very quiet instrumental music and subtle sound cues; exact track, licensing and mix pending.",
+    "approximate_duration_range_seconds": [
+      50,
+      55
+    ],
+    "palette_status": "Recommended exact colors for the confirmed dark treatment; color-pair contrast calculated, not an exported-video audit.",
+    "fonts": [
+      "Archivo Black",
+      "Inter"
+    ],
+    "font_status": "Recommended pairing inherited from the GoDaddy source; not separately user-confirmed.",
+    "palette_contrast": {
+      "method": "WCAG sRGB relative luminance ratio",
+      "warm_white_on_charcoal": 15.72,
+      "orange_on_charcoal": 7.27,
+      "charcoal_on_orange": 7.27,
+      "scope": "Color-pair calculations only; no exported-video audit exists."
+    }
+  },
+  "timing": {
+    "basis": "provisional estimates, not measured speech cues",
+    "recording_received": false,
+    "recording_path": null,
+    "recording_sha256": null,
+    "measured_audio_duration_seconds": null,
+    "final_video_duration_seconds": null,
+    "word_count_method": "whitespace-separated words",
+    "narration_word_count": 92,
+    "final_sync_verified": false,
+    "next_step": "Review the proposal, receive the user's natural English recording, measure sentence boundaries, and retime visuals to the audio."
+  },
+  "source": {
+    "title": "Hugging Face: Caching",
+    "url": "https://huggingface.co/docs/transformers/main/cache_explanation",
+    "checked_on": "2026-10-10"
+  },
+  "illustration_limits": [
+    "Simplified causal transformer with a growing full-attention KV cache.",
+    "Blocks symbolize per-layer key/value data; they are not actual tensor shapes or one global cache.",
+    "Do not show queries or completed answers as cached.",
+    "Earlier context is still used; cache reuse does not remove all computation.",
+    "Token tiles are illustrative, not verified tokenizer output.",
+    "No measured speedup or memory figures; bounded cache strategies are outside this example.",
+    "Distinguish current token blue, whose K/V pair is appended, from a possible next predicted token .; a displayed prediction has not yet been processed into the cache."
+  ],
+  "scenes": [
+    {
+      "id": "series_intro",
+      "proposed_start_seconds": 0,
+      "proposed_end_seconds": 5,
+      "narration": "AI engineering interview series. Day one: KV caching.",
+      "word_count": 8,
+      "visual": "Short kinetic series intro: type and Day 1 move into place, then the KV object carries into the evolving stage."
+    },
+    {
+      "id": "token_example",
+      "proposed_start_seconds": 5,
+      "proposed_end_seconds": 13,
+      "narration": "An AI writes a reply in small pieces called tokens. Take “The sky is blue.”",
+      "word_count": 15,
+      "visual": "Build the sentence spatially from moving token objects; reposition those same objects for computation. Blue is current; keep a separate next-prediction position."
+    },
+    {
+      "id": "earlier_context",
+      "proposed_start_seconds": 13,
+      "proposed_end_seconds": 18,
+      "narration": "Each new token needs information from the earlier ones.",
+      "word_count": 9,
+      "visual": "SVG connections draw from The / sky / is toward the current step as the objects arrange into a working line."
+    },
+    {
+      "id": "store",
+      "proposed_start_seconds": 18,
+      "proposed_end_seconds": 26,
+      "narration": "So the model saves numbers it has already calculated. These are called keys and values.",
+      "word_count": 15,
+      "visual": "Computed numeric K/V packets emerge beneath corresponding earlier-token positions and gather into the cache; source tokens remain visible. Packets are calculated numbers, not saved text."
+    },
+    {
+      "id": "reuse_append",
+      "proposed_start_seconds": 26,
+      "proposed_end_seconds": 35,
+      "narration": "At the next step, it reuses those numbers and adds the new token’s keys and values.",
+      "word_count": 16,
+      "visual": "Animate access through persistent earlier packets, then append blue’s new K/V pair. Resolve the line to . as a separate possible next prediction, not yet cached."
+    },
+    {
+      "id": "reuse_context",
+      "proposed_start_seconds": 35,
+      "proposed_end_seconds": 43,
+      "narration": "It still uses the earlier text. It just avoids doing the same calculations again.",
+      "word_count": 14,
+      "visual": "A repeated access path traverses existing packets while their positions persist; use only the short label Reuse as the same objects continue the explanation."
+    },
+    {
+      "id": "tradeoff",
+      "proposed_start_seconds": 43,
+      "proposed_end_seconds": 48,
+      "narration": "The tradeoff? Keeping that cache uses memory.",
+      "word_count": 7,
+      "visual": "Re-form retained numeric packets into a growing storage stack that visibly occupies space; preserve token associations and use no invented memory values."
+    },
+    {
+      "id": "recap",
+      "proposed_start_seconds": 48,
+      "proposed_end_seconds": 53,
+      "narration": "That’s KV caching: less repeated work, more memory.",
+      "word_count": 8,
+      "visual": "Resolve the same access path and packet stack into Less repeated work / More memory; the takeaway emerges from objects already present."
+    },
+    {
+      "id": "closing_hold",
+      "proposed_start_seconds": 53,
+      "proposed_end_seconds": 55,
+      "narration": "",
+      "word_count": 0,
+      "visual": "Let the resolved objects settle and hold the final takeaway."
+    }
+  ],
+  "narration_notes": {
+    "pronunciation": "K V = kay vee",
+    "read_aloud": "Read only narration.txt; do not read stage labels or time ranges."
+  },
+  "motion_reference": {
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short",
+    "entrypoint": "index.html",
+    "active_compositions": [
+      "compositions/one-rupee-catch-v7.html",
+      "compositions/price-tag-intro-v7.html",
+      "compositions/price-tag-outro-v7.html"
+    ],
+    "method": "Local CSS/SVG/font objects animated through paused registered GSAP timelines, precisely timed to recorded voice.",
+    "verified_mechanisms": [
+      "Opener: advert tilts and shrinks up, three calendar leaves fan with 0.085s stagger, converge into a receipt, receive a SKIP stamp, then the group sweeps away.",
+      "Price intro: tag drops 290px, swing settles through -19, 8, -5, 2.2, -2 degrees; masked price reveal, SVG strokeDashoffset drawing, small back.out(1.05) calendar settle.",
+      "Outro: tag settles once, calendar and cart enter from opposite sides, SVG lines trace; no perpetual decorative bounce."
+    ],
+    "adaptation": "Adapt the strongest causal transformation mechanisms into one evolving sentence/cache stage; do not force price-number reels into the topic.",
+    "source_structure_limit": "The reference film has distinct compositions and cuts; it is not one continuous shot.",
+    "registry_use": "Active source scenes directly adapt registry-inspired techniques; they do not mount complete registry template scenes.",
+    "historical_palette": [
+      "#F6F0E6",
+      "#24211D",
+      "#BB3E13"
+    ],
+    "palette_adaptation": "Same animation method, different dark palette requested for this episode."
+  },
+  "superseded_visual_direction": {
+    "artifact": "static inline wireframe",
+    "reason": "User rejected it as PowerPoint-like and requested the previous video’s motion graphics method.",
+    "status": "superseded, not a production reference"
+  },
+  "next_visual_review": {
+    "artifact": "14-second silent Remotion Studio motion study",
+    "status": "preview_ready",
+    "purpose": "Review real motion on the dark sentence/packet stage before full production timed to the user’s recording.",
+    "audio_scope": "This preliminary study is silent. The final Short retains the user’s English voice, very quiet instrumental music and subtle sound cues.",
+    "preview_url": "http://localhost:3110/KVCacheMotion"
+  },
+  "framework_history": [
+    {
+      "framework": "HyperFrames by HeyGen",
+      "status": "initial request; remains the framework of the GoDaddy visual reference"
+    },
+    {
+      "framework": "Remotion",
+      "url": "https://www.remotion.dev/",
+      "status": "current implementation framework; user explicitly requested setup and trial"
+    }
+  ],
+  "implementation": {
+    "framework": "Remotion",
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion",
+    "setup_status": "complete",
+    "render_verified": false,
+    "render_path": null,
+    "reference_adaptation": "Reproduce the reference’s physical object choreography using Remotion; the source’s GSAP runtime is historical rather than required for this trial.",
+    "preview_status": "ready",
+    "preview_url": "http://localhost:3110/KVCacheMotion",
+    "project_readme": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/README.md",
+    "versions": {
+      "remotion": "4.0.534",
+      "@remotion/cli": "4.0.534",
+      "@remotion/fonts": "4.0.534",
+      "react": "19.2.3"
+    },
+    "render_kind": "MP4 export",
+    "sample": {
+      "composition": "KVCacheMotion",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_frames": 420,
+      "duration_seconds": 14,
+      "audio": "silent",
+      "scope": "Compressed motion study; not the full approximately 50–55-second Short or a voice-over target."
+    },
+    "verification": {
+      "npm_run_lint": "passed; ESLint and TypeScript",
+      "npm_run_build": "passed",
+      "studio_playback": "observed at 30 fps",
+      "inspected_frames": [
+        0,
+        180,
+        255
+      ],
+      "diagnostic_stills": [
+        {
+          "frame": 255,
+          "path": "out/reuse.png"
+        },
+        {
+          "frame": 390,
+          "path": "out/closing.png",
+          "review": "closing visually clear"
+        }
+      ],
+      "technical_review": "no blockers found",
+      "scope": "Sample source, Studio playback and diagnostic stills only; no MP4 or final audio/video synchronization verified.",
+      "record_path": "verification.json"
+    }
+  }
+}

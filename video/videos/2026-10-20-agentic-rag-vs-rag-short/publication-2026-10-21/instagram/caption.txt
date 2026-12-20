@@ -1,0 +1,14 @@
+RAG vs Agentic RAG: who decides the next lookup?
+
+Standard RAG follows retrieval steps your application defines. Agentic RAG lets the model request what to search next. The application validates tools, inputs and permissions before executing.
+
+The Slack example shows permission-aware search and a cited answer. The Dropbox Dash example follows a model-authored date → meeting → attachment plan. The workplace screens and sample data are illustrative.
+
+Use standard RAG when the path is predictable. Use agentic RAG when the model needs to choose later lookups from earlier results.
+
+Day 9 of the AI Engineering Interview Series.
+Save this for your next RAG design review. Follow for Day 10.
+
+Music: Sleepy Cat — Alejandro Magaña (A. M.), Mixkit.
+
+#RAG #AgenticRAG #AIEngineering #LLM

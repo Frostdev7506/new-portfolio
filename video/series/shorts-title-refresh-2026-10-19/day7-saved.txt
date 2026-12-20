@@ -1,0 +1,137 @@
+- generic: Video details
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7"'
+  - generic: 1:07
+  - generic: Your video
+  - generic: What Is Prompt Injection? Direct vs Indirect Attacks | Day 7
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips and Shorts":
+      - generic: Clips and Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video details" [level=1]
+  - button "Undo changes" [disabled]:
+    - generic: Undo changes
+  - button "Save" [disabled]:
+    - generic: Save
+  - button "Options":
+  - generic "Video sync state dialog"
+  - text: Title (required)
+  - generic "A catchy title can help you hook viewers. When you create video titles, it’s a good idea to include keywords your audience is likely to use when looking for videos like yours. Learn more":
+  - textbox "Add a title that describes your video (type @ to mention a channel)"
+  - text: Suggested hashtags
+  - text: Description
+  - generic "Writing descriptions with keywords can help viewers find your videos more easily through search. You can give an overview of your video and place keywords in the beginning of the description. Learn more":
+  - textbox "Tell viewers about your video (type @ to mention a channel)"
+  - generic: Thumbnail
+  - text: Set a thumbnail that stands out and draws viewers' attention.
+  - link "Learn more about thumbnails":
+    - /url: https://support.google.com/youtube/answer/72431?hl=en
+    - text: Learn more
+  - button "Uploaded thumbnail":
+  - button "Options":
+  - button "Get suggestions":
+    - generic: Get suggestions
+  - generic: Playlists
+  - text: Add your video to one or more playlists to organize your content for viewers.
+  - link "Learn more about playlists":
+    - /url: https://support.google.com/youtube/answer/57792
+    - text: Learn more
+  - generic "Add to playlist":
+    - button "Select playlists":
+      - button "AI Engineer Interview Preperation":
+        - generic: AI Engineer Interview Preperation
+  - generic: Audience
+  - text: This video is set to not made for kids
+  - generic: Set by you
+  - text: Regardless of your location, you're legally required to comply with the Children's Online Privacy Protection Act (COPPA) and/or other laws. You're required to tell us whether your videos are made for kids.
+  - link "What's content made for kids?":
+    - /url: https://support.google.com/youtube/answer/9528076?hl=en
+  - text: Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos.
+  - link "Learn more about video's audience settings":
+    - /url: https://support.google.com/youtube/answer/9527654?hl=en
+    - text: Learn more
+  - radiogroup:
+    - radio "Yes, it's made for kids . Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos. Learn more":
+      - text: Yes, it's made for kids
+      - generic: .
+      - text: Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos.
+      - link "Learn more":
+        - /url: https://support.google.com/youtube/answer/9527654?hl=en
+    - radio "No, it's not made for kids" [checked]:
+      - generic: No, it's not made for kids
+  - button "Age restriction":
+    - heading "Age restriction" [level=3]
+  - generic "Show advanced settings":
+    - button "Show advanced settings":
+      - generic: Show more
+  - generic: Paid promotion, collaboration, and more
+  - status
+  - region "Video player":
+    - button "Play":
+    - button "Mute":
+    - slider "volume"
+    - generic: 0:00 / 1:07
+    - button "Full screen":
+  - generic: Video link
+  - link "https://youtube.com/shorts/RYmhrVb4BZg":
+    - /url: https://youtube.com/shorts/RYmhrVb4BZg
+  - button "Copy video link":
+  - generic: Filename
+  - generic: day7-prompt-injection-final.mp4
+  - generic: Video quality
+  - img "Standard Definition complete":
+  - img "High Definition complete":
+  - generic: Notices
+  - generic: —
+  - generic: Visibility
+  - generic: Public
+  - button "Edit video visibility status":
+  - 'button "Related video Guide your audience to a piece of your content related to this video. Context Engineering Explained: What the AI Sees | Day 6"':
+    - 'button "Related video Guide your audience to a piece of your content related to this video. Context Engineering Explained: What the AI Sees | Day 6"':
+      - generic: Related video
+      - generic "Guide your audience to a piece of your content related to this video.":
+      - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+      - button:
+  - button "Subtitles":
+    - button "Subtitles":
+      - button "Subtitles":
+        - generic: Subtitles
+  - button "Files":
+    - button "Files":
+      - generic: Files

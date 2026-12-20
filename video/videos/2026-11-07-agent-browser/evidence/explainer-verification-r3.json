@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-07",
+  "revision": "explainer-r3",
+  "article": "blog/posts/agent-browser-explained.md",
+  "sha256": "03934930ae89ed9f9b6267a2589dcccabf030afb29a65afc24510a7217203b18",
+  "title": "agent-browser Explained: Let Your AI Use a Browser",
+  "word_count": 1381,
+  "headings": 10,
+  "draft": true,
+  "editorial_changes": [
+    "Single agent-browser teaching path using one contact form.",
+    "Removed comparison matrix, benchmark section and runtime detours.",
+    "Playwright context is one 84-word section, 89 percent into the article."
+  ],
+  "checks": {
+    "parser": "passed; required metadata and existing cover verified",
+    "lint": "passed",
+    "build": "passed",
+    "preview": "Observed revised title, Draft status, 7-minute estimate and worked-example headings in the local reader preview using CUA.",
+    "tests": "Existing automated suite was not rerun for this editorial-only revision."
+  },
+  "http_checks": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/prefill-vs-decode-explained",
+      "status": 200
+    },
+    {
+      "route": "/api/hello",
+      "status": 200
+    },
+    {
+      "route": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    },
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200
+    }
+  ],
+  "limits": [
+    "Form example remains illustrative; no product benchmark was run.",
+    "Existing notebook cover remains temporary."
+  ]
+}

@@ -1,0 +1,237 @@
+Browser tab: 643167464, Title: "Video details - YouTube Studio", URL: "https://studio.youtube.com/video/RYmhrVb4BZg/edit".
+1 AXWebArea Video details - YouTube Studio, URL: studio.youtube.com/video/RYmhrVb4BZg/edit
+	2 container html-body
+		3 container
+			4 text Video details
+			5 container main-container
+				6 container
+					7 button Collapse menu
+					8 link Description: YouTube Studio dashboard, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ, ID: home-button
+					9 button Skip navigation
+						10 text Skip navigation
+					11 container search-layer
+						12 text field (settable) query-input
+					13 button Help
+					14 button Notifications
+					15 button Ask Studio
+						16 text Ask Studio
+					17 button Create
+						18 text Create
+					19 container Account
+						20 pop up button Description: Account, ID: avatar-btn
+				21 container
+					22 container left-nav
+						23 link Description: Channel content, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos, ID: back-button
+						24 container
+							25 image Description: Video thumbnail: Prompt Injection Explained: Direct vs Indirect Attacks | Day 7, ID: img-with-fallback
+							26 text 1:07
+							27 container entity-label-container
+								28 text Your video
+								29 text Prompt Injection Explained: Direct vs Indirect Attacks | Day 7
+						30 menu main-menu
+							31 text • 
+							32 Details, ID: menu-item-0
+								33 container menu-paper-icon-item-0
+									34 text Details
+							35 text • 
+							36 Analytics, ID: menu-item-1
+								37 container menu-paper-icon-item-1
+									38 text Analytics
+							39 text • 
+							40 Editor, ID: menu-item-2
+								41 container menu-paper-icon-item-2
+									42 text Editor
+							43 text • 
+							44 Comments, ID: menu-item-3
+								45 container menu-paper-icon-item-3
+									46 text Comments
+							47 text • 
+							48 Languages, ID: menu-item-4
+								49 container menu-paper-icon-item-4
+									50 text Languages
+							51 text • 
+							52 Claims, ID: menu-item-5
+								53 container menu-paper-icon-item-5
+									54 text Claims
+							55 text • 
+							56 Clips and Shorts, ID: menu-item-6
+								57 container menu-paper-icon-item-6
+									58 text Clips and Shorts
+						59 content list
+							60 button Settings, ID: settings-item
+								61 text Settings
+							62 button Send feedback, ID: send-feedback-item
+								63 text Send feedback
+					64 container main
+						65 container edit
+							66 container
+								67 heading Video details, Value: 1
+									68 text Video details
+								69 button (disabled) Undo changes
+									70 text Undo changes
+								71 button (disabled) Save
+									72 text Save
+								73 container video-overflow-menu
+									74 button Description: Options, ID: overflow-menu-button
+									75 container Description: Video sync state dialog, ID: dialog
+							76 container video-metadata-editor
+								77 container basics
+									78 container container
+										79 container outer
+											80 container label
+												81 text Title (required)
+												82 container ID: help-icon, Description: A catchy title can help you hook viewers. When you create video titles, it’s a good idea to include keywords your audience is likely to use when looking for videos like yours. Learn more 
+											83 container container-content
+												84 text entry area (settable) Description: Add a title that describes your video (type @ to mention a channel), Value: Prompt Injection Explained: Direct vs Indirect Attacks | Day 7, ID: textbox
+													85 text Prompt Injection Explained: Direct vs Indirect Attacks | Day 7
+									86 container container
+										87 container outer
+											88 container label
+												89 text Description
+												90 container ID: help-icon, Description: Writing descriptions with keywords can help viewers find your videos more easily through search. You can give an overview of your video and place keywords in the beginning of the description. Learn more 
+											91 container container-content
+												92 text entry area (settable) Description: Tell viewers about your video (type @ to mention a channel), ID: textbox, Value: Prompt injection happens when untrusted text tries to override an AI application's real instructions.
+
+Day 7 of the AI Engineering Interview Series explains direct and indirect prompt injection using a poisoned PDF. The model may request an action, but application code must enforce permission gates. A second model can miss attacks, human approval still matters for sensitive actions, and valid JSON does not make untrusted instructions safe. Test that blocked actions stay blocked.
+
+Previous lesson: Day 6 — Context Engineering
+https://youtube.com/shorts/UjbE681aoXY
+
+Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+B-roll: “Working on a Macbook Pro” — Mixkit 41183.
+https://mixkit.co/free-stock-video/working-on-a-macbook-pro-41183/
+
+Find my work and profiles:
+Portfolio: https://neerajbutola.in
+LinkedIn: https://www.linkedin.com/in/neeraj-butola/
+
+Follow for Day 8.
+
+#PromptInjection #AIEngineering #LLMSecurity
+													93 text Prompt injection happens when untrusted text tries to override an AI application's real instructions.
+
+Day 7 of the AI Engineering Interview Series explains direct and indirect prompt injection using a poisoned PDF. The model may request an action, but application code must enforce permission gates. A second model can miss attacks, human approval still matters for sensitive actions, and valid JSON does not make untrusted instructions safe. Test that blocked actions stay blocked.
+
+Previous lesson: Day 6 — Context Engineering
+https://youtube.com/shorts/UjbE681aoXY
+
+Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+B-roll: “Working on a Macbook Pro” — Mixkit 41183.
+https://mixkit.co/free-stock-video/working-on-a-macbook-pro-41183/
+
+Find my work and profiles:
+Portfolio: https://neerajbutola.in
+LinkedIn: https://www.linkedin.com/in/neeraj-butola/
+
+Follow for Day 8.
+
+
+													94 text #PromptInjection
+													95 text #AIEngineering
+													96 text #LLMSecurity
+									97 text Thumbnail
+									98 container
+										99 text Set a thumbnail that stands out and draws viewers' attention. 
+										100 link Description: Learn more about thumbnails, Value: support.google.com/youtube/answer/72431?hl=en
+									101 container
+										102 button Description: Uploaded thumbnail, ID: preview-button
+										103 button Options
+									104 button Get suggestions
+										105 text Get suggestions
+									106 text Playlists
+									107 container
+										108 text Add your video to one or more playlists to organize your content for viewers. 
+										109 link Description: Learn more about playlists, Value: support.google.com/youtube/answer/57792
+									110 container Add to playlist
+										111 button Select playlists
+											112 button AI Engineer Interview Preperation
+												113 text AI Engineer Interview Preperation
+									114 container audience
+										115 text Audience
+										116 container
+											117 text This video is set to not made for kids 
+											118 text Set by you
+										119 container
+											120 text Regardless of your location, you're legally required to comply with the Children's Online Privacy Protection Act (COPPA) and/or other laws. You're required to tell us whether your videos are made for kids. 
+											121 link Description: What's content made for kids?, Value: support.google.com/youtube/answer/9528076?hl=en
+										122 container
+											123 link Description: Learn more about video's audience settings, Value: support.google.com/youtube/answer/9527654?hl=en
+										124 radio button Value: 0, Yes, it's made for kids . Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos. Learn more
+											125 container radioLabel
+												126 text Yes, it's made for kids .
+												127 container
+													128 text Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos. 
+													129 link Description: Learn more, Value: support.google.com/youtube/answer/9527654?hl=en
+										130 radio button No, it's not made for kids, Value: 1
+											131 text No, it's not made for kids
+										132 button Age restriction
+											133 heading Age restriction, Value: 3, ID: age-restriction-label
+												134 text Age restriction
+								135 container Description: Show advanced settings, ID: toggle-button
+									136 button Show advanced settings
+										137 text Show more
+								138 text Paid promotion, collaboration, and more
+								139 container
+									140 container Description: Video player, ID: video-container
+										141 container toolbar
+											142 container button-bar
+												143 button Description: Play, ID: play-button
+												144 container
+													145 button Description: Mute, ID: volume-icon-button
+													146 slider Description: volume, Value: 100, ID: volume-slider
+												147 text 0:00 / 1:07
+												148 button Description: Full screen, ID: fullscreen-icon-button
+								149 container
+									150 text Video link
+									151 link Description: https://youtube.com/shorts/RYmhrVb4BZg, Value: youtube.com/shorts/RYmhrVb4BZg, ID: video-link
+									152 button Copy video link
+									153 text Filename
+									154 text day7-prompt-injection-final.mp4
+									155 text Video quality
+									156 container video-resolutions
+										157 image Description: Standard Definition complete, ID: badge-sd
+										158 image Description: High Definition complete, ID: badge-hd
+								159 text Notices
+								160 text —
+								161 container container
+									162 text Visibility
+									163 container icon-and-type
+										164 text Scheduled
+									165 button Description: Edit video visibility status, ID: select-button
+								166 button Related video Guide your audience to a piece of your content related to this video. Context Engineering Explained: What the AI Sees | Day 6
+									167 button Related video Guide your audience to a piece of your content related to this video. Context Engineering Explained: What the AI Sees | Day 6
+										168 text Related video
+										169 container Description: Guide your audience to a piece of your content related to this video., ID: help-icon
+										170 text Context Engineering Explained: What the AI Sees | Day 6
+										171 button right-icon
+								172 button Subtitles, ID: subtitles-editor-link
+									173 button Subtitles
+										174 button Subtitles
+											175 text Subtitles
+								176 button Files
+									177 button Files
+										178 text Files
+		179 container Description: Select video privacy, ID: dialog
+			180 container first-container
+				181 text Save or publish
+				182 button Description: Click to expand, ID: first-container-expand-button
+			183 container second-container
+				184 text Schedule
+				185 container publish-from-private-non-sponsor
+					186 text Schedule as public
+					187 container publish-from-private-non-sponsor-selector
+						188 button Oct 18, 2026
+							189 button Oct 18, 2026
+								190 text Oct 18, 2026
+						191 container time-of-day-container
+							192 container container
+								193 text field (settable) 2:00 PM
+						194 button Time zone
+							195 text Time zone
+						196 container Description: Default set to local time zone (GMT+0530) , ID: icon
+						197 container publishing-text
+							198 text Video is  private  before publishing
+			199 button (disabled) Done
+				200 text Done
+
+The focused UI element is 179 container Description: Select video privacy, ID: dialog

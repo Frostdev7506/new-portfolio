@@ -1,0 +1,27 @@
+import { AbsoluteFill, Html5Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { Stage } from "./Stage";
+import { IntroMotion } from "./IntroMotion";
+import { EmailNarration } from "./EmailNarration";
+import { InferenceTradeoff } from "./InferenceTradeoff";
+import { EMAIL_START_SECONDS } from "./timing";
+import { narrationCues } from "./narration";
+
+export const KVCacheMotion = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ background: "#15171C" }}>
+      <Html5Audio src={staticFile("audio/kv-cache-whistle-traffic-reduced-v4.wav")} volume={1} playbackRate={1} name="Your voice · whistle and traffic reduced" />
+      <Html5Audio src={staticFile("audio/kv-cache-bgm-v9-ducked.wav")} volume={1} playbackRate={1} name="Royalty-free BGM · Arulo · ducked" />
+      <Sequence durationInFrames={Math.round(EMAIL_START_SECONDS * fps)} name="Series + KV cache opening" premountFor={fps}>
+        <IntroMotion />
+      </Sequence>
+      <Sequence from={Math.round(EMAIL_START_SECONDS * fps)} durationInFrames={Math.round(narrationCues.benefit * fps) - Math.round(EMAIL_START_SECONDS * fps)} name="Prompt → repeat → cache → use → append" premountFor={fps}>
+        <Stage showHeader={false}><EmailNarration seconds={frame / fps} /></Stage>
+      </Sequence>
+      <Sequence from={Math.round(narrationCues.benefit * fps)} name="Faster inference → memory grows" premountFor={fps}>
+        <Stage showHeader={false}><InferenceTradeoff seconds={frame / fps} /></Stage>
+      </Sequence>
+    </AbsoluteFill>
+  );
+};

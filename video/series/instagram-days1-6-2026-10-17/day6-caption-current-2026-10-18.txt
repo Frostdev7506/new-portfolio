@@ -1,0 +1,17 @@
+You type one sentence into ChatGPT or Claude. Is that all the AI sees?
+
+The app can add instructions, earlier messages, relevant facts and tools. Context engineering is deciding what the model receives at each step.
+
+A customer asks: “Can I return it?”
+
+The app identifies the order. The model can request a lookup; your backend checks ownership and fetches the order and policy. The app includes those results in the next model request.
+
+Now the assistant can connect the unopened headphones, delivery 10 days ago and the applicable 30-day policy. For predictable workflows, the backend can fetch those facts before the first call.
+
+Day 6 of the AI Engineering Interview Series.
+Save this example for explaining the tool loop. Follow for Day 7.
+
+Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+B-roll: “A person texting on a smartphone” — Mixkit 1711.
+
+#ContextEngineering #LLMTools #AIEngineering #LLM

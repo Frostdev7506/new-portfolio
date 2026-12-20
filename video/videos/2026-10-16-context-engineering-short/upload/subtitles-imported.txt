@@ -1,0 +1,363 @@
+- generic: All changes saved.
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos/short?filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D
+    - generic: Channel content
+  - 'img "Video thumbnail: LLM Model Routing: When to Use a Cheaper Model | Day 5"'
+  - generic: 1:47
+  - generic: Your video
+  - generic: "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips and Shorts":
+      - generic: Clips and Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video analytics" [level=1]
+  - link "Advanced mode":
+    - /url: /video/vXV51kD1LW0/analytics/tab-interest_viewers/period-default/explore?entity_type=VIDEO&entity_id=vXV51kD1LW0&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - button "Advanced mode":
+      - generic: Advanced mode
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Reach":
+      - generic: Reach
+    - tab "Engagement" [selected]:
+      - generic: Engagement
+    - tab "Audience":
+      - generic: Audience
+  - button "Oct 15, 2026 — Now Since published":
+    - button "Oct 15, 2026 — Now Since published":
+      - generic: Oct 15, 2026 — Now
+      - generic: Since published
+  - generic: Engaged views
+  - listbox:
+    - option "Engaged views 31 How many times viewers stay to watch past the initial seconds." [selected]:
+      - generic: Engaged views
+      - generic: "31"
+      - generic: How many times viewers stay to watch past the initial seconds.
+    - option "Unique viewers Estimated number of people that watched your content within the selected date range. 1 day of data still processing Please press L to learn more. 23 Estimated number of people that watched your content within the selected date range.":
+      - generic: Unique viewers
+      - generic "Estimated number of people that watched your content within the selected date range. 1 day of data still processing Please press L to learn more.":
+      - generic: "23"
+      - generic: Estimated number of people that watched your content within the selected date range.
+    - option "Watch time (hours) 0.2 Total watch time since the video was published.":
+      - generic: Watch time (hours)
+      - generic: "0.2"
+      - generic: Total watch time since the video was published.
+    - option "Average view duration 0:25 Average amount of time viewers spent watching this video.":
+      - generic: Average view duration
+      - generic: 0:25
+      - generic: Average amount of time viewers spent watching this video.
+  - generic: Engaged views
+  - link "See more":
+    - /url: /video/vXV51kD1LW0/analytics/tab-interest_viewers/period-default/explore?entity_type=VIDEO&entity_id=vXV51kD1LW0&time_period=since_publish&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=ENGAGED_VIEWS&granularity=DAY&t_metrics=ENGAGED_VIEWS&t_metrics=EXTERNAL_VIEWS&t_metrics=ESTIMATED_UNIQUE_VIEWERS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=AVERAGE_WATCH_TIME&t_metrics=LIKES_PER_LIKES_PLUS_DISLIKES_PERCENT&t_metrics=SHARINGS&v_metrics=ENGAGED_VIEWS&v_metrics=EXTERNAL_VIEWS&v_metrics=ESTIMATED_UNIQUE_VIEWERS&v_metrics=EXTERNAL_WATCH_TIME&v_metrics=AVERAGE_WATCH_TIME&v_metrics=LIKES_PER_LIKES_PLUS_DISLIKES_PERCENT&v_metrics=SHARINGS&dimension=VIDEO&o_column=ENGAGED_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Hype" [level=2]
+  - generic: First 7 days
+  - generic: "0"
+  - generic: Hype points
+  - generic: "0"
+  - generic: Hypes
+  - link "See more":
+    - /url: /video/vXV51kD1LW0/analytics/tab-interest_viewers/period-default/explore?entity_type=VIDEO&entity_id=vXV51kD1LW0&time_period=since_publish&explore_type=TABLE_AND_CHART&metric=HYPE_POINTS&granularity=DAY&t_metrics=HYPE_POINTS&t_metrics=HYPES&dimension=VIDEO&o_column=HYPE_POINTS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Audience retention" [level=2]
+  - generic: Since uploaded (lifetime)
+  - generic: Not enough information to display audience retention data.
+  - heading "How viewers engaged" [level=2]
+  - generic: Since published
+  - table:
+    - rowgroup:
+      - row
+      - rowgroup:
+        - row "44.9% 55.1%":
+          - cell "44.9%"
+          - cell "55.1%"
+        - row "Stayed to watch Swiped away":
+          - generic: Stayed to watch
+          - generic: Swiped away
+  - link "See more":
+    - /url: /video/vXV51kD1LW0/analytics/tab-interest_viewers/period-default/explore?entity_type=VIDEO&entity_id=vXV51kD1LW0&time_period=since_publish&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=SHORTS_FEED_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "End screen element click rate" [level=2]
+  - generic: Since uploaded (lifetime)
+  - table:
+    - rowgroup:
+      - 'row "LLM Model Routing: When to Use a Cheaper Model | Day 5 0.0%"':
+        - cell
+        - 'cell "LLM Model Routing: When to Use a Cheaper Model | Day 5"':
+          - generic: "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+        - cell
+        - cell "0.0%":
+          - generic: 0.0%
+      - row "Channel average 0.0%":
+        - cell
+        - cell "Channel average":
+          - generic: Channel average
+        - cell
+        - cell "0.0%":
+          - generic: 0.0%
+  - link "See more":
+    - /url: /video/vXV51kD1LW0/analytics/tab-interest_viewers/period-default/explore?entity_type=VIDEO&entity_id=vXV51kD1LW0&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=ENDSCREEN_ELEMENT_CLICK_RATE&granularity=DAY&t_metrics=ENDSCREEN_ELEMENT_CLICK_RATE&dimension=VIDEO&o_column=ENDSCREEN_ELEMENT_CLICK_RATE&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Top Remixed" [level=2]
+  - generic: Shorts created using parts of this video · Since published
+  - generic: Nothing to show for these dates
+  - link "See more":
+    - /url: /video/vXV51kD1LW0/analytics/tab-interest_viewers/period-default/explore?entity_type=VIDEO&entity_id=vXV51kD1LW0&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=SHORTS_REMIX_VIEWS&granularity=DAY&t_metrics=SHORTS_REMIX_VIEWS&dimension=DERIVED_EXTERNAL_VIDEO_ID&o_column=SHORTS_REMIX_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+- dialog:
+  - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+  - generic: Saving...
+  - button "Send Feedback":
+  - button "Close":
+  - tablist:
+    - tab "Details":
+      - generic: Details
+    - tab "Video elements" [selected]:
+      - generic: Video elements
+    - tab "Initial check":
+      - generic: Initial check
+    - tab "Visibility":
+      - generic: Visibility
+  - heading "Video elements" [level=1]
+  - text: Use cards and an end screen to show viewers related videos, websites, and calls to action.
+  - link "Learn more":
+    - /url: https://support.google.com/youtube/answer/57407?hl=en#video-elements
+  - heading "Related video" [level=3]
+  - generic: Connect another of your videos to your video
+  - 'button "LLM Model Routing: When to Use a Cheaper Model | Day 5"':
+    - generic: "LLM Model Routing: When to Use a Cheaper Model | Day 5"
+  - button "Edit":
+    - generic: Edit
+  - heading "Subtitles" [level=3]
+  - generic: Reach a broader audience by adding subtitles to your video
+  - button "Add":
+    - generic: Add
+  - heading "Files" [level=3]
+  - generic: New
+  - generic: Attach files to your video to support the learning experience
+  - button "Add" [disabled]:
+    - generic: Add
+  - generic "Checks will begin when SD processing completes":
+  - generic: Upload complete ... Processing will begin shortly
+  - button "Back":
+    - generic: Back
+  - button "Next":
+    - generic: Next
+- generic "English subtitles":
+  - dialog "English subtitles":
+    - generic: English
+    - region "Dialog controls":
+      - heading "Dialog controls" [level=2]
+      - button "Send Feedback":
+      - button "Save draft":
+        - generic: Save draft
+      - status: Save draft button enabled
+      - button "Done":
+        - generic: Done
+      - status: Done button enabled
+      - button "Close":
+    - region "Edit timings":
+      - heading "Edit timings" [level=2]
+      - button "Subtitle":
+        - generic: Subtitle
+      - button "Edit as text" [disabled]:
+        - generic: Edit as text
+      - button "Options":
+      - list "Timings":
+        - listitem "Text with timing":
+          - textbox "Subtitle": You type one sentence.
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 0 seconds 5 frames":
+            - generic: 0:00:05
+            - textbox "0 minutes 0 seconds 5 frames"
+          - generic "0 minutes 1 second 19 frames":
+            - generic: 0:01:19
+            - textbox "0 minutes 1 second 19 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": Is that all the AI sees?
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 1 second 20 frames":
+            - generic: 0:01:20
+            - textbox "0 minutes 1 second 20 frames"
+          - generic "0 minutes 3 seconds 3 frames":
+            - generic: 0:03:03
+            - textbox "0 minutes 3 seconds 3 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": When you type into ChatGPT or Claude,
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 3 seconds 15 frames":
+            - generic: 0:03:15
+            - textbox "0 minutes 3 seconds 15 frames"
+          - generic "0 minutes 5 seconds 29 frames":
+            - generic: 0:05:29
+            - textbox "0 minutes 5 seconds 29 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": your message is only part
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 6 seconds 9 frames":
+            - generic: 0:06:09
+            - textbox "0 minutes 6 seconds 9 frames"
+          - generic "0 minutes 7 seconds 15 frames":
+            - generic: 0:07:15
+            - textbox "0 minutes 7 seconds 15 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": of what the model receives.
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 7 seconds 15 frames":
+            - generic: 0:07:15
+            - textbox "0 minutes 7 seconds 15 frames"
+          - generic "0 minutes 8 seconds 26 frames":
+            - generic: 0:08:26
+            - textbox "0 minutes 8 seconds 26 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": The app can add instructions,
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 9 seconds 18 frames":
+            - generic: 0:09:18
+            - textbox "0 minutes 9 seconds 18 frames"
+          - generic "0 minutes 11 seconds 17 frames":
+            - generic: 0:11:17
+            - textbox "0 minutes 11 seconds 17 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": earlier messages, relevant facts and tools.
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 12 seconds 0 frames":
+            - generic: 0:12:00
+            - textbox "0 minutes 12 seconds 0 frames"
+          - generic "0 minutes 14 seconds 21 frames":
+            - generic: 0:14:21
+            - textbox "0 minutes 14 seconds 21 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": Together, that’s the context.
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 14 seconds 21 frames":
+            - generic: 0:14:21
+            - textbox "0 minutes 14 seconds 21 frames"
+          - generic "0 minutes 16 seconds 12 frames":
+            - generic: 0:16:12
+            - textbox "0 minutes 16 seconds 12 frames"
+    - heading "Subtitles preview" [level=2]
+    - region "Subtitles preview":
+      - region "Video player":
+        - button "Play":
+        - button "Skip back 10 seconds":
+        - button "Skip forward 10 seconds":
+        - button "Mute":
+        - slider "volume"
+        - generic: 0:00 / 1:11
+        - button "Settings":
+      - checkbox "Pause while typing"
+      - generic: Pause while typing
+      - button "View keyboard shortcuts":
+        - generic: View keyboard shortcuts
+    - heading "Subtitles timeline" [level=2]
+    - region "Subtitles timeline":
+      - generic "0 minutes 0 seconds 0 frames":
+        - generic: 0:00:00
+        - textbox "0 minutes 0 seconds 0 frames"
+      - button "Undo":
+        - generic: Undo
+      - button "Redo" [disabled]:
+        - generic: Redo
+      - button "Zoom out":
+      - slider "Zoom slider":
+        - progressbar
+      - button "Zoom in":
+      - generic "Timeline header"
+      - button "Find playhead":
+      - button "Find playhead":
+      - generic "You type one sentence."
+      - generic: You type one sentence.
+      - generic "Is that all the AI sees?"
+      - generic: Is that all the AI sees?
+      - generic "When you type into ChatGPT or Claude,"
+      - generic: When you type into ChatGPT or Claude,
+      - generic "your message is only part"
+      - generic: your message is only part
+      - generic "of what the model receives."
+      - generic: of what the model receives.
+      - generic "The app can add instructions,"
+      - generic: The app can add instructions,
+      - generic: earlier messages, relevant facts and tools.
+      - generic: Together, that’s the context.
+      - generic: Choosing what goes into it
+      - generic: at each step is context engineering.
+      - generic: Say a customer asks,
+      - generic: “Can I return it?”
+      - generic: On its own, that question
+      - generic: doesn’t tell the AI
+      - generic: which order they mean.
+      - generic: Your app adds their earlier message
+      - generic: about unopened headphones
+      - generic: and the matching order,
+      - generic: delivered ten days ago.
+      - generic: The policy for that order
+      - generic: allows unopened headphones back
+      - generic: within thirty days.
+      - generic: "Now the AI can answer:"
+      - generic: “Yes, those qualify for a return.”
+      - generic: Promotions and unrelated orders stay out.
+      - generic: As the conversation grows,
+      - generic: you can summarize older messages
+      - generic: while keeping important details.
+      - generic: If a fact is missing,
+      - generic: the model can call a tool.
+      - generic: The app adds the result
+      - generic: to its context before it answers.
+      - generic: But a bigger context window
+      - generic: doesn’t guarantee a better answer.
+      - generic: Keep what the task needs,
+      - generic: and test whether the model
+      - generic: uses it correctly.
+      - generic: Follow for Day 7.
+      - generic "loading"
+      - generic "Start of timeline"
+      - generic "End of timeline"
+      - slider "Playhead"
+      - generic: 0:00:00
+- generic "Select subtitles file type to upload"

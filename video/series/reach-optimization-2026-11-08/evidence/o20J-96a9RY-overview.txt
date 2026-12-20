@@ -1,0 +1,123 @@
+- generic: Video analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"'
+  - generic: 2:55
+  - generic: Your video
+  - generic: "Semantic Caching: Reuse AI Answers, Skip LLM Calls | Day 4"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips & Shorts":
+      - generic: Clips & Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video analytics" [level=1]
+  - link "Advanced mode":
+    - /url: /video/o20J-96a9RY/analytics/tab-overview/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - button "Advanced mode":
+      - generic: Advanced mode
+  - tablist:
+    - tab "Overview" [selected]:
+      - generic: Overview
+    - tab "Reach":
+      - generic: Reach
+    - tab "Engagement":
+      - generic: Engagement
+    - tab "Audience":
+      - generic: Audience
+  - button "Oct 14, 2026 — Now Since published":
+    - button "Oct 14, 2026 — Now Since published":
+      - generic: Oct 14, 2026 — Now
+      - generic: Since published
+  - heading "This Short has gotten 124 views since it was published" [level=2]
+  - generic: Views
+  - listbox:
+    - option "Views 124 Total views since the video was published." [selected]:
+      - generic: Views
+      - generic: "124"
+      - generic: Total views since the video was published.
+    - option "Subscribers +2 Total change in subscriber count from people viewing this video since it was published.":
+      - generic: Subscribers
+      - generic: "+2"
+      - generic: Total change in subscriber count from people viewing this video since it was published.
+  - generic: Views
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-overview/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&time_period=since_publish&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&v_metrics=EXTERNAL_VIEWS&v_metrics=EXTERNAL_WATCH_TIME&v_metrics=SUBSCRIBERS_NET_CHANGE&v_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&v_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - generic: Interest in your content • Since published
+  - heading "Key moments for audience retention" [level=2]
+  - radiogroup:
+    - radio "Intro" [checked]:
+      - generic: Intro
+  - generic: Nice work! This video has a part that kept your viewers watching for longer than usual.
+  - generic: Stayed to watch
+  - generic: 19.2%
+  - generic: Average view duration
+  - generic: 0:38
+  - region "Video player":
+    - button "Play":
+    - button "Mute":
+    - slider "volume"
+    - generic: 0:00 / 2:55
+    - button "Settings":
+  - generic: This video
+  - generic: Typical retention not available
+  - button "Chart guide":
+    - generic: Chart guide
+  - generic: 29% of viewers are still watching at around the 0:30 mark, which is typical. Learn more by comparing to your other videos.
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-overview/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&time_period=lifetime&explore_type=AUDIENCE_RETENTION
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Realtime" [level=2]
+  - generic: Updating live
+  - generic: "5"
+  - button "Views · Last 48 hours":
+    - button "Views · Last 48 hours":
+      - generic: Views · Last 48 hours
+  - generic: "Latest activity, Views: Last 48 hours, 5."
+  - generic: Top traffic sources
+  - generic: Views
+  - generic: YouTube search
+  - generic: 100%
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-overview/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&time_period=since_publish&explore_type=LATEST_ACTIVITY
+    - generic "See more":
+      - button "See more":
+        - generic: See more

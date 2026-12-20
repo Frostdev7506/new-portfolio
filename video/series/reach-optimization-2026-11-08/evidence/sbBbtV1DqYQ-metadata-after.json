@@ -1,0 +1,6 @@
+{
+  "id": "sbBbtV1DqYQ",
+  "title": "RAG Pipeline Explained: Hybrid Search + Reranking | Day 8",
+  "description": "A production RAG pipeline retrieves useful, authorized context before an AI model answers, then keeps the source attached so the answer can be checked.\n\nRead the full guide: https://neerajbutola.in/blog/production-rag-pipeline\n\nDay 8 of the AI Engineering Interview Series follows one support error through parent-document retrieval, a vector database, hybrid search for distinctive codes, scoped metadata, cross-encoder reranking and context injection. It also shows the limits: a relevance score does not make a passage true, and retrieved text still needs access controls and source validation.\n\nPrevious lesson: Day 7 — Prompt Injection\nhttps://youtube.com/shorts/RYmhrVb4BZg\n\nMusic: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.\n\nPortfolio: https://neerajbutola.in\nLinkedIn: https://www.linkedin.com/in/neeraj-butola/\n\nNext lesson: Day 9 — RAG vs Agentic RAG. Tap the related video in this Short to compare the two approaches.\n\n#RAG #AIEngineering #RetrievalAugmentedGeneration",
+  "saveEnabled": false
+}

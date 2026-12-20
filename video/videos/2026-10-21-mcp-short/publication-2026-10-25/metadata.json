@@ -1,0 +1,37 @@
+{
+  "title": "MCP vs Sandbox vs Direct APIs: When to Use Each | Day 10",
+  "descriptionFile": "description.txt",
+  "scheduleLocal": "2026-10-25T10:00:00+05:30",
+  "scheduleUTC": "2026-10-25T04:30:00Z",
+  "timezone": "Asia/Kolkata",
+  "sourceRevision": 3,
+  "canonicalScriptRevision": 8,
+  "status": "scheduled-and-confirmed",
+  "authorization": "User approved preview and requested YouTube upload scheduled for10am.",
+  "videoId": "BhYEjyvxyXo",
+  "url": "https://www.youtube.com/shorts/BhYEjyvxyXo",
+  "studioUrl": "https://studio.youtube.com/video/BhYEjyvxyXo/edit",
+  "checks": {
+    "copyright": "No issues found",
+    "communityGuidelines": "No issues found"
+  },
+  "playlist": "AI Engineering Fundamentals | Start Here",
+  "relatedVideoId": "BLcwFprzpwE",
+  "category": "Education",
+  "educationType": "Concept overview",
+  "videoLanguage": "English",
+  "audience": "not-made-for-kids",
+  "paidPromotion": false,
+  "aiUseSurvey": "No for the listed realistic alterations; own-voice cloning and nonrealistic animation exceptions checked against current official guidance.",
+  "aiPolicySource": "https://support.google.com/youtube/answer/14328491?hl=en",
+  "thumbnail": "cover/day10-cover.png",
+  "thumbnailDimensions": [
+    2160,
+    3840
+  ],
+  "confirmation": "Your video will be set to public on October25,2026at10:00AM",
+  "localZoneObserved": "GMT+0530",
+  "reloadedChannelListStatus": "Scheduled",
+  "exportVerification": "export-verification.json",
+  "evidence": "schedule-confirmation.jpg"
+}

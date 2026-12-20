@@ -1,0 +1,110 @@
+Browser tab: 643166328, Title: "(5) Feed | LinkedIn", URL: "https://www.linkedin.com/sharing/compose".
+0 AXWebArea (6) Feed | LinkedIn, URL: linkedin.com/sharing/compose
+	1 container Ad Options
+		2 button Dismiss
+		3 container
+			4 button (collapsed) Neeraj Butola, Secondary Actions: Expand
+				5 container Neeraj Butola
+					6 text Neeraj Butola
+			7 button (collapsed) Post to Anyone, Secondary Actions: Expand
+				8 container Post to Anyone
+					9 text Post to Anyone
+			10 button (collapsed) Comments: Anyone, Secondary Actions: Expand
+				11 container Comments: Anyone
+					12 text Comments: Anyone
+			13 container
+				14 text entry area (settable) Sending every coding task to your most expensive model can waste money.
+
+
+
+
+A README typo may fit a cheaper model. Investigating a payment that sometimes runs twice may need a model evaluated for that work. Price alone does not establish capability.
+
+
+
+
+Day 5 of my AI Engineering Interview Series covers model routing.
+
+
+
+
+Two common designs:
+
+
+
+
+Pre-call routing chooses a model before generation, using rules or a trained router.
+
+
+
+
+Cascading generates with a cheaper model, checks the output, then escalates if the check fails.
+
+
+
+
+For interviews, explain how you would evaluate that decision:
+
+
+
+
+Start with offline evaluation on representative requests held out from training and tuning. Compare the router with a baseline that always uses the more capable model. An online A/B test is a separate experiment with live traffic.
+
+
+
+
+Measure answer quality, cost per successful task, and end-to-end latency. Include routing, validation and retries in the accounting. Define success before comparing costs.
+
+
+
+
+A validator can accept a wrong answer. That missed error may be served; it does not automatically trigger another call. Retries depend on the application's policy.
+
+
+
+
+The goal is to meet quality and latency targets while controlling total cost.
+
+
+
+
+Watch Day 5: https://lnkd.in/dGt-7N-v
+
+
+
+
+#AIEngineering #LLM #ModelRouting
+					15 text Sending every coding task to your most expensive model can waste money.
+					16 text A README typo may fit a cheaper model. Investigating a payment that sometimes runs twice may need a model evaluated for that work. Price alone does not establish capability.
+					17 text Day 5 of my AI Engineering Interview Series covers model routing.
+					18 text Two common designs:
+					19 text Pre-call routing chooses a model before generation, using rules or a trained router.
+					20 text Cascading generates with a cheaper model, checks the output, then escalates if the check fails.
+					21 text For interviews, explain how you would evaluate that decision:
+					22 text Start with offline evaluation on representative requests held out from training and tuning. Compare the router with a baseline that always uses the more capable model. An online A/B test is a separate experiment with live traffic.
+					23 text Measure answer quality, cost per successful task, and end-to-end latency. Include routing, validation and retries in the accounting. Define success before comparing costs.
+					24 text A validator can accept a wrong answer. That missed error may be served; it does not automatically trigger another call. Retries depend on the application's policy.
+					25 text The goal is to meet quality and latency targets while controlling total cost.
+					26 text Watch Day 5: https://lnkd.in/dGt-7N-v
+					27 text #AIEngineering #LLM #ModelRouting
+			28 container ShareBoxpreviewCard
+				29 container expandedHpRIlt5RC1CFnuLLDrWg4QY8HNcfCniFpD6NIOEaKvoFeedType_MAIN_FEED_RELEVANCE
+					30 heading Feed post, Value: 2
+						31 text Feed post
+					32 text LLM Model Routing: When to Use a Cheaper Model | Day 5
+					33 text youtube.com
+				34 button Dismiss
+			35 pop up button (collapsed) Description: Show Emoji Picker, Secondary Actions: Expand
+			36 link (collapsed) Description: Scheduled, Value: linkedin.com/sharing/compose, Secondary Actions: Expand
+			37 button Post
+		38 container
+			39 heading 2 notifications, Value: 2
+				40 text 2 notifications
+			41 container
+				42 container
+					43 text Draft successfully saved.
+					44 button Dismiss
+				45 text now
+				46 text 1/2
+
+The focused UI element is 1 container Ad Options

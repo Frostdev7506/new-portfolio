@@ -1,0 +1,368 @@
+URL: https://www.google.com/search?q=semantic+caching
+Observed: 2026-10-14
+
+- link "Skip to main content"
+- link "Accessibility help":
+  - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+- search:
+  - link "Go to Google Home":
+    - /url: https://www.google.com/webhp?hl=en&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQPHoECAYQBA
+  - combobox "Search": semantic caching semantic caching
+  - button "Clear":
+  - button "Search by voice":
+  - button "Search by image":
+- button "Share":
+- button "Google apps":
+- navigation:
+  - list:
+    - link "AI Mode":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&udm=50&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2nrruedQ0d32Et2kDhW_DVrEfmexCwyVncqqJWDU0Vvgxc6FIBPgVKOgC9S5Fbse6a9-BNuqcgXQ2KnUGfoA1koBdoAhBt0c6UXUgHutpe2GPTeK4U-xaNs7cVWlfPfXSX2Y9KNyghXEFc9i7WA0kJfCU3Bxbg&vsint=&aep=1&ntc=1&cs=1&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ2J8OegQIExAD
+      - generic: AI Mode
+    - link "All" [disabled]:
+      - generic: All
+    - link "Images":
+      - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2nrruedQ0d32Et2kDhW_DVrEfmexCwyVncqqJWDU0Vvgxc6FIBPgVKOgC9S5Fbse6a9-BNuqcgXQ2KnUGfoA1koBdoAhBt0c6UXUgHutpe2GPTeK4U-xaNs7cVWlfPfXSX2Y9KNyghXEFc9i7WA0kJfCU3Bxbg&q=semantic+caching&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQtKgLegQIIRAB
+      - generic: Images
+    - link "Videos":
+      - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&udm=vids&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2nrruedQ0d32Et2kDhW_DVrEfmexCwyVncqqJWDU0Vvgxc6FIBPgVKOgC9S5Fbse6a9-BNuqcgXQ2KnUGfoA1koBdoAhBt0c6UXUgHutpe2GPTeK4U-xaNs7cVWlfPfXSX2Y9KNyghXEFc9i7WA0kJfCU3Bxbg&q=semantic+caching&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQtKgLegQIHhAB
+      - generic: Videos
+    - link "Shopping":
+      - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&udm=28&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2nrruedQ0d32Et2kDhW_DVrEfmexCwyVncqqJWDU0Vvgxc6FIBPgVKOgC9S5Fbse6a9-BNuqcgXQ2KnUGfoA1koBdoAhBt0c6UXUgHutpe2GPTeK4U-xaNs7cVWlfPfXSX2Y9KNyghXEFc9i7WA0kJfCU3Bxbg&q=semantic+caching&ved=1t:220175&ictx=111
+      - generic: Shopping
+    - link "Forums":
+      - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&udm=forums&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2nrruedQ0d32Et2kDhW_DVrEfmexCwyVncqqJWDU0Vvgxc6FIBPgVKOgC9S5Fbse6a9-BNuqcgXQ2KnUGfoA1koBdoAhBt0c6UXUgHutpe2GPTeK4U-xaNs7cVWlfPfXSX2Y9KNyghXEFc9i7WA0kJfCU3Bxbg&q=semantic+caching&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQs6gLegQIIhAB
+      - generic: Forums
+    - link "News":
+      - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=semantic+caching&tbm=nws&source=lnms&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2nrruedQ0d32Et2kDhW_DVrEfmexCwyVncqqJWDU0Vvgxc6FIBPgVKOgC9S5Fbse6a9-BNuqcgXQ2KnUGfoA1koBdoAhBt0c6UXUgHutpe2GPTeK4U-xaNs7cVWlfPfXSX2Y9KNyghXEFc9i7WA0kJfCU3Bxbg&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ0pQJegQIIBAB
+      - generic: News
+    - button "More filters":
+      - generic "More filters":
+        - generic: More
+  - button "Tools":
+    - generic: Tools
+- heading "Search Results" [level=1]
+- heading "AI Overview" [level=2]
+- button "Listen":
+- text: Semantic caching is
+- mark:
+  - text: a smart caching technique that stores and retrieves Large Language Model (LLM) responses based on the
+  - strong: meaning and intent
+  - text: of a query rather than an exact text match
+- text: .
+- link "Truefoundry":
+  - /url: https://www.truefoundry.com/blog/semantic-caching
+- button "Truefoundry – related results":
+  - generic: Truefoundry
+- heading "How It Works" [level=3]
+- list:
+  - strong: "Vector Embedding:"
+  - text: When a user sends a prompt, the system converts the text into a numerical vector (embedding) using an embedding model.
+  - link "Redis":
+    - /url: https://redis.io/blog/what-is-semantic-caching/
+  - button "Redis (+1) – related results":
+    - generic: Redis
+    - generic: "+1"
+  - strong: "Similarity Search:"
+  - text: The system compares the new vector against previously stored prompt vectors using
+  - strong: cosine similarity
+  - text: .
+  - link:
+    - /url: https://futureagi.com/blog/what-is-semantic-caching-llms-2026/
+  - button:
+    - generic: Future AGI
+    - generic: "+1"
+  - strong: "Threshold Check:"
+  - text: If the similarity score crosses a set threshold (typically
+  - strong: 0.85 to 0.95
+  - text: ), the system treats it as a
+  - emphasis: cache hit
+  - text: and returns the stored response immediately.
+  - link:
+    - /url: https://redis.io/blog/what-is-semantic-caching/
+  - button:
+    - generic: Redis
+  - strong: "Cache Miss:"
+  - text: If the score is too low, it sends the request to the LLM, generates a new response, and saves both the new vector and response in the cache.
+  - link:
+    - /url: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/semantic-caching-overview.html
+  - button:
+    - generic: Amazon AWS Documentation
+- heading [level=3]: Traditional vs. Semantic Caching
+- list:
+  - strong: "Traditional Caching:"
+  - text: Relies on exact string or hash matches. If a user changes a single word or punctuation mark, it fails to match and triggers a full model call.
+  - link:
+    - /url: https://www.logicmonitor.com/blog/semantic-caching-what-we-measured-why-it-matters
+  - button:
+    - generic: LogicMonitor
+    - generic: "+1"
+  - strong: "Semantic Caching:"
+  - text: Recognizes that
+  - emphasis: "\"How do I return an item?\""
+  - text: and
+  - emphasis: "\"What is your refund/return policy?\""
+  - text: mean the same thing, serving the cached answer without re-running the LLM.
+  - link:
+    - /url: https://redis.io/docs/latest/develop/use-cases/semantic-cache/
+  - button:
+    - generic: Redis
+    - generic: "+1"
+- heading [level=3]: Key Benefits
+- list:
+  - strong: "Cost Reduction:"
+  - text: Skips expensive token generation for repeated or paraphrased questions (cutting LLM inference costs significantly).
+  - strong: "Lower Latency:"
+  - text: Returns cached answers in
+  - strong: milliseconds
+  - text: instead of multi-second LLM generation times.
+  - strong: "Better Scalability:"
+  - text: Frees up API concurrency limits and reduces backend load during traffic spikes.
+  - link:
+    - /url: https://redis.io/blog/what-is-semantic-caching/
+  - button:
+    - generic: Redis
+    - generic: "+2"
+- heading [level=3]: Common Use Cases
+- list:
+  - strong: "Customer Support Chatbots & FAQs:"
+  - text: Handling recurring questions phrased in dozens of different ways.
+  - strong: "Internal Knowledge Assistants:"
+  - text: Employees searching company policies, HR guidelines, or technical docs.
+  - strong: "Agentic Workflows:"
+  - text: Preventing multi-step AI agents from redundantly computing similar sub-questions.
+  - link:
+    - /url: https://redis.io/docs/latest/develop/use-cases/semantic-cache/
+  - button:
+    - generic: Redis
+    - generic: "+2"
+- heading [level=3]: Main Risks & Limitations
+- list:
+  - strong: "Stale or Factually Wrong Data:"
+  - text: If facts change over time (like stock prices, weather, or interest rates), a semantic cache might wrongly serve an old answer with a high similarity score. This requires strict
+  - strong: Time-To-Live (TTL)
+  - text: policies or short expiration windows.
+  - link:
+    - /url: https://www.truefoundry.com/blog/semantic-caching-llm-gateway
+  - button:
+    - generic: Truefoundry
+  - strong: "Threshold Tuning Challenges:"
+  - text: If the threshold is too loose, it returns wrong/irrelevant answers; if it is too tight, the cache hit rate drops.
+  - link:
+    - /url: https://redis.io/docs/latest/develop/use-cases/semantic-cache/
+  - button:
+    - generic: Redis
+  - strong: "Embedding Drift:"
+  - text: Changes or updates to the underlying embedding model can invalidate historical vector comparisons.
+  - link:
+    - /url: https://www.logicmonitor.com/blog/semantic-caching-what-we-measured-why-it-matters
+  - button:
+    - generic: LogicMonitor
+- text: Would you like to explore
+- link:
+  - strong: how to implement semantic caching
+- text: using tools like Redis or an AI gateway, or look into
+- link:
+  - strong: hybrid exact-plus-semantic caching
+- text: strategies?
+- list:
+  - link "What is semantic caching? Guide to faster, smarter LLM apps. Opens in new tab.":
+    - /url: https://redis.io/blog/what-is-semantic-caching/
+  - generic: Redis
+  - button "About this result":
+  - generic: What is semantic caching? Guide to faster, smarter LLM apps
+  - generic: What is semantic caching? Semantic caching interprets and stores the semantic meaning of user queries, allowing systems to retriev...
+  - link "Redis semantic cache | Docs. Opens in new tab.":
+    - /url: https://redis.io/docs/latest/develop/use-cases/semantic-cache/
+  - generic: Redis
+  - button "About this result":
+  - generic: Redis semantic cache | Docs
+  - generic: Redis semantic cache * When to use Redis as a semantic cache. Use Redis as a semantic cache when you need to reuse LLM responses f...
+  - link:
+    - /url: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/semantic-caching-overview.html
+  - generic: Amazon AWS Documentation
+  - button:
+  - generic: Overview of semantic caching
+  - generic: "* DocumentationAmazon ElastiCacheUser Guide. Why semantic, not exact match? Key benefitsWhere semantic caching is effective. Unlik..."
+- button:
+  - generic: Show all
+- button "Show more AI Overview":
+  - generic: Show more
+- main:
+  - heading "Web results" [level=2]
+  - link "What is semantic caching? Guide to faster, smarter LLM apps Redis https://redis.io › blog › what-is-semantic-caching":
+    - /url: https://redis.io/blog/what-is-semantic-caching/
+    - heading "What is semantic caching? Guide to faster, smarter LLM apps" [level=3]
+    - generic: Redis
+    - generic: https://redis.io › blog › what-is-semantic-caching
+  - button "About this result":
+  - generic: 20 Jan 2026 —
+  - text: Semantic caching works by
+  - emphasis: converting queries into vector embeddings
+  - text: (typically 768 or 1,536 dimensions) and measuring cosine similarity between ...
+  - link "Read more":
+    - /url: https://redis.io/blog/what-is-semantic-caching/#:~:text=Semantic%20caching%20works%20by%20converting,measuring%20cosine%20similarity%20between%20vectors.
+  - 'link "Implementing Semantic Caching: A Step-by ... Medium · Arun Shankar 300+ likes · 2 years ago"':
+    - /url: https://medium.com/google-cloud/implementing-semantic-caching-a-step-by-step-guide-to-faster-cost-effective-genai-workflows-ef85d8e72883
+    - 'heading "Implementing Semantic Caching: A Step-by ..." [level=3]'
+    - generic: Medium · Arun Shankar
+    - generic: 300+ likes · 2 years ago
+  - button "About this result":
+  - emphasis: Semantic caching
+  - text: works by interpreting and leveraging the underlying semantics of queries. It identifies and fetches cached responses that ...
+  - link "Read more":
+    - /url: https://medium.com/google-cloud/implementing-semantic-caching-a-step-by-step-guide-to-faster-cost-effective-genai-workflows-ef85d8e72883#:~:text=Semantic%20caching%20works%20by%20interpreting,response%20times%20and%20resource%20utilization.
+  - list:
+    - link "The Evolution of Caching...":
+      - /url: https://medium.com/google-cloud/implementing-semantic-caching-a-step-by-step-guide-to-faster-cost-effective-genai-workflows-ef85d8e72883#5f15
+      - generic: The Evolution of Caching...
+    - 'link "Semantic Caching: A High..."':
+      - /url: https://medium.com/google-cloud/implementing-semantic-caching-a-step-by-step-guide-to-faster-cost-effective-genai-workflows-ef85d8e72883#cdb2
+      - generic: "Semantic Caching: A High..."
+    - link "Connecting the Dots...":
+      - /url: https://medium.com/google-cloud/implementing-semantic-caching-a-step-by-step-guide-to-faster-cost-effective-genai-workflows-ef85d8e72883#7dbf
+      - generic: Connecting the Dots...
+  - heading "People also ask" [level=2]
+  - button "What is a semantic cache?":
+    - generic: What is a semantic cache?
+  - button "What are the three types of cache?":
+    - generic: What are the three types of cache?
+  - button "How to implement semantic caching?":
+    - generic: How to implement semantic caching?
+  - button "What does semantic mean in AI?":
+    - generic: What does semantic mean in AI?
+  - heading "Web results" [level=2]
+  - link "Introduction to semantic cache - Azure Cosmos DB Microsoft Learn https://learn.microsoft.com › azure › cosmos-db › gen-ai":
+    - /url: https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-cache
+    - heading "Introduction to semantic cache - Azure Cosmos DB" [level=3]
+    - generic: Microsoft Learn
+    - generic: https://learn.microsoft.com › azure › cosmos-db › gen-ai
+  - button "About this result":
+  - generic: 27 Apr 2026 —
+  - text: A semantic cache
+  - emphasis: provides a way for you to use prior user prompts and LLM completions
+  - text: to address similar user prompts by using vector ...
+  - link "Read more":
+    - /url: https://learn.microsoft.com/en-us/azure/cosmos-db/gen-ai/semantic-cache#:~:text=A%20semantic%20cache%20provides%20a,by%20using%20vector%20similarity%20search.
+  - 'link "Semantic Caching: Boost LLM Speed & Reduce Costs Truefoundry https://www.truefoundry.com › blogs"':
+    - /url: https://www.truefoundry.com/blog/semantic-caching
+    - 'heading "Semantic Caching: Boost LLM Speed & Reduce Costs" [level=3]'
+    - generic: Truefoundry
+    - generic: https://www.truefoundry.com › blogs
+  - button "About this result":
+  - emphasis: Semantic caching
+  - text: is a caching technique that retrieves stored LLM responses based on semantic similarity between prompts, instead of exact string matches.
+  - link "Semantic Caching for AI Agents DeepLearning.AI https://www.deeplearning.ai › courses › semantic-cachi...":
+    - /url: https://www.deeplearning.ai/courses/semantic-caching-for-ai-agents
+    - heading "Semantic Caching for AI Agents" [level=3]
+    - generic: DeepLearning.AI
+    - generic: https://www.deeplearning.ai › courses › semantic-cachi...
+  - button "About this result":
+  - text: Speed up and reduce the costs of your AI agents by implementing semantic caching that
+  - emphasis: reuses responses based on meaning
+  - text: rather than exact text.
+  - 'link "Semantic Caching for AI Agents: Monitoring LLM ... LogicMonitor https://www.logicmonitor.com › blog › semantic-cachin..."':
+    - /url: https://www.logicmonitor.com/blog/semantic-caching-what-we-measured-why-it-matters
+    - 'heading "Semantic Caching for AI Agents: Monitoring LLM ..." [level=3]'
+    - generic: LogicMonitor
+    - generic: https://www.logicmonitor.com › blog › semantic-cachin...
+  - button "About this result":
+  - generic: 11 Aug 2026 —
+  - emphasis: Semantic caching reduces LLM costs and latency
+  - text: by matching queries by meaning. Learn how it works, where it fails silently, and how to monitor ...
+  - 'link "Semantic Caching: What it is & Why You Need it Zuplo https://zuplo.com › Blog"':
+    - /url: https://zuplo.com/blog/what-is-semantic-caching
+    - 'heading "Semantic Caching: What it is & Why You Need it" [level=3]'
+    - generic: Zuplo
+    - generic: https://zuplo.com › Blog
+  - button "About this result":
+  - generic: 15 Jan 2026 —
+  - emphasis: Semantic caching returns cached responses for requests with similar meaning
+  - text: ", not just exact matches. Learn how it reduces costs, speeds up ..."
+  - link "What is Semantic Caching? WSO2 https://wso2.com › library › blogs › what-is-semantic-cac...":
+    - /url: https://wso2.com/library/blogs/what-is-semantic-caching/
+    - heading "What is Semantic Caching?" [level=3]
+    - generic: WSO2
+    - generic: https://wso2.com › library › blogs › what-is-semantic-cac...
+  - button "About this result":
+  - generic: 11 Feb 2026 —
+  - text: Unlike traditional caching methods that require exact string matches,
+  - emphasis: semantic caching
+  - text: uses vector similarity search to retrieve cached ...
+  - link "Read more":
+    - /url: https://wso2.com/library/blogs/what-is-semantic-caching/#:~:text=Unlike%20traditional%20caching%20methods%20that,responses%20based%20on%20semantic%20meaning.
+  - link "Overview of semantic caching - Amazon ElastiCache Amazon AWS Documentation https://docs.aws.amazon.com › AmazonElastiCache › latest":
+    - /url: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/semantic-caching-overview.html
+    - heading "Overview of semantic caching - Amazon ElastiCache" [level=3]
+    - generic: Amazon AWS Documentation
+    - generic: https://docs.aws.amazon.com › AmazonElastiCache › latest
+  - button "About this result":
+  - text: Unlike traditional caches that rely on exact string matches, a
+  - emphasis: semantic
+  - text: cache retrieves data based on
+  - emphasis: semantic
+  - text: similarity. A
+  - emphasis: semantic
+  - text: cache uses vector ...
+  - link "Read more":
+    - /url: https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/semantic-caching-overview.html#:~:text=Unlike%20traditional%20caches%20that%20rely,in%20a%20high%2Ddimensional%20vector%20space.
+  - heading "People also search for" [level=2]
+  - link "Semantic caching LLM":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+LLM&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAgsEAE
+    - generic: Semantic caching LLM
+  - link "Semantic caching Redis":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+Redis&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAgtEAE
+    - generic: Semantic caching Redis
+  - link "Semantic caching RAG":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+RAG&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAg-EAE
+    - generic: Semantic caching RAG
+  - link "Semantic caching vs RAG":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+vs+RAG&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAg8EAE
+    - generic: Semantic caching vs RAG
+  - link "Semantic caching vs prompt caching":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+vs+prompt+caching&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAg5EAE
+    - generic: Semantic caching vs prompt caching
+  - link "Semantic caching LangGraph":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+LangGraph&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAg0EAE
+    - generic: Semantic caching LangGraph
+  - link "Semantic caching AWS":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+AWS&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAgvEAE
+    - generic: Semantic caching AWS
+  - link "Semantic caching LangChain":
+    - /url: /search?sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&q=Semantic+caching+LangChain&sa=X&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ1QJ6BAguEAE
+    - generic: Semantic caching LangChain
+  - navigation:
+    - heading "Page navigation" [level=1]
+    - text: "1"
+    - link "Page 2":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=10&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAE
+      - text: "2"
+    - link "Page 3":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=20&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAG
+      - text: "3"
+    - link "Page 4":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=30&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAI
+      - text: "4"
+    - link "Page 5":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=40&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAK
+      - text: "5"
+    - link "Page 6":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=50&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAM
+      - text: "6"
+    - link "Page 7":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=60&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAO
+      - text: "7"
+    - link "Page 8":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=70&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAQ
+      - text: "8"
+    - link "Page 9":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=80&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAS
+      - text: "9"
+    - link "Page 10":
+      - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=90&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8tMDegQIKhAU
+      - text: "10"
+    - heading "Next" [level=2]:
+      - link "Next":
+        - /url: /search?q=semantic+caching&sca_esv=ec89609dbb59da0a&sxsrf=APpeQnslYpthjjclAKI9CtJ0ijgg6OI0SA:1791972314883&ei=2lPParHBNeOrhvcPnazi0Qg&start=10&sa=N&sstk=AS6-VmI8_47GGM2MlQUsvaAD3fkKivDd3KdGAMfVZnlez-xPbUuPfF9lOGhJZMgrfwfl4bqzsnKXvismZVewkLtB74-CYEvEO4B6Ww&ved=2ahUKEwixlpqKobmXAxXjleEIHR2WOIoQ8NMDegQIKhAW
+        - generic: Next
+  - navigation
+- contentinfo:

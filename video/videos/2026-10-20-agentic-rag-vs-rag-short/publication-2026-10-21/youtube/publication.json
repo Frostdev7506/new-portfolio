@@ -1,0 +1,70 @@
+{
+  "platform": "YouTube",
+  "publicationState": "published-public-and-reopened",
+  "observedDate": "2026-10-21",
+  "observedTimezone": "Asia/Kolkata",
+  "video": {
+    "id": "BLcwFprzpwE",
+    "url": "https://www.youtube.com/shorts/BLcwFprzpwE",
+    "title": "RAG vs Agentic RAG: When to Use Each | Day 9",
+    "descriptionFile": "description.txt",
+    "visibility": "Public",
+    "playlist": "AI Engineer Interview Preperation",
+    "relatedVideo": {
+      "id": "sbBbtV1DqYQ",
+      "url": "https://www.youtube.com/shorts/sbBbtV1DqYQ"
+    },
+    "language": "English",
+    "category": "Education",
+    "educationType": "Concept overview",
+    "audience": "not-made-for-kids",
+    "paidPromotion": false,
+    "coverFile": "../cover/day9-agentic-rag-cover.png"
+  },
+  "studioReadback": {
+    "publishSuccessObserved": true,
+    "copyrightChecks": "No issues",
+    "communityGuidelinesChecks": "No issues",
+    "alteredContentSurvey": {
+      "answer": "No",
+      "basisObservedByParent": "Own voice and fantastical-content exceptions were reviewed in the live survey.",
+      "scopeLimit": "Records the observed survey selection and basis; it is not a broad platform-policy compliance claim."
+    }
+  },
+  "sourceMedia": {
+    "verificationFile": "../export/verification.json",
+    "canonicalRevision": 9,
+    "audioRevision": 10,
+    "sha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8",
+    "bytes": 11336902,
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "frames": 7282,
+    "videoDurationSeconds": 121.366667,
+    "containerDurationSeconds": 121.387,
+    "decodeExit": 0,
+    "blackRunCount": 0,
+    "integratedLufs": -22.9,
+    "truePeakDbfs": -4.7
+  },
+  "publicPlayerReadback": {
+    "durationSeconds": 121.421,
+    "platformWidth": 720,
+    "platformHeight": 1280,
+    "playingObserved": true,
+    "unmutedObserved": true,
+    "sampledAtSeconds": [21.47, 67.98],
+    "subjectiveListeningEstablished": false
+  },
+  "evidence": {
+    "publishSuccess": "publish-success.jpg",
+    "publicShort": "public-short.jpg"
+  },
+  "handoff": {
+    "unattributedEditorChangeObserved": "e.g. to etc.",
+    "action": "left-untouched",
+    "receiptBoundToExportSha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8"
+  }
+}

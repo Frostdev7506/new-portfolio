@@ -58,20 +58,33 @@ Apply these alongside the relevant `mattpocock/skills` engineering guidance. The
 
 # Repository Guidelines
 
-## Project Structure & Module Organization
-This is a Next.js App Router portfolio built with TypeScript and Tailwind.
+## Task routing
+
+This file holds shared repo rules only. Each content task has one source of truth — read the matching doc and follow it; do not apply one discipline's rules to the other.
+
+| Task | Read |
+| --- | --- |
+| Write or edit `blog/posts/*.md` | [blog/writing-articles.md](blog/writing-articles.md) |
+| Video, script, voice-over, motion graphics, thumbnail, export, publishing | [video/README.md](video/README.md) |
+
+Two rules that override everything else:
+
+- Every video project applies the [preview-before-render gate](video/video-production.md#preview-before-rendering), including scaffolded tools and automation modes. Record actual evidence and limits in the episode, and update reusable rules in place.
+- Articles and videos never inherit each other's gates. A markdown post does not need a preview render; a video does not need frontmatter validation.
+
+## Repository layout
+
+Shared rules live in this root file. The two content disciplines each own one top-level directory:
+
+- `blog/`: blog posts (`blog/posts/*.md`) plus blog rules and illustration specs (`blog/writing-articles.md`, `blog/illustrations.md`, `blog/article-illustrations.json`).
+- `video/`: video playbook ([README](video/README.md)), workflow, preview review, troubleshooting, templates, series registers, and dated episode records.
 - `src/app`: route segments, page metadata, and API handlers (`src/app/api/*`).
 - `src/components`: UI split by domain (`home`, `blog`, `layout`, `shared`, `providers`).
 - `src/data`: typed, editable content sources (site profile, projects, tech stack, achievements).
 - `src/lib`: server/client utilities (SEO helpers, GitHub fetch logic, markdown post parsing).
-- `content/posts`: blog markdown files (`*.md`) used by `/blog` and `/blog/[slug]`.
-- `public`: static files (images, SVGs, resume PDF).
-
-## Blog Writing Rules
-For all new or edited posts in `content/posts/*.md`:
-- **Zero fluff:** Cut throat-clearing, redundant qualifiers, filler transitions, and padded recaps. Every sentence, table cell, and bullet must carry concrete meaning.
-- **Scannable by default:** Keep table cells, lists, and diagrams tight and direct.
-- **Evidence over guesses:** Label illustrative examples explicitly, and report real command/model outputs verbatim when running live checks.
+- `public/`: static files served at web URLs (images, SVGs, resume PDF). Illustrations stay here because Next.js only serves `public/` directly.
+- `docs/`: dated design, research, and review evidence for the site and articles.
+- `output/`: local render workspaces and shared video media (gitignored except `output/shared/`).
 
 ## Build, Test, and Development Commands
 - `npm install`: install dependencies.
@@ -79,8 +92,10 @@ For all new or edited posts in `content/posts/*.md`:
 - `npm run build`: production build validation.
 - `npm run start`: run the production build locally.
 - `npm run lint`: run ESLint (`eslint-config-next` + TypeScript rules).
+- `npm test`: unit tests in `src/lib/*.test.mjs` (`node --test`).
+- `npm run test:editor-production`: blog editor production-bundle check (run after `npm run build`).
 
-Use `npm run lint && npm run build` before opening a PR.
+Use `npm test && npm run lint && npm run build` before opening a PR.
 
 ## Coding Style & Naming Conventions
 - Use TypeScript with `strict` mode assumptions; avoid `any` unless justified.
@@ -88,15 +103,15 @@ Use `npm run lint && npm run build` before opening a PR.
 - Component files use kebab-case names (for example, `hero-section.tsx`) with PascalCase exports.
 - Keep route files in App Router conventions (`page.tsx`, `layout.tsx`, `route.ts`).
 - Prefer `@/*` path aliases over deep relative imports.
-- Keep static content changes in `src/data/*` or `content/posts/*`, not inline in components.
+- Keep static content changes in `src/data/*` or `blog/posts/*`, not inline in components.
 
 ## Testing Guidelines
-There is no automated test suite configured yet. For now:
-- Run `npm run lint` and `npm run build` on every change.
+Tests run with `npm test` (`node --test src/lib/*.test.mjs`); blog-editor bundle checks use `npm run test:editor-production`. For every change also:
+- Run `npm test`, `npm run lint`, and `npm run build`.
 - Manually verify key routes: `/`, `/blog`, `/blog/[slug]`, `/api/hello`, `/api/github-repos`.
 - For content changes, confirm markdown frontmatter renders correctly and metadata is valid.
 
-If you add a test framework, place tests near features (`*.test.ts[x]`) and document the command in `package.json`.
+Place new tests next to the code they cover as `*.test.ts[x]` or `*.test.mjs`, and document any new command in `package.json`.
 
 ## Commit & Pull Request Guidelines
 - Commit messages are short and imperative (examples from history: `Improve seo`, `SEO fixes`).

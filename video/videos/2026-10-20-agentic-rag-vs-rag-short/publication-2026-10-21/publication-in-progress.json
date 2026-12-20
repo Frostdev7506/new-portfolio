@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-21",
+  "youtube": {
+    "url": "https://www.youtube.com/shorts/BLcwFprzpwE",
+    "state": "public; publication success and public playback verified",
+    "manualAiDisclosure": "No for the qualifying-use survey, based on the own-voice and non-realistic-content exceptions"
+  },
+  "linkedin": {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7518539795246137344/",
+    "state": "public; Post successful and reopened native video verified",
+    "optionalAiLabelAdded": false,
+    "userEdit": "An open edit contains user-entered wording; left untouched"
+  },
+  "instagram": {
+    "state": "upload in progress after latest explicit instruction",
+    "manualAiLabelRequested": false,
+    "account": "jareenforthewin"
+  },
+  "exportSha256": "ef676d8fe4fea09659d6c5a00d53b195eebf0629bba743621facd0c94a2287a8"
+}

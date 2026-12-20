@@ -1,0 +1,390 @@
+{
+  "project": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion",
+  "staging": "/var/folders/55/s4vfr3_53_s4cs4bb1c4zgtr0000gn/T/day7-social-cleanup-q2h7bh6_",
+  "verificationTemporary": "/var/folders/55/s4vfr3_53_s4cs4bb1c4zgtr0000gn/T/day7-social-check-nfeirrri",
+  "candidates": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/320.bundle.js.map",
+      "bytes": 320320,
+      "sha256": "5c965e7ffe2a2963fa57e0e94c06e5e80f2e16c9d5b3bcb1132d8e8b9b28a698",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/317.bundle.js",
+      "bytes": 1998,
+      "sha256": "21f95b5559156128724d196ac0a92c1716d927bfa2be482556780efe74a6d14e",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/918.bundle.js.map",
+      "bytes": 59643,
+      "sha256": "795c503902478b1a555f9a09b96278793d56bbdb5845ad57614eacd4320d2825",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/624.bundle.js",
+      "bytes": 525070,
+      "sha256": "d14a13de84784d3eddc1c735dc2c92d1beeef1586a7a7bb98c6cc05527c43bde",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/favicon.ico",
+      "bytes": 104640,
+      "sha256": "4b00984723c2fed999967eebf9b59f88350f7ab38716f2faf3587829e0f9be77",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/353.bundle.js.map",
+      "bytes": 11994,
+      "sha256": "bd2d8ed64a482744e7c68f209f94193b8661799f1ae0321d2af17cacf09f1ffd",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/79.bundle.js",
+      "bytes": 29634,
+      "sha256": "6104aeb9021b0e9c7b3eebe17880dc7ba265c758a42e1b59da65b1eaef7f680e",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/index.html",
+      "bytes": 5896,
+      "sha256": "2db97500f9119bf778747106ac6f2878511dca5b32807128cfb22c4a133f17c1",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/bundle.js.map",
+      "bytes": 3460645,
+      "sha256": "76605f0346d041f569a7721047fa8949914ff5117bea08081fc470a26d9498de",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/79.bundle.js.map",
+      "bytes": 26467,
+      "sha256": "b2e10498833a0024e6b6d26097b3373cc41727f66e782e1c0313c8300553f5c8",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/353.bundle.js",
+      "bytes": 13256,
+      "sha256": "8ac28b3f71ee5bf2504407af13b92f29b535ad1ccd7aa58e76ac46bb99dae272",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/323.bundle.js.map",
+      "bytes": 3010803,
+      "sha256": "6da50edc8a0864ee46c35c5f00ff2ef48b24e46639ba22857abef325dde37735",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/10.bundle.js",
+      "bytes": 7523,
+      "sha256": "937b98a9b3246c7c73f2159061b428c7641483c494e046f356f2d97464392c6c",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/323.bundle.js",
+      "bytes": 2560802,
+      "sha256": "4dacd68d89bd88cee13be307e891e7cc649c252c0c8385400d2f4ac98a91f6b4",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/10.bundle.js.map",
+      "bytes": 7207,
+      "sha256": "0b29c97d80db1d6b8036e0ffabb12d5ee26c8a2bdf6fa25363a845b6dab50c4b",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/bundle.js",
+      "bytes": 3138934,
+      "sha256": "e950022f616db297c73a6cd239c4b9996b528a60e7ceb3496f8ff0821ef13e5f",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/870.bundle.js",
+      "bytes": 198,
+      "sha256": "922e61d5f852f3356fb013c5aa32745b8fb9f5f418348024cb88a75eedec3cfa",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/317.bundle.js.map",
+      "bytes": 1905,
+      "sha256": "89c443e2fc31268970ce73fd54af2100fc8fc88e0efb28b4f3ce4630926e296c",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/725.bundle.js.map",
+      "bytes": 299,
+      "sha256": "114906d1d6bcf40fa5170e7e1dc7ec4d9eab09811a8a2d177d83996216c532d7",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/320.bundle.js",
+      "bytes": 317863,
+      "sha256": "4cbdec067f26fc8b1d3b936376f360d7bfebf3fbd9d2f159e57297621d4c2a6b",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/854.bundle.js",
+      "bytes": 159256,
+      "sha256": "2a55958a53ba4152b265f23fafc298e488ffbdbd05eff50000f6e1f6b87c2216",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/779.bundle.js",
+      "bytes": 496480,
+      "sha256": "1d42b504b6d79a9d654e6927c751952b44d0890c8780c343ef34355b0dcddd8d",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/526.bundle.js.map",
+      "bytes": 113855,
+      "sha256": "22bc76dfe637293490620754e5936494f130119dd734d4f1f48f83a77f2182a6",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/854.bundle.js.map",
+      "bytes": 178151,
+      "sha256": "e327ec2b870db5443ee7d34bef40f697d27509755ae72d0675863939e0a9a962",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/312.bundle.js.map",
+      "bytes": 654912,
+      "sha256": "f9716179590bdbb7fa7079058d2b7b84d5e4ece725836529b6a1370cfc356808",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/255.bundle.js.map",
+      "bytes": 298,
+      "sha256": "ce2299470f1e940457ac1c908dd53bf8cf9be1ae972131a22df6534613cbeb85",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/255.bundle.js",
+      "bytes": 198,
+      "sha256": "eabfedcd85a4537f7b10c7432083cf42201e9a43fcb5fcd6be16c5f138e27b2d",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/174.bundle.js.map",
+      "bytes": 56643,
+      "sha256": "cf82dace5c5488ff04fd68c09de40d763eaea753f0d995d02e18d4e193f54008",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/104.bundle.js",
+      "bytes": 1353519,
+      "sha256": "4566e34395f88c8c5fa809532293ce3ae84350eb0512315382938eaab6235b7f",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/753.bundle.js.map",
+      "bytes": 151527,
+      "sha256": "1b6880fc42e986ef601ff9499787fd0ca26fc2640e94a2f6808180181f3688af",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/104.bundle.js.map",
+      "bytes": 1552558,
+      "sha256": "37c11eda3c5de2b98b0107029988584617a8c1957343ea9bc77cbbe4b2a5bd98",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/753.bundle.js",
+      "bytes": 155177,
+      "sha256": "9b05f416bebe13a7b4bed703dd8994e2f8607defe92fe0cf3005dde758aa8599",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/779.bundle.js.map",
+      "bytes": 537655,
+      "sha256": "15f635d240f4a983f844c2713d8b744b0e23ec89e7f7d23ac7c015d7c185b6ed",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/860.bundle.js",
+      "bytes": 13108,
+      "sha256": "0d4e08a1448a428e3c0e50cb5a89b2916f56034c5ee42474e1e6dcc7fa18d68f",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/803.bundle.js.map",
+      "bytes": 8079,
+      "sha256": "5b99010bde98bca96f813fd45ffa8452218d808328d929270723045c22fa6634",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/174.bundle.js",
+      "bytes": 48256,
+      "sha256": "7740728c31051f52dac29af04e8ff281a2cbec26b6b28d1458d9682f28a86360",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/803.bundle.js",
+      "bytes": 8030,
+      "sha256": "886a032759789724e9c43f58ae545e93ff0fe7e5605335dfa331f48671a26116",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/576.bundle.js",
+      "bytes": 6001259,
+      "sha256": "094d1627a64569d01e89c06074e23723da5f84cd7e2a96e6cf0d6d44f7cf0734",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/860.bundle.js.map",
+      "bytes": 11999,
+      "sha256": "b89ec80da9a6d2241eb5bda2caeb04840243f48f9fd4306c6c3ec7a130c44579",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/526.bundle.js",
+      "bytes": 106296,
+      "sha256": "45d5d1b8a2315557bb35a12632a2c976a6f4601395d343d16779601c478fb50d",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/312.bundle.js",
+      "bytes": 327860,
+      "sha256": "aa2473f966e0098c55ff946dce8d98e80bfb6c3121174dd176c7abe907587f8a",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/576.bundle.js.map",
+      "bytes": 6938224,
+      "sha256": "010bd73cf940b9d387df2840178ef7e6041ebed89be4f5d1ffd6021082bdf350",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/725.bundle.js",
+      "bytes": 198,
+      "sha256": "b03affc638c09df96a8a0f40fa0b47dfe08ca447f0513810b445a9c863851b44",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/870.bundle.js.map",
+      "bytes": 298,
+      "sha256": "963a5894c6a3a8669737c6f66012f9db5500a22e6c9cb7da51fa427590abaa7e",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/918.bundle.js",
+      "bytes": 63442,
+      "sha256": "506b30a0ad6618c37b271cf643ad0c3dafed3dc15e694f051f1a114432246c3f",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/216.bundle.js",
+      "bytes": 999953,
+      "sha256": "ceb0c3004345a16b052a7d7f99277f732c0cc26a89a288c105e2ef3731a0bc49",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/624.bundle.js.map",
+      "bytes": 617252,
+      "sha256": "523b91ed70d0c1effbb405530134bb48fd8fe998a454e560a902a4a1622d7334",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/216.bundle.js.map",
+      "bytes": 1918306,
+      "sha256": "68f72a51cb9179f4aa6f4bb8b076674eaeb8b8115a9602d749f8f989524789ea",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/captions/day7-en.srt",
+      "bytes": 2455,
+      "sha256": "863ce9af7ac5af936fe1ad7b0d2bf056f6b8bbd5981193ea44b20c52853a550f",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/footage/mixkit-41183-laptop-typing-vertical-source.mp4",
+      "bytes": 21586366,
+      "sha256": "907cfbe1f4549ff6ff223f0aa0c4c70376af198e59f2003721c5065adaa1e673",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/audio/music.wav",
+      "bytes": 12812922,
+      "sha256": "0c641244fec56652698edd9e70679154b6ab6d747ceba8d8945f825a6018a636",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/audio/cta-day8.wav",
+      "bytes": 73964,
+      "sha256": "cefacacb3f50d6d247319532c108a655a6ecfe40c7c6de6d0b9c1640e43e2fa7",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/audio/sfx.wav",
+      "bytes": 12812844,
+      "sha256": "5ba7498bd0e49af9746262a0a4b8f9203398095aef07d3b72c2dfd349c5141bd",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/audio/narration.wav",
+      "bytes": 3010604,
+      "sha256": "873bb4d4ab00bb3899ff42bc32e6de29c710d7cd35222008727b44a4d4027c64",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/fonts/archivo-black-OFL.txt",
+      "bytes": 4492,
+      "sha256": "3173acd82f8c6159b5b1037b539fcbd4edff68e65c2ea8b9412b5a5ca97b08ff",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/fonts/inter-OFL.txt",
+      "bytes": 4377,
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/fonts/jetbrains-mono.ttf",
+      "bytes": 112204,
+      "sha256": "3386a05f6ece969e4537de6be894170d20558e82f7d56c8c5d332972ef172160",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/fonts/PROVENANCE.md",
+      "bytes": 322,
+      "sha256": "1e7b199eef4e16356e9bc67f28da6d9221ea138274c69e26d2a5188134599e31",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/build/public/fonts/jetbrains-mono-OFL.txt",
+      "bytes": 4399,
+      "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+      "reason": "regenerable bundle"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/output/day7-prompt-injection-instagram.mp4",
+      "bytes": 7963704,
+      "sha256": "65742749b31ce1a93f8e7e96605f31e134e1ce60d962ce034d518fc5d367534a",
+      "reason": "delivery verified on Instagram and LinkedIn"
+    }
+  ],
+  "count": 62,
+  "bytes": 94545823,
+  "compactEvidence": {
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/review/instagram-2026-10-18/render.log": "f3488e1e9679aaa9bc5141362fcb6f2a06af991a0566212a94eaa6fa63be39c6",
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/review/instagram-2026-10-18/ffprobe.json": "f90e73bc84fc1cc1168c3bfbfa4c4481824e451894ee9b44b6930b6e7c243c2d",
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/review/instagram-2026-10-18/source-baseline.json": "7dace80fe4acdd8c512609de9455c080eca61025c96081be354b352a70597674",
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/review/instagram-2026-10-18/endpoint-02.png": "48f0099be2b2df2a14244cce9d19a6c9a29599d9a12517bc1ffe4a9d3320d409",
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/review/instagram-2026-10-18/endpoint-01.png": "a78ca9bbb86a590b38b111970e995f9c61a0164ed98f89ab4a994eb9892ba2f9",
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/review/instagram-2026-10-18/loudness.log": "c0a87dc9dad24f7a111d61c553f9e7bfd246b2eb6021f63586c38997bf80b214",
+    "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/review/instagram-2026-10-18/verification.json": "8d1e1199679d768e2a7946a5c84b39ac55d4745aed368085d9a0ec3b4d877744"
+  }
+}

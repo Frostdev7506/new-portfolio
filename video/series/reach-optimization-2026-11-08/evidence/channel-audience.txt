@@ -1,0 +1,316 @@
+- generic: Channel analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola | AI & Engineering"
+  - generic: Your channel
+  - generic: Neeraj Butola | AI & Engineering
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel analytics" [level=1]
+  - link "Advanced mode":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - button "Advanced mode":
+      - generic: Advanced mode
+  - button "How did viewers find my content?":
+    - generic: How did viewers find my content?
+  - button "How many new viewers did I reach?":
+    - generic: How many new viewers did I reach?
+  - button "Summarize my latest video performance":
+    - generic: Summarize my latest video performance
+  - generic "Open overflow menu to dismiss suggestions":
+    - button "Open overflow menu to dismiss suggestions":
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Content":
+      - generic: Content
+    - tab "Audience" [active] [selected]:
+      - generic: Audience
+    - tab "Trends":
+      - generic: Trends
+  - button "Oct 10 – Nov 6, 2026 Last 28 days":
+    - button "Oct 10 – Nov 6, 2026 Last 28 days":
+      - generic: Oct 10 – Nov 6, 2026
+      - generic: Last 28 days
+  - generic: Monthly audience
+  - listbox:
+    - option "Monthly audience Estimated total number of viewers in the past 28 days. This metric is calculated daily, always looking back at the previous 28 days from that specific day. 5 days of data still processing Please press L to learn more. 551 Estimated total number of viewers in the past 28 days. This metric is calculated daily, always looking back at the previous 28 days from that specific day." [selected]:
+      - generic: Monthly audience
+      - generic "Estimated total number of viewers in the past 28 days. This metric is calculated daily, always looking back at the previous 28 days from that specific day. 5 days of data still processing Please press L to learn more.":
+      - generic: "551"
+      - generic: Estimated total number of viewers in the past 28 days. This metric is calculated daily, always looking back at the previous 28 days from that specific day.
+    - option "Subscribers +13 The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.":
+      - generic: Subscribers
+      - generic: "+13"
+      - generic: The change in total subscribers found by subtracting subscribers lost from subscribers gained for the selected date range and region.
+  - generic: Monthly audience
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=UNIQUE_VIEWERS_BY_SEGMENTS
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Audience by watch behavior" [level=2]
+  - generic: Monthly audience · Nov 6, 2026
+  - table:
+    - rowgroup:
+      - row
+  - generic: New viewers
+  - generic "Watched your channel for the first time":
+  - generic: 98.9%
+  - generic: Casual viewers
+  - generic "Watched your channel in up to 5 months over the past year":
+  - generic: 1.1%
+  - generic: Regular viewers
+  - generic "Watched your channel in 6 or more months over the past year Please press L to learn more.":
+  - generic: < 0.1%
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=UNIQUE_VIEWERS_BY_SEGMENTS&segment_tab=AUDIENCE_LOYALTY_SEGMENT_TYPE
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - generic "When your viewers are on YouTube":
+    - heading "When your viewers are on YouTube" [level=2]
+    - generic: Your local time (GMT +0530) · Last 28 days
+    - generic: Not enough viewer data to show this report
+  - heading "Watch time from subscribers" [level=2]
+  - generic: Watch time · Last 28 days
+  - table:
+    - rowgroup:
+      - row "Not subscribed 95.7%":
+        - cell
+        - cell "Not subscribed":
+          - generic: Not subscribed
+        - cell
+        - cell "95.7%":
+          - generic: 95.7%
+      - row "Subscribed 4.3%":
+        - cell
+        - cell "Subscribed":
+          - generic: Subscribed
+        - cell
+        - cell "4.3%":
+          - generic: 4.3%
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=SUBSCRIBED_TO_UPLOADER_STATE&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Age and gender" [level=2]
+  - generic: Views · Last 28 days
+  - generic: Female
+  - generic: 0%
+  - generic: Male
+  - generic: 100%
+  - generic: User-specified
+  - generic: 0%
+  - generic: 13–17 years
+  - generic: 0%
+  - generic: 18–24 years
+  - generic: 0%
+  - generic: 25–34 years
+  - generic: 100%
+  - generic: 35–44 years
+  - generic: 0%
+  - generic: 45–54 years
+  - generic: 0%
+  - generic: 55–64 years
+  - generic: 0%
+  - generic: 65+ years
+  - generic: 0%
+  - text: Viewer age is based on the age declared during account creation and includes an age estimation model to determine if a user is over or under the age of 18.
+  - generic: Learn more
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=DEMOGRAPHICS&metric=EXTERNAL_VIEWS
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Popular with different audiences" [level=2]
+  - generic: Views · Last 28 days
+  - radiogroup:
+    - radio "New" [checked]:
+      - generic: New
+    - radio "Casual":
+      - generic: Casual
+    - radio "Regular":
+      - generic: Regular
+  - table:
+    - rowgroup:
+      - 'row "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 349"':
+        - cell
+        - 'cell "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+          - 'link "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"':
+            - /url: /video/U6Hxz7cQIY4/analytics/tab-overview/period-default
+            - generic: "GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)"
+        - cell
+        - cell "349":
+          - generic: "349"
+      - row "DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit 258":
+        - cell
+        - cell "DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit":
+          - link "DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit":
+            - /url: /video/06ic5DURpl0/analytics/tab-overview/period-default
+            - generic: DeepSeek Flash 1017 Is Here 🔥 | Phonk Edit
+        - cell
+        - cell "258":
+          - generic: "258"
+      - 'row "Context Engineering: What Your AI Needs to Answer Well | Day 6 186"':
+        - cell
+        - 'cell "Context Engineering: What Your AI Needs to Answer Well | Day 6"':
+          - 'link "Context Engineering: What Your AI Needs to Answer Well | Day 6"':
+            - /url: /video/UjbE681aoXY/analytics/tab-overview/period-default
+            - generic: "Context Engineering: What Your AI Needs to Answer Well | Day 6"
+        - cell
+        - cell "186":
+          - generic: "186"
+      - 'row "Prefill vs Decode: How LLM Inference Works | Day 2 183"':
+        - cell
+        - 'cell "Prefill vs Decode: How LLM Inference Works | Day 2"':
+          - 'link "Prefill vs Decode: How LLM Inference Works | Day 2"':
+            - /url: /video/5rKn3R9MxU8/analytics/tab-overview/period-default
+            - generic: "Prefill vs Decode: How LLM Inference Works | Day 2"
+        - cell
+        - cell "183":
+          - generic: "183"
+      - 'row "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 147"':
+        - cell
+        - 'cell "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+          - 'link "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"':
+            - /url: /video/fdulpDUOA_E/analytics/tab-overview/period-default
+            - generic: "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"
+        - cell
+        - cell "147":
+          - generic: "147"
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&ur_dimensions=AUDIENCE_LOYALTY_SEGMENT&ur_values='AUDIENCE_LOYALTY_SEGMENT_RECENT'&ur_inclusive_starts=&ur_exclusive_ends=&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - generic "Other channels your audience watches":
+    - heading "Channels your audience watches" [level=2]
+    - generic: Last 28 days
+    - text: Not enough eligible audience data to show this report.
+    - generic: Learn more
+  - generic "Other videos your audience watched":
+    - heading "What your audience watches" [level=2]
+    - generic: Last 7 days
+    - text: Not enough eligible audience data to show this report.
+    - generic: Learn more
+  - heading "Formats your viewers watch on YouTube" [level=2]
+  - generic: Last 28 days
+  - generic: Not enough data to show this report.
+  - heading "Device type" [level=2]
+  - generic: Watch time (hours) · Last 28 days
+  - radiogroup:
+    - radio "All" [checked]:
+      - generic: All
+    - radio "Videos":
+      - generic: Videos
+    - radio "Shorts":
+      - generic: Shorts
+  - table:
+    - rowgroup:
+      - row
+  - generic: Mobile phone
+  - generic: 64.0%
+  - generic: Computer
+  - generic: 33.2%
+  - generic: Tablet
+  - generic: 1.3%
+  - generic: TV
+  - generic: 1.3%
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_WATCH_TIME&granularity=DAY&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=EPM&dimension=DEVICE_PLATFORM_TYPE&o_column=EXTERNAL_WATCH_TIME&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Top geographies" [level=2]
+  - generic: Views · Last 28 days
+  - table:
+    - rowgroup:
+      - row "India 59.1%":
+        - cell
+        - cell "India":
+          - generic: India
+        - cell
+        - cell "59.1%":
+          - generic: 59.1%
+      - row "United States 1.0%":
+        - cell
+        - cell "United States":
+          - generic: United States
+        - cell
+        - cell "1.0%":
+          - generic: 1.0%
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=COUNTRY&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Top subtitle/CC languages" [level=2]
+  - generic: Views · Last 28 days
+  - table:
+    - rowgroup:
+      - row "No subtitles/CC 92.5%":
+        - cell
+        - cell "No subtitles/CC":
+          - generic: No subtitles/CC
+        - cell
+        - cell "92.5%":
+          - generic: 92.5%
+      - row "English 7.3%":
+        - cell
+        - cell "English":
+          - generic: English
+        - cell
+        - cell "7.3%":
+          - generic: 7.3%
+      - row "Portuguese 0.2%":
+        - cell
+        - cell "Portuguese":
+          - generic: Portuguese
+        - cell
+        - cell "0.2%":
+          - generic: 0.2%
+  - link "See more":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-build_audience/period-default/explore?entity_type=CHANNEL&entity_id=UCG1i2iE02xO84Hxy4dbPtAQ&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=CAPTION_LANGUAGE&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more

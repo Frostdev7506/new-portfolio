@@ -10,12 +10,12 @@ import remarkGfm from "remark-gfm";
 import { parsePost } from "./post-content.ts";
 import nextConfig from "../../next.config.ts";
 
-const files = (await readdir("content/posts")).filter((file) =>
+const files = (await readdir("blog/posts")).filter((file) =>
   file.endsWith(".md"),
 );
 const posts = await Promise.all(
   files.map(async (file) =>
-    parsePost(await readFile(`content/posts/${file}`, "utf8"), file),
+    parsePost(await readFile(`blog/posts/${file}`, "utf8"), file),
   ),
 );
 

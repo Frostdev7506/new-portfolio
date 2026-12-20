@@ -1,0 +1,1113 @@
+{
+  "date": "2026-10-10",
+  "request": "Keep only the latest editable project and its required assets; preserve the repository playbook and future-topic list.",
+  "method": "Moved surplus files to macOS Trash; Trash was not emptied.",
+  "project": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short",
+  "trash_directory": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255",
+  "before_files": 5753,
+  "before_bytes": 506462028,
+  "after_files": 47,
+  "after_bytes": 15524677,
+  "runtime_files_retained": 30,
+  "composition_files_retained": 12,
+  "original_voice_preserved": {
+    "path": "/Users/neeraj/Downloads/godaddy-voiceover-original.wav",
+    "sha256": "e3e778d1871fa1381d5ebc7bb252ff15f74ae32140b996b0bef704951afc6cb6"
+  },
+  "removed_local_exports": "All renders including godaddy-domain-short-v7-voiceover.mp4. Re-export from retained index.html when needed.",
+  "preserved_repo_evidence": "Thumbnail, Studio screenshots, metadata, timing, verification/license records, and AI Engineering Interview Series remain in playbook/.",
+  "runtime_verification": {
+    "runtime_file_hashes_unchanged": 30,
+    "all_local_references_present": true,
+    "hyperframes_version": "0.8.145",
+    "browser_ran": true,
+    "errors": 0,
+    "warnings": 0,
+    "contrast_passed": 12,
+    "contrast_checked": 12,
+    "evidence": "evidence/check-after-cleanup.json",
+    "new_mp4_rendered": false
+  },
+  "remote_dependencies": [
+    "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+  ],
+  "moved_items": [
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/.hyperframes/history-turn.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/.hyperframes/history-turn.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/.hyperframes/preview",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/.hyperframes/preview"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/.media/audio/voice",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/.media/audio/voice"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/.media/images",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/.media/images"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/.thumbnails",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/.thumbnails"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/.waveform-cache",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/.waveform-cache"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/01-search",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/01-search"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/02-add-to-cart",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/02-add-to-cart"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/03-continue",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/03-continue"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/03-continue-cart",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/03-continue-cart"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/04-continue",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/04-continue"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/05-skip-extras",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/05-skip-extras"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/06-open-cart",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/06-open-cart"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/07-term-menu",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/07-term-menu"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/08-select-year",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/08-select-year"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/09-scroll-total",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/09-scroll-total"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/10-guest-search",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/10-guest-search"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/11-guest-add",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/11-guest-add"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/12-guest-continue",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/12-guest-continue"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/13-guest-skip-extras",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/13-guest-skip-extras"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/14-guest-open-cart",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/14-guest-open-cart"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/15-guest-term",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/15-guest-term"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/16-guest-confirm-year",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/16-guest-confirm-year"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/17-guest-review-total",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/17-guest-review-total"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/18-guest-checkout",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/18-guest-checkout"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/cart-one-year.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/cart-one-year.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/cart-three-years.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/cart-three-years.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/demo-cart-cleared.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/demo-cart-cleared.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/extras-off.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/extras-off.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/guest-account-step.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/guest-account-step.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/guest-demo-cart-cleared.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/guest-demo-cart-cleared.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/offer.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/offer.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/order-summary.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/order-summary.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/search-result.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/search-result.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/capture-v3/three-year-cart.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/capture-v3/three-year-cart.png"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/01-search.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/01-search.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/02-add-to-cart.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/02-add-to-cart.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/04-continue.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/04-continue.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/05-skip-extras.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/05-skip-extras.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/06-open-cart.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/06-open-cart.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/07-term-menu.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/07-term-menu.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/08-select-year.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/08-select-year.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/09-scroll-total.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/09-scroll-total.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/12-guest-continue.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/12-guest-continue.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/footage-v3/14-guest-open-cart.mp4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/footage-v3/14-guest-open-cart.mp4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/icons/calendar.svg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/icons/calendar.svg"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/icons/globe.svg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/icons/globe.svg"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/assets/icons/shopping-cart.svg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/assets/icons/shopping-cart.svg"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/audio-level-v6.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/audio-level-v6.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/audio-level-v7.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/audio-level-v7.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/audio-verification-v6.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/audio-verification-v6.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/build-v2.py",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/build-v2.py"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/build-v3.py",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/build-v3.py"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/build-v4.py",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/build-v4.py"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/build-v5.py",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/build-v5.py"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/build-v6.py",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/build-v6.py"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/build-v7.py",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/build-v7.py"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/carve-v7.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/carve-v7.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/catalog-icons-v4.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/catalog-icons-v4.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/catalog-price-v4.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/catalog-price-v4.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check-v2.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check-v2.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check-v3.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check-v3.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check-v4.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check-v4.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check-v5-final.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check-v5-final.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check-v5.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check-v5.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check-v6.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check-v6.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check-v7.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check-v7.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/check.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/check.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/add-domain-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/add-domain-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/add-domain-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/add-domain-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/addons-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/addons-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/cart-proof-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/cart-proof-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/cheap-domain-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/cheap-domain-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/checkout-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/checkout-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/checkout-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/checkout-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/components",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/components"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/eligibility-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/eligibility-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/finish-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/finish-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/hook-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/hook-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/india-offer-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/india-offer-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/india-offer-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/india-offer-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/kyc-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/kyc-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/netlify-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/netlify-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/offer-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/offer-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/one-rupee-catch-v5.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/one-rupee-catch-v5.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/one-year-price-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/one-year-price-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/one-year-price-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/one-year-price-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/one-year-term-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/one-year-term-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/one-year-term-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/one-year-term-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/price-tag-intro-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/price-tag-intro-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/price-tag-outro-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/price-tag-outro-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/receipt-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/receipt-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/renewal-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/renewal-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/review-bill-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/review-bill-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/review-bill-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/review-bill-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/search-domain-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/search-domain-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/search-domain-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/search-domain-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/search-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/search-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/skip-extras-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/skip-extras-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/skip-extras-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/skip-extras-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/term-v2.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/term-v2.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/three-year-cart-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/three-year-cart-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/three-year-cart-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/three-year-cart-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/three-year-condition-v3.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/three-year-condition-v3.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/compositions/three-year-condition-v4.html",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/compositions/three-year-condition-v4.html"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/encode-v3.py",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/encode-v3.py"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/index-v1.html.bak",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/index-v1.html.bak"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/index-v2.html.bak",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/index-v2.html.bak"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/index-v3.html.bak",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/index-v3.html.bak"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/index-v4.html.bak",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/index-v4.html.bak"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/index-v5.html.bak",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/index-v5.html.bak"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/index-v6.html.bak",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/index-v6.html.bak"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/inspect.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/inspect.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/keyframes-v3.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/keyframes-v3.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/keyframes-v4.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/keyframes-v4.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/keyframes-v4.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/keyframes-v4.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/keyframes-v5-shot.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/keyframes-v5-shot.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/keyframes-v5.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/keyframes-v5.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/motion-references-v4.md",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/motion-references-v4.md"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/music-mix-v6.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/music-mix-v6.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/node_modules",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/node_modules"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/probe-v4.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/probe-v4.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/probe-v5.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/probe-v5.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/probe-v6.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/probe-v6.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/probe-v7.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/probe-v7.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/production-notes-v2.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/production-notes-v2.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/production-notes-v3.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/production-notes-v3.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/production-notes-v4.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/production-notes-v4.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/production-notes-v5.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/production-notes-v5.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/production-notes-v6.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/production-notes-v6.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/production-notes-v7.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/production-notes-v7.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/production-notes.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/production-notes.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/render-v2.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/render-v2.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/render-v3.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/render-v3.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/render-v4.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/render-v4.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/render-v5.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/render-v5.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/render-v6.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/render-v6.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/render-v7.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/render-v7.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/render.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/render.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/renders",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/renders"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/shot-list-v2.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/shot-list-v2.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/shot-list-v3.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/shot-list-v3.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/shot-list-v4.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/shot-list-v4.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/shot-list-v5.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/shot-list-v5.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshot-v2-final-fixes.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshot-v2-final-fixes.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshot-v2-final.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshot-v2-final.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshot-v2.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshot-v2.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshot-v4-final.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshot-v4-final.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshot-v4.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshot-v4.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshot-v5.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshot-v5.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshots",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshots"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshots-v2",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshots-v2"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshots-v2-final",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshots-v2-final"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshots-v2-final-fixes",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshots-v2-final-fixes"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshots-v3",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshots-v3"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshots-v4",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshots-v4"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/snapshots-v4-final",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/snapshots-v4-final"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/timeline-before-v3.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/timeline-before-v3.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/timeline-before-v4.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/timeline-before-v4.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/validate.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/validate.log"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/verification-v2.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/verification-v2.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/verification-v3.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/verification-v3.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/verification-v4.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/verification-v4.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/verification-v5.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/verification-v5.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/verification-v6.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/verification-v6.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/verification-v7.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/verification-v7.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/verification.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/verification.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voice-sync-v7.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voice-sync-v7.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voice-transcript-raw-v7.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voice-transcript-raw-v7.json"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voice-transcript-rendered-v7.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voice-transcript-rendered-v7.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voiceover-v1.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voiceover-v1.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voiceover-v2.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voiceover-v2.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voiceover-v3.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voiceover-v3.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voiceover-v4.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voiceover-v4.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voiceover-v5.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voiceover-v5.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/voiceover.txt",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/voiceover.txt"
+    },
+    {
+      "from": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short/youtube",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/project/youtube"
+    },
+    {
+      "from": "/Users/neeraj/.codex/generated_images/01a123e5-2783-79d1-bbf3-7fba3adfc21f/exec-9b795fe5-d64c-4511-bf27-e3adee6f74fb.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/generated-image-cache/exec-9b795fe5-d64c-4511-bf27-e3adee6f74fb.png"
+    },
+    {
+      "from": "/private/tmp/godaddy-v2-qc",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v2-qc"
+    },
+    {
+      "from": "/private/tmp/godaddy-v5-export",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v5-export"
+    },
+    {
+      "from": "/private/tmp/godaddy-v5-snapshots",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v5-snapshots"
+    },
+    {
+      "from": "/private/tmp/godaddy-v7-export",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v7-export"
+    },
+    {
+      "from": "/private/tmp/godaddy-v7-snapshots",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v7-snapshots"
+    },
+    {
+      "from": "/private/tmp/godaddy-voice-segments",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-voice-segments"
+    },
+    {
+      "from": "/private/tmp/godaddy-final-audio-check",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-final-audio-check"
+    },
+    {
+      "from": "/private/tmp/godaddy-sub-v2-check",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-sub-v2-check"
+    },
+    {
+      "from": "/private/tmp/godaddy-voice-edit-check",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-voice-edit-check"
+    },
+    {
+      "from": "/private/tmp/godaddy-mix-v7.stdout",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-mix-v7.stdout"
+    },
+    {
+      "from": "/private/tmp/godaddy-segment-asr.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-segment-asr.log"
+    },
+    {
+      "from": "/private/tmp/godaddy-source-audit-0.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-source-audit-0.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-source-audit-1.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-source-audit-1.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-upgrade-check.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-upgrade-check.json"
+    },
+    {
+      "from": "/private/tmp/godaddy-v3-camera.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v3-camera.png"
+    },
+    {
+      "from": "/private/tmp/godaddy-v3-export-qc.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v3-export-qc.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v3-motion.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v3-motion.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v3-source-review.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v3-source-review.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v3-sources.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v3-sources.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v3-trims.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v3-trims.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v4-build.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v4-build.json"
+    },
+    {
+      "from": "/private/tmp/godaddy-v4-export-qc.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v4-export-qc.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v4-tag-motion.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v4-tag-motion.png"
+    },
+    {
+      "from": "/private/tmp/godaddy-v5-ad-motion.png",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v5-ad-motion.png"
+    },
+    {
+      "from": "/private/tmp/godaddy-v5-export-qc.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v5-export-qc.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v6-timeline.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v6-timeline.json"
+    },
+    {
+      "from": "/private/tmp/godaddy-v7-qc.jpg",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v7-qc.jpg"
+    },
+    {
+      "from": "/private/tmp/godaddy-v7-snapshot.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-v7-snapshot.log"
+    },
+    {
+      "from": "/private/tmp/godaddy-voice-transcription-progress.log",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-voice-transcription-progress.log"
+    },
+    {
+      "from": "/private/tmp/godaddy-voice-transcription-result.json",
+      "to": "/Users/neeraj/.Trash/godaddy-video-cleanup-2026-10-10-28282255/temporary-reviews/godaddy-voice-transcription-result.json"
+    }
+  ],
+  "retained_files": [
+    {
+      "path": ".hyperframes/hf-ids-stamped.json",
+      "bytes": 44,
+      "sha256": "3530d40551f4f2d1c1044e60be08b15e287066660b525bb3b5d0060af78c8624"
+    },
+    {
+      "path": ".hyperframes/history-id",
+      "bytes": 37,
+      "sha256": "6b383e4a130eaa4c20625cb17e0ec7b0c7882facb12ee5047b6951f8a7ffd6a5"
+    },
+    {
+      "path": ".hyperframes/history-turns.json",
+      "bytes": 50,
+      "sha256": "2145e3fecebadc58638f0644cb4ea4aba9d4da9b79d9474f3eb2551070ea6b99"
+    },
+    {
+      "path": ".media/audio/bgm/bgm_001.mp3",
+      "bytes": 3232566,
+      "sha256": "71cd4ea39edcc7532672bd97311abadfd318d00e7a828310a88b4f57fad9cd48"
+    },
+    {
+      "path": ".media/index.md",
+      "bytes": 655,
+      "sha256": "053000dc996e147279cb1f5ae0d6f39c500951322a4a3782daaa5ff01be94d72"
+    },
+    {
+      "path": ".media/manifest.jsonl",
+      "bytes": 482,
+      "sha256": "4fba8512af6895c764a3510d527c67f0fa3822dd41e491eb68b74df541af0905"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 8626,
+      "sha256": "1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 8626,
+      "sha256": "1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5"
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 2496,
+      "sha256": "355343306de8362f2105c1ea1fa7598b2fa50c045607d334e11573687734da2b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1807,
+      "sha256": "1a596bba6842885da29146268e341d5c47ea42b2f86d491fa673bbb8a45cdbc1"
+    },
+    {
+      "path": "assets/audio/godaddy-voiceover-v7.wav",
+      "bytes": 6362406,
+      "sha256": "57a1e39b3982b39c4a6c9e1240e4212e82eef97914c4dcd6d1ed4886d444949b"
+    },
+    {
+      "path": "assets/capture-v3/guest-cart-99.png",
+      "bytes": 73596,
+      "sha256": "788dfe7dc83e469fac4cab7ca20bc84bcf0d4af6a52eb5ed647eef7ce74ff00c"
+    },
+    {
+      "path": "assets/capture-v3/guest-checkout-account.png",
+      "bytes": 30879,
+      "sha256": "ebc8d696585cff92a41b38f9e55523ae1967a9b500fe69d291cf9b6cdde067fd"
+    },
+    {
+      "path": "assets/capture-v3/guest-extras-off.png",
+      "bytes": 74569,
+      "sha256": "fee84970d8aa42439288d316deaa57f8ee70458744e9f3ae17a7ed2527866534"
+    },
+    {
+      "path": "assets/capture-v3/guest-offer.png",
+      "bytes": 45047,
+      "sha256": "d8cfb0c62b84eb4e8ad8a94d308eebf0fc038b9f060c5c8ca5a06e1a4088574d"
+    },
+    {
+      "path": "assets/capture-v3/guest-order-summary.png",
+      "bytes": 50468,
+      "sha256": "4f5023c85b693617ebd20047582565015917d073f5bde710e2e530397c49ab1c"
+    },
+    {
+      "path": "assets/capture-v3/guest-search-result.png",
+      "bytes": 50105,
+      "sha256": "0e5b029e6a43a5219c3b049e1ed1d162635e5f4e009122d6e7238af90c8be0b1"
+    },
+    {
+      "path": "assets/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b"
+    },
+    {
+      "path": "assets/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa"
+    },
+    {
+      "path": "assets/footage-v3/10-guest-search.mp4",
+      "bytes": 841037,
+      "sha256": "f6a173961edf176fb87e410ed7123b8d6ca63f044c3e512d6bb446616aa18e68"
+    },
+    {
+      "path": "assets/footage-v3/11-guest-add.mp4",
+      "bytes": 1363721,
+      "sha256": "42b1455751e44093c7f7e39b9dabe77ed4f9bd9f599504d2acce821248b34f16"
+    },
+    {
+      "path": "assets/footage-v3/13-guest-skip-extras.mp4",
+      "bytes": 1264648,
+      "sha256": "3b9804461abc7a4cb1a59ec35834eb4af651a5b6fb476ed9ffeb64c1da08e13d"
+    },
+    {
+      "path": "assets/footage-v3/15-guest-term.mp4",
+      "bytes": 511128,
+      "sha256": "b3cbce332bfab180906ccc5e8d3e8164f99a711cecb58c2888ea9fcd37f2d8ec"
+    },
+    {
+      "path": "assets/footage-v3/16-guest-confirm-year.mp4",
+      "bytes": 627488,
+      "sha256": "405200aee304dbd6c2acd1e2febfea187e33e9f116b312910e7b06af2a3ebd61"
+    },
+    {
+      "path": "assets/footage-v3/17-guest-review-total.mp4",
+      "bytes": 430255,
+      "sha256": "63b15a799a49265739e8e40cfa7bcd702f39f05e35769507193446ca00c44570"
+    },
+    {
+      "path": "assets/footage-v3/18-guest-checkout.mp4",
+      "bytes": 278380,
+      "sha256": "a8c9dd5dc1b5963f2ec3d1e1e78d6cacb6588371af50c4d0f4b61bdb7bf9946b"
+    },
+    {
+      "path": "assets/icons/LICENSE-lucide.txt",
+      "bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+    },
+    {
+      "path": "compositions/add-domain-v7.html",
+      "bytes": 1211,
+      "sha256": "88c499197bb165f58f3f64e44cd44ffb54c0802063469b7b7af4c045915982b7"
+    },
+    {
+      "path": "compositions/checkout-v7.html",
+      "bytes": 1392,
+      "sha256": "02036c65c7e02b0d49a6b39496925223be2cbcfce569d7a5d7deb05d2c9206db"
+    },
+    {
+      "path": "compositions/eligibility-offer-v7.html",
+      "bytes": 790,
+      "sha256": "a27622a9e0326c18f8768fc4a0105ecd82bea6f21ec5ee525ab1a849b538cef7"
+    },
+    {
+      "path": "compositions/india-offer-v7.html",
+      "bytes": 777,
+      "sha256": "36443ae3d424fd4718e35d59e0ff69c5dbda7f0fe1c3bfe82c712eae1b8142dd"
+    },
+    {
+      "path": "compositions/one-rupee-catch-v7.html",
+      "bytes": 6478,
+      "sha256": "61e2b514b2a73dc16fd9b94d119011d898719b2855c38fa4c63f0a84872064e1"
+    },
+    {
+      "path": "compositions/one-year-price-v7.html",
+      "bytes": 786,
+      "sha256": "5ac781a8333405416d627d057cad514161c4554fdbf3e8caa2ad2378968e89da"
+    },
+    {
+      "path": "compositions/one-year-term-v7.html",
+      "bytes": 1225,
+      "sha256": "f1bc67438c437fcce38f9a4189736802dbc0fd05fdbf38af35514c6a1b87508b"
+    },
+    {
+      "path": "compositions/price-tag-intro-v7.html",
+      "bytes": 6965,
+      "sha256": "cc438183087c40842b595ba99e4e86e256e674bb2fcedb3e0d26009f8e87b67f"
+    },
+    {
+      "path": "compositions/price-tag-outro-v7.html",
+      "bytes": 6945,
+      "sha256": "7652185059930e5d9999b52fd5c21ffbd2f3836e688c4dd4d8203a617f018571"
+    },
+    {
+      "path": "compositions/review-bill-v7.html",
+      "bytes": 1130,
+      "sha256": "80cbea1c225595989a893b1b7c391ea8dddbaa6a77a109ff6a652bde84d6b498"
+    },
+    {
+      "path": "compositions/search-domain-v7.html",
+      "bytes": 1390,
+      "sha256": "2c8552bd9717a3de2c2f93117cf512a7f003ca93e045fd09283b2429da7944bb"
+    },
+    {
+      "path": "compositions/skip-extras-v7.html",
+      "bytes": 1388,
+      "sha256": "2a01d7a607d7e3a96c3609115d24f35694b220dfe211cb53eb82291860ccff62"
+    },
+    {
+      "path": "hyperframes.json",
+      "bytes": 341,
+      "sha256": "3c38388541dc55db09a0d96c9bc2bc85e88cf00135c1928e9224dcd464c03171"
+    },
+    {
+      "path": "hyperframes.lock.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "path": "index.html",
+      "bytes": 92256,
+      "sha256": "d32f13e1fc0362683d9fb870d2521f558433238ab15f305ffcd4b516c070cabf"
+    },
+    {
+      "path": "licenses/music-license.txt",
+      "bytes": 1420,
+      "sha256": "3497a4483ccbe991ab57f344fa7fac1866ba5bf7b6b5b79176186e8f0f371881"
+    },
+    {
+      "path": "licenses/music-source.json",
+      "bytes": 370,
+      "sha256": "16a61c88fe56ea9d056225f0ed716e27b7bcbdfce18fe6ea54617923decfd835"
+    },
+    {
+      "path": "meta.json",
+      "bytes": 111,
+      "sha256": "2eaed58c3787e7675210391ea4bd531ff7da025fc46f00f2c29bcb80c55cb275"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 57718,
+      "sha256": "bf5bed7a90c10ce985d6f4b4b9be1b0f50a993f62dae9aa5862d99fdc0d0d655"
+    },
+    {
+      "path": "package.json",
+      "bytes": 373,
+      "sha256": "8156989a266e29786d98629508f8f9eac9cc4571b4e9fbda0a669e314cde5ff4"
+    }
+  ]
+}

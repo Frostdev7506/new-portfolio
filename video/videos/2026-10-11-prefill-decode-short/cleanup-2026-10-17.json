@@ -1,0 +1,1676 @@
+{
+  "day": "day2",
+  "project": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion",
+  "status": "complete: candidates purged; retained edit verified before and after cleanup",
+  "candidates": [
+    {
+      "day": "day2",
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/out/ai-engineering-day-2-prefill-decode-v1.mp4",
+      "relative": "out/ai-engineering-day-2-prefill-decode-v1.mp4",
+      "bytes": 9287126,
+      "category": "encoded_video",
+      "reason": "Re-renderable encoded deliverable; no source imports it",
+      "condition": "Only after parent confirms upload complete and desired final-render retention policy",
+      "sha256": "aa38404e9a0e2902e8084ddddf95416f09bbbd6709037480df8dde1df88b3e3a"
+    },
+    {
+      "day": "day2",
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/draft-contact.jpg",
+      "relative": "review/draft-contact.jpg",
+      "bytes": 158425,
+      "category": "review_frames",
+      "reason": "Generated review image; selected compact final visual evidence and text/JSON manifests retained",
+      "condition": "Only after parent confirms upload complete and desired final-render retention policy",
+      "sha256": "c3e693d4373e958a439237c940b1b941c7aaf3abd29395d1d36fec9ee8c726a0"
+    }
+  ],
+  "retained": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/narration-approved.txt",
+      "relative": "narration-approved.txt",
+      "bytes": 1232,
+      "sha256": "d6665664ca8f637e4fb9a77eb66cecb7eae7d1b64dc21b27ce2817932ec144b6",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/README.md",
+      "relative": "README.md",
+      "bytes": 3838,
+      "sha256": "ee37ccc2f4cb46e509cb83ff7558f033a1a3c53731651be3eae8743b8a0b1fd0",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/package-lock.json",
+      "relative": "package-lock.json",
+      "bytes": 191990,
+      "sha256": "ad449423df8acae5b09d4cde58ffa8c894c0a6a87b524053f612ff06bb81221d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/package.json",
+      "relative": "package.json",
+      "bytes": 857,
+      "sha256": "e63aa11034c4e48943611819cc00e12d2a5ac4bcf28d83ae12a67a7c14eead73",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/tsconfig.json",
+      "relative": "tsconfig.json",
+      "bytes": 368,
+      "sha256": "a6fbcf514dbfd3d116c3f7f78b72949c8c2ff45bdbe17aeff4c97e16bc1327fa",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/BRIEF.md",
+      "relative": "BRIEF.md",
+      "bytes": 2238,
+      "sha256": "e79cf027e5494926c053831d827dfd338b92e30ebd6be5929ee9777a9bf2e71e",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/remotion.config.ts",
+      "relative": "remotion.config.ts",
+      "bytes": 332,
+      "sha256": "680114316c3f433b7ebee0f4badbedd162661ea7f86bfae17a8956dbf13f9629",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/cleanup-2026-10-11.json",
+      "relative": "cleanup-2026-10-11.json",
+      "bytes": 31581,
+      "sha256": "d2542a0c0f483585088c4f01320b51c18bbc5c4764f83fb2e44e380a97c46fd2",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/eslint.config.mjs",
+      "relative": "eslint.config.mjs",
+      "bytes": 79,
+      "sha256": "7f2ca640409fd597965bedf929073b9a74f143643e1711150c4cac3b6ec5c80d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/thumbnail/prefill-decode-thumbnail-v1.png",
+      "relative": "thumbnail/prefill-decode-thumbnail-v1.png",
+      "bytes": 1773163,
+      "sha256": "c42e70aba842c3c73092c0a50a22e804be3ba9fa6c555a4a32c09f73cf97c2b1",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/thumbnail/prompt.txt",
+      "relative": "thumbnail/prompt.txt",
+      "bytes": 1508,
+      "sha256": "e7fa0c4f19777cbcb458688a0cf79280a27a0f4dafe08d46db93ee86b7347f48",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/thumbnail/day-2-prefill-decode-2026-10-14.png",
+      "relative": "thumbnail/day-2-prefill-decode-2026-10-14.png",
+      "bytes": 275445,
+      "sha256": "e49beaa4775f5efb9f1ee55431bdbe4267de1ec3e110143fd37566039fb3848e",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/thumbnail/day-2-prefill-decode-2026-10-14.svg",
+      "relative": "thumbnail/day-2-prefill-decode-2026-10-14.svg",
+      "bytes": 2333,
+      "sha256": "4805009505ff605f18222ea3ecfed2db2b0d65899502b22b8849f7a0844273e6",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/recording/script.json",
+      "relative": "recording/script.json",
+      "bytes": 3349,
+      "sha256": "87640924f00c3a9ad0dfd926aacab46694431e5c64970b50e6aff4b36bbd3f8e",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/recording/teleprompter.html",
+      "relative": "recording/teleprompter.html",
+      "bytes": 12783,
+      "sha256": "97615fe97d4615aba53ecb25361cd719ef1f0c28844233f9156d9874182e4445",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/recording/teleprompter-preview.png",
+      "relative": "recording/teleprompter-preview.png",
+      "bytes": 72343,
+      "sha256": "d8b2f139bbc61917a11c6fbfe0b61ee51f6f1b95547bc3aea7b742eda156aee3",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/recording/verification.json",
+      "relative": "recording/verification.json",
+      "bytes": 671,
+      "sha256": "f99125de4c6e74a526ba39bbd6140140a8535f2e63192bbfb5482ef51bb61dbb",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/cue-anchors.json",
+      "relative": "audio/cue-anchors.json",
+      "bytes": 7058,
+      "sha256": "ee01f3d355c51033349f48c309625fe94b61fdd11cfb11e22034abcbaa92fbf6",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/edit_audio.py",
+      "relative": "audio/edit_audio.py",
+      "bytes": 3367,
+      "sha256": "5dc9ab8d9a020056a2ba6c4745c7a2f9d948f4a0236e93c26c32c4645805784d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/edit-manifest.json",
+      "relative": "audio/edit-manifest.json",
+      "bytes": 6358,
+      "sha256": "564e1fb39cec33c84d13891273587d1a38aed2a08944e5c1783e4115dc1951b5",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/cues.json",
+      "relative": "audio/cues.json",
+      "bytes": 651,
+      "sha256": "0a442bc4e20e4a32054c78f3b9ad628553b4e15b2c65b2307596af4ec63ce034",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/words.json",
+      "relative": "audio/words.json",
+      "bytes": 24032,
+      "sha256": "035eaa02b07d05b18520f899a7ece8aa2a5525b7300299d42fa78923a966eb5a",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/verification.json",
+      "relative": "audio/verification.json",
+      "bytes": 1445,
+      "sha256": "b0236bb9155f84f2272a39e8f23b9048f72e457579ae973a26b3a6c7bc631630",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/music/provenance.json",
+      "relative": "audio/music/provenance.json",
+      "bytes": 1055,
+      "sha256": "2ed29cc376630d3f20d0bbbb7577ad12e06e91d06042dc9e562ea1adb2e32216",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/music/pilates-and-yoga-arulo-source.mp3",
+      "relative": "audio/music/pilates-and-yoga-arulo-source.mp3",
+      "bytes": 3074551,
+      "sha256": "64e6a40e89a30fe78079b0b5b812461aff0e19c04d0506a70ecabc6c7a662ac1",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/music/source-license.json",
+      "relative": "audio/music/source-license.json",
+      "bytes": 3818,
+      "sha256": "0dec7fa72ea7a3c25242f5c2027d71574843142ff4e021f979f08077c38e2a00",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/music/build.log",
+      "relative": "audio/music/build.log",
+      "bytes": 1620,
+      "sha256": "5dc76df863b8ce7678b70f85714f75e70695e6ea26b05fe6e7e591535cfc2012",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/source/recording-1911-cleaned.wav",
+      "relative": "audio/source/recording-1911-cleaned.wav",
+      "bytes": 14647724,
+      "sha256": "eb7e83b83b61f5c06992ecdd6eb787237dcfa9df6e7acbd76ac09fae8c89034b",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/source-transcript.json",
+      "relative": "audio/work/source-transcript.json",
+      "bytes": 81127,
+      "sha256": "8f749b1646a1bbc7e696789fa812dc7ba2ca1559463debd30595215a73d84770",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-0.txt",
+      "relative": "audio/work/chunk-0.txt",
+      "bytes": 224,
+      "sha256": "a410a45339b4d1271a0e7d1f1721dce56e4fd1811ec80e0d716c7629ed64de05",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-1.txt",
+      "relative": "audio/work/chunk-1.txt",
+      "bytes": 372,
+      "sha256": "1be06ff2a6ab81a8f01d08bb38cbe340197c8cfe9dba1bf6a1caa6bc9837e65e",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-1.json",
+      "relative": "audio/work/chunk-1.json",
+      "bytes": 27939,
+      "sha256": "54ebe8d4d0830077f8060a12387fc36f8621bb218e558faf39fc288277faeb4b",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-3.txt",
+      "relative": "audio/work/chunk-3.txt",
+      "bytes": 406,
+      "sha256": "64ff666c4d75b34479a54d1056be67b8d13d7f7c380890b549e8a10b718c7fcb",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-chunks.json",
+      "relative": "audio/work/aligned-chunks.json",
+      "bytes": 428,
+      "sha256": "1418f2247878bb5a0b0e326136391dc3dbbb10471d0c75145d1e40361629c210",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-2.json",
+      "relative": "audio/work/aligned-2.json",
+      "bytes": 28768,
+      "sha256": "00e5efde108eee556ffd5fa96d35fe4d68a43288dc5a29eecf82334c7525d690",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-2.txt",
+      "relative": "audio/work/chunk-2.txt",
+      "bytes": 378,
+      "sha256": "2a03c8d902010c5d51e362728c7e27d06c296b60f017eff38a78b6b56e516771",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/master-measure.log",
+      "relative": "audio/work/master-measure.log",
+      "bytes": 2172,
+      "sha256": "6b756e5f1c3d3970f7883efe870164de83934a349a112c53bcf6a08fec572688",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-3.json",
+      "relative": "audio/work/aligned-3.json",
+      "bytes": 14442,
+      "sha256": "4061c2899e2cf9fda0e87fc9262888e80535949ad96678b0b7fa4ca70d973016",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-0.json",
+      "relative": "audio/work/chunk-0.json",
+      "bytes": 17756,
+      "sha256": "4107b28f33b6961e98346a374b84d1f7e13d167ed0f2b404808e4c228a0943e2",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-5.txt",
+      "relative": "audio/work/chunk-5.txt",
+      "bytes": 144,
+      "sha256": "bc27c9ee18b186475471b96168c20646aacb7b6914cb604b72d358b0f2fbaeb2",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/intro-tight.json",
+      "relative": "audio/work/intro-tight.json",
+      "bytes": 17512,
+      "sha256": "629e37660bbdd4f08fb1f9525bcc623bc76e97437b1a251819fa9b50c62a1f11",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-4.txt",
+      "relative": "audio/work/chunk-4.txt",
+      "bytes": 193,
+      "sha256": "ad053d363db4bf396c0d3a3b407cba9665065eb8b5bc9f0129f0b812a00c33f2",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-2.srt",
+      "relative": "audio/work/chunk-2.srt",
+      "bytes": 2375,
+      "sha256": "eb28d86872c4089876c5dedf5f432537778f555d0c44b1db756e509abcd94e42",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-4.json",
+      "relative": "audio/work/aligned-4.json",
+      "bytes": 15029,
+      "sha256": "f7029d41d5e7634177c40041b600d9f73d375a5b7d9b2fd8a7a607f1b19397df",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-3.srt",
+      "relative": "audio/work/chunk-3.srt",
+      "bytes": 2301,
+      "sha256": "28bd518aa2225da8634add10ee3854ea2f04346c98f6c0ee3211a734f98e6a90",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-1.srt",
+      "relative": "audio/work/chunk-1.srt",
+      "bytes": 2199,
+      "sha256": "919e22501745da9b1c9e561105272c62faf3eba2263e45f022b2ade2eb127857",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-0.srt",
+      "relative": "audio/work/chunk-0.srt",
+      "bytes": 1439,
+      "sha256": "d3d25b781bd0d32068d1dd59eab01a28931ef1f0034771e3f3dcd5b56516d6c3",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-4.srt",
+      "relative": "audio/work/chunk-4.srt",
+      "bytes": 1068,
+      "sha256": "e350a2eae94ce356dbe94a428b2bad3483a5957a14e90a53cd2c6d567788b162",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-5.srt",
+      "relative": "audio/work/chunk-5.srt",
+      "bytes": 815,
+      "sha256": "c7c225acbe7f456f0bef6eb02e18c05a08455c94608d43b0b94af50fd5cc81f1",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-5.json",
+      "relative": "audio/work/aligned-5.json",
+      "bytes": 15230,
+      "sha256": "8c32f54a3e6722c2d8d9c5b67557bfd60a02e0d9d3d5a63b06abec9feaef5b3d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-1.log",
+      "relative": "audio/work/chunk-1.log",
+      "bytes": 5374,
+      "sha256": "2c44f0c4652db70323383829d19fe3f971e0a5ca1b3f4dd0d627351dffec7cab",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-6.json",
+      "relative": "audio/work/aligned-6.json",
+      "bytes": 10300,
+      "sha256": "ae04c063def8b73ff8f25954bf0c44e50abf72622d4031483e1049ca11b96ac7",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/master-verify.log",
+      "relative": "audio/work/master-verify.log",
+      "bytes": 2293,
+      "sha256": "55095adf954e517c270e27ccebc6f5798422bd3094f31edd06ae4da229878cf3",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/source-transcript.srt",
+      "relative": "audio/work/source-transcript.srt",
+      "bytes": 2051,
+      "sha256": "12a9b688b1492d0a9ad4a65c68cd12d9b081c816e4f926530987d8824dd58fee",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/silences.log",
+      "relative": "audio/work/silences.log",
+      "bytes": 5415,
+      "sha256": "3323a1eaaceffa12b711dcadee163b738582b3f10e381c1b44dfef20fc54a1cc",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-0.log",
+      "relative": "audio/work/chunk-0.log",
+      "bytes": 4632,
+      "sha256": "953e5e1c596f17e77a64ee221d72409fcfa6fd1dcedf1369c7f8b3b202f2c80e",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/intro-tight.log",
+      "relative": "audio/work/intro-tight.log",
+      "bytes": 27800,
+      "sha256": "1cf5003addbda202380a9d51a1e8147be5037816e56cb59d46ddc39d47a2e552",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-2.log",
+      "relative": "audio/work/chunk-2.log",
+      "bytes": 5545,
+      "sha256": "0c56643f55044350f0d7bb7b3461863e17a1357497e69d3d53cb23281fbdbe88",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-5.json",
+      "relative": "audio/work/chunk-5.json",
+      "bytes": 10286,
+      "sha256": "2b975107a86b147b5977b0ed17128dee1c8cb7e0a946b5534d21fa71b0b35c6d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-3.log",
+      "relative": "audio/work/chunk-3.log",
+      "bytes": 5474,
+      "sha256": "636a72a8180fe87c859eedbe39c3e245237eea60cfc15fdc372f2106a99528b1",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-4.json",
+      "relative": "audio/work/chunk-4.json",
+      "bytes": 14718,
+      "sha256": "9d6212bcca7faa3affa8d379f7eb808e9d38125dc541186052b87841ef2fab3f",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-4.log",
+      "relative": "audio/work/chunk-4.log",
+      "bytes": 4271,
+      "sha256": "bf589517ec47555a02714b744cf63f119b980145d5e4bf4bfb6a1d56f55dd9b2",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/master-render.log",
+      "relative": "audio/work/master-render.log",
+      "bytes": 2488,
+      "sha256": "bb5945d750524cd1df07094d587ba222704a7945830384b5c3fbacd89bab0ac3",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-5.log",
+      "relative": "audio/work/chunk-5.log",
+      "bytes": 4024,
+      "sha256": "9fd56118d08822c7ce34fff181408239b0c80da44afa85c288ef9e60ea3c4d8a",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-5.log",
+      "relative": "audio/work/aligned-5.log",
+      "bytes": 16332,
+      "sha256": "2659d3320ea7745a2f4980d6c20927cbed3b8135ed64c90b6c72f77d49337b90",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-3.json",
+      "relative": "audio/work/chunk-3.json",
+      "bytes": 29131,
+      "sha256": "6051c0b63ef685efe3082c4c39249d9734cbb5b1e14ee224c62b028c86c0e7de",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-4.log",
+      "relative": "audio/work/aligned-4.log",
+      "bytes": 18234,
+      "sha256": "d373ecaac5f5252161a0d4ed6b679009bd526ea1b31242e3d3b937b2413fc9da",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-6.log",
+      "relative": "audio/work/aligned-6.log",
+      "bytes": 10885,
+      "sha256": "127fb6e71f55467b1981dc720b3d557bf5e07634981aa436351065ef32812f4a",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/source-transcript.txt",
+      "relative": "audio/work/source-transcript.txt",
+      "bytes": 1482,
+      "sha256": "b39ae01291c3c655a18c7c9a89aa7e70abc2a3c8b2f3488fd8095695dda25484",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-0.json",
+      "relative": "audio/work/aligned-0.json",
+      "bytes": 17512,
+      "sha256": "629e37660bbdd4f08fb1f9525bcc623bc76e97437b1a251819fa9b50c62a1f11",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-3.log",
+      "relative": "audio/work/aligned-3.log",
+      "bytes": 18630,
+      "sha256": "ecfcf68942515cc2ae910f390d4fdeb809a903a70e8064f2838d16e21f116f03",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunks.json",
+      "relative": "audio/work/chunks.json",
+      "bytes": 341,
+      "sha256": "8be7fb77e3c098eb733d99a61def25b60c3709cdc0132229fe13ed2ede91d0cc",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/transcribe.log",
+      "relative": "audio/work/transcribe.log",
+      "bytes": 5301,
+      "sha256": "858e7aa7cb1e22b29bbbe69ed848f85e707d799d8d001efe6eec97fdb7212628",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-1.json",
+      "relative": "audio/work/aligned-1.json",
+      "bytes": 28220,
+      "sha256": "55f58e258230cd98bb160a0ec9e87b23ba1c1256d76ed3fc23b69cb9105b13de",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-2.log",
+      "relative": "audio/work/aligned-2.log",
+      "bytes": 44071,
+      "sha256": "b81d1dbd75daf1d1d09e478ca88945c2dc0b1a21f6afa50a5adfefc4b102e05e",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-0.log",
+      "relative": "audio/work/aligned-0.log",
+      "bytes": 27794,
+      "sha256": "54dbea21705f9fa13dfcdcf60b77ae7abdfebdb9b2f5ed353f10639cf8e190bc",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/chunk-2.json",
+      "relative": "audio/work/chunk-2.json",
+      "bytes": 28889,
+      "sha256": "4fb7b4f1e2226518c623c91764ad780a1ce8d39d257ddf85d02e80b085092add",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/aligned-1.log",
+      "relative": "audio/work/aligned-1.log",
+      "bytes": 62218,
+      "sha256": "391251c5760f2035f5929cf33a4112e7349c810ae48f15431c81815f1d38152f",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/audio/work/silences-conservative.log",
+      "relative": "audio/work/silences-conservative.log",
+      "bytes": 5006,
+      "sha256": "e790b070025e4400992bf2086c53331c0fa4d4494f30aeeabf822e4922ebf401",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/audio/day2-bgm.wav",
+      "relative": "public/audio/day2-bgm.wav",
+      "bytes": 36748902,
+      "sha256": "70087cf2f61a7bbad809e281132eb5a25738894c0334f45733134e324e8febff",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/audio/day2-voice.wav",
+      "relative": "public/audio/day2-voice.wav",
+      "bytes": 12246892,
+      "sha256": "b4d7c3afdfd08b2a49407c2b08b1a8f0b3cfc2b544b15bf46db4784458f674f4",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/fonts/archivo-black.woff2",
+      "relative": "public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/fonts/PROVENANCE.md",
+      "relative": "public/fonts/PROVENANCE.md",
+      "bytes": 561,
+      "sha256": "5572da273601197294710ecaf3766742ab5072e642bf21972689213a2e88a156",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/fonts/inter.woff2",
+      "relative": "public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/assets/email-envelope-v4.png",
+      "relative": "public/assets/email-envelope-v4.png",
+      "bytes": 1312376,
+      "sha256": "ecb959ff7b9af78473393de3af585174b898be7eb43aa964cbcc6b5a9e1eefa6",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/assets/email-envelope-v4.provenance.md",
+      "relative": "public/assets/email-envelope-v4.provenance.md",
+      "bytes": 2780,
+      "sha256": "6715d8791eb522e8c7402b978561301e02ddc1c1d3cc2b53a8682fd63d036107",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/final-decode-sequence.jpg",
+      "relative": "review/final-decode-sequence.jpg",
+      "bytes": 91391,
+      "sha256": "c12bde14702cdc0c8d066bad083efbb77a6f75c7dd54b53d1c1edcfddd9782af",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/mix-loudness.log",
+      "relative": "review/mix-loudness.log",
+      "bytes": 201781,
+      "sha256": "706871401c875e716347521bc9408ed56aece91d988770c747b47cb3b9ec05a3",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/final-latency-transition.jpg",
+      "relative": "review/final-latency-transition.jpg",
+      "bytes": 49722,
+      "sha256": "683c6ca949339a3e8e1a5010cf8c48e2d1ca904dd7520334bdf834fed5333b93",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/final-contact.jpg",
+      "relative": "review/final-contact.jpg",
+      "bytes": 157868,
+      "sha256": "818d79f1fc49a85e9d4391a1c450be39c7b24c2f58ebd31502e1f75f14b1f00c",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/final-decode.log",
+      "relative": "review/final-decode.log",
+      "bytes": 218250,
+      "sha256": "b2c522b922ed5a09a1504c50fa6f78bc2ebb201e8501586308205425df5ea93d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/final-probe.json",
+      "relative": "review/final-probe.json",
+      "bytes": 4498,
+      "sha256": "848bb8de3c4cbdf53595f8d1b7921a92047d0629bb72c9ed64885ac0472261e0",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/final-verification.json",
+      "relative": "review/final-verification.json",
+      "bytes": 9135,
+      "sha256": "f4db478e9d309e3a31f9875b7c5ea6253cdbf65e37499f47f0d49aebe0b34537",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/decode-sequence.jpg",
+      "relative": "review/decode-sequence.jpg",
+      "bytes": 90339,
+      "sha256": "f65196e30fd2c10f75fac2a51ba8004eb86add2d3a94c7eed821830879033360",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/thumbnail-mobile.png",
+      "relative": "review/thumbnail-mobile.png",
+      "bytes": 36409,
+      "sha256": "7af425e408077d5c47186ad620ece05ffaf5a389aa0515ae5d513a3a9d5093b4",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/export-manifest.json",
+      "relative": "review/export-manifest.json",
+      "bytes": 731,
+      "sha256": "0e99bdf815c43ff7f0b5159db7a72c0634865f41f0fe0cae0d67c0359283ac29",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/motion-check.json",
+      "relative": "review/motion-check.json",
+      "bytes": 6494,
+      "sha256": "a2c9221bfb9a8df8cdfc4ee431de5109e85dee6c6e238f1eaff11185659a7f3d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/motion-check.cjs",
+      "relative": "review/motion-check.cjs",
+      "bytes": 5431,
+      "sha256": "726c96fceda61dcbc2f2da3f5b63ba96715b5f130f574d17f0ef8ce0c1b923cb",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/upload/youtube-details.png",
+      "relative": "upload/youtube-details.png",
+      "bytes": 113439,
+      "sha256": "effdcea89b46c26b327d9fcc899b332b97ad1d3fdc3333704495ef8be15e64d5",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/upload/metadata.json",
+      "relative": "upload/metadata.json",
+      "bytes": 1416,
+      "sha256": "66ebf0e280b3eeac0fac476b49ce1e6e1af702157c02f0e24edc1689fba487cc",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/upload/youtube-private-hd.png",
+      "relative": "upload/youtube-private-hd.png",
+      "bytes": 93928,
+      "sha256": "ccf22fda845db6edc47d4662f1e82e9cac3c11cecd55b2a9da51a7818ece970a",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/upload/receipt.json",
+      "relative": "upload/receipt.json",
+      "bytes": 1129,
+      "sha256": "9766544855134ad75c047bb97f09dcae9f7674d81083227d291a9612ee72bd7b",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/fonts.ts",
+      "relative": "src/fonts.ts",
+      "bytes": 330,
+      "sha256": "f4721576fea9896882bf6dfbf7bd93a560951d5dc9874b1f105ee6cd60b4ea76",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/EmailFlow.tsx",
+      "relative": "src/EmailFlow.tsx",
+      "bytes": 6702,
+      "sha256": "0195f30a2704c9a4a7d1f8b65599a72c42cfcd4a2a4490ea911b06de88867dac",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/timing.ts",
+      "relative": "src/timing.ts",
+      "bytes": 724,
+      "sha256": "ff0a936a62e8c425497046551fb02968ad8b59fb65a880addd7a83f41add2f1d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/motion.tsx",
+      "relative": "src/motion.tsx",
+      "bytes": 2227,
+      "sha256": "9446f4170d0d0a083d46526cd27596cb69cfec45263679b352c1acda03736736",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/Root.tsx",
+      "relative": "src/Root.tsx",
+      "bytes": 282,
+      "sha256": "0fba40dffd11213f5c5bb0afb3c12686dfa37ea613ed45e7db85020a7015d82d",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/Opening.tsx",
+      "relative": "src/Opening.tsx",
+      "bytes": 1972,
+      "sha256": "e29bc8699ddb77c6fcd2c67898b5765aa7c9a33324acfdf8a03b2245040235e5",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/PrefillDecode.tsx",
+      "relative": "src/PrefillDecode.tsx",
+      "bytes": 1145,
+      "sha256": "89372ca1db7b28779c3324ffa537a00d941bf511b245c3d6a6f9b5e7738ff85f",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/index.ts",
+      "relative": "src/index.ts",
+      "bytes": 108,
+      "sha256": "8e0f91fefb36a6bbd7ac06447703d781e56c181aa19db1f77b49829538ac0073",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/src/Performance.tsx",
+      "relative": "src/Performance.tsx",
+      "bytes": 16752,
+      "sha256": "ffbe2adad791e6aa1199c65cc272551a6b82bda9b92d2d6c8805fa4f4a80450b",
+      "reason": "Retained editable source/configuration, required or protected media, original audio, metadata, licensing, tools or compact evidence; not a cleanup candidate"
+    }
+  ],
+  "symlinks": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/node_modules",
+      "symlink": true,
+      "target": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/node_modules",
+      "resolved": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/node_modules",
+      "exists": true,
+      "excludedFromFileHashAudit": true
+    }
+  ],
+  "dependencyReview": {
+    "literalStaticFileReferences": [
+      {
+        "source": "src/fonts.ts",
+        "asset": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/fonts/archivo-black.woff2",
+        "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b"
+      },
+      {
+        "source": "src/fonts.ts",
+        "asset": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/fonts/inter.woff2",
+        "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa"
+      },
+      {
+        "source": "src/EmailFlow.tsx",
+        "asset": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/assets/email-envelope-v4.png",
+        "sha256": "ecb959ff7b9af78473393de3af585174b898be7eb43aa964cbcc6b5a9e1eefa6"
+      },
+      {
+        "source": "src/PrefillDecode.tsx",
+        "asset": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/audio/day2-voice.wav",
+        "sha256": "b4d7c3afdfd08b2a49407c2b08b1a8f0b3cfc2b544b15bf46db4784458f674f4"
+      },
+      {
+        "source": "src/PrefillDecode.tsx",
+        "asset": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/public/audio/day2-bgm.wav",
+        "sha256": "70087cf2f61a7bbad809e281132eb5a25738894c0334f45733134e324e8febff"
+      }
+    ],
+    "dynamicStaticFileExpressions": [],
+    "candidateMentionsInRuntimeSource": [],
+    "allPublicAssetsRetained": true,
+    "sourceImportsCheckedByFreshBundle": "Passed before and after cleanup",
+    "scripts": "Preserved all scripts and preparation folders; historical export/review scripts may name generated outputs and are not runtime dependencies"
+  },
+  "excludedFromHashAudit": [
+    "node_modules",
+    ".git"
+  ],
+  "completedAt": "2026-10-17T11:50:31.382254+00:00",
+  "authorization": "Parent confirms user requested all-days edit-only cleanup after verified uploads; current production section 10 authorizes final local renders and generated leftovers removal",
+  "removed": [
+    {
+      "day": "day2",
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/out/ai-engineering-day-2-prefill-decode-v1.mp4",
+      "relative": "out/ai-engineering-day-2-prefill-decode-v1.mp4",
+      "bytes": 9287126,
+      "category": "encoded_video",
+      "reason": "Re-renderable encoded deliverable; no source imports it",
+      "condition": "Only after parent confirms upload complete and desired final-render retention policy",
+      "sha256": "aa38404e9a0e2902e8084ddddf95416f09bbbd6709037480df8dde1df88b3e3a",
+      "stagedPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/staging/day2/out/ai-engineering-day-2-prefill-decode-v1.mp4",
+      "status": "purged after pre/post verification",
+      "removedAt": "2026-10-17T11:50:31.031515+00:00"
+    },
+    {
+      "day": "day2",
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion/review/draft-contact.jpg",
+      "relative": "review/draft-contact.jpg",
+      "bytes": 158425,
+      "category": "review_frames",
+      "reason": "Generated review image; selected compact final visual evidence and text/JSON manifests retained",
+      "condition": "Only after parent confirms upload complete and desired final-render retention policy",
+      "sha256": "c3e693d4373e958a439237c940b1b941c7aaf3abd29395d1d36fec9ee8c726a0",
+      "stagedPath": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/staging/day2/review/draft-contact.jpg",
+      "status": "purged after pre/post verification",
+      "removedAt": "2026-10-17T11:50:31.032021+00:00"
+    }
+  ],
+  "removedOriginalFileCount": 2,
+  "reclaimedOriginalLogicalBytes": 9445551,
+  "retainedFileCount": 111,
+  "retainedLogicalBytes": 72299821,
+  "retainedFileSetAndHashes": "Exact match before staging and after postchecks; excludes node_modules/.git, retained unchanged",
+  "prechecks": {
+    "checks": [
+      {
+        "command": [
+          "npm",
+          "run",
+          "lint"
+        ],
+        "cwd": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion",
+        "exitCode": 0,
+        "seconds": 1.22,
+        "log": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/days1-3-checks/day2-before-lint.log"
+      },
+      {
+        "command": [
+          "npx",
+          "--no-install",
+          "remotion",
+          "bundle",
+          "src/index.ts",
+          "--out-dir=/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/verification/day2-before"
+        ],
+        "cwd": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion",
+        "exitCode": 0,
+        "seconds": 1.36,
+        "log": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/days1-3-checks/day2-before-bundle.log"
+      }
+    ],
+    "bundle": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before",
+    "bundleMovedFrom": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/verification/day2-before",
+    "moveReason": "Keep generated JavaScript out of repository-wide lint traversal"
+  },
+  "postchecks": {
+    "checks": [
+      {
+        "command": [
+          "npm",
+          "run",
+          "lint"
+        ],
+        "cwd": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion",
+        "exitCode": 0,
+        "seconds": 1.22,
+        "log": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/days1-3-checks/day2-after-lint.log"
+      },
+      {
+        "command": [
+          "npx",
+          "--no-install",
+          "remotion",
+          "bundle",
+          "src/index.ts",
+          "--out-dir=/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/verification/day2-after"
+        ],
+        "cwd": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/prefill-decode-remotion",
+        "exitCode": 0,
+        "seconds": 1.22,
+        "log": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/days1-3-checks/day2-after-bundle.log"
+      }
+    ],
+    "bundle": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after",
+    "bundleMovedFrom": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/day1-6-cleanup-2026-10-17/verification/day2-after",
+    "moveReason": "Keep generated JavaScript out of repository-wide lint traversal"
+  },
+  "generatedVerificationFilesRemoved": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/37.bundle.js.map",
+      "bytes": 537350,
+      "sha256": "9e461bccda974c51ccc41c06370a5c5e620d75e7684b4992da191f3f0db8b17e",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/320.bundle.js.map",
+      "bytes": 319671,
+      "sha256": "6572596959d0542484bff63478b4850531a8f0e204f92e603cbcccc089b46740",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/646.bundle.js.map",
+      "bytes": 294,
+      "sha256": "facb07e1c6aa8a58b5fe2549968ce6e21290121b763986edf7d1e324e8d108c5",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/324.bundle.js.map",
+      "bytes": 52845,
+      "sha256": "70a6ab52630bbcc4b93fa182d5d41a013c5645bff9b0e2cc5a6a3a7c4e00b43a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/909.bundle.js",
+      "bytes": 202,
+      "sha256": "f849bb265a9d527995797fa3232bdce3a43b70f75a3cfe3d005777dc2288ec0f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/269.bundle.js",
+      "bytes": 2000,
+      "sha256": "16b9e5e32921dff870d55c8145f6f91750fd22811a543fe9cc4b263ba709cf75",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/177.bundle.js",
+      "bytes": 7528,
+      "sha256": "b749680cede1c2bb9704d717a495b047506788986da356d2e00ca696ab788114",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/favicon.ico",
+      "bytes": 104640,
+      "sha256": "4b00984723c2fed999967eebf9b59f88350f7ab38716f2faf3587829e0f9be77",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/168.bundle.js",
+      "bytes": 30721,
+      "sha256": "50013c2fdf8204999c2e6820e803ec793275745632ab8376648e6c11800d4175",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/324.bundle.js",
+      "bytes": 56934,
+      "sha256": "2970e3e47a546b3ed6916b052f81463da2035ccfe72b0f24ea4f61e3e1af9a3c",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/index.html",
+      "bytes": 5024,
+      "sha256": "7ea2d12a11fed2d663964e51085fbfd17f947edc305e576a0d79cca6fcf8a2ba",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/850.bundle.js",
+      "bytes": 693912,
+      "sha256": "ee5a31097d3f9783bb4cb50ce90df27efc81962d18b8c9378a0a987ca3938173",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/305.bundle.js",
+      "bytes": 99399,
+      "sha256": "6bb2aeac4b14b51528c70e6706b0c13e8449ca70569a0bcf146a83b3a8aaf4db",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/bundle.js.map",
+      "bytes": 1493093,
+      "sha256": "988aaa07ebcb4c479b34bb265155f1133096937d98002fcf6f34a82ef520c63c",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/168.bundle.js.map",
+      "bytes": 26994,
+      "sha256": "2d51f872e4b0ec6038d6be0f72c6625db1d4191604097e517c525c5836e3865b",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/861.bundle.js.map",
+      "bytes": 12176,
+      "sha256": "5cc2d4eee3750407443dd1f056d7e13dd6bd8e8d59d764e78ec815a8acfd63dc",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/90.bundle.js.map",
+      "bytes": 616355,
+      "sha256": "45f19603621eedfb685da18fe34a47bc6fad584ae27e06b464279c17f7e4d6f9",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/187.bundle.js",
+      "bytes": 13451,
+      "sha256": "b0ad64b2c9dfcea21f41f506db967d042906a0c8224418db275e593e72003526",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/646.bundle.js",
+      "bytes": 202,
+      "sha256": "16574a6bd0cc84d9441bf896ad7cb873703125116733f86204bce6325a39b143",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/579.bundle.js",
+      "bytes": 8087,
+      "sha256": "88588d81761e02061174986537f8c476605964f2013057b13382101cf2d8549a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/841.bundle.js.map",
+      "bytes": 151499,
+      "sha256": "9b745d779ca5a0b5ec29e676afe9b7ad66b0d90d95c1387d51b69f2f90e8c708",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/bundle.js",
+      "bytes": 1343882,
+      "sha256": "ac4b01310931d87e6284f7a1d9cd63b02759fc54eaef160d66eb8cab862e218d",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/432.bundle.js",
+      "bytes": 159220,
+      "sha256": "f7f0199ff33ab24a83974ba48111b05c33bbf2f4e24d162eecc2d24b25334603",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/90.bundle.js",
+      "bytes": 524250,
+      "sha256": "8f46479936e4a9cb254c0040c1368a17f2e049c44c8257ae01a97b9c51713b27",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/37.bundle.js",
+      "bytes": 496078,
+      "sha256": "9f2e3a85436b2f3e150111b0005d32312b6f71cc887109d70045aab461359d48",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/269.bundle.js.map",
+      "bytes": 1901,
+      "sha256": "3162f26a534492424295682b259a5a3e33c455141d8d19c718680ad179af08a8",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/579.bundle.js.map",
+      "bytes": 8132,
+      "sha256": "334ced6951b0a5387c694d125e8c03a7d92469ad8dc6238bb7ad175a4f3a5523",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/974.bundle.js",
+      "bytes": 6555154,
+      "sha256": "8cac88bd736ef15234404b6ab2a4f28bdaf35266436d24e7b8010cfd2805c668",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/960.bundle.js",
+      "bytes": 202,
+      "sha256": "fdeddec6477137260ebcf78914343022bc4dbf37e554c0845c3a5c51393d1dc8",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/320.bundle.js",
+      "bytes": 317328,
+      "sha256": "a6ad0698087160eae74cc2c830a2b82af03dac5e2db34e05500772f63fe8d479",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/861.bundle.js",
+      "bytes": 13601,
+      "sha256": "45c5702f78b8f91efb1f02ca8ab3f34b82062cddebb1b36ac810ada4ac76e3cf",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/974.bundle.js.map",
+      "bytes": 7453019,
+      "sha256": "d866fe9546d204c9440e94bf6b1d008c118e79589bd701f55791a96244b94d46",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/0.bundle.js.map",
+      "bytes": 654260,
+      "sha256": "243c67be475cf01d95b3c267c8a79d29e65468ee2cbf9ca4b99b1123d3932f92",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/159.bundle.js",
+      "bytes": 202,
+      "sha256": "9419b7b1e7d942d8d020163a5a17a6d580ef646b8cb54d86f623b5b2f4f6e8af",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/187.bundle.js.map",
+      "bytes": 12177,
+      "sha256": "88dc5c234c3ca829e01c7996a332743f4dce3214e0867f786c5971b5bf8debe9",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/305.bundle.js.map",
+      "bytes": 106043,
+      "sha256": "6b3cc611203ad79811227aadc6350458827c4c5b3b11b059b509d57b90626ef4",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/159.bundle.js.map",
+      "bytes": 294,
+      "sha256": "d0e624b68f5ae3319f7cfb40ef1b3210a4494ab094be544622f5bdb29f83d78f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/177.bundle.js.map",
+      "bytes": 7198,
+      "sha256": "05b5b0a9b6e53b9a3e97ac11dc14932c395c02e5f3c2b682fb5268407ae7d54a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/850.bundle.js.map",
+      "bytes": 758869,
+      "sha256": "8675d79342635055f97b6e8e7a6e1d5ee425765cc15ddfeeb41a9d8e957ac194",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/789.bundle.js.map",
+      "bytes": 755749,
+      "sha256": "fcf6f79dedc13f02b89d9ce538263acd4b0e5cb8e28e6eef727d5302de1b3b95",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/960.bundle.js.map",
+      "bytes": 280,
+      "sha256": "48f7092de049559930dab7ba88ae3e5d27df64d4a8a16c31f2066b78da2425c1",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/841.bundle.js",
+      "bytes": 155182,
+      "sha256": "d56d5873d9c557a5fb593104276cde45660720439b46212733f53863d900b9bc",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/909.bundle.js.map",
+      "bytes": 295,
+      "sha256": "aadcf81d0055b990d7bfc26788d2565609c5ff17987183729d82c06569ece4b1",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/789.bundle.js",
+      "bytes": 721681,
+      "sha256": "eca184fd3efef5b110679a3141b7f67ba40909a18ec7924afb12110948719f81",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/0.bundle.js",
+      "bytes": 327320,
+      "sha256": "fd39071e3adfa15527e7a25136247cea2fc957262ae7a28394666a3f379d5000",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/432.bundle.js.map",
+      "bytes": 178115,
+      "sha256": "b806a57384737ff4304156ef1f4504be8bbcfeef5583cd9dd960f8e529b8827a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/767.bundle.js",
+      "bytes": 45440,
+      "sha256": "c50c5333aa0e8f9c08534091171ae51cc0c5bdbb1a56c5d4e2fc0f627134cc3f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/767.bundle.js.map",
+      "bytes": 53308,
+      "sha256": "af48af188602274e0be6069330502d94e073960f9908f98831017f716551e950",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/216.bundle.js",
+      "bytes": 999418,
+      "sha256": "3f04f6b55ac673709012d54783d5bf476e7b10270d6f7872ea6e08b220036a79",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/216.bundle.js.map",
+      "bytes": 1917657,
+      "sha256": "fa94420ce35128b0499a5279774af2f86a9a3e48cf5326023972d0434944229f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/public/audio/day2-bgm.wav",
+      "bytes": 36748902,
+      "sha256": "70087cf2f61a7bbad809e281132eb5a25738894c0334f45733134e324e8febff",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/public/audio/day2-voice.wav",
+      "bytes": 12246892,
+      "sha256": "b4d7c3afdfd08b2a49407c2b08b1a8f0b3cfc2b544b15bf46db4784458f674f4",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/public/fonts/PROVENANCE.md",
+      "bytes": 561,
+      "sha256": "5572da273601197294710ecaf3766742ab5072e642bf21972689213a2e88a156",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/public/assets/email-envelope-v4.png",
+      "bytes": 1312376,
+      "sha256": "ecb959ff7b9af78473393de3af585174b898be7eb43aa964cbcc6b5a9e1eefa6",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-before/public/assets/email-envelope-v4.provenance.md",
+      "bytes": 2780,
+      "sha256": "6715d8791eb522e8c7402b978561301e02ddc1c1d3cc2b53a8682fd63d036107",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/37.bundle.js.map",
+      "bytes": 537350,
+      "sha256": "9e461bccda974c51ccc41c06370a5c5e620d75e7684b4992da191f3f0db8b17e",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/320.bundle.js.map",
+      "bytes": 319671,
+      "sha256": "6572596959d0542484bff63478b4850531a8f0e204f92e603cbcccc089b46740",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/646.bundle.js.map",
+      "bytes": 294,
+      "sha256": "facb07e1c6aa8a58b5fe2549968ce6e21290121b763986edf7d1e324e8d108c5",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/324.bundle.js.map",
+      "bytes": 52845,
+      "sha256": "70a6ab52630bbcc4b93fa182d5d41a013c5645bff9b0e2cc5a6a3a7c4e00b43a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/909.bundle.js",
+      "bytes": 202,
+      "sha256": "f849bb265a9d527995797fa3232bdce3a43b70f75a3cfe3d005777dc2288ec0f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/269.bundle.js",
+      "bytes": 2000,
+      "sha256": "16b9e5e32921dff870d55c8145f6f91750fd22811a543fe9cc4b263ba709cf75",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/177.bundle.js",
+      "bytes": 7528,
+      "sha256": "b749680cede1c2bb9704d717a495b047506788986da356d2e00ca696ab788114",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/favicon.ico",
+      "bytes": 104640,
+      "sha256": "4b00984723c2fed999967eebf9b59f88350f7ab38716f2faf3587829e0f9be77",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/168.bundle.js",
+      "bytes": 30721,
+      "sha256": "50013c2fdf8204999c2e6820e803ec793275745632ab8376648e6c11800d4175",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/324.bundle.js",
+      "bytes": 56934,
+      "sha256": "2970e3e47a546b3ed6916b052f81463da2035ccfe72b0f24ea4f61e3e1af9a3c",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/index.html",
+      "bytes": 5024,
+      "sha256": "7ea2d12a11fed2d663964e51085fbfd17f947edc305e576a0d79cca6fcf8a2ba",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/850.bundle.js",
+      "bytes": 693912,
+      "sha256": "ee5a31097d3f9783bb4cb50ce90df27efc81962d18b8c9378a0a987ca3938173",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/305.bundle.js",
+      "bytes": 99399,
+      "sha256": "6bb2aeac4b14b51528c70e6706b0c13e8449ca70569a0bcf146a83b3a8aaf4db",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/bundle.js.map",
+      "bytes": 1493093,
+      "sha256": "988aaa07ebcb4c479b34bb265155f1133096937d98002fcf6f34a82ef520c63c",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/168.bundle.js.map",
+      "bytes": 26994,
+      "sha256": "2d51f872e4b0ec6038d6be0f72c6625db1d4191604097e517c525c5836e3865b",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/861.bundle.js.map",
+      "bytes": 12176,
+      "sha256": "5cc2d4eee3750407443dd1f056d7e13dd6bd8e8d59d764e78ec815a8acfd63dc",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/90.bundle.js.map",
+      "bytes": 616355,
+      "sha256": "45f19603621eedfb685da18fe34a47bc6fad584ae27e06b464279c17f7e4d6f9",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/187.bundle.js",
+      "bytes": 13451,
+      "sha256": "b0ad64b2c9dfcea21f41f506db967d042906a0c8224418db275e593e72003526",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/646.bundle.js",
+      "bytes": 202,
+      "sha256": "16574a6bd0cc84d9441bf896ad7cb873703125116733f86204bce6325a39b143",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/579.bundle.js",
+      "bytes": 8087,
+      "sha256": "88588d81761e02061174986537f8c476605964f2013057b13382101cf2d8549a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/841.bundle.js.map",
+      "bytes": 151499,
+      "sha256": "9b745d779ca5a0b5ec29e676afe9b7ad66b0d90d95c1387d51b69f2f90e8c708",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/bundle.js",
+      "bytes": 1343882,
+      "sha256": "ac4b01310931d87e6284f7a1d9cd63b02759fc54eaef160d66eb8cab862e218d",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/432.bundle.js",
+      "bytes": 159220,
+      "sha256": "f7f0199ff33ab24a83974ba48111b05c33bbf2f4e24d162eecc2d24b25334603",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/90.bundle.js",
+      "bytes": 524250,
+      "sha256": "8f46479936e4a9cb254c0040c1368a17f2e049c44c8257ae01a97b9c51713b27",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/37.bundle.js",
+      "bytes": 496078,
+      "sha256": "9f2e3a85436b2f3e150111b0005d32312b6f71cc887109d70045aab461359d48",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/269.bundle.js.map",
+      "bytes": 1901,
+      "sha256": "3162f26a534492424295682b259a5a3e33c455141d8d19c718680ad179af08a8",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/579.bundle.js.map",
+      "bytes": 8132,
+      "sha256": "334ced6951b0a5387c694d125e8c03a7d92469ad8dc6238bb7ad175a4f3a5523",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/974.bundle.js",
+      "bytes": 6555154,
+      "sha256": "8cac88bd736ef15234404b6ab2a4f28bdaf35266436d24e7b8010cfd2805c668",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/960.bundle.js",
+      "bytes": 202,
+      "sha256": "fdeddec6477137260ebcf78914343022bc4dbf37e554c0845c3a5c51393d1dc8",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/320.bundle.js",
+      "bytes": 317328,
+      "sha256": "a6ad0698087160eae74cc2c830a2b82af03dac5e2db34e05500772f63fe8d479",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/861.bundle.js",
+      "bytes": 13601,
+      "sha256": "45c5702f78b8f91efb1f02ca8ab3f34b82062cddebb1b36ac810ada4ac76e3cf",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/974.bundle.js.map",
+      "bytes": 7453019,
+      "sha256": "d866fe9546d204c9440e94bf6b1d008c118e79589bd701f55791a96244b94d46",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/0.bundle.js.map",
+      "bytes": 654260,
+      "sha256": "243c67be475cf01d95b3c267c8a79d29e65468ee2cbf9ca4b99b1123d3932f92",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/159.bundle.js",
+      "bytes": 202,
+      "sha256": "9419b7b1e7d942d8d020163a5a17a6d580ef646b8cb54d86f623b5b2f4f6e8af",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/187.bundle.js.map",
+      "bytes": 12177,
+      "sha256": "88dc5c234c3ca829e01c7996a332743f4dce3214e0867f786c5971b5bf8debe9",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/305.bundle.js.map",
+      "bytes": 106043,
+      "sha256": "6b3cc611203ad79811227aadc6350458827c4c5b3b11b059b509d57b90626ef4",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/159.bundle.js.map",
+      "bytes": 294,
+      "sha256": "d0e624b68f5ae3319f7cfb40ef1b3210a4494ab094be544622f5bdb29f83d78f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/177.bundle.js.map",
+      "bytes": 7198,
+      "sha256": "05b5b0a9b6e53b9a3e97ac11dc14932c395c02e5f3c2b682fb5268407ae7d54a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/850.bundle.js.map",
+      "bytes": 758869,
+      "sha256": "8675d79342635055f97b6e8e7a6e1d5ee425765cc15ddfeeb41a9d8e957ac194",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/789.bundle.js.map",
+      "bytes": 755749,
+      "sha256": "fcf6f79dedc13f02b89d9ce538263acd4b0e5cb8e28e6eef727d5302de1b3b95",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/960.bundle.js.map",
+      "bytes": 280,
+      "sha256": "48f7092de049559930dab7ba88ae3e5d27df64d4a8a16c31f2066b78da2425c1",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/841.bundle.js",
+      "bytes": 155182,
+      "sha256": "d56d5873d9c557a5fb593104276cde45660720439b46212733f53863d900b9bc",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/909.bundle.js.map",
+      "bytes": 295,
+      "sha256": "aadcf81d0055b990d7bfc26788d2565609c5ff17987183729d82c06569ece4b1",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/789.bundle.js",
+      "bytes": 721681,
+      "sha256": "eca184fd3efef5b110679a3141b7f67ba40909a18ec7924afb12110948719f81",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/0.bundle.js",
+      "bytes": 327320,
+      "sha256": "fd39071e3adfa15527e7a25136247cea2fc957262ae7a28394666a3f379d5000",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/432.bundle.js.map",
+      "bytes": 178115,
+      "sha256": "b806a57384737ff4304156ef1f4504be8bbcfeef5583cd9dd960f8e529b8827a",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/767.bundle.js",
+      "bytes": 45440,
+      "sha256": "c50c5333aa0e8f9c08534091171ae51cc0c5bdbb1a56c5d4e2fc0f627134cc3f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/767.bundle.js.map",
+      "bytes": 53308,
+      "sha256": "af48af188602274e0be6069330502d94e073960f9908f98831017f716551e950",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/216.bundle.js",
+      "bytes": 999418,
+      "sha256": "3f04f6b55ac673709012d54783d5bf476e7b10270d6f7872ea6e08b220036a79",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/216.bundle.js.map",
+      "bytes": 1917657,
+      "sha256": "fa94420ce35128b0499a5279774af2f86a9a3e48cf5326023972d0434944229f",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/public/audio/day2-bgm.wav",
+      "bytes": 36748902,
+      "sha256": "70087cf2f61a7bbad809e281132eb5a25738894c0334f45733134e324e8febff",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/public/audio/day2-voice.wav",
+      "bytes": 12246892,
+      "sha256": "b4d7c3afdfd08b2a49407c2b08b1a8f0b3cfc2b544b15bf46db4784458f674f4",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/public/fonts/archivo-black.woff2",
+      "bytes": 6364,
+      "sha256": "847f4ff7b85a377b225b705fc3068e5d3d05bb2e80f79a25ffea0b20e5cea52b",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/public/fonts/PROVENANCE.md",
+      "bytes": 561,
+      "sha256": "5572da273601197294710ecaf3766742ab5072e642bf21972689213a2e88a156",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/public/fonts/inter.woff2",
+      "bytes": 72920,
+      "sha256": "2c295d99e26dcf357d4d01bcf270fd6924b600c9a13dd8c363ef114f4c6976fa",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/public/assets/email-envelope-v4.png",
+      "bytes": 1312376,
+      "sha256": "ecb959ff7b9af78473393de3af585174b898be7eb43aa964cbcc6b5a9e1eefa6",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    },
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/cleanup-verification/day2-after/public/assets/email-envelope-v4.provenance.md",
+      "bytes": 2780,
+      "sha256": "6715d8791eb522e8c7402b978561301e02ddc1c1d3cc2b53a8682fd63d036107",
+      "reason": "Generated only for this cleanup verification; excluded from original reclaimed bytes"
+    }
+  ],
+  "generatedVerificationFileCount": 114,
+  "generatedVerificationLogicalBytes": 156378854,
+  "generatedVerificationBytesCountedAsReclaimedOriginal": false,
+  "renderer": {
+    "name": "Remotion",
+    "installedVersion": "4.0.534",
+    "entryPoint": "src/index.ts",
+    "compositionId": "PrefillDecode",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "durationInFrames": 3828,
+    "durationSeconds": 127.6,
+    "previewCommand": "npm run dev",
+    "rerenderCommand": "npx remotion render src/index.ts PrefillDecode out/ai-engineering-day-2-prefill-decode-v1.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=320k --concurrency=4 --browser-executable='/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'",
+    "rerenderCommandStatus": "Documented settings from retained production records; fresh lint and bundle, not a new full MP4 render, tested in this cleanup"
+  },
+  "publication": {
+    "url": "https://youtube.com/shorts/5rKn3R9MxU8",
+    "basis": "Retained verified episode/upload records; no browser or publication changes in this cleanup",
+    "selectedThumbnail": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-2-clean-thumbnail-v2.png",
+    "selectedThumbnailSha256": "d82d76e5836c7cf5e0ddef9a516c5f62766adcef69e4b26b1d13fb3238a66414"
+  },
+  "deferredUncertainty": [
+    "No additional deletion beyond exact candidates: original/source audio, final mastered stems and historical edit/provenance settings retained for regeneration. Older script references may name already-removed historical outputs; this audit verifies current edit and runtime assets, not every historical pipeline.",
+    "Installed dependencies and shared node_modules links retained; reinstall was not tested.",
+    "No new subjective audio or motion review; media/source hashes and build recoverability checked."
+  ],
+  "downloads": "No Days 1\u20133 delivery copies present in supplied inventory; Downloads untouched",
+  "physicalDiskSpaceChange": "Not measured; totals are logical file bytes",
+  "postPurgeAudit": {
+    "retainedFileSetAndHashesMatch": true,
+    "candidatePathsAbsent": true,
+    "stagedPathsAbsent": true,
+    "verificationGeneratedPathsAbsent": true,
+    "originalProjectBuildFolderExists": false
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "pull_request": "https://github.com/Frostdev7506/new-portfolio/pull/27",
+  "state": "Open, ready for review",
+  "base": "main",
+  "branch": "feature/agent-browser-video",
+  "commit": "75febdaf77395612115d1996b5c79534482518df",
+  "change": "Add youtubeId: Y1sdih8Ay3M to the article frontmatter; existing portrait player is reused.",
+  "article_draft": true,
+  "checks": {
+    "lint": "passed",
+    "production_build": "passed",
+    "existing_tests": "94 passed, 0 failed",
+    "frontmatter": "video ID and draft flag verified",
+    "local_preview": "Play button, correct Shorts link and matching no-cookie iframe verified",
+    "public_playback": "Unavailable before scheduled release; native iframe reports private."
+  },
+  "schedule": "2026-11-08T12:00:00+05:30",
+  "previous_article_pr": "#26 already merged; follow-up based on 8ccff9c."
+}

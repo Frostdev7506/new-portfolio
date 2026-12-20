@@ -1,0 +1,98 @@
+{
+  "url": "https://www.pexels.com/license/",
+  "checked": "2026-10-21",
+  "allowed": "Free use and modification in edited social video; attribution appreciated but not mandatory",
+  "bounds": "No implied endorsement; no resale of unaltered files; no redistribution as stock",
+  "source_records": [
+    {
+      "id": "broll-coins",
+      "type": "video",
+      "path": "assets/broll/coins.mp4",
+      "source": "Pexels",
+      "description": "Illustrative coins B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "6197184",
+        "creator": "Please donation",
+        "url": "https://www.pexels.com/video/a-person-putting-coins-on-the-counter-6197184/",
+        "download_url": "https://videos.pexels.com/video-files/6197184/6197184-hd_1366_586_30fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "f600adece2a4494478a3a567b4c7591f975a1ae17521ecbc0545522cb87897c8"
+      }
+    },
+    {
+      "id": "broll-typing",
+      "type": "video",
+      "path": "assets/broll/typing.mp4",
+      "source": "Pexels",
+      "description": "Illustrative typing B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "7687970",
+        "creator": "Kindel Media",
+        "url": "https://www.pexels.com/video/person-typing-on-computer-7687970/",
+        "download_url": "https://videos.pexels.com/video-files/7687970/7687970-uhd_2560_1440_30fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "bf74ec8539492169dd3a3b13307e981d30b952bfe2109bb856d053c86705926c"
+      }
+    },
+    {
+      "id": "broll-servers",
+      "type": "video",
+      "path": "assets/broll/servers.mp4",
+      "source": "Pexels",
+      "description": "Illustrative servers B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "7140928",
+        "creator": "MrColo",
+        "url": "https://www.pexels.com/video/close-up-of-a-cpu-7140928/",
+        "download_url": "https://videos.pexels.com/video-files/7140928/7140928-uhd_3840_2160_24fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "868a229245f1350e4231ea016c8969918d5d784cde3d99577ed03a0807000c17"
+      }
+    },
+    {
+      "id": "broll-network",
+      "type": "video",
+      "path": "assets/broll/network.mp4",
+      "source": "Pexels",
+      "description": "Illustrative network B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "1085656",
+        "creator": "Dima Krivoy",
+        "url": "https://www.pexels.com/video/blue-colored-cables-1085656/",
+        "download_url": "https://videos.pexels.com/video-files/1085656/1085656-uhd_3840_2160_25fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "cad30123977d318d0cba1f5573fa41f2083458615f5a6d55975ede0aa46f8765"
+      }
+    },
+    {
+      "id": "broll-coin-machine",
+      "type": "video",
+      "path": "assets/broll/coin-machine.mp4",
+      "source": "Pexels",
+      "description": "Illustrative coin-machine B-roll; not actual DeepSeek premises or customers",
+      "provenance": {
+        "publisher": "Pexels",
+        "asset_id": "31750573",
+        "creator": "Dominik Zítka",
+        "url": "https://www.pexels.com/video/close-up-of-coins-in-a-counting-machine-31750573/",
+        "download_url": "https://videos.pexels.com/video-files/31750573/13527135_1920_1080_25fps.mp4",
+        "license": "Pexels licence",
+        "license_url": "https://www.pexels.com/license/",
+        "checked": "2026-10-21",
+        "sha256": "33c7fa6d18f3a908cb688751017ed7d36681860eaca1244dea10ed0de2345a4b"
+      }
+    }
+  ]
+}

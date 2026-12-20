@@ -1,0 +1,40 @@
+// Global seconds from the edited recording. Word boundaries are illustrative;
+// these are sentence/action cues, not an assertion about a specific tokenizer.
+export const narrationCues = {
+  email: 11.4,
+  prompt: 18.1,
+  firstToken: 26.35,
+  context: 27.32,
+  withoutCache: 35.28,
+  withCache: 44.14,
+  nameResults: 47.01,
+  promptIncluded: 50.2,
+  memory: 52.36,
+  newestToken: 54.44,
+  attend: 59.0,
+  append: 63.04,
+  repeat: 68.8,
+  sameContext: 69.46,
+  benefit: 77.18,
+  tradeoff: 84.56,
+  end: 92.6,
+} as const;
+
+export const decodeSteps = [
+  { start: 54.44, read: 59.0, append: 66.08, emit: 67.65 },
+  { start: 68.8, read: 69.1, append: 69.5, emit: 70.0 },
+  { start: 70.15, read: 70.55, append: 70.95, emit: 71.45 },
+  { start: 71.6, read: 72.0, append: 72.4, emit: 72.9 },
+  { start: 73.05, read: 73.45, append: 73.85, emit: 74.35 },
+  { start: 74.5, read: 74.9, append: 75.3, emit: 75.8 },
+] as const;
+
+export const narrationState = (seconds: number) => ({
+  withoutCache: seconds >= narrationCues.withoutCache && seconds < narrationCues.withCache,
+  cached: seconds >= narrationCues.withCache,
+  replyPieces: seconds < narrationCues.firstToken ? 0 :
+    seconds < narrationCues.withCache ? (seconds >= 42.3 ? 2 : 1) :
+    1 + decodeSteps.filter((step) => seconds >= step.emit).length,
+  activeStep: decodeSteps.findIndex((step) => seconds >= step.start && seconds < step.emit),
+  appendedResults: decodeSteps.filter((step) => seconds >= step.emit).length,
+});

@@ -1,0 +1,30 @@
+{
+  "spokenWords": 159,
+  "method": "Whitespace-delimited tokens containing at least one letter or digit; acronym pronunciation may add delivery time.",
+  "targetSeconds": [
+    50,
+    55
+  ],
+  "estimatedSpeechSeconds": {
+    "125": 76.32,
+    "130": 73.38,
+    "135": 70.67,
+    "140": 68.14,
+    "145": 65.79,
+    "150": 63.6
+  },
+  "plannedPauseAllowanceSeconds": [
+    5,
+    10
+  ],
+  "actualReadMeasured": true,
+  "note": "User-supplied target retained. Exact natural delivery and scene timing are unmeasured. Narration equals the user\u2019s latest draft with only three authorized edits.",
+  "supersededTargetSeconds": [
+    48,
+    52
+  ],
+  "narrationDurationSeconds": 62.72,
+  "editDurationSeconds": 63.733333333333334,
+  "playbackRate": 1,
+  "captionPages": 40
+}

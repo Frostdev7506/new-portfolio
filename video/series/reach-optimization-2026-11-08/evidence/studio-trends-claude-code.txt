@@ -1,0 +1,114 @@
+- generic: Channel analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - button "Search":
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola | AI & Engineering"
+  - generic: Your channel
+  - generic: Neeraj Butola | AI & Engineering
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel analytics" [level=1]
+  - button "How did viewers find my content?":
+    - generic: How did viewers find my content?
+  - button "How many new viewers did I reach?":
+    - generic: How many new viewers did I reach?
+  - button "Summarize my latest video performance":
+    - generic: Summarize my latest video performance
+  - generic "Open overflow menu to dismiss suggestions":
+    - button "Open overflow menu to dismiss suggestions":
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Content":
+      - generic: Content
+    - tab "Audience":
+      - generic: Audience
+    - tab "Trends" [selected]:
+      - generic: Trends
+  - button "Back":
+  - searchbox "Search": Claude Code
+  - button "Clear":
+  - text: Claude Code
+  - button "Brainstorm video ideas":
+    - generic: Brainstorm video ideas
+  - button "Save":
+  - button "More options":
+  - generic: Top searches for this topic
+  - button "Show all":
+    - generic: Show all
+  - link "claude code everything you need to know":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=claude%20code%20everything%20you%20need%20to%20know
+    - generic: Low volume
+    - paragraph: claude code everything you need to know
+    - button "Save":
+  - link "claude code possibilities":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=claude%20code%20possibilities
+    - generic: Low volume
+    - paragraph: claude code possibilities
+    - button "Save":
+  - link "everything about claude":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=everything%20about%20claude
+    - generic: Medium volume
+    - paragraph: everything about claude
+    - button "Save":
+  - generic: What people are watching
+  - button "Show all":
+    - generic: Show all
+  - link "I Built a Live Trading Bot with Claude Code AI (Ethereum AI Trading)":
+    - /url: https://www.youtube.com/watch?v=1hoICfzfZoE
+    - 'img "Premiere thumbnail: I Built a Live Trading Bot with Claude Code AI (Ethereum AI Trading)"'
+    - generic: 5:59
+    - generic: I Built a Live Trading Bot with Claude Code AI (Ethereum AI Trading)
+    - generic: Thomas Sutton
+    - generic: 5.5K views • 22 hours ago
+  - link "Build Your FIRST AI Agent in Claude Code. (11 Minutes).":
+    - /url: https://www.youtube.com/watch?v=ge2FmPeVsT8
+    - 'img "Premiere thumbnail: Build Your FIRST AI Agent in Claude Code. (11 Minutes)."'
+    - generic: 10:55
+    - generic: Build Your FIRST AI Agent in Claude Code. (11 Minutes).
+    - generic: Tristen O'Brien
+    - generic: 150.5K views • 2 days ago
+  - link "Claude Just Dropped 7 Updates (Here's Which 4 to Use)":
+    - /url: https://www.youtube.com/watch?v=znWSzW0Zh_Y
+    - 'img "Premiere thumbnail: Claude Just Dropped 7 Updates (Here''s Which 4 to Use)"'
+    - generic: 8:13
+    - generic: Claude Just Dropped 7 Updates (Here's Which 4 to Use)
+    - generic: Duncan Rogoff | Learn Claude Code
+    - generic: 13.1K views • 2 days ago

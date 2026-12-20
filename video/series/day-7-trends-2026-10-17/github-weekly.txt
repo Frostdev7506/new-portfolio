@@ -1,0 +1,863 @@
+- heading "Trending" [level=1]
+  - paragraph: See what the GitHub community is most excited about this week.
+  - navigation "Trending":
+    - link "Repositories":
+      - /url: /trending
+    - link "Developers":
+      - /url: /trending/developers
+  - 'button "Spoken Language: English"'
+  - 'button "Language: Any"'
+  - 'button "Date range: This week"'
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "NationalSecurityAgency / ghidra" [level=2]:
+      - link "NationalSecurityAgency / ghidra":
+        - /url: /NationalSecurityAgency/ghidra
+        - text: NationalSecurityAgency / ghidra
+    - paragraph: Ghidra is a software reverse engineering (SRE) framework
+    - generic: Java
+    - link "star 89,922":
+      - /url: /NationalSecurityAgency/ghidra/stargazers
+      - img "star"
+      - text: 89,922
+    - link "fork 10,057":
+      - /url: /NationalSecurityAgency/ghidra/forks
+      - img "fork"
+      - text: 10,057
+    - text: Built by
+    - link "@ryanmkurtz":
+      - /url: /ryanmkurtz
+      - img "@ryanmkurtz"
+    - link "@ghidra1":
+      - /url: /ghidra1
+      - img "@ghidra1"
+    - link "@dragonmacher":
+      - /url: /dragonmacher
+      - img "@dragonmacher"
+    - link "@nsadeveloper789":
+      - /url: /nsadeveloper789
+      - img "@nsadeveloper789"
+    - link "@caheckman":
+      - /url: /caheckman
+      - img "@caheckman"
+    - text: 7,510 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "huggingface / transformers" [level=2]:
+      - link "huggingface / transformers":
+        - /url: /huggingface/transformers
+        - text: huggingface / transformers
+    - paragraph: "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training."
+    - generic: Python
+    - link "star 167,786":
+      - /url: /huggingface/transformers/stargazers
+      - img "star"
+      - text: 167,786
+    - link "fork 34,884":
+      - /url: /huggingface/transformers/forks
+      - img "fork"
+      - text: 34,884
+    - text: Built by
+    - link "@sgugger":
+      - /url: /sgugger
+      - img "@sgugger"
+    - link "@ydshieh":
+      - /url: /ydshieh
+      - img "@ydshieh"
+    - link "@thomwolf":
+      - /url: /thomwolf
+      - img "@thomwolf"
+    - link "@LysandreJik":
+      - /url: /LysandreJik
+      - img "@LysandreJik"
+    - link "@patrickvonplaten":
+      - /url: /patrickvonplaten
+      - img "@patrickvonplaten"
+    - text: 1,035 stars this week
+  - article:
+    - link "Sponsor @invoke-ai":
+      - /url: /sponsors/invoke-ai
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "invoke-ai / InvokeAI" [level=2]:
+      - link "invoke-ai / InvokeAI":
+        - /url: /invoke-ai/InvokeAI
+        - text: invoke-ai / InvokeAI
+    - paragraph: Invoke is a leading creative engine for Stable Diffusion models, empowering professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry leading WebUI, and serves as the foundation for multiple commercial products.
+    - generic: TypeScript
+    - link "star 28,700":
+      - /url: /invoke-ai/InvokeAI/stargazers
+      - img "star"
+      - text: 28,700
+    - link "fork 3,060":
+      - /url: /invoke-ai/InvokeAI/forks
+      - img "fork"
+      - text: 3,060
+    - text: Built by
+    - link "@psychedelicious":
+      - /url: /psychedelicious
+      - img "@psychedelicious"
+    - link "@lstein":
+      - /url: /lstein
+      - img "@lstein"
+    - link "@blessedcoolant":
+      - /url: /blessedcoolant
+      - img "@blessedcoolant"
+    - link "@RyanJDick":
+      - /url: /RyanJDick
+      - img "@RyanJDick"
+    - link "@Pfannkuchensack":
+      - /url: /Pfannkuchensack
+      - img "@Pfannkuchensack"
+    - text: 201 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "ventoy / Ventoy" [level=2]:
+      - link "ventoy / Ventoy":
+        - /url: /ventoy/Ventoy
+        - text: ventoy / Ventoy
+    - paragraph: A new bootable USB solution.
+    - generic: C
+    - link "star 80,109":
+      - /url: /ventoy/Ventoy/stargazers
+      - img "star"
+      - text: 80,109
+    - link "fork 4,988":
+      - /url: /ventoy/Ventoy/forks
+      - img "fork"
+      - text: 4,988
+    - text: Built by
+    - link "@ventoy":
+      - /url: /ventoy
+      - img "@ventoy"
+    - link "@wiz64":
+      - /url: /wiz64
+      - img "@wiz64"
+    - link "@VenusGirl":
+      - /url: /VenusGirl
+      - img "@VenusGirl"
+    - link "@crasadure":
+      - /url: /crasadure
+      - img "@crasadure"
+    - link "@AnomSanjaya":
+      - /url: /AnomSanjaya
+      - img "@AnomSanjaya"
+    - text: 308 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "emilk / egui" [level=2]:
+      - link "emilk / egui":
+        - /url: /emilk/egui
+        - text: emilk / egui
+    - paragraph: "egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native"
+    - generic: Rust
+    - link "star 31,526":
+      - /url: /emilk/egui/stargazers
+      - img "star"
+      - text: 31,526
+    - link "fork 2,211":
+      - /url: /emilk/egui/forks
+      - img "fork"
+      - text: 2,211
+    - text: Built by
+    - link "@emilk":
+      - /url: /emilk
+      - img "@emilk"
+    - link "@lucasmerlin":
+      - /url: /lucasmerlin
+      - img "@lucasmerlin"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@Wumpf":
+      - /url: /Wumpf
+      - img "@Wumpf"
+    - link "@rustbasic":
+      - /url: /rustbasic
+      - img "@rustbasic"
+    - text: 453 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "spyboy-productions / r4ven" [level=2]:
+      - link "spyboy-productions / r4ven":
+        - /url: /spyboy-productions/r4ven
+        - text: spyboy-productions / r4ven
+    - paragraph: Track the GPS location of the user's smartphone or PC and capture a picture of the target, along with IP and device information.
+    - generic: HTML
+    - link "star 1,635":
+      - /url: /spyboy-productions/r4ven/stargazers
+      - img "star"
+      - text: 1,635
+    - link "fork 329":
+      - /url: /spyboy-productions/r4ven/forks
+      - img "fork"
+      - text: "329"
+    - text: Built by
+    - link "@thisisshubhamkumar":
+      - /url: /thisisshubhamkumar
+      - img "@thisisshubhamkumar"
+    - link "@R3tr0bs":
+      - /url: /R3tr0bs
+      - img "@R3tr0bs"
+    - link "@Hyper100":
+      - /url: /Hyper100
+      - img "@Hyper100"
+    - link "@linuztx":
+      - /url: /linuztx
+      - img "@linuztx"
+    - text: 69 stars this week
+  - article:
+    - link "Sponsor @GyulyVGC":
+      - /url: /sponsors/GyulyVGC
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "GyulyVGC / sniffnet" [level=2]:
+      - link "GyulyVGC / sniffnet":
+        - /url: /GyulyVGC/sniffnet
+        - text: GyulyVGC / sniffnet
+    - paragraph: Comfortably monitor your network traffic 🕵️‍♂️
+    - generic: Rust
+    - link "star 41,582":
+      - /url: /GyulyVGC/sniffnet/stargazers
+      - img "star"
+      - text: 41,582
+    - link "fork 1,973":
+      - /url: /GyulyVGC/sniffnet/forks
+      - img "fork"
+      - text: 1,973
+    - text: Built by
+    - link "@GyulyVGC":
+      - /url: /GyulyVGC
+      - img "@GyulyVGC"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - link "@allcontributors":
+      - /url: /apps/allcontributors
+      - img "@allcontributors"
+    - link "@Crirock":
+      - /url: /Crirock
+      - img "@Crirock"
+    - link "@joshuamegnauth54":
+      - /url: /joshuamegnauth54
+      - img "@joshuamegnauth54"
+    - text: 228 stars this week
+  - article:
+    - link "Sponsor @colinhacks":
+      - /url: /sponsors/colinhacks
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "colinhacks / zod" [level=2]:
+      - link "colinhacks / zod":
+        - /url: /colinhacks/zod
+        - text: colinhacks / zod
+    - paragraph: TypeScript-first schema validation with static type inference
+    - generic: TypeScript
+    - link "star 44,148":
+      - /url: /colinhacks/zod/stargazers
+      - img "star"
+      - text: 44,148
+    - link "fork 2,265":
+      - /url: /colinhacks/zod/forks
+      - img "fork"
+      - text: 2,265
+    - text: Built by
+    - link "@colinhacks":
+      - /url: /colinhacks
+      - img "@colinhacks"
+    - link "@JacobWeisenburger":
+      - /url: /JacobWeisenburger
+      - img "@JacobWeisenburger"
+    - link "@scotttrinh":
+      - /url: /scotttrinh
+      - img "@scotttrinh"
+    - link "@claude":
+      - /url: /claude
+      - img "@claude"
+    - link "@igalklebanov":
+      - /url: /igalklebanov
+      - img "@igalklebanov"
+    - text: 82 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "PowerShell / PowerShell" [level=2]:
+      - link "PowerShell / PowerShell":
+        - /url: /PowerShell/PowerShell
+        - text: PowerShell / PowerShell
+    - paragraph: PowerShell for every system!
+    - generic: C#
+    - link "star 55,790":
+      - /url: /PowerShell/PowerShell/stargazers
+      - img "star"
+      - text: 55,790
+    - link "fork 8,494":
+      - /url: /PowerShell/PowerShell/forks
+      - img "fork"
+      - text: 8,494
+    - text: Built by
+    - link "@andyleejordan":
+      - /url: /andyleejordan
+      - img "@andyleejordan"
+    - link "@daxian-dbw":
+      - /url: /daxian-dbw
+      - img "@daxian-dbw"
+    - link "@TravisEz13":
+      - /url: /TravisEz13
+      - img "@TravisEz13"
+    - link "@adityapatwardhan":
+      - /url: /adityapatwardhan
+      - img "@adityapatwardhan"
+    - link "@xtqqczze":
+      - /url: /xtqqczze
+      - img "@xtqqczze"
+    - text: 149 stars this week
+  - article:
+    - link "Sponsor @tiann":
+      - /url: /sponsors/tiann
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "tiann / KernelSU" [level=2]:
+      - link "tiann / KernelSU":
+        - /url: /tiann/KernelSU
+        - text: tiann / KernelSU
+    - paragraph: A Kernel based root solution for Android
+    - generic: Kotlin
+    - link "star 19,323":
+      - /url: /tiann/KernelSU/stargazers
+      - img "star"
+      - text: 19,323
+    - link "fork 4,432":
+      - /url: /tiann/KernelSU/forks
+      - img "fork"
+      - text: 4,432
+    - text: Built by
+    - link "@tiann":
+      - /url: /tiann
+      - img "@tiann"
+    - link "@Ylarod":
+      - /url: /Ylarod
+      - img "@Ylarod"
+    - link "@YuKongA":
+      - /url: /YuKongA
+      - img "@YuKongA"
+    - link "@5ec1cff":
+      - /url: /5ec1cff
+      - img "@5ec1cff"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - text: 317 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "astral-sh / ruff" [level=2]:
+      - link "astral-sh / ruff":
+        - /url: /astral-sh/ruff
+        - text: astral-sh / ruff
+    - paragraph: An extremely fast Python linter and code formatter, written in Rust.
+    - generic: Rust
+    - link "star 50,131":
+      - /url: /astral-sh/ruff/stargazers
+      - img "star"
+      - text: 50,131
+    - link "fork 2,521":
+      - /url: /astral-sh/ruff/forks
+      - img "fork"
+      - text: 2,521
+    - text: Built by
+    - link "@charliermarsh":
+      - /url: /charliermarsh
+      - img "@charliermarsh"
+    - link "@MichaReiser":
+      - /url: /MichaReiser
+      - img "@MichaReiser"
+    - link "@AlexWaygood":
+      - /url: /AlexWaygood
+      - img "@AlexWaygood"
+    - link "@renovate":
+      - /url: /apps/renovate
+      - img "@renovate"
+    - link "@sharkdp":
+      - /url: /sharkdp
+      - img "@sharkdp"
+    - text: 207 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "mitmproxy / mitmproxy" [level=2]:
+      - link "mitmproxy / mitmproxy":
+        - /url: /mitmproxy/mitmproxy
+        - text: mitmproxy / mitmproxy
+    - paragraph: An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
+    - generic: Python
+    - link "star 45,683":
+      - /url: /mitmproxy/mitmproxy/stargazers
+      - img "star"
+      - text: 45,683
+    - link "fork 4,814":
+      - /url: /mitmproxy/mitmproxy/forks
+      - img "fork"
+      - text: 4,814
+    - text: Built by
+    - link "@mhils":
+      - /url: /mhils
+      - img "@mhils"
+    - link "@cortesi":
+      - /url: /cortesi
+      - img "@cortesi"
+    - link "@Kriechi":
+      - /url: /Kriechi
+      - img "@Kriechi"
+    - link "@autofix-ci":
+      - /url: /apps/autofix-ci
+      - img "@autofix-ci"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - text: 319 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "poteto / hiring-without-whiteboards" [level=2]:
+      - link "poteto / hiring-without-whiteboards":
+        - /url: /poteto/hiring-without-whiteboards
+        - text: poteto / hiring-without-whiteboards
+    - paragraph: ⭐️ Companies that don't have a broken hiring process
+    - generic: JavaScript
+    - link "star 52,743":
+      - /url: /poteto/hiring-without-whiteboards/stargazers
+      - img "star"
+      - text: 52,743
+    - link "fork 3,969":
+      - /url: /poteto/hiring-without-whiteboards/forks
+      - img "fork"
+      - text: 3,969
+    - text: Built by
+    - link "@bors":
+      - /url: /apps/bors
+      - img "@bors"
+    - link "@poteto":
+      - /url: /poteto
+      - img "@poteto"
+    - link "@desjardinsalec":
+      - /url: /desjardinsalec
+      - img "@desjardinsalec"
+    - link "@abdusabri":
+      - /url: /abdusabri
+      - img "@abdusabri"
+    - link "@theflippedbit":
+      - /url: /theflippedbit
+      - img "@theflippedbit"
+    - text: 265 stars this week
+  - article:
+    - link "Sponsor @f":
+      - /url: /sponsors/f
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "f / prompts.chat" [level=2]:
+      - link "f / prompts.chat":
+        - /url: /f/prompts.chat
+        - text: f / prompts.chat
+    - paragraph: f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+    - generic: HTML
+    - link "star 173,223":
+      - /url: /f/prompts.chat/stargazers
+      - img "star"
+      - text: 173,223
+    - link "fork 22,160":
+      - /url: /f/prompts.chat/forks
+      - img "fork"
+      - text: 22,160
+    - text: Built by
+    - link "@f":
+      - /url: /f
+      - img "@f"
+    - link "@devisasari":
+      - /url: /devisasari
+      - img "@devisasari"
+    - link "@giorgiop":
+      - /url: /giorgiop
+      - img "@giorgiop"
+    - link "@sinansonmez":
+      - /url: /sinansonmez
+      - img "@sinansonmez"
+    - link "@ersinkoc":
+      - /url: /ersinkoc
+      - img "@ersinkoc"
+    - text: 1,047 stars this week
+  - article:
+    - link "Sponsor @axios":
+      - /url: /sponsors/axios
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "axios / axios" [level=2]:
+      - link "axios / axios":
+        - /url: /axios/axios
+        - text: axios / axios
+    - paragraph: Promise based HTTP client for the browser and node.js
+    - generic: JavaScript
+    - link "star 109,302":
+      - /url: /axios/axios/stargazers
+      - img "star"
+      - text: 109,302
+    - link "fork 11,932":
+      - /url: /axios/axios/forks
+      - img "fork"
+      - text: 11,932
+    - text: Built by
+    - link "@jasonsaayman":
+      - /url: /jasonsaayman
+      - img "@jasonsaayman"
+    - link "@mzabriskie":
+      - /url: /mzabriskie
+      - img "@mzabriskie"
+    - link "@DigitalBrainJS":
+      - /url: /DigitalBrainJS
+      - img "@DigitalBrainJS"
+    - link "@nickuraltsev":
+      - /url: /nickuraltsev
+      - img "@nickuraltsev"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - text: 101 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "vuejs / core" [level=2]:
+      - link "vuejs / core":
+        - /url: /vuejs/core
+        - text: vuejs / core
+    - paragraph: 🖖 Vue.js is a progressive, incrementally-adoptable JavaScript framework for building UI on the web.
+    - generic: TypeScript
+    - link "star 54,654":
+      - /url: /vuejs/core/stargazers
+      - img "star"
+      - text: 54,654
+    - link "fork 9,258":
+      - /url: /vuejs/core/forks
+      - img "fork"
+      - text: 9,258
+    - text: Built by
+    - link "@yyx990803":
+      - /url: /yyx990803
+      - img "@yyx990803"
+    - link "@dependabot-preview":
+      - /url: /apps/dependabot-preview
+      - img "@dependabot-preview"
+    - link "@renovate":
+      - /url: /apps/renovate
+      - img "@renovate"
+    - link "@edison1105":
+      - /url: /edison1105
+      - img "@edison1105"
+    - link "@HcySunYang":
+      - /url: /HcySunYang
+      - img "@HcySunYang"
+    - text: 176 stars this week
+  - article:
+    - link "Sponsor @tokio-rs":
+      - /url: /sponsors/tokio-rs
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "tokio-rs / tokio" [level=2]:
+      - link "tokio-rs / tokio":
+        - /url: /tokio-rs/tokio
+        - text: tokio-rs / tokio
+    - paragraph: A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...
+    - generic: Rust
+    - link "star 33,440":
+      - /url: /tokio-rs/tokio/stargazers
+      - img "star"
+      - text: 33,440
+    - link "fork 6,132":
+      - /url: /tokio-rs/tokio/forks
+      - img "fork"
+      - text: 6,132
+    - text: Built by
+    - link "@traviscibot":
+      - /url: /traviscibot
+      - img "@traviscibot"
+    - link "@Darksonn":
+      - /url: /Darksonn
+      - img "@Darksonn"
+    - link "@carllerche":
+      - /url: /carllerche
+      - img "@carllerche"
+    - link "@alexcrichton":
+      - /url: /alexcrichton
+      - img "@alexcrichton"
+    - link "@taiki-e":
+      - /url: /taiki-e
+      - img "@taiki-e"
+    - text: 128 stars this week
+  - article:
+    - link "Sponsor @DevilXD":
+      - /url: /sponsors/DevilXD
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "DevilXD / TwitchDropsMiner" [level=2]:
+      - link "DevilXD / TwitchDropsMiner":
+        - /url: /DevilXD/TwitchDropsMiner
+        - text: DevilXD / TwitchDropsMiner
+    - paragraph: An app that allows you to AFK mine timed Twitch drops, with automatic drop claiming and channel switching.
+    - generic: Python
+    - link "star 3,372":
+      - /url: /DevilXD/TwitchDropsMiner/stargazers
+      - img "star"
+      - text: 3,372
+    - link "fork 385":
+      - /url: /DevilXD/TwitchDropsMiner/forks
+      - img "fork"
+      - text: "385"
+    - text: Built by
+    - link "@DevilXD":
+      - /url: /DevilXD
+      - img "@DevilXD"
+    - link "@guihkx":
+      - /url: /guihkx
+      - img "@guihkx"
+    - link "@Valentin-Metz":
+      - /url: /Valentin-Metz
+      - img "@Valentin-Metz"
+    - link "@Patriot99":
+      - /url: /Patriot99
+      - img "@Patriot99"
+    - link "@biast12":
+      - /url: /biast12
+      - img "@biast12"
+    - text: 35 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "UFund-Me / Qbot" [level=2]:
+      - link "UFund-Me / Qbot":
+        - /url: /UFund-Me/Qbot
+        - text: UFund-Me / Qbot
+    - paragraph:
+      - text: "[🔥updating ...] AI 自动量化交易机器人(完全本地部署) AI-powered Quantitative Investment Research Platform. 📃 online docs:"
+      - link "https://ufund-me.github.io/Qbot":
+        - /url: https://ufund-me.github.io/Qbot
+      - text: "✨ :news: qbot-mini:"
+      - link "https://github.com/Charmve/iQuant":
+        - /url: https://github.com/Charmve/iQuant
+    - generic: Jupyter Notebook
+    - link "star 18,682":
+      - /url: /UFund-Me/Qbot/stargazers
+      - img "star"
+      - text: 18,682
+    - link "fork 2,611":
+      - /url: /UFund-Me/Qbot/forks
+      - img "fork"
+      - text: 2,611
+    - text: Built by
+    - link "@Charmve":
+      - /url: /Charmve
+      - img "@Charmve"
+    - link "@merdan-9":
+      - /url: /merdan-9
+      - img "@merdan-9"
+    - link "@actions-user":
+      - /url: /actions-user
+      - img "@actions-user"
+    - text: 116 stars this week
+  - article:
+    - link "Sponsor @f3d-app":
+      - /url: /sponsors/f3d-app
+      - text: Sponsor
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "f3d-app / f3d" [level=2]:
+      - link "f3d-app / f3d":
+        - /url: /f3d-app/f3d
+        - text: f3d-app / f3d
+    - paragraph: Fast and minimalist 3D viewer.
+    - generic: C++
+    - link "star 4,853":
+      - /url: /f3d-app/f3d/stargazers
+      - img "star"
+      - text: 4,853
+    - link "fork 459":
+      - /url: /f3d-app/f3d/forks
+      - img "fork"
+      - text: "459"
+    - text: Built by
+    - link "@mwestphal":
+      - /url: /mwestphal
+      - img "@mwestphal"
+    - link "@Meakk":
+      - /url: /Meakk
+      - img "@Meakk"
+    - link "@snoyer":
+      - /url: /snoyer
+      - img "@snoyer"
+    - link "@noclone":
+      - /url: /noclone
+      - img "@noclone"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - text: 104 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "yt-dlp / yt-dlp" [level=2]:
+      - link "yt-dlp / yt-dlp":
+        - /url: /yt-dlp/yt-dlp
+        - text: yt-dlp / yt-dlp
+    - paragraph: A feature-rich command-line audio/video downloader
+    - generic: Python
+    - link "star 198,715":
+      - /url: /yt-dlp/yt-dlp/stargazers
+      - img "star"
+      - text: 198,715
+    - link "fork 17,332":
+      - /url: /yt-dlp/yt-dlp/forks
+      - img "fork"
+      - text: 17,332
+    - text: Built by
+    - link "@dstftw":
+      - /url: /dstftw
+      - img "@dstftw"
+    - link "@phihag":
+      - /url: /phihag
+      - img "@phihag"
+    - link "@pukkandan":
+      - /url: /pukkandan
+      - img "@pukkandan"
+    - link "@remitamine":
+      - /url: /remitamine
+      - img "@remitamine"
+    - link "@jaimeMF":
+      - /url: /jaimeMF
+      - img "@jaimeMF"
+    - text: 2,132 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "chidiwilliams / buzz" [level=2]:
+      - link "chidiwilliams / buzz":
+        - /url: /chidiwilliams/buzz
+        - text: chidiwilliams / buzz
+    - paragraph: Buzz transcribes and translates audio offline on your personal computer. Powered by OpenAI's Whisper.
+    - generic: Python
+    - link "star 22,043":
+      - /url: /chidiwilliams/buzz/stargazers
+      - img "star"
+      - text: 22,043
+    - link "fork 1,630":
+      - /url: /chidiwilliams/buzz/forks
+      - img "fork"
+      - text: 1,630
+    - text: Built by
+    - link "@chidiwilliams":
+      - /url: /chidiwilliams
+      - img "@chidiwilliams"
+    - link "@raivisdejus":
+      - /url: /raivisdejus
+      - img "@raivisdejus"
+    - link "@josiasdev":
+      - /url: /josiasdev
+      - img "@josiasdev"
+    - link "@Chenghao999":
+      - /url: /Chenghao999
+      - img "@Chenghao999"
+    - link "@albanobattistella":
+      - /url: /albanobattistella
+      - img "@albanobattistella"
+    - text: 152 stars this week
+  - article:
+    - button "Star this repository":
+      - text: Star
+    - button "Add this repository to a list":
+    - heading "AssetRipper / AssetRipper" [level=2]:
+      - link "AssetRipper / AssetRipper":
+        - /url: /AssetRipper/AssetRipper
+        - text: AssetRipper / AssetRipper
+    - paragraph: GUI application to analyze game files
+    - generic: C#
+    - link "star 8,653":
+      - /url: /AssetRipper/AssetRipper/stargazers
+      - img "star"
+      - text: 8,653
+    - link "fork 1,001":
+      - /url: /AssetRipper/AssetRipper/forks
+      - img "fork"
+      - text: 1,001
+    - text: Built by
+    - link "@ds5678":
+      - /url: /ds5678
+      - img "@ds5678"
+    - link "@mafaca":
+      - /url: /mafaca
+      - img "@mafaca"
+    - link "@dependabot":
+      - /url: /apps/dependabot
+      - img "@dependabot"
+    - link "@weblate":
+      - /url: /weblate
+      - img "@weblate"
+    - link "@spacehamster":
+      - /url: /spacehamster
+      - img "@spacehamster"
+    - text: 134 stars this week
+- contentinfo:
+  - heading "Footer" [level=2]
+  - link "GitHub Homepage":
+    - /url: https://github.com
+  - generic: © 2026 GitHub, Inc.
+  - navigation "Footer":
+    - heading "Footer navigation" [level=3]
+    - list "Footer navigation":
+      - link "Terms":
+        - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+      - link "Privacy":
+        - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+      - link "Security":
+        - /url: https://github.com/security
+      - link "Status":
+        - /url: https://www.githubstatus.com/
+      - link "Community":
+        - /url: https://github.community/
+      - link "Docs":
+        - /url: https://docs.github.com/
+      - link "Contact":
+        - /url: https://support.github.com?tags=dotcom-footer
+      - button "Manage cookies"
+      - button "Do not share my personal information"

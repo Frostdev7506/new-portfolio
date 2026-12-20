@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "outputDir": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/evidence/post-cleanup-r3",
+  "frames": [
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/evidence/post-cleanup-r3/frame-00-at-5.25s.png",
+      "time": 5.25
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/evidence/post-cleanup-r3/frame-01-at-26.3s.png",
+      "time": 26.3
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/evidence/post-cleanup-r3/frame-02-at-38.9s.png",
+      "time": 38.9
+    },
+    {
+      "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/evidence/post-cleanup-r3/frame-03-at-54s.png",
+      "time": 54
+    }
+  ],
+  "contactSheets": [
+    "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/evidence/post-cleanup-r3/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.20",
+    "latestVersion": "0.9.20",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-07T12:26:37.059Z",
+    "skillsOutdated": 3,
+    "skillsMissing": 0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "url": "https://trends.google.com/trends/explore?geo=IN&gprop=youtube&q=SSHhole,OpenSSH,Alpine%20Linux,SSH%20vulnerability,Linux%20vulnerability",
+  "geo": "India",
+  "window": "Past 12 months",
+  "property": "YouTube Search",
+  "categories": "All categories",
+  "kind": "Search terms",
+  "observedDate": "2026-11-06",
+  "data": {
+    "relatedQueries": [
+      {
+        "href": "/trends/explore?q=alpine+linux+review&date=today+12-m&geo=IN",
+        "text": "1\nalpine linux review\n+250%"
+      },
+      {
+        "href": "/trends/explore?q=alpine+linux+install&date=today+12-m&geo=IN",
+        "text": "2\nalpine linux install\n+110%"
+      }
+    ],
+    "tables": [
+      "x1\tSSHhole\tOpenSSH\tAlpine Linux\tSSH vulnerability\tLinux vulnerability\nAverage\t1\t0\t1\t0\t4",
+      "x\ty1\ty2\ty3\ty4\ty5\n‪Nov 2, 2025‬\t0\t0\t0\t0\t0\n‪Nov 9, 2025‬\t0\t0\t0\t0\t0\n‪Nov 16, 2025‬\t0\t0\t0\t0\t84\n‪Nov 23, 2025‬\t0\t0\t0\t0\t0\n‪Nov 30, 2025‬\t0\t0\t0\t0\t0\n‪Dec 7, 2025‬\t0\t0\t0\t0\t0\n‪Dec 14, 2025‬\t0\t0\t0\t0\t0\n‪Dec 21, 2025‬\t0\t0\t0\t0\t0\n‪Dec 28, 2025‬\t0\t0\t0\t0\t0\n‪Jan 4, 2026‬\t0\t0\t0\t0\t0\n‪Jan 11, 2026‬\t0\t0\t0\t0\t0\n‪Jan 18, 2026‬\t0\t0\t0\t0\t0\n‪Jan 25, 2026‬\t0\t0\t0\t0\t0\n‪Feb 1, 2026‬\t0\t0\t0\t0\t0\n‪Feb 8, 2026‬\t0\t0\t0\t0\t0\n‪Feb 15, 2026‬\t0\t0\t0\t0\t0\n‪Feb 22, 2026‬\t0\t0\t0\t0\t0\n‪Mar 1, 2026‬\t0\t0\t0\t0\t0\n‪Mar 8, 2026‬\t0\t0\t0\t0\t0\n‪Mar 15, 2026‬\t0\t0\t0\t0\t0\n‪Mar 22, 2026‬\t0\t0\t0\t0\t100\n‪Mar 29, 2026‬\t0\t0\t0\t0\t0\n‪Apr 5, 2026‬\t0\t0\t0\t0\t0\n‪Apr 12, 2026‬\t0\t0\t0\t0\t0\n‪Apr 19, 2026‬\t0\t0\t0\t0\t0\n‪Apr 26, 2026‬\t0\t0\t0\t0\t0\n‪May 3, 2026‬\t0\t0\t0\t0\t0\n‪May 10, 2026‬\t0\t0\t0\t0\t0\n‪May 17, 2026‬\t0\t0\t0\t0\t0\n‪May 24, 2026‬\t0\t0\t0\t0\t0\n‪May 31, 2026‬\t0\t0\t0\t0\t0\n‪Jun 7, 2026‬\t0\t0\t0\t0\t0\n‪Jun 14, 2026‬\t0\t0\t0\t0\t0\n‪Jun 21, 2026‬\t0\t0\t0\t0\t0\n‪Jun 28, 2026‬\t0\t0\t0\t0\t0\n‪Jul 5, 2026‬\t0\t0\t0\t0\t0\n‪Jul 12, 2026‬\t0\t0\t0\t0\t0\n‪Jul 19, 2026‬\t0\t0\t0\t0\t0\n‪Jul 26, 2026‬\t0\t0\t0\t0\t0\n‪Aug 2, 2026‬\t0\t0\t0\t0\t0\n‪Aug 9, 2026‬\t0\t0\t0\t0\t0\n‪Aug 16, 2026‬\t0\t0\t0\t0\t0\n‪Aug 23, 2026‬\t0\t0\t0\t0\t0\n‪Aug 30, 2026‬\t0\t0\t0\t0\t0\n‪Sep 6, 2026‬\t0\t0\t0\t0\t0\n‪Sep 13, 2026‬\t0\t0\t0\t0\t0\n‪Sep 20, 2026‬\t0\t0\t0\t0\t0\n‪Sep 27, 2026‬\t64\t0\t0\t0\t0\n‪Oct 4, 2026‬\t0\t0\t0\t0\t0\n‪Oct 11, 2026‬\t0\t0\t0\t0\t0\n‪Oct 18, 2026‬\t0\t0\t0\t0\t4\n‪Oct 25, 2026‬\t0\t6\t12\t0\t7\n‪Nov 1, 2026‬\t0\t9\t17\t0\t11",
+      "TermValueSSHhole0OpenSSH0Alpine Linux100SSH vulnerability0Linux vulnerability0"
+    ]
+  }
+}

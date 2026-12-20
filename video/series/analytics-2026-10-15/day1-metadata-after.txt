@@ -1,0 +1,324 @@
+Captured 2026-10-15T01:09:43.626Z
+URL https://studio.youtube.com/video/fdulpDUOA_E/edit
+- generic: Video details
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"'
+  - generic: 1:33
+  - generic: Your video
+  - generic: "KV Cache Explained: How LLMs Avoid Repeated Work | Day 1"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips and Shorts":
+      - generic: Clips and Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video details" [level=1]
+  - button "Undo changes" [disabled]:
+    - generic: Undo changes
+  - button "Save" [disabled]:
+    - generic: Save
+  - button "Options":
+  - generic "Video sync state dialog"
+  - text: Title (required)
+  - generic "A catchy title can help you hook viewers. When you create video titles, it’s a good idea to include keywords your audience is likely to use when looking for videos like yours. Learn more":
+  - textbox "Add a title that describes your video (type @ to mention a channel)"
+  - text: Suggested hashtags
+  - text: Description
+  - generic "Writing descriptions with keywords can help viewers find your videos more easily through search. You can give an overview of your video and place keywords in the beginning of the description. Learn more":
+  - textbox "Tell viewers about your video (type @ to mention a channel)"
+  - generic: Thumbnail
+  - text: Set a thumbnail that stands out and draws viewers' attention.
+  - link "Learn more about thumbnails":
+    - /url: https://support.google.com/youtube/answer/72431?hl=en
+    - text: Learn more
+  - button "Uploaded thumbnail":
+  - button "Options":
+  - button "Get suggestions":
+    - generic: Get suggestions
+  - generic: Playlists
+  - text: Add your video to one or more playlists to organize your content for viewers.
+  - link "Learn more about playlists":
+    - /url: https://support.google.com/youtube/answer/57792
+    - text: Learn more
+  - generic "Add to playlist":
+    - button "Select playlists":
+      - button "AI Engineer Interview Preperation":
+        - generic: AI Engineer Interview Preperation
+  - generic: Audience
+  - text: This video is set to not made for kids
+  - generic: Set by you
+  - text: Regardless of your location, you're legally required to comply with the Children's Online Privacy Protection Act (COPPA) and/or other laws. You're required to tell us whether your videos are made for kids.
+  - link "What's content made for kids?":
+    - /url: https://support.google.com/youtube/answer/9528076?hl=en
+  - text: Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos.
+  - link "Learn more about video's audience settings":
+    - /url: https://support.google.com/youtube/answer/9527654?hl=en
+    - text: Learn more
+  - radiogroup:
+    - radio "Yes, it's made for kids . Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos. Learn more":
+      - text: Yes, it's made for kids
+      - generic: .
+      - text: Features like personalized ads and notifications won’t be available on videos made for kids. Videos that are set as made for kids by you are more likely to be recommended alongside other kids’ videos.
+      - link "Learn more":
+        - /url: https://support.google.com/youtube/answer/9527654?hl=en
+    - radio "No, it's not made for kids" [checked]:
+      - generic: No, it's not made for kids
+  - button "Age restriction":
+    - heading "Age restriction" [level=3]
+  - generic "Hide advanced settings":
+    - button "Hide advanced settings" [active]:
+      - generic: Show less
+  - generic: Paid promotion
+  - paragraph:
+    - text: You’re required to tell us if your video has a paid promotion, like product placement or sponsorships, and we’ll let viewers know.
+    - link "Learn more":
+      - /url: https://support.google.com/youtube/answer/154235?hl=en
+  - radiogroup:
+    - radio "Yes, my video includes paid promotion":
+      - generic: Yes, my video includes paid promotion
+    - radio "No, my video doesn’t include paid promotion":
+      - generic: No, my video doesn’t include paid promotion
+  - generic: AI use
+  - generic: Was AI used to generate or edit your content in any of the following ways?
+  - list:
+    - listitem: Make a real person appear to say or do something they didn’t say or do
+    - listitem: Alter footage of a real event or place
+    - listitem: Generate a realistic-looking scene that didn’t actually occur
+    - listitem: Create music that's the main focus of the video
+  - radio "Yes, AI was used":
+    - generic: "Yes"
+  - radio "No, AI wasn’t used":
+    - generic: "No"
+  - text: To follow YouTube’s policy, you’re required to tell us about your use of AI. This includes realistic sounds or visuals made or edited with AI.
+  - link "View examples":
+    - /url: https://support.google.com/youtube/answer/14328491?hl=en#examples_as
+  - text: Selecting “yes” adds a label to your content.
+  - link "Learn more":
+    - /url: https://support.google.com/youtube/answer/14328491?hl=en#after_disclose_ai
+  - generic: Collaboration
+  - text: Grow your audience by collaborating with other creators and expand your video’s reach to their audiences.
+  - link "Learn more about video collaborations":
+    - /url: https://support.google.com/youtube?p=collaborators&hl=en
+    - text: Learn more
+  - button "Invite a collaborator":
+    - generic: Invite a collaborator
+  - generic: Automatic chapters
+  - text: Chapters make your video easier to watch. You can overwrite automatic suggestions by creating your own chapters in the video description.
+  - link "Learn more about automatic chapters":
+    - /url: https://support.google.com/youtube/answer/9884579?hl=en
+    - text: Learn more
+  - checkbox "Allow automatic chapters" [checked]
+  - generic: Allow automatic chapters
+  - generic: Featured places
+  - text: Help viewers explore key places in your video. These are public places like restaurants and shops – we don’t display your current location or other private info.
+  - link "Learn more about automatic places":
+    - /url: https://support.google.com/youtube/answer/57404?hl=en
+    - text: Learn more
+  - checkbox "Allow automatic places" [checked]
+  - generic: Allow automatic places
+  - text: Automatic concepts
+  - generic: Experiment
+  - generic: Help viewers learn more about unfamiliar terms without leaving the video. Concepts mentioned in your video may automatically appear in the description.
+  - checkbox "Allow automatic concepts" [checked]
+  - generic: Allow automatic concepts
+  - generic: Tags
+  - text: Tags can be useful if content in your video is commonly misspelled. Otherwise, tags play a minimal role in helping viewers find your video.
+  - link "Learn more about tags":
+    - /url: https://support.google.com/youtube/answer/146402?hl=en
+    - text: Learn more
+  - button "kv cache. Press enter to edit":
+    - generic: kv cache
+    - button "Remove":
+  - button "kv caching. Press enter to edit":
+    - generic: kv caching
+    - button "Remove":
+  - button "kv cache explained. Press enter to edit":
+    - generic: kv cache explained
+    - button "Remove":
+  - button "key value cache. Press enter to edit":
+    - generic: key value cache
+    - button "Remove":
+  - button "llm inference. Press enter to edit":
+    - generic: llm inference
+    - button "Remove":
+  - button "transformer attention. Press enter to edit":
+    - generic: transformer attention
+    - button "Remove":
+  - button "ai engineering interview. Press enter to edit":
+    - generic: ai engineering interview
+    - button "Remove":
+  - button "large language models. Press enter to edit":
+    - generic: large language models
+    - button "Remove":
+  - textbox "Tags"
+  - button "Copy all":
+  - button "Delete all":
+  - text: Enter a comma after each tag
+  - generic: 153/500
+  - generic: Language and captions certification
+  - generic: Select your video's language and, if needed, a caption certification
+  - button "Video language English":
+    - button "Video language English":
+      - generic: Video language
+      - generic: English
+  - button "Caption certification If your content appeared on U.S. television on or after September 30, 2012, it might require closed captions. This is a requirement from the Federal Communications Commission. If your video doesn’t require closed captions, select the reason why. Learn more None":
+    - button "Caption certification If your content appeared on U.S. television on or after September 30, 2012, it might require closed captions. This is a requirement from the Federal Communications Commission. If your video doesn’t require closed captions, select the reason why. Learn more None":
+      - generic: Caption certification
+      - generic "If your content appeared on U.S. television on or after September 30, 2012, it might require closed captions. This is a requirement from the Federal Communications Commission. If your video doesn’t require closed captions, select the reason why. Learn more":
+      - generic: None
+  - button "Title and description language Select":
+    - button "Title and description language Select":
+      - generic: Title and description language
+      - generic: Select
+  - text: To manage other languages, go to
+  - link "languages":
+    - /url: /video/fdulpDUOA_E/translations
+  - text: .
+  - generic: Recording date and location
+  - generic: Add when and where your video was recorded. Viewers can search for videos by location.
+  - button "Recording date None":
+    - button "Recording date None":
+      - generic: Recording date
+      - generic: None
+  - button "Video location":
+    - generic: Video location
+    - textbox "Video location":
+      - /placeholder: None
+  - generic: License
+  - text: Learn about
+  - link "license types":
+    - /url: https://support.google.com/youtube/answer/2797468?hl=en
+  - text: .
+  - button "License Standard YouTube License":
+    - button "License Standard YouTube License":
+      - generic: License
+      - generic: Standard YouTube License
+  - checkbox "Allow embedding" [checked]
+  - text: Allow embedding
+  - generic "Allow others to embed your video in their sites.":
+  - checkbox "Publish to subscriptions feed and notify subscribers" [checked] [disabled]
+  - generic: Publish to subscriptions feed and notify subscribers
+  - generic: Shorts remixing
+  - text: Let others create Shorts using content from this video. If you don’t allow remixing, Shorts remixed from this video will be permanently deleted.
+  - link "Learn more about content remixing":
+    - /url: https://support.google.com/youtube/answer/10623810?hl=en#opt-out
+    - text: Learn more
+  - radiogroup:
+    - radio "Allow video and audio remixing" [checked]:
+      - generic: Allow video and audio remixing
+    - radio "Allow only audio remixing":
+      - generic: Allow only audio remixing
+  - generic: Category
+  - generic: Add your video to a category so viewers can find it more easily
+  - button "Education":
+    - button "Education":
+      - generic: Education
+  - button "Type Educational type Help learners with specific needs find your video. For example, if your video explains a topic or concept, select “Concept overview”. If it shows how to solve a problem, select “Problem walkthrough”. None":
+    - button "Type Educational type Help learners with specific needs find your video. For example, if your video explains a topic or concept, select “Concept overview”. If it shows how to solve a problem, select “Problem walkthrough”. None":
+      - generic: Type
+      - generic "Educational type Help learners with specific needs find your video. For example, if your video explains a topic or concept, select “Concept overview”. If it shows how to solve a problem, select “Problem walkthrough”.":
+      - generic: None
+  - text: Problems
+  - 'generic "Help learners find your explanations of how to solve problems. Write the time the explanation starts and the question that is answered. Each timecode and problem must be on their own line. For example: 0:32 What is the top speed of a 2 kg ball dropped from 10 m? 1:22 Calculate the distance travelled by an ice skater traveling at 2.0 m/s for 3.5 seconds."':
+  - 'textbox "Help learners find your explanations of how to solve problems. Write the time the explanation starts and the question that is answered. Each timecode and problem must be on their own line. For example: 0:32 What is the top speed of a 2 kg ball dropped from 10 m? 1:22 Calculate the distance travelled by an ice skater traveling at 2.0 m/s for 3.5 seconds."':
+    - /placeholder: "Help learners find your explanations of how to solve problems. Write the time the explanation starts and the question that is answered. Each timecode and problem must be on their own line. For example:\n\n0:32 What is the top speed of a 2 kg ball dropped from 10 m?\n1:22 Calculate the distance travelled by an ice skater traveling at 2.0 m/s for 3.5 seconds."
+  - button "Academic system Academic system Choose an academic system to further specify the academic level (grade) and exam, course, or standard that your video aligns to. None":
+    - button "Academic system Academic system Choose an academic system to further specify the academic level (grade) and exam, course, or standard that your video aligns to. None":
+      - generic: Academic system
+      - generic "Academic system Choose an academic system to further specify the academic level (grade) and exam, course, or standard that your video aligns to.":
+      - generic: None
+  - button "Level Educational level Choose the level of your video to help learners find content aligned with their level of expertise. None":
+    - button "Level Educational level Choose the level of your video to help learners find content aligned with their level of expertise. None":
+      - generic: Level
+      - generic "Educational level Choose the level of your video to help learners find content aligned with their level of expertise.":
+      - generic: None
+  - button "Exam, course, or standard Exam, course or standard If your content relates to an exam, course, or academic standard, search our database to add details. If you can’t find the right value, choose “None.” If several values could apply to your video, pick the best one.":
+    - generic: Exam, course, or standard
+    - generic "Exam, course or standard If your content relates to an exam, course, or academic standard, search our database to add details. If you can’t find the right value, choose “None.” If several values could apply to your video, pick the best one.":
+    - textbox "Exam, course, or standard":
+      - /placeholder: None
+  - generic: Comments and ratings
+  - generic: Choose if and how you want to show comments
+  - button "Comments On":
+    - button "Comments On":
+      - generic: Comments
+      - generic: "On"
+  - button "Moderation Basic":
+    - button "Moderation Basic":
+      - generic: Moderation
+      - generic: Basic
+  - button "Who can comment Anyone":
+    - button "Who can comment Anyone":
+      - generic: Who can comment
+      - generic: Anyone
+  - button "Sort by Top":
+    - button "Sort by Top":
+      - generic: Sort by
+      - generic: Top
+  - checkbox "Show how many viewers like this video" [checked]
+  - generic: Show how many viewers like this video
+  - status
+  - region "Video player":
+    - button "Play":
+    - button "Mute":
+    - slider "volume"
+    - generic: 0:00 / 1:33
+    - button "Full screen":
+  - generic: Video link
+  - link "https://youtube.com/shorts/fdulpDUOA_E":
+    - /url: https://youtube.com/shorts/fdulpDUOA_E
+  - button "Copy video link":
+  - generic: Filename
+  - generic: ai-engineering-day-1-kv-caching-v10.mp4
+  - generic: Video quality
+  - img "Standard Definition complete":
+  - img "High Definition complete":
+  - generic: Notices
+  - generic: —
+  - generic: Visibility
+  - generic: Public
+  - button "Edit video visibility status":
+  - 'button "Related video Guide your audience to a piece of your content related to this video. Prefill vs Decode: How LLM Inference Works | Day 2"':
+    - 'button "Related video Guide your audience to a piece of your content related to this video. Prefill vs Decode: How LLM Inference Works | Day 2"':
+      - generic: Related video
+      - generic "Guide your audience to a piece of your content related to this video.":
+      - generic: "Prefill vs Decode: How LLM Inference Works | Day 2"
+      - button:
+  - button "Subtitles":
+    - button "Subtitles":
+      - button "Subtitles":
+        - generic: Subtitles

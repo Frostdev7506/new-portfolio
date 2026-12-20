@@ -1,0 +1,15 @@
+AI engineering interview series. Day one: KV caching.
+
+An AI writes a reply in small pieces called tokens. Take “The sky is blue.”
+
+Each new token needs information from the earlier ones.
+
+So the model saves numbers it has already calculated. These are called keys and values.
+
+At the next step, it reuses those numbers and adds the new token’s keys and values.
+
+It still uses the earlier text. It just avoids doing the same calculations again.
+
+The tradeoff? Keeping that cache uses memory.
+
+That’s KV caching: less repeated work, more memory.

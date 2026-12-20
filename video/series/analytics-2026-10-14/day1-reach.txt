@@ -1,0 +1,243 @@
+- generic: Video analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: What is KV cache? #KVCaching #AIEngineering #LLM #AIInterview #LLMInference #Shorts"'
+  - generic: 1:33
+  - generic: Your video
+  - generic: "What is KV cache? #KVCaching #AIEngineering #LLM #AIInterview #LLMInference #Shorts"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips and Shorts":
+      - generic: Clips and Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video analytics" [level=1]
+  - link "Advanced mode":
+    - /url: /video/fdulpDUOA_E/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=fdulpDUOA_E&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - button "Advanced mode":
+      - generic: Advanced mode
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Reach" [active] [selected]:
+      - generic: Reach
+    - tab "Engagement":
+      - generic: Engagement
+    - tab "Audience":
+      - generic: Audience
+  - button "Oct 11, 2026 — Now Since published":
+    - button "Oct 11, 2026 — Now Since published":
+      - generic: Oct 11, 2026 — Now
+      - generic: Since published
+  - generic: Views
+  - listbox:
+    - option "Views 118 Total views since the video was published." [disabled] [selected]:
+      - generic: Views
+      - generic: "118"
+      - generic: Total views since the video was published.
+  - generic: Views
+  - link "See more":
+    - /url: /video/fdulpDUOA_E/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=fdulpDUOA_E&time_period=since_publish&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&v_metrics=EXTERNAL_VIEWS&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "How viewers find this Short" [level=2]
+  - generic: Views · Since published
+  - generic: Traffic Sources
+  - table:
+    - rowgroup:
+      - row "External 63.6%":
+        - cell
+        - cell "External":
+          - generic: External
+        - cell
+        - cell "63.6%":
+          - generic: 63.6%
+      - row "Shorts feed 17.0%":
+        - cell
+        - cell "Shorts feed":
+          - generic: Shorts feed
+        - cell
+        - cell "17.0%":
+          - generic: 17.0%
+      - row "YouTube search 12.7%":
+        - cell
+        - cell "YouTube search":
+          - generic: YouTube search
+        - cell
+        - cell "12.7%":
+          - generic: 12.7%
+      - row "Direct or unknown 4.2%":
+        - cell
+        - cell "Direct or unknown":
+          - generic: Direct or unknown
+        - cell
+        - cell "4.2%":
+          - generic: 4.2%
+      - row "Browse features 0.9%":
+        - cell
+        - cell "Browse features":
+          - generic: Browse features
+        - cell
+        - cell "0.9%":
+          - generic: 0.9%
+      - row "Others 1.7%":
+        - cell
+        - cell "Others":
+          - generic: Others
+        - cell
+        - cell "1.7%":
+          - generic: 1.7%
+  - link "See more":
+    - /url: /video/fdulpDUOA_E/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=fdulpDUOA_E&time_period=since_publish&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_TYPE&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "External sites or apps" [level=2]
+  - generic: Views · Since published
+  - paragraph: "Proportion of your total traffic:"
+  - paragraph: 63.6%
+  - table:
+    - rowgroup:
+      - row "linkedin.com 44.6%":
+        - cell
+        - cell "linkedin.com":
+          - generic: linkedin.com
+        - cell
+        - cell "44.6%":
+          - generic: 44.6%
+      - row "linkedin.android 40.5%":
+        - cell
+        - cell "linkedin.android":
+          - generic: linkedin.android
+        - cell
+        - cell "40.5%":
+          - generic: 40.5%
+      - row "Chrome app 4.1%":
+        - cell
+        - cell "Chrome app":
+          - generic: Chrome app
+        - cell
+        - cell "4.1%":
+          - generic: 4.1%
+      - row "lnkd.in 1.4%":
+        - cell
+        - cell "lnkd.in":
+          - generic: lnkd.in
+        - cell
+        - cell "1.4%":
+          - generic: 1.4%
+      - row "org.mozilla.firefox 1.4%":
+        - cell
+        - cell "org.mozilla.firefox":
+          - generic: org.mozilla.firefox
+        - cell
+        - cell "1.4%":
+          - generic: 1.4%
+  - link "See more":
+    - /url: /video/fdulpDUOA_E/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=fdulpDUOA_E&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=EXT_URL&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Content suggesting this Short" [level=2]
+  - generic: Views · Since published
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/fdulpDUOA_E/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=fdulpDUOA_E&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_RELATED&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Playlists featuring this Short" [level=2]
+  - generic: Views · Since published
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/fdulpDUOA_E/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=fdulpDUOA_E&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=PLAYLIST&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Bell notifications sent" [level=2]
+  - generic: Since published
+  - generic: Mobile push notifications
+  - generic: Excluding inbox delivery
+  - generic "Before your video was published, 0 (0%) of your subscribers had \"All notifications\" turned on and had enabled YouTube notifications on their device. Notifications can't reach subscribers who disabled notifications on the YouTube app or signed out. Please press L to learn more.":
+  - generic: Notification click-through rate
+  - generic: "Typical on YouTube: 0.5% — 2.5%"
+  - generic: 0%
+  - generic: Views from bell notifications
+  - generic: "0"
+  - heading "YouTube search terms" [level=2]
+  - generic: Views · Since published
+  - paragraph: "Proportion of your total traffic:"
+  - paragraph: 12.7%
+  - table:
+    - rowgroup:
+      - row "kv cache 27.3%":
+        - cell
+        - cell "kv cache":
+          - generic: kv cache
+        - cell
+        - cell "27.3%":
+          - generic: 27.3%
+      - row "kv caching 9.1%":
+        - cell
+        - cell "kv caching":
+          - generic: kv caching
+        - cell
+        - cell "9.1%":
+          - generic: 9.1%
+      - row "llm 9.1%":
+        - cell
+        - cell "llm":
+          - generic: llm
+        - cell
+        - cell "9.1%":
+          - generic: 9.1%
+      - row "local llm 9.1%":
+        - cell
+        - cell "local llm":
+          - generic: local llm
+        - cell
+        - cell "9.1%":
+          - generic: 9.1%
+  - link "See more":
+    - /url: /video/fdulpDUOA_E/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=fdulpDUOA_E&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_SEARCH&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more

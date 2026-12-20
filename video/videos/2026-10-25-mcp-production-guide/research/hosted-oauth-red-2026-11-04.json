@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-04",
+  "stage": "before-company-claim-action",
+  "seam": "Real Auth0 login and refresh followed by the hosted MCP HTTP endpoint",
+  "account": "synthetic Maya, admin-assigned Acme",
+  "providerTokenEndpoint": "https://dev-y4xyidjxrftwjscr.us.auth0.com/oauth/token",
+  "resource": "https://mcp-support-server.vercel.app/mcp",
+  "providerTokenResponses": [
+    200,
+    200
+  ],
+  "mcpResponses": [
+    401,
+    401
+  ],
+  "observedRefreshGrant": true,
+  "refreshRequestResource": "https://mcp-support-server.vercel.app/mcp",
+  "tokenClaimDecodeVerified": false,
+  "limit": "The UI claim extraction did not parse; the token audience and claims were not independently verified. No credential was printed or persisted.",
+  "screenshot": "/private/tmp/mcp-oauth-before-company-claim.png",
+  "expectedNextBehavior": "After binding the resource-scoped Action and renewing the token, MCP should authorize the actual Acme ticket read."
+}

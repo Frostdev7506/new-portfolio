@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-11",
+  "videoId": "o8N7yya2xYs",
+  "videoUrl": "https://www.youtube.com/watch?v=o8N7yya2xYs",
+  "title": "What Is AI Quantization? Smaller Models, Faster AI",
+  "description": "AI quantization explained in 11 seconds: how lower-precision numbers make AI models smaller and help them run more efficiently—even on a phone.\n\nThis quick visual compares 32-bit floating-point numbers with 8-bit integers to introduce model compression. Lower precision reduces memory use and can speed up inference on supported hardware. The accuracy trade-off depends on the model and quantization method.\n\nSubscribe for quick, visual explanations of AI concepts.\n\n#Quantization #AI #MachineLearning",
+  "tags": [
+    "AI quantization",
+    "quantization",
+    "quantisation",
+    "what is quantization",
+    "quantization explained",
+    "model quantization",
+    "8 bit quantization",
+    "INT8",
+    "32 bit to 8 bit",
+    "model compression",
+    "AI inference",
+    "on device AI",
+    "machine learning",
+    "neural networks",
+    "artificial intelligence"
+  ],
+  "visibility": "Public",
+  "previous": {
+    "title": "What is quantization?",
+    "description": "",
+    "tags": [],
+    "thumbnail": "Auto-generated thumbnail 2",
+    "visibility": "Public"
+  },
+  "thumbnail": {
+    "file": "quantization-thumbnail-v2.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 1647445,
+    "tool": "Built-in image_gen",
+    "promptFile": "thumbnail-prompt-v2.txt",
+    "headline": "AI QUANTIZATION"
+  },
+  "verification": {
+    "status": "Replacement persisted in fresh Studio view; Save disabled",
+    "saveButton": "disabled",
+    "uploadedFilename": "quantization-thumbnail-v2.png",
+    "thumbnailPreview": "AI QUANTIZATION; 32-BIT to 8-BIT, visually checked at full and small Studio-preview sizes",
+    "tagCount": 15,
+    "tagCharactersShown": "269/500",
+    "evidence": "studio-saved-v2.jpg"
+  },
+  "revisionNote": "User rejected the first thumbnail's ambiguous SMALLER AI / QUANTIZATION reading. Replaced with a single clear AI QUANTIZATION headline; root and second reviewer visually checked the replacement."
+}

@@ -1,0 +1,22 @@
+RAG vs agentic RAG comes down to who controls the retrieval path.
+
+Standard RAG follows retrieval steps your application defines. Agentic RAG lets the model plan dependent lookups, while the application validates tools, inputs, permissions and execution.
+
+Day 9 uses Slack AI and Dropbox Dash to show the difference, then covers bounded tool calls, citation quality, latency, cost and safe abstention. The workplace screens are illustrative examples of the documented features.
+
+Sources:
+Slack Engineering: https://slack.engineering/how-we-built-slack-ai-to-be-secure-and-private/
+Dropbox Engineering: https://dropbox.tech/machine-learning/building-dash-rag-multi-step-ai-agents-business-users
+Dropbox Engineering: https://dropbox.tech/machine-learning/how-dash-uses-context-engineering-for-smarter-ai
+
+Previous lesson — Day 8: Production RAG Pipeline
+https://youtube.com/shorts/sbBbtV1DqYQ
+
+Music: Sleepy Cat — Alejandro Magaña (A. M.), Mixkit.
+
+Portfolio: https://neerajbutola.in
+LinkedIn: https://www.linkedin.com/in/neeraj-butola/
+
+Follow for Day 10.
+
+#RAG #AgenticRAG #AIEngineering

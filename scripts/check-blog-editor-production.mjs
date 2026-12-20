@@ -31,9 +31,9 @@ await new Promise((resolve) => portReservation.listen(0, "127.0.0.1", resolve));
 const port = portReservation.address().port;
 await new Promise((resolve) => portReservation.close(resolve));
 const base = `http://127.0.0.1:${port}`;
-const files = (await readdir("content/posts")).filter((name) => name.endsWith(".md"));
+const files = (await readdir("blog/posts")).filter((name) => name.endsWith(".md"));
 async function contentHashes() {
-  return Promise.all(files.map(async (file) => [file, createHash("sha256").update(await readFile(`content/posts/${file}`)).digest("hex")]));
+  return Promise.all(files.map(async (file) => [file, createHash("sha256").update(await readFile(`blog/posts/${file}`)).digest("hex")]));
 }
 const before = await contentHashes();
 const assetsBefore = await readdir("public/illustrations", { recursive: true });
@@ -82,7 +82,7 @@ try {
   const sitemap = await (await fetch(`${base}/sitemap.xml`)).text();
   let checked = 0;
   for (const file of files) {
-    const article = parsePost(await readFile(`content/posts/${file}`, "utf8"), file);
+    const article = parsePost(await readFile(`blog/posts/${file}`, "utf8"), file);
     const seo = resolveBlogSeo(article, siteConfig);
     const response = await fetch(`${base}/blog/${article.slug}`, { signal: AbortSignal.timeout(5000) });
     assert.equal(response.status, article.draft ? 404 : 200, `${article.slug}: public visibility`);

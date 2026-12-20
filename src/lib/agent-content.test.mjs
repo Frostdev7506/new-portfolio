@@ -218,9 +218,9 @@ test("Markdown punctuation in article titles stays literal in headings and index
 });
 
 test("all existing article code and diagram blocks survive the complete bundle", async () => {
-  const files = (await readdir("content/posts")).filter((file) => file.endsWith(".md"));
+  const files = (await readdir("blog/posts")).filter((file) => file.endsWith(".md"));
   const posts = await Promise.all(files.map(async (file) =>
-    parsePost(await readFile(`content/posts/${file}`, "utf8"), file),
+    parsePost(await readFile(`blog/posts/${file}`, "utf8"), file),
   ));
   const full = buildFullAgentContent(posts);
   for (const article of posts.filter((entry) => !entry.draft)) {

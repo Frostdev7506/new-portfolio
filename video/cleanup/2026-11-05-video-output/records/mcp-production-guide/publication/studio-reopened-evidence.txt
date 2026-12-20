@@ -1,0 +1,5 @@
++										449 button (disabled) Save
++												458 text entry area (settable) Add a title that describes your video (type @ to mention a channel), Value: MCP Explained: Build a Server for Your API (TypeScript + OAuth)
++											524 button Uploaded thumbnail
++											573 text Visibility
++												575 text Public

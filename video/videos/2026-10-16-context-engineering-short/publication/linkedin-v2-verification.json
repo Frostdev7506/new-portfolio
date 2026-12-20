@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-17",
+  "status": "saved unpublished draft",
+  "body": "linkedin-draft-v2.txt",
+  "words": 303,
+  "characters": 1950,
+  "saveToastObserved": true,
+  "reopenedAndMatched": true,
+  "urlNormalization": {
+    "from": "https://lnkd.in/dd3M_Q9h",
+    "to": "https://youtube.com/shorts/uDV2LcIh6k8"
+  },
+  "videoPreviewRetained": true,
+  "published": false,
+  "proof": "linkedin-v2-draft-saved.png",
+  "sha256": "0f351a60d506515049f0e12e37956bbfaf81ab88b015cd43d226fa8829d690d2",
+  "paragraphSpacing": {
+    "explicitBlankParagraphs": 14,
+    "normalizationForReadback": "Collapse repeated newlines to two; normalize automatic LinkedIn short URL."
+  }
+}

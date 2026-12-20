@@ -1,0 +1,71 @@
+You type one sentence into ChatGPT or Claude. Is that all the AI sees?
+
+
+
+
+The app can include instructions, earlier messages, relevant facts and available tools. Context engineering is deciding what the model receives at each step.
+
+
+
+
+Day 6 of the AI Engineering Interview Series uses a simple example: a customer asks, “Can I return it?”
+
+
+
+
+How does the app know what to provide? You design the lookup process. Here’s one way it could work:
+
+
+
+
+1. Identify the order. Login identifies the customer; the order page or earlier conversation can identify the purchase. If it’s still unclear, the assistant asks.
+
+
+
+
+2. Give the model instructions and tools. For example: “Check the order and applicable return policy before answering.” The tool definition describes what get_return_details retrieves and which inputs it requires.
+
+
+
+
+3. The model requests a lookup, such as get_return_details(order_id="123"). Your backend checks that the order belongs to this customer, then retrieves the delivery date and applicable policy.
+
+
+
+
+4. Send the results back. The app includes the tool response in the next model request, alongside the relevant conversation.
+
+
+
+
+Now the model has the customer’s earlier statement that the headphones are unopened, an order delivered 10 days ago, and a policy allowing returns of that item within 30 days if unopened. It can explain eligibility using those facts.
+
+
+
+
+For predictable workflows, your backend can fetch the details before the first model call. A tool call isn’t always needed.
+
+
+
+
+Prompt engineering is part of this. Context engineering also covers which sources to query, what history to keep or summarize, and what to leave out.
+
+
+
+
+A bigger context window gives you more room. You still need to test whether the model uses the information correctly.
+
+
+
+
+For an AI engineering interview, explain both the input and the process that assembles it.
+
+
+
+
+Watch Day 6: https://lnkd.in/dd3M_Q9h
+
+
+
+
+#AIEngineering #ContextEngineering #LLM

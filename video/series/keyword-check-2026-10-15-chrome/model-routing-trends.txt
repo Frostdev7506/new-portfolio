@@ -1,0 +1,114 @@
+- generic: Channel analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - button "Search":
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - img "Neeraj Butola"
+  - generic: Your channel
+  - generic: Neeraj Butola
+  - menu:
+    - menuitem "Dashboard":
+      - generic: Dashboard
+    - menuitem "Content":
+      - generic: Content
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Community":
+      - generic: Community
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Content detection":
+      - generic: Content detection
+    - menuitem "Earn":
+      - generic: Earn
+    - menuitem "Customization":
+      - generic: Customization
+    - menuitem "Audio library":
+      - generic: Audio library
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Channel analytics" [level=1]
+  - button "How did viewers find my content?":
+    - generic: How did viewers find my content?
+  - button "How many new viewers did I reach?":
+    - generic: How many new viewers did I reach?
+  - button "Summarize my latest video performance":
+    - generic: Summarize my latest video performance
+  - generic "Open overflow menu to dismiss suggestions":
+    - button "Open overflow menu to dismiss suggestions":
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Content":
+      - generic: Content
+    - tab "Audience":
+      - generic: Audience
+    - tab "Trends" [selected]:
+      - generic: Trends
+  - button "Back":
+  - searchbox "Search" [active]: llm model routing
+  - button "Clear":
+  - text: llm model routing
+  - button "Brainstorm video ideas":
+    - generic: Brainstorm video ideas
+  - button "Save":
+  - button "More options":
+  - generic: Top searches for this topic
+  - button "Show all":
+    - generic: Show all
+  - link "how to build llm model from scratch":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=how%20to%20build%20llm%20model%20from%20scratch
+    - generic: High volume
+    - paragraph: how to build llm model from scratch
+    - button "Save":
+  - link "what is llm large language model":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=what%20is%20llm%20large%20language%20model
+    - generic: Medium volume
+    - paragraph: what is llm large language model
+    - button "Save":
+  - link "how llm models are trained":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=how%20llm%20models%20are%20trained
+    - generic: Medium volume
+    - paragraph: how llm models are trained
+    - button "Save":
+  - generic: What people are watching
+  - button "Show all":
+    - generic: Show all
+  - link "LLM Router Explained in 10 Minutes ( Stop Using One LLM for Everything)":
+    - /url: https://www.youtube.com/watch?v=SRSzcukpZlA
+    - 'img "Premiere thumbnail: LLM Router Explained in 10 Minutes ( Stop Using One LLM for Everything)"'
+    - generic: 10:41
+    - generic: LLM Router Explained in 10 Minutes ( Stop Using One LLM for Everything)
+    - generic: Amine DALY
+    - generic: 1.8K views • 1 month ago
+  - link "What is an LLM Router?":
+    - /url: https://www.youtube.com/watch?v=V_K6PCmdtRg
+    - 'img "Premiere thumbnail: What is an LLM Router?"'
+    - generic: 9:16
+    - generic: What is an LLM Router?
+    - generic: Sam Witteveen
+    - generic: 36.8K views • 2 years ago
+  - link "Routing in LLM Workflows (building an AI-powered app)":
+    - /url: https://www.youtube.com/watch?v=-EYyrlfoqDU
+    - 'img "Premiere thumbnail: Routing in LLM Workflows (building an AI-powered app)"'
+    - generic: 23:09
+    - generic: Routing in LLM Workflows (building an AI-powered app)
+    - generic: Jeffrey Codes
+    - generic: 2.2K views • 1 year ago

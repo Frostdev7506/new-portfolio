@@ -1,0 +1,32 @@
+{
+  "/blog/llm-model-routing-explained": {
+    "status": 200,
+    "bytes": 78477,
+    "robots": "noindex"
+  },
+  "/illustrations/articles/model-routing.png": {
+    "status": 200,
+    "bytes": 62110,
+    "robots": "noindex"
+  },
+  "/illustrations/articles/model-routing-pre-call.png": {
+    "status": 200,
+    "bytes": 115280,
+    "robots": "noindex"
+  },
+  "/illustrations/articles/model-routing-cascade.png": {
+    "status": 200,
+    "bytes": 125540,
+    "robots": "noindex"
+  },
+  "/sitemap.xml": {
+    "status": 200,
+    "bytes": 3903,
+    "robots": "noindex"
+  },
+  "/feed.xml": {
+    "status": 200,
+    "bytes": 7799,
+    "robots": "noindex"
+  }
+}

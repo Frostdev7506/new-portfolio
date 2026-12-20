@@ -1,0 +1,6 @@
+{
+  "videoId": "fdulpDUOA_E",
+  "capturedAt": "2026-10-15T01:06:53.108Z",
+  "title": "What is KV cache? #KVCaching #AIEngineering #LLM #AIInterview #LLMInference #Shorts",
+  "description": "Day 1 of the AI Engineering Interview Series: KV Caching\nUsing a simple email-reply example, we explain how an LLM generates text and how KV caching reduces repeated computation during inference.\nThe model saves keys and values from earlier tokens and reuses them as it generates new ones. This can make generation faster, while requiring more memory as the sequence grows.\nA useful concept to understand before your next AI engineering interview.\n#AIEngineering #KVCaching #LLM #GenerativeAI #AIInterview"
+}

@@ -1,0 +1,171 @@
+Browser tab: 643167837, Title: "Instagram", URL: "https://www.instagram.com/jareenforthewin/reel/DesBHrrOUwJ/".
+1 AXWebArea Instagram, URL: instagram.com/jareenforthewin/reel/DesBHrrOUwJ/
+	2 container
+		3 container mount_0_0_3x
+			4 container
+				5 container
+					6 link Description: Instagram, Value: instagram.com/
+					7 link Description: Home, Value: instagram.com/
+					8 link Description: Reels, Value: instagram.com/reels/
+					9 link Description: Messages, Value: instagram.com/direct/inbox/
+					10 link Description: Search, Value: instagram.com/explore/
+					11 link Description: Notifications, Value: instagram.com/jareenforthewin/reel/DesBHrrOUwJ/#
+					12 container
+						13 link Description: New post, Value: instagram.com/jareenforthewin/reel/DesBHrrOUwJ/#
+					14 link Description: Professional dashboard, Value: instagram.com/jareenforthewin/reel/DesBHrrOUwJ/#
+					15 link Description: jareenforthewin's profile picture, Value: instagram.com/jareenforthewin/
+					16 link Description: Settings, Value: instagram.com/jareenforthewin/reel/DesBHrrOUwJ/#
+					17 link Description: Also from Meta, Value: instagram.com/jareenforthewin/reel/DesBHrrOUwJ/#
+				18 container
+					19 container
+						20 container
+							21 container Video player
+								22 slider Description: Adjust volume, Value: 0
+					23 container
+						24 button (disabled) jareenforthewin's profile picture
+							25 image
+							26 link (disabled) jareenforthewin's profile picture
+								27 image jareenforthewin's profile picture
+						28 container
+							29 link Description: jareenforthewin, Value: instagram.com/jareenforthewin/
+							30 pop up button AI content
+							31 link Description: Original audio, Value: instagram.com/reels/audio/39133860652927899/
+						32 pop up button (collapsed) More options, Secondary Actions: Expand
+							33 image More options
+						34 container
+							35 link Description: jareenforthewin's profile picture, Value: instagram.com/jareenforthewin/
+							36 link Description: jareenforthewin, Value: instagram.com/jareenforthewin/
+							37 text 39s
+							38 text Production RAG Pipeline: From Retrieval to Grounded Answers
+							39 text A stronger model can still answer from the wrong context.
+							40 text 1. Parent retrieval: search small chunks; return enough context.
+							41 text 2. Hybrid search: combine meaning and keywords within the user’s access scope.
+							42 text 3. Cross-encoder reranking: score the question with each candidate.
+							43 text 4. Context injection: pass sourced passages; cite or abstain.
+							44 text Reranking finds relevant context; it does not verify truth.
+							45 text Day 8 of the AI Engineering Interview Series.
+							46 text Save this for your next RAG design review. Follow for Day 9.
+							47 text Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+							48 link Description: #RAG, Value: instagram.com/explore/tags/rag/
+							49 link Description: #RetrievalAugmentedGeneration, Value: instagram.com/explore/tags/retrievalaugmentedgeneration/
+							50 link Description: #AIEngineering, Value: instagram.com/explore/tags/aiengineering/
+							51 link Description: #LLM, Value: instagram.com/explore/tags/llm/
+							52 heading No comments yet., Value: 2
+								53 text No comments yet.
+							54 text Start the conversation.
+						55 container
+							56 button View insights
+							57 button Boost reel
+						58 button Like
+							59 image Like
+						60 button Comment
+							61 image Comment
+						62 button Share
+							63 image Share
+						64 button Save
+							65 button Save
+								66 image Save
+						67 link Description: 40 seconds ago, Value: instagram.com/jareenforthewin/reel/DesBHrrOUwJ/
+						68 link
+						69 container
+							70 pop up button (collapsed) Emoji, Secondary Actions: Expand
+								71 image Emoji
+							72 text entry area (settable) Add a comment…
+					73 container
+						74 text More posts from 
+						75 link Description: jareenforthewin, Value: instagram.com/jareenforthewin/
+					76 container
+						77 link Value: instagram.com/jareenforthewin/reel/DeoIW-VAwyX/, Description: Prompt Injection Explained: Direct vs Indirect Attacks Prompt injection can hide inside the content an AI reads. A direct injection is typed straight into the prompt. An indirect injection is hidden inside a PDF, webpage or email. The model can mistake that untrusted text for instructions. If the agent has tools, enforce the boundary in application code: limit permissions, require human approval before sensitive actions, and test that unauthorized actions stay blocked. A second model can help flag attacks, but it can miss them. Valid JSON does not make untrusted instructions safe. Day 7 of the AI Engineering Interview Series. Save this for your next LLM security review. Follow for Day 8. Read the full article: https://neerajbutola.in/blog/prompt-injection-explained You can also find the blog through the link on my profile. Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit. B-roll: “Working on a Macbook Pro” — Mixkit 41183. #PromptInjection #LLMSecurity #AIEngineering #AIAgents Clip
+						78 link Value: instagram.com/jareenforthewin/reel/DenwzOiIaXd/, Description: DeepSeek powering up for the 4.1 Pro drop 🔥 #DeepSeek #DeepSeekAI #deepseek海外版 Pro #DeepSeek41Pro #AImodels Clip
+						79 link Value: instagram.com/jareenforthewin/reel/DemKc1lAbcM/, Description: You type one sentence into ChatGPT or Claude. Is that all the AI sees? The app can add instructions, earlier messages, relevant facts and tools. Context engineering is deciding what the model receives at each step. A customer asks: “Can I return it?” The app identifies the order. The model can request a lookup; your backend checks ownership and fetches the order and policy. The app includes those results in the next model request. Now the assistant can connect the unopened headphones, delivery 10 days ago and the applicable 30-day policy. For predictable workflows, the backend can fetch those facts before the first call. Day 6 of the AI Engineering Interview Series. Save this example for explaining the tool loop. Follow for Day 7. Read the full article: https://neerajbutola.in/blog/context-engineering-explained Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit. B-roll: “A person texting on a smartphone” — Mixkit 1711. #ContextEngineering #LLMTools #AIEngineering #LLM Clip
+						80 link Value: instagram.com/jareenforthewin/reel/DemKMuugO_s/, Description: Should a README typo and a difficult payment bug use the same LLM? Model routing chooses a model for each request using the task and tested capability. Choose before the call with rules or a router, or try a cheaper model, check the output and escalate when the check fails. A validator can miss an error, so a cascade needs evaluation too. Compare quality, cost per successful task and total latency on held-out requests. Include routing, validation and retries. Day 5 of the AI Engineering Interview Series. Save these three metrics for your next model-selection discussion. Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit. B-roll: “Tower of 100 dollars being burned with a flame” — Mixkit 18303. #ModelRouting #LLMEvaluation #AIEngineering #LLM Clip
+						81 link Value: instagram.com/jareenforthewin/reel/DemJ3IOgSDI/, Description: “What is binary search?” and “Explain binary search.” Could one saved answer serve both? Semantic caching can reuse a suitable answer when a new question has a similar meaning. Prompt caching reuses eligible input processing and still generates a fresh answer. Similarity alone is not enough. Check context, permissions and freshness before reusing a response, especially when the answer depends on changing facts. The video's 90% line is not a measured result. Its 0.7 similarity cutoff is illustrative, not a universal setting or confidence score. Savings depend on the workload and lookup costs. Day 4 of the AI Engineering Interview Series. Save this comparison for your next caching design discussion. Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit. B-roll: cottonbro studio and ALL IZ Well, Pexels. #SemanticCaching #PromptCaching #AIEngineering #LLM Clip
+						82 link Value: instagram.com/jareenforthewin/reel/DemJoyog30M/, Description: Why process the same instructions for every new question? Prompt caching can reuse eligible processing for an identical prompt prefix. The answer is still generated fresh. In this example, the study agent keeps the same instructions and algorithms context, then asks a new binary-search question. Shared content first. New questions last. Cache availability, minimum lengths, expiry and pricing depend on the provider and model. Day 3 of the AI Engineering Interview Series. Save this before designing a repeated-prompt workflow. Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit. B-roll: ANTONI SHKRABA production, Felicity Tai and Alena Darmel, Pexels. #PromptCaching #LLM #AIEngineering Clip
+				83 container
+					84 container
+						85 link Description: Meta, Value: about.meta.com/
+						86 link Description: About, Value: about.instagram.com/
+						87 link Description: Blog, Value: about.instagram.com/blog/
+						88 link Description: Jobs, Value: about.instagram.com/about-us/careers
+						89 link Description: Help, Value: help.instagram.com/
+						90 link Description: API, Value: developers.facebook.com/docs/instagram
+						91 link Description: Privacy, Value: instagram.com/legal/privacy/
+						92 link Description: Terms, Value: instagram.com/legal/terms/
+						93 link Description: Locations, Value: instagram.com/explore/locations/
+						94 link Description: Popular, Value: instagram.com/popular/
+						95 link Description: Instagram Lite, Value: instagram.com/web/lite/
+						96 link Description: Meta AI, Value: meta.ai/?utm_source=foa_web_footer
+						97 link Description: Muse, Value: muse.ai/
+						98 link Description: Threads, Value: threads.com/
+						99 link Description: Contact Uploading & Non-Users, Value: facebook.com/help/instagram/261704639352628
+						100 link Description: Meta Verified, Value: instagram.com/accounts/meta_verified/?entrypoint=web_footer
+					101 text English
+					102 image Down chevron icon
+					103 pop up button (collapsed, settable) Description: Switch Display Language, Value: English, Secondary Actions: Expand
+						104 menu
+							105 Afrikaans
+							106 العربية
+							107 Čeština
+							108 Dansk
+							109 Deutsch
+							110 Ελληνικά
+							111 (selected) English
+							112 English (UK)
+							113 Español (España)
+							114 Español
+							115 فارسی
+							116 Suomi
+							117 Français
+							118 עברית
+							119 Bahasa Indonesia
+							120 Italiano
+							121 日本語
+							122 한국어
+							123 Bahasa Melayu
+							124 Norsk
+							125 Nederlands
+							126 Polski
+							127 Português (Brasil)
+							128 Português (Portugal)
+							129 Русский
+							130 Svenska
+							131 ภาษาไทย
+							132 Filipino
+							133 Türkçe
+							134 中文(简体)
+							135 中文(台灣)
+							136 বাংলা
+							137 ગુજરાતી
+							138 हिन्दी
+							139 Hrvatski
+							140 Magyar
+							141 ಕನ್ನಡ
+							142 മലയാളം
+							143 मराठी
+							144 नेपाली
+							145 ਪੰਜਾਬੀ
+							146 සිංහල
+							147 Slovenčina
+							148 தமிழ்
+							149 తెలుగు
+							150 اردو
+							151 Tiếng Việt
+							152 中文(香港)
+							153 Български
+							154 Français (Canada)
+							155 Română
+							156 Српски
+							157 Українська
+					158 text © 2026 Instagram from Meta
+			159 button Messages
+				160 container Messages
+					161 image Messages
+					162 text Messages
+					163 button User avatar Manishkaran Sundram🌌, Punit Kalro, ugh.darshan and 6 others
+						164 image User avatar
+					165 button User avatar Gaurang Keluskar
+						166 image User avatar
+					167 button User avatar N-word Pass
+						168 image User avatar
+
+The focused UI element is 22 slider Description: Adjust volume, Value: 0

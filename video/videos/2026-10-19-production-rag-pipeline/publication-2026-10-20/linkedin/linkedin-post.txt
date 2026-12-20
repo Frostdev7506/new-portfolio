@@ -1,0 +1,17 @@
+If your AI keeps giving confident answers from the wrong context, a bigger model may not fix the real problem.
+
+A production RAG pipeline improves the retrieval path:
+
+• index small chunks, return the parent passage
+• combine dense retrieval with keyword search
+• scope every lookup to the authenticated user or tenant
+• rerank shortlisted passages with a cross-encoder
+• answer from selected context, cite the source, and abstain when evidence is missing
+
+Relevance is not truth, so evaluate citation support, access isolation, and missing-answer behavior separately.
+
+Day 8 of my AI Engineering Interview Series. Follow for Day 9.
+
+Which part of your RAG pipeline fails most often: retrieval, reranking, or grounding?
+
+#RAG #AIEngineering #LLM #RetrievalAugmentedGeneration

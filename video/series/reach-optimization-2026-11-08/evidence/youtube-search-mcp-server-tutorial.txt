@@ -1,0 +1,591 @@
+- banner:
+  - button "Guide" [active] [pressed]:
+  - link "YouTube Home":
+    - /url: /
+  - generic: IN
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - search:
+    - combobox "Search" [expanded]: MCP server tutorial
+    - button "Clear search query":
+    - button "Search":
+  - button "Search with your voice":
+  - tooltip "tooltip"
+  - button "Create":
+    - generic: Create
+  - button "Notifications":
+  - tooltip "tooltip"
+  - button "Account menu":
+    - img "Avatar image"
+- navigation:
+  - link "Home":
+    - /url: /
+    - link "Home":
+      - generic: Home
+  - link "Shorts":
+    - link "Shorts":
+      - generic: Shorts
+  - link "Subscriptions":
+    - /url: /feed/subscriptions
+    - link "Subscriptions":
+      - generic: Subscriptions
+  - link "Chibi Reviews. New content available.":
+    - /url: /@ChibiReviews
+    - link "Chibi Reviews. New content available.":
+      - generic: Chibi Reviews
+  - link "DIY Creators. New content available.":
+    - /url: /@DIYCreators
+    - link "DIY Creators. New content available.":
+      - generic: DIY Creators
+  - link "Branch Education. New content available.":
+    - /url: /@BranchEducation
+    - link "Branch Education. New content available.":
+      - generic: Branch Education
+  - link "NoCopyrightSounds. New content available.":
+    - /url: /@NoCopyrightSounds
+    - link "NoCopyrightSounds. New content available.":
+      - generic: NoCopyrightSounds
+  - link "Free Emulator. New content available.":
+    - /url: /@FreeEmulatorVideos
+    - link "Free Emulator. New content available.":
+      - generic: Free Emulator
+  - link "Learn English | Let's Talk - Free English Lessons. New content available.":
+    - /url: /@letstalk
+    - link "Learn English | Let's Talk - Free English Lessons. New content available.":
+      - generic: Learn English | Let's Talk - Free English Lessons
+  - link "AICodeKing. New content available.":
+    - /url: /@AICodeKing
+    - link "AICodeKing. New content available.":
+      - generic: AICodeKing
+  - button "Show more":
+    - link "Show more":
+      - link "Show more":
+        - generic: Show more
+  - link "You":
+    - /url: /feed/you
+    - link "You":
+      - generic: You
+  - link "Your channel":
+    - /url: /@NeerajSSinghButola
+    - link "Your channel":
+      - generic: Your channel
+  - link "History":
+    - /url: /feed/history
+    - link "History":
+      - generic: History
+  - link "Playlists":
+    - /url: /feed/playlists
+    - link "Playlists":
+      - generic: Playlists
+  - link "Watch later":
+    - /url: /playlist?list=WL
+    - link "Watch later":
+      - generic: Watch later
+  - link "Liked videos":
+    - /url: /playlist?list=LL
+    - link "Liked videos":
+      - generic: Liked videos
+  - link "Your videos":
+    - /url: https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/content
+    - link "Your videos":
+      - generic: Your videos
+  - link "Downloads":
+    - /url: /feed/downloads
+    - link "Downloads":
+      - generic: Downloads
+  - button "Show more":
+    - link "Show more":
+      - link "Show more":
+        - generic: Show more
+  - heading "More from YouTube" [level=3]:
+    - generic: More from YouTube
+  - link "Try Premium for $0":
+    - /url: /premium
+    - link "Try Premium for $0":
+      - generic: Try Premium for $0
+  - link "YouTube Music":
+    - /url: https://music.youtube.com/
+    - link "YouTube Music":
+      - generic: YouTube Music
+  - link "YouTube Kids":
+    - /url: https://www.youtubekids.com/?source=youtube_web
+    - link "YouTube Kids":
+      - generic: YouTube Kids
+  - link "YouTube Labs":
+    - /url: /labs
+    - link "YouTube Labs":
+      - generic: YouTube Labs
+  - heading "Explore" [level=3]:
+    - generic: Explore
+  - link "Music":
+    - /url: /channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ
+    - link "Music":
+      - generic: Music
+  - link "Movies & TV":
+    - /url: /feed/storefront?bp=ogUCKAU%3D
+    - link "Movies & TV":
+      - generic: Movies & TV
+  - link "Live":
+    - /url: /channel/UC4R8DWoMoI7CAwX8_LjQHig
+    - link "Live":
+      - generic: Live
+  - button "Show more":
+    - link "Show more":
+      - link "Show more":
+        - generic: Show more
+  - link "Report history":
+    - /url: /reporthistory
+    - link "Report history":
+      - generic: Report history
+  - link "About":
+    - /url: https://www.youtube.com/about/
+  - link "Press":
+    - /url: https://www.youtube.com/about/press/
+  - link "Copyright":
+    - /url: https://www.youtube.com/about/copyright/
+  - link "Contact us":
+    - /url: /t/contact_us/
+  - link "Creators":
+    - /url: https://www.youtube.com/creators/
+  - link "Advertise":
+    - /url: https://www.youtube.com/ads/
+  - link "Developers":
+    - /url: https://developers.google.com/youtube
+  - link "Terms":
+    - /url: /t/terms
+  - link "Privacy":
+    - /url: /t/privacy
+  - link "Policy & Safety":
+    - /url: https://www.youtube.com/about/policies/
+  - link "How YouTube works":
+    - /url: https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26utm_medium%3DLeftNav%26utm_campaign%3Dytgen
+  - link "Test new features":
+    - /url: /new
+  - generic: © 2026 Google LLC
+- main:
+  - tablist:
+    - tab "All" [selected]:
+      - generic: All
+    - tab "Unwatched":
+      - generic: Unwatched
+    - tab "Videos":
+      - generic: Videos
+    - tab "Recently uploaded":
+      - generic: Recently uploaded
+    - tab "Live":
+      - generic: Live
+  - button "Search filters":
+    - generic: Filters
+  - tooltip "tooltip"
+  - text: ·
+  - link:
+    - /url: /watch?v=3_TN1i3MTEU&list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0&pp=0gcJCR0Ga94AFGB0
+    - generic: 8 videos
+  - heading "Model Context Protocol" [level=3]:
+    - link "Model Context Protocol":
+      - /url: /watch?v=3_TN1i3MTEU&list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0&pp=0gcJCR0Ga94AFGB0
+  - link "CampusX":
+    - /url: /@campusx-official
+  - generic "Verified":
+  - link "Playlist":
+    - /url: /@campusx-official
+  - link "Model Context Protocol | Mini Playlist | MCP Trilogy | CampusX · 37:07":
+    - /url: /watch?v=3_TN1i3MTEU&list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0&pp=0gcJCRYF0aJEHMZM
+  - link "Model Context Protocol - The Why | MCP Trilogy | CampusX · 52:01":
+    - /url: /watch?v=Zmy439spZB4&list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0
+  - link "View full playlist":
+    - /url: /playlist?list=PLKnIA16_Rmva_oZ9F4ayUu9qcWgF7Fyc0
+  - generic: "This course provides a complete, hands-on understanding of the Model Context Protocol (MCP) — the emerging standard that connects AI models with external data, tools, and environments. You’ll learn not just what MCP is, but why it matters in the evolving AI ecosystem. Starting with the fundamentals, the course explains the core concepts and architecture behind MCP and walks you through the entire lifecycle of the protocol. You’ll then get practical experience by building and connecting MCP servers, integrating them with tools like Claude Desktop, and deploying both local and remote servers. By the end, you’ll have the knowledge to design, implement, and deploy your own MCP integrations, empowering AI systems to reason, retrieve, and act intelligently within real-world contexts. What you will learn: What the Model Context Protocol is and why it matters MCP architecture and lifecycle explained Connecting MCP servers to external clients (like Claude Desktop) Building local MCP servers from scratch Deploying and managing remote MCP servers"
+  - button "More actions":
+  - link:
+    - /url: /watch?v=tzrwxLNHtRY&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+    - generic: Now playing
+  - heading "Model Context Protocol Clearly Explained | MCP Beyond the Hype 15 minutes" [level=3]:
+    - link "Model Context Protocol Clearly Explained | MCP Beyond the Hype 15 minutes":
+      - /url: /watch?v=tzrwxLNHtRY&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: Model Context Protocol Clearly Explained | MCP Beyond the Hype
+  - button "Action menu":
+  - generic: 644K
+  - generic: •1y ago
+  - link "Go to channel codebasics":
+    - /url: /@codebasics
+  - link "codebasics":
+    - /url: /@codebasics
+  - img "Verified":
+  - generic: "... maps MCP server: https://github.com/modelcontextprotocol/servers/blob/main/src/google-maps/index.ts#L297 MCP Schema: ..."
+  - tooltip "tooltip"
+  - text: ·
+  - link:
+    - /url: /watch?v=GeVCpohRU8Y&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+    - generic: Now playing
+  - heading "What is MCP ? | Completely Explained in 20 Minutes 21 minutes" [level=3]:
+    - link "What is MCP ? | Completely Explained in 20 Minutes 21 minutes":
+      - /url: /watch?v=GeVCpohRU8Y&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: What is MCP ? | Completely Explained in 20 Minutes
+  - button "Action menu":
+  - generic: 498K
+  - generic: •3w ago
+  - link "Go to channel Apna College":
+    - /url: /@ApnaCollegeOfficial
+  - link "Apna College":
+    - /url: /@ApnaCollegeOfficial
+  - img "Verified":
+  - generic: "Notes: https://dsa.apnacollege.in/studymaterial/mcp Get Placement Ready & learn from the best No.1 Online Tech ..."
+  - tooltip "tooltip"
+  - generic: Summary
+  - button "Apna College explores the Model Context Protocol, explaining how it standardizes interactions between AI models and external tools. The session breaks down the core architecture, including hosts, clients, and servers, to demonstrate how developers can simplify complex integrations and improve system maintenance for modern AI applications."
+  - text: ·
+  - button "More":
+  - link:
+    - /url: /watch?v=oblaHqULUHk&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "MCP Explained Simply — What It Is and Why It Exists 30 minutes" [level=3]:
+    - link "MCP Explained Simply — What It Is and Why It Exists 30 minutes":
+      - /url: /watch?v=oblaHqULUHk&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: MCP Explained Simply — What It Is and Why It Exists
+  - button "Action menu":
+  - generic: 596K
+  - generic: •2mo ago
+  - link "Go to channel TechWorld with Nana":
+    - /url: /@TechWorldwithNana
+  - link "TechWorld with Nana":
+    - /url: /@TechWorldwithNana
+  - generic: ... server architecture | How MCP works | MCP architecture | MCP server vs client | MCP explained for beginners | MCP tutorial.
+  - tooltip "tooltip"
+  - link "3 minutes, 59 seconds ... relevant for the question it is trying to answer So what MCP does in this case is your <b>MCP server</b> for Kubernetes prep-processes&nbsp;...":
+    - /url: /watch?v=oblaHqULUHk&t=239s
+    - text: 3:59
+    - generic: ... relevant for the question it is trying to answer So what MCP does in this case is your MCP server for Kubernetes prep-processes ...
+  - tooltip "tooltip"
+  - text: ·
+  - link:
+    - /url: /watch?v=He8tUwLzLnU&t=15s&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "MCP Servers Explained & Built 30 minutes" [level=3]:
+    - link "MCP Servers Explained & Built 30 minutes":
+      - /url: /watch?v=He8tUwLzLnU&t=15s&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: MCP Servers Explained & Built
+  - button "Action menu":
+  - generic: 119K
+  - generic: •1mo ago
+  - link "Go to channel Tech With Tim":
+    - /url: /@TechWithTim
+  - link "Tech With Tim":
+    - /url: /@TechWithTim
+  - img "Verified":
+  - generic: "Secure your MCP server using Descope for free: https://descope.plug.dev/W4lLipY MCP servers are quickly becoming one of the ..."
+  - tooltip "tooltip"
+  - generic: Matching chapter
+  - button "0:15 What is an MCP Server"
+  - button "More":
+  - link:
+    - /url: /watch?v=eur8dUO9mvE&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "What is MCP? Integrate AI Agents with Databases & APIs 3 minutes, 46 seconds" [level=3]:
+    - link "What is MCP? Integrate AI Agents with Databases & APIs 3 minutes, 46 seconds":
+      - /url: /watch?v=eur8dUO9mvE&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: What is MCP? Integrate AI Agents with Databases & APIs
+  - button "Action menu":
+  - generic: 803K
+  - generic: •1y ago
+  - link "Go to channel IBM Technology":
+    - /url: /@IBMTechnology
+  - link "IBM Technology":
+    - /url: /@IBMTechnology
+  - img "Verified":
+  - text: Ready to become a certified Architect on Cloud Pak? Register now and use code IBMTechYT20 for 20% off of your exam ...
+  - tooltip "tooltip"
+  - link "38 seconds The MCP host will connect to an <b>MCP server</b>. It can actually connect to multiple <b>MCP servers</b> as well. It doesn&#39;t matter how many&nbsp;...":
+    - /url: /watch?v=eur8dUO9mvE&t=38s
+    - text: 0:38
+    - generic: The MCP host will connect to an MCP server. It can actually connect to multiple MCP servers as well. It doesn't matter how many ...
+  - tooltip "tooltip"
+  - img "Closed captions":
+    - generic: CC
+  - link:
+    - /url: /watch?v=io02ZM0ADqM&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "MCP Full Course For Beginners (With Deployment) 3 hours, 46 minutes" [level=3]:
+    - link "MCP Full Course For Beginners (With Deployment) 3 hours, 46 minutes":
+      - /url: /watch?v=io02ZM0ADqM&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: MCP Full Course For Beginners (With Deployment)
+  - button "Action menu":
+  - generic: 67K
+  - generic: •5mo ago
+  - link "Go to channel Ansh Lamba":
+    - /url: /@AnshLambaJSR
+  - link "Ansh Lamba":
+    - /url: /@AnshLambaJSR
+  - img "Verified":
+  - generic: MCP (Model Context Protocol) | MCP Crash Course What you will learn? This is a complete beginner-friendly MCP (Model ...
+  - tooltip "tooltip"
+  - link "3 hours, 29 minutes, 38 seconds Okay my <b>MCP server</b> is started Now I want to use inspector MCP inspector So I will simply say npx So here I can write npx at the&nbsp;...":
+    - /url: /watch?v=io02ZM0ADqM&t=12578s
+    - text: 3:29:38
+    - generic: Okay my MCP server is started Now I want to use inspector MCP inspector So I will simply say npx So here I can write npx at the ...
+  - tooltip "tooltip"
+  - link:
+    - /url: /watch?v=jLM6n4mdRuA&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - 'heading "MCP Tutorial: Build Your First MCP Server 13 minutes, 53 seconds" [level=3]':
+    - 'link "MCP Tutorial: Build Your First MCP Server 13 minutes, 53 seconds"':
+      - /url: /watch?v=jLM6n4mdRuA&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: "MCP Tutorial: Build Your First MCP Server"
+  - button "Action menu":
+  - generic: 270K
+  - generic: •1y ago
+  - link "Go to channel codebasics":
+    - /url: /@codebasics
+  - link "codebasics":
+    - /url: /@codebasics
+  - img "Verified":
+  - generic: In this tutorial, we will learn how to build your first MCP server in Python. We will build a server that will help an HR with leave ...
+  - tooltip "tooltip"
+  - img "4K":
+    - generic: 4K
+  - generic: Summary
+  - button "codebasics demonstrates how to build an employee leave management server using the Model Context Protocol. By leveraging mock data and Claude Desktop, this tutorial shows how to create tools that allow AI assistants to interact with business databases and interpret natural language queries."
+  - text: ·
+  - button "More":
+  - link:
+    - /url: /watch?v=Fhy_VFMlE9s&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "Building an MCP server in 2 minutes.... 2 minutes, 51 seconds" [level=3]:
+    - link "Building an MCP server in 2 minutes.... 2 minutes, 51 seconds":
+      - /url: /watch?v=Fhy_VFMlE9s&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: Building an MCP server in 2 minutes....
+  - button "Action menu":
+  - generic: 125K
+  - generic: •1y ago
+  - link "Go to channel 2MinutesPy":
+    - /url: /@2MinutesPy
+  - link "2MinutesPy":
+    - /url: /@2MinutesPy
+  - generic: In this video, we'll see how to build an MCP (Model Context Protocol) server that connects to the PokéAPI and lets your AI agent ...
+  - tooltip "tooltip"
+  - generic: 2 chapters
+  - button "MCP Explained | MCP Server Making"
+  - button "More":
+  - text: ·
+  - link:
+    - /url: /watch?v=RhTiAOGwbYE&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbNIHCQlBDAGHKiGM7w%3D%3D
+  - 'heading "MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free Labs) 40 minutes" [level=3]':
+    - 'link "MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free Labs) 40 minutes"':
+      - /url: /watch?v=RhTiAOGwbYE&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbNIHCQlBDAGHKiGM7w%3D%3D
+      - text: "MCP Tutorial: Build Your First MCP Server and Client from Scratch (Free Labs)"
+  - button "Action menu":
+  - generic: 429K
+  - generic: •1y ago
+  - link "Go to channel KodeKloud":
+    - /url: /@KodeKloud
+  - link "KodeKloud":
+    - /url: /@KodeKloud
+  - img "Verified":
+  - generic: "MCP Labs for Free: https://kode.wiki/4lFwf5p Ever wondered how AI agents can book flights, check databases, or interact with ..."
+  - tooltip "tooltip"
+  - generic: 12 chapters
+  - button "Introduction to Model Context Protocol | Why We Need MCPs | Understanding AI Agents | MCP Architecture Explained | MCP Use Cases | Lab Environment Setup | What is Model Context Protocol (MCP)? Components Breakdown | MCP Architecture Explained | Protocol - JSON-RPC(2.0) | How to Use an Existing MCP Server? - Demo | Building an MCP Server - Demo | Building MCP Clients"
+  - button "More":
+  - link:
+    - /url: /watch?v=OmWjC_M44Ss&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "Building MCP Server From Scratch (Complete Tutorial) 19 minutes" [level=3]:
+    - link "Building MCP Server From Scratch (Complete Tutorial) 19 minutes":
+      - /url: /watch?v=OmWjC_M44Ss&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: Building MCP Server From Scratch (Complete Tutorial)
+  - button "Action menu":
+  - generic: 21K
+  - generic: •6mo ago
+  - link "Go to channel Mehul Mohan":
+    - /url: /@mehulmpt
+  - link "Mehul Mohan":
+    - /url: /@mehulmpt
+  - img "Verified":
+  - text: Make sure you leave a like and subscribe to the channel! Check out Willow Voice (FREE) - the best way to do Speech to Text on ...
+  - tooltip "tooltip"
+  - img "4K":
+    - generic: 4K
+  - generic: Summary
+  - button "Mehul Mohan demonstrates how to build a custom, safe PostgreSQL Model Context Protocol server using AI-assisted coding tools. The guide explores the core architecture, security best practices for readonly database access, and the integration process within the Claude desktop environment, all through a hands-free, voice-dictated workflow."
+  - text: ·
+  - button "More":
+  - link:
+    - /url: /watch?v=cGuyrANVi4A&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "How Model Context Protocol (MCP) actually works 7 minutes, 58 seconds" [level=3]:
+    - link "How Model Context Protocol (MCP) actually works 7 minutes, 58 seconds":
+      - /url: /watch?v=cGuyrANVi4A&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: How Model Context Protocol (MCP) actually works
+  - button "Action menu":
+  - generic: 428K
+  - generic: •4mo ago
+  - button "Collaboration channels"
+  - text: Google Cloud Tech
+  - text: and Smitha Kolan - Machine Learning Engineer
+  - generic: Google MCPs → https://goo.gle/3PYkjky Build an ADK agent with Google MCPs → https://goo.gle/4o6h8DP Connect an MCP ...
+  - tooltip "tooltip"
+  - link "5 minutes, 30 seconds MCP just makes them model friendly. Under the hood, your <b>MCP server</b> might still call your existing REST or GraphQL APIs, but&nbsp;...":
+    - /url: /watch?v=cGuyrANVi4A&t=330s
+    - text: 5:30
+    - generic: MCP just makes them model friendly. Under the hood, your MCP server might still call your existing REST or GraphQL APIs, but ...
+  - tooltip "tooltip"
+  - img "Closed captions":
+    - generic: CC
+  - link:
+    - /url: /watch?v=HyzlYwjoXOQ&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "Claude's Model Context Protocol is here... Let's test it 8 minutes, 8 seconds" [level=3]:
+    - link "Claude's Model Context Protocol is here... Let's test it 8 minutes, 8 seconds":
+      - /url: /watch?v=HyzlYwjoXOQ&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: Claude's Model Context Protocol is here... Let's test it
+  - button "Action menu":
+  - generic: 1.4M
+  - generic: •1y ago
+  - link "Go to channel Fireship":
+    - /url: /@Fireship
+  - link "Fireship":
+    - /url: /@Fireship
+  - img "Verified":
+  - text: Deploy your app without complexity and $50 in free credits on Sevalla https://sevalla.com/fireship Learn the fundamentals of ...
+  - tooltip "tooltip"
+  - img "4K":
+    - generic: 4K
+  - generic: Summary
+  - button "Fireship demonstrates how to build an MCP server to connect data sources like databases and storage buckets directly to LLMs. This technical guide covers defining resources and tools to allow AI agents to securely interact with applications and automate tasks."
+  - text: ·
+  - button "More":
+  - link:
+    - /url: /watch?v=ZoZxQwp1PiM&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "The Ultimate MCP Crash Course - Build From Scratch 1 hour, 15 minutes" [level=3]:
+    - link "The Ultimate MCP Crash Course - Build From Scratch 1 hour, 15 minutes":
+      - /url: /watch?v=ZoZxQwp1PiM&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: The Ultimate MCP Crash Course - Build From Scratch
+  - button "Action menu":
+  - generic: 335K
+  - generic: •1y ago
+  - link "Go to channel Web Dev Simplified":
+    - /url: /@WebDevSimplified
+  - link "Web Dev Simplified":
+    - /url: /@WebDevSimplified
+  - img "Verified":
+  - generic: In this video I will explain in depth what MCP is, how it works, and show you not only how to build your own MCP server, but also ...
+  - tooltip "tooltip"
+  - link "10 seconds ... you need to know about MCP and how it works but I&#39;m also going to be showing you how to create your very own <b>MCP server</b>&nbsp;...":
+    - /url: /watch?v=ZoZxQwp1PiM&t=10s
+    - text: 0:10
+    - generic: ... you need to know about MCP and how it works but I'm also going to be showing you how to create your very own MCP server ...
+  - tooltip "tooltip"
+  - text: ·
+  - link:
+    - /url: /watch?v=-8k9lGpGQ6g&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "Build Anything With a CUSTOM MCP Server - Python Tutorial 26 minutes" [level=3]:
+    - link "Build Anything With a CUSTOM MCP Server - Python Tutorial 26 minutes":
+      - /url: /watch?v=-8k9lGpGQ6g&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: Build Anything With a CUSTOM MCP Server - Python Tutorial
+  - button "Action menu":
+  - generic: 253K
+  - generic: •1y ago
+  - link "Go to channel Tech With Tim":
+    - /url: /@TechWithTim
+  - link "Tech With Tim":
+    - /url: /@TechWithTim
+  - img "Verified":
+  - text: "Download PyCharm and use it for free forever with one month of Pro included: https://www.jetbrains.com/pycharm/ In this video, ..."
+  - tooltip "tooltip"
+  - img "4K":
+    - generic: 4K
+  - img "Closed captions":
+    - generic: CC
+  - generic: 6 chapters
+  - button "Introduction to MCPs | Setup/Install | Basic MCP Example | Installing in Claude Desktop | Common Claude MCP Issues & Fixes | Advanced MCP Server Demo"
+  - button "More":
+  - link:
+    - /url: /watch?v=0z0vCFKggEQ&list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs
+    - generic: 32 lessons
+  - heading "MCP - Model Context Protocol End-To-End Course 2026" [level=3]:
+    - link "MCP - Model Context Protocol End-To-End Course 2026":
+      - /url: /watch?v=0z0vCFKggEQ&list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs
+  - link "theailanguage":
+    - /url: /@theailanguage
+  - link "Course":
+    - /url: /@theailanguage
+  - link "Master MCP and A2A | Build Multi-agent Orchestration | Learning Roadmap & Course Intro · 7:56":
+    - /url: /watch?v=0z0vCFKggEQ&list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs
+  - 'link "MCP-V2 Course #2 - Overview & 5 Important Updates in MCP Version 2 that you must know! · 13:41"':
+    - /url: /watch?v=0U4qoyf1VoE&list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs
+  - link "View full course":
+    - /url: /playlist?list=PL6tW9BrhiPTCDteflzehKS6Cn3a79-iCs
+  - generic: Active Crash course covering MCP V2 (2026 updates) 1. Basics of MCP 2. How to build MCP Server using MCP Version 2 (2026 update) 3. How to Build MCP Client (Python + Google Gemini) 4. How to Build Langchain MCP Client (LangGraph + Python + Google Gemini) 5. How to Build Docker MCP Server 2026 Updates in Progress!
+  - button "More actions":
+  - link:
+    - /url: /watch?v=dZyQNy3-HjU&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "What Are MCP Servers? Explained 26 minutes" [level=3]:
+    - link "What Are MCP Servers? Explained 26 minutes":
+      - /url: /watch?v=dZyQNy3-HjU&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: What Are MCP Servers? Explained
+  - button "Action menu":
+  - generic: 631K
+  - generic: •1y ago
+  - link "Go to channel Chai aur Code":
+    - /url: /@chaiaurcode
+  - link "Chai aur Code":
+    - /url: /@chaiaurcode
+  - img "Verified":
+  - text: https://hitesh.ai/cohort Welcome to chai aur code, a coding/programming dedicated channel in Hindi language. Now you can ...
+  - tooltip "tooltip"
+  - img "4K":
+    - generic: 4K
+  - generic: Summary
+  - button "Chai aur Code विस्तार से बताते हैं कि कैसे MCP प्रोटोकॉल का उपयोग करके LMs के लिए टूल्स और कॉन्टेक्स्ट तैयार किए जाते हैं। यह वीडियो दिखाता है कि कैसे कर्सर या विंडसर्फ जैसे क्लाइंट्स AI मॉडल के साथ मिलकर वास्तविक दुनिया के कार्यों को करने के लिए इन सर्वर्स का उपयोग करते हैं।"
+  - text: ·
+  - button "More":
+  - link:
+    - /url: /watch?v=_fzpnqt39jQ&t=516s&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "MCP Complete Explanation 15 minutes" [level=3]:
+    - link "MCP Complete Explanation 15 minutes":
+      - /url: /watch?v=_fzpnqt39jQ&t=516s&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: MCP Complete Explanation
+  - button "Action menu":
+  - generic: 135K
+  - generic: •3mo ago
+  - link "Go to channel Aishwarya Srinivasan":
+    - /url: /@aishwaryasrinivasan
+  - link "Aishwarya Srinivasan":
+    - /url: /@aishwaryasrinivasan
+  - img "Verified":
+  - generic: Finally, we cover the real security risks of installing third-party servers and how you can safely build your own local MCP server in ...
+  - tooltip "tooltip"
+  - img "4K":
+    - generic: 4K
+  - generic: Matching chapter
+  - button "8:36 Where to Find the Best MCP Servers"
+  - button "More":
+  - link:
+    - /url: /watch?v=vYelTr1uQmA&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+  - heading "MCP Servers - Next Big Thing in AI 36 minutes" [level=3]:
+    - link "MCP Servers - Next Big Thing in AI 36 minutes":
+      - /url: /watch?v=vYelTr1uQmA&pp=ygUTTUNQIHNlcnZlciB0dXRvcmlhbA%3D%3D
+      - text: MCP Servers - Next Big Thing in AI
+  - button "Action menu":
+  - generic: 199K
+  - generic: •1y ago
+  - link "Go to channel Piyush Garg":
+    - /url: /@piyushgargdev
+  - link "Piyush Garg":
+    - /url: /@piyushgargdev
+  - img "Verified":
+  - generic: Hey everyone, In this video, We are going to see what are MCP - Model Context Protocol Server. We will learn how MCP Servers ...
+  - tooltip "tooltip"
+  - img "4K":
+    - generic: 4K
+  - link:
+    - /url: /watch?v=VfZlglOWWZw&list=PLlrxD0HtieHjYfVUpGl_-ai7D6FRBjV-d
+    - generic: 12 lessons
+  - heading "MCP for Beginners" [level=3]:
+    - link "MCP for Beginners":
+      - /url: /watch?v=VfZlglOWWZw&list=PLlrxD0HtieHjYfVUpGl_-ai7D6FRBjV-d
+  - link "Microsoft Developer":
+    - /url: /@MicrosoftDeveloper
+  - generic "Verified":
+  - link "Course":
+    - /url: /@MicrosoftDeveloper
+  - link "Full Course (Lessons 1-11) MCP for Beginners · 50:46":
+    - /url: /watch?v=VfZlglOWWZw&list=PLlrxD0HtieHjYfVUpGl_-ai7D6FRBjV-d
+  - link "Introduction to Model Context Protocol (MCP) · 5:08":
+    - /url: /watch?v=agBbdiOPLQA&list=PLlrxD0HtieHjYfVUpGl_-ai7D6FRBjV-d
+  - link "View full course":
+    - /url: /playlist?list=PLlrxD0HtieHjYfVUpGl_-ai7D6FRBjV-d
+  - generic: Build AI Agents with Model Context Protocol (MCP)! Explore the Model Context Protocol (MCP)—a powerful framework for building secure, scalable, and real-world AI applications. This playlist walks you through core concepts, hands-on development, advanced implementation, and real-world case studies. Learn how to build and deploy AI agents with MCP in Visual Studio Code, contribute to the community, and apply best practices from early adopters across industries. Find the full "MCP for Beginners" course and code samples here ➡️ https://aka.ms/MCP-for-Beginners
+  - button "More actions":
+- text: •

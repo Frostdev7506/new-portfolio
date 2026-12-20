@@ -1,0 +1,270 @@
+- generic: Languages
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos
+    - generic: Channel content
+  - 'img "Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6"'
+  - generic: 1:31
+  - generic: Your video
+  - generic: "Context Engineering Explained: What the AI Sees | Day 6"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips and Shorts":
+      - generic: Clips and Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Languages" [level=1]
+  - 'region "Video language: English"':
+    - 'heading "Video language: English" [level=2]'
+    - button "Details":
+    - generic: English subtitles are the default source for auto-translation of subtitles and audio.
+    - button "Edit subtitles":
+      - generic: Edit subtitles
+    - button "Upload manual":
+      - generic: Upload manual
+  - region "Translations":
+    - heading "Translations" [level=2]
+    - button "Add language":
+      - generic: Add language
+    - table "Translations":
+      - caption: Table that allows managing translations for audio, subtitles, title and description, and thumbnail for each language
+      - rowgroup
+      - row "Language Audio Subtitles Title & description Thumbnail":
+        - columnheader "Language":
+          - heading "Language" [level=3]:
+            - generic: Language
+        - columnheader "Audio":
+          - heading "Audio" [level=3]:
+            - generic: Audio
+        - columnheader "Subtitles":
+          - heading "Subtitles" [level=3]:
+            - generic: Subtitles
+        - columnheader "Title & description":
+          - heading "Title & description" [level=3]:
+            - generic: Title & description
+        - columnheader "Thumbnail":
+          - heading "Thumbnail" [level=3]:
+            - generic: Thumbnail
+      - rowgroup
+- generic "English subtitles":
+  - dialog "English subtitles" [active]:
+    - generic: English
+    - region "Dialog controls":
+      - heading "Dialog controls" [level=2]
+      - button "Send Feedback":
+      - button "Save draft":
+        - generic: Save draft
+      - status: Save draft button enabled
+      - button "Publish":
+        - generic: Publish
+      - status: Publish button enabled
+      - button "Close":
+    - region "Edit timings":
+      - heading "Edit timings" [level=2]
+      - button "Subtitle":
+        - generic: Subtitle
+      - button "Edit as text":
+        - generic: Edit as text
+      - button "Options":
+      - list "Timings":
+        - listitem "Text with timing":
+          - textbox "Subtitle": You type one sentence
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - button "Remove caption line":
+          - generic "0 minutes 0 seconds 6 frames":
+            - generic: 0:00:06
+            - textbox "0 minutes 0 seconds 6 frames"
+          - generic "0 minutes 1 second 16 frames":
+            - generic: 0:01:16
+            - textbox "0 minutes 1 second 16 frames"
+          - button "Add caption line" [disabled]:
+        - listitem "Text with timing":
+          - textbox "Subtitle": into ChatGPT or Claude.
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 1 second 16 frames":
+            - generic: 0:01:16
+            - textbox "0 minutes 1 second 16 frames"
+          - generic "0 minutes 3 seconds 15 frames":
+            - generic: 0:03:15
+            - textbox "0 minutes 3 seconds 15 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": Is that all the AI sees?
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 3 seconds 15 frames":
+            - generic: 0:03:15
+            - textbox "0 minutes 3 seconds 15 frames"
+          - generic "0 minutes 5 seconds 9 frames":
+            - generic: 0:05:09
+            - textbox "0 minutes 5 seconds 9 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": Context engineering means
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 5 seconds 26 frames":
+            - generic: 0:05:26
+            - textbox "0 minutes 5 seconds 26 frames"
+          - generic "0 minutes 7 seconds 18 frames":
+            - generic: 0:07:18
+            - textbox "0 minutes 7 seconds 18 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": choosing and organizing
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 7 seconds 18 frames":
+            - generic: 0:07:18
+            - textbox "0 minutes 7 seconds 18 frames"
+          - generic "0 minutes 9 seconds 0 frames":
+            - generic: 0:09:00
+            - textbox "0 minutes 9 seconds 0 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": the information a model receives
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 9 seconds 0 frames":
+            - generic: 0:09:00
+            - textbox "0 minutes 9 seconds 0 frames"
+          - generic "0 minutes 11 seconds 7 frames":
+            - generic: 0:11:07
+            - textbox "0 minutes 11 seconds 7 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": at each step.
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 11 seconds 7 frames":
+            - generic: 0:11:07
+            - textbox "0 minutes 11 seconds 7 frames"
+          - generic "0 minutes 12 seconds 27 frames":
+            - generic: 0:12:27
+            - textbox "0 minutes 12 seconds 27 frames"
+        - listitem "Text with timing":
+          - textbox "Subtitle": That includes instructions,
+          - generic: Press Enter to split or add a subtitle line. Press Shift+Enter for a new line.
+          - generic "0 minutes 12 seconds 27 frames":
+            - generic: 0:12:27
+            - textbox "0 minutes 12 seconds 27 frames"
+          - generic "0 minutes 14 seconds 23 frames":
+            - generic: 0:14:23
+            - textbox "0 minutes 14 seconds 23 frames"
+    - heading "Subtitles preview" [level=2]
+    - region "Subtitles preview":
+      - region "Video player":
+        - 'generic "Context Engineering Explained: What the AI Sees | Day 6"'
+        - button "Play":
+        - button "Skip back 10 seconds":
+        - button "Skip forward 10 seconds":
+        - button "Mute":
+        - slider "volume"
+        - generic: 0:00 / 1:31
+        - button "Settings":
+      - checkbox "Pause while typing"
+      - generic: Pause while typing
+      - button "View keyboard shortcuts":
+        - generic: View keyboard shortcuts
+    - heading "Subtitles timeline" [level=2]
+    - region "Subtitles timeline":
+      - generic "0 minutes 0 seconds 0 frames":
+        - generic: 0:00:00
+        - textbox "0 minutes 0 seconds 0 frames"
+      - button "Undo" [disabled]:
+        - generic: Undo
+      - button "Redo" [disabled]:
+        - generic: Redo
+      - button "Zoom out":
+      - slider "Zoom slider":
+        - progressbar
+      - button "Zoom in":
+      - generic "Timeline header"
+      - button "Find playhead":
+      - button "Find playhead":
+      - generic "You type one sentence"
+      - generic: You type one sentence
+      - generic "into ChatGPT or Claude."
+      - generic: into ChatGPT or Claude.
+      - generic "Is that all the AI sees?"
+      - generic: Is that all the AI sees?
+      - generic "Context engineering means"
+      - generic: Context engineering means
+      - generic "choosing and organizing"
+      - generic: choosing and organizing
+      - generic "the information a model receives"
+      - generic: the information a model receives
+      - generic "at each step."
+      - generic: at each step.
+      - generic "That includes instructions,"
+      - generic: That includes instructions,
+      - generic: conversation history, relevant facts,
+      - generic: and available tools.
+      - generic: "Let's say a customer asks:"
+      - generic: can I return it?
+      - generic: Your app needs to identify the order.
+      - generic: Login tells it
+      - generic: who the customer is.
+      - generic: The order page or earlier conversation
+      - generic: can identify the purchase.
+      - generic: If it's still unclear,
+      - generic: the assistant asks.
+      - generic: "You give the model an instruction:"
+      - generic: check the order and return policy
+      - generic: before answering.
+      - generic: You also provide a tool
+      - generic: that can fetch those details.
+      - generic: The model requests the lookup.
+      - generic: Your backend checks that the order
+      - generic: belongs to this customer,
+      - generic: then fetches the delivery date
+      - generic: and applicable policy.
+      - generic: Your app includes those results
+      - generic: in a new model request,
+      - generic: alongside the relevant conversation.
+      - generic: Now it has the customer's message
+      - generic: saying the headphones are unopened,
+      - generic: delivery ten days ago,
+      - generic: and a thirty-day policy
+      - generic: for unopened returns.
+      - generic: It can explain eligibility
+      - generic: using those facts.
+      - generic: For predictable workflows,
+      - generic: the app can fetch the details
+      - generic: before the first model call.
+      - generic: Prompt engineering is part of this.
+      - generic: Context engineering also covers
+      - generic: what to retrieve, keep,
+      - generic: summarize, or leave out.
+      - generic: A bigger context window
+      - generic: gives you more room.
+      - generic: You still need to test
+      - generic: whether the model uses
+      - generic: the information correctly.
+      - generic: Follow for Day seven.
+      - generic "Audio waveform"
+      - generic "Start of timeline"
+      - generic "End of timeline"
+      - slider "Playhead"
+      - generic: 0:00:00

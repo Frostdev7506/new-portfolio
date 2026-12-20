@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">REA versus die-a-rea: full-app reconstruction</title>
+  <desc id="desc">One full-app reconstruction per build. Original reconstruction passes 312 of 312 dispatch cases; hardened reconstruction passes 258, with 54 wrong plans. Both apps launch. Attempt times are 7:14 and 8:51.</desc>
+  <rect width="1200" height="630" fill="#eef3fc"/>
+  <g font-family="Avenir Next, Arial, sans-serif" fill="#17304e">
+    <text x="56" y="87" font-size="60" font-weight="700" letter-spacing="-2">REA vs die-a-rea</text>
+    <text x="58" y="133" font-size="27" fill="#526378">Full-app reconstruction. Same task. Same 15-minute limit.</text>
+    <rect x="56" y="180" width="526" height="335" rx="16" fill="#fff" stroke="#c7d3e9"/>
+    <rect x="604" y="180" width="540" height="335" rx="16" fill="#1644d3"/>
+    <text x="88" y="230" font-size="26" font-weight="600">From original build</text>
+    <text x="88" y="339" font-size="72" font-weight="700" letter-spacing="-2">312 / 312</text>
+    <text x="91" y="383" font-size="24">dispatch cases matched</text>
+    <path d="M88 414H548" stroke="#d6dfee"/>
+    <text x="89" y="451" font-size="18" fill="#526378">Attempt completion time</text>
+    <text x="89" y="487" font-size="27" font-weight="600">7 min 14 sec</text>
+    <g fill="#fff">
+      <text x="636" y="230" font-size="26" font-weight="600">From hardened build</text>
+      <text x="636" y="339" font-size="72" font-weight="700" letter-spacing="-2">258 / 312</text>
+      <text x="639" y="383" font-size="24">54 plans differ from optimum</text>
+      <path d="M636 414H1110" stroke="#ffffff55"/>
+      <text x="637" y="451" font-size="18" fill="#dbe7ff">Attempt completion time</text>
+      <text x="637" y="487" font-size="27" font-weight="600">8 min 51 sec</text>
+    </g>
+    <text x="58" y="565" font-size="20" font-weight="600">Both apps launch. Validation and state checks pass in both.</text>
+    <text x="58" y="597" font-size="18" fill="#526378">One attempt per build. Runnable apps; 54 wrong decisions in the protected clone.</text>
+  </g>
+</svg>

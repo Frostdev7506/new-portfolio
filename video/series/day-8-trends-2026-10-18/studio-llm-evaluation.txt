@@ -1,0 +1,120 @@
+Browser tab: 643167689, Title: "Channel analytics - YouTube Studio", URL: "https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=llm%20evaluation".
+0 AXWebArea Channel analytics - YouTube Studio, URL: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=llm%20evaluation
+	1 container html-body
+		2 container
+			3 text Channel analytics
+			4 container main-container
+				5 container
+					6 button Collapse menu
+					7 link Description: YouTube Studio dashboard, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ, ID: home-button
+					8 button Skip navigation
+						9 text Skip navigation
+					256 button Search
+					12 button Help
+					13 button Notifications
+					14 button Ask Studio
+						15 text Ask Studio
+					16 button Create
+						17 text Create
+					18 container Account
+						19 pop up button Description: Account, ID: avatar-btn
+				20 container
+					21 container left-nav
+						22 container
+							23 image Neeraj Butola
+							24 container entity-label-container
+								25 text Your channel
+								26 text Neeraj Butola
+						27 menu main-menu
+							310 text • 
+							29 Dashboard, ID: menu-item-0
+								30 container menu-paper-icon-item-0
+									31 text Dashboard
+							311 text • 
+							33 Content, ID: menu-item-1
+								34 container menu-paper-icon-item-1
+									35 text Content
+							312 text • 
+							37 Analytics, ID: menu-item-2
+								38 container menu-paper-icon-item-2
+									39 text Analytics
+							313 text • 
+							41 Community, ID: menu-item-3
+								42 container menu-paper-icon-item-3
+									43 text Community
+							314 text • 
+							45 Languages, ID: menu-item-4
+								46 container menu-paper-icon-item-4
+									47 text Languages
+							315 text • 
+							49 Content detection, ID: menu-item-5
+								50 container menu-paper-icon-item-5
+									51 text Content detection
+							316 text • 
+							53 Earn, ID: menu-item-6
+								54 container menu-paper-icon-item-6
+									55 text Earn
+							317 text • 
+							57 Customization, ID: menu-item-7
+								58 container menu-paper-icon-item-7
+									59 text Customization
+							318 text • 
+							61 Audio library, ID: menu-item-8
+								62 container menu-paper-icon-item-8
+									63 text Audio library
+						64 content list
+							65 button Settings, ID: settings-item
+								66 text Settings
+							67 button Send feedback, ID: send-feedback-item
+								68 text Send feedback
+					69 container main
+						266 heading Channel analytics, Value: 1
+							267 text Channel analytics
+						83 container background
+							84 container
+								85 button How did viewers find my content?
+									86 text How did viewers find my content?
+								87 button How many new viewers did I reach?
+									88 text How many new viewers did I reach?
+								89 button Summarize my latest video performance
+									90 text Summarize my latest video performance
+								91 container Open overflow menu to dismiss suggestions
+									92 button Open overflow menu to dismiss suggestions
+								93 tab group
+									94 container tabsContent
+										95 tab (selectable, settable, boolean) Overview, ID: overview, Value: 0
+Overview
+										96 tab (selectable, settable, boolean) Content, ID: content, Value: 0
+Content
+										97 tab (selectable, settable, boolean) Audience, ID: build_audience, Value: 0
+Audience
+										98 tab (selected, settable, boolean) Trends, ID: research, Value: 1
+Trends
+								104 container content
+									105 container top-section
+										277 button Back
+										278 container search-bar
+											279 search text field (settable) Description: Search, Value: llm evaluation, ID: search-input
+											280 button Clear
+										290 text llm evaluation
+										291 button Brainstorm video ideas
+											292 text Brainstorm video ideas
+										293 button Description: Save, ID: save-button
+										294 button Description: More options, ID: more-menu-icon
+										295 text Top searches for this topic
+										296 button Show all
+											297 text Show all
+										298 link Description: how to evaluate llm model performance, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=how%20to%20evaluate%20llm%20model%20performance
+										299 link Description: llm evaluation in production, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=llm%20evaluation%20in%20production
+										300 link Description: llm evaluation framework, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/analytics/tab-research/period-default?pageType=TOPIC_PAGE&topic=llm%20evaluation%20framework
+										301 text What people are watching
+										302 button Show all
+											303 text Show all
+										304 container
+											305 link Description: 1. Introduction to LLM evaluations in 10 key ideas, Value: youtube.com/watch?v=K8LLVi5Xrh8
+										306 container
+											307 link Description: LLM as a Judge: Scaling AI Evaluation Strategies, Value: youtube.com/watch?v=trfUBIDeI1Y
+										308 container
+											309 link Description: How to Setup LLM Evaluations Easily (Tutorial), Value: youtube.com/watch?v=qgn4YX2SXk0
+
+The focused UI element is 279 search text field (settable) Description: Search, Value: llm evaluation, ID: search-input

@@ -1,0 +1,23 @@
+{
+  "revision": 7,
+  "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/mcp-production-guide/renders/mcp-guide-r7-youtube.mp4",
+  "bytes": 116437089,
+  "sha256": "f26fefcbf3137db4e0e63ae4ccd95931fcdbfd24861a5abe46e85642b798eb8c",
+  "duration_seconds": 1096.8,
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "frames": 32904,
+  "full_decode": "passed",
+  "blackdetect_log": "full-decode-blackdetect.log",
+  "loudness_log": "encoded-audio-ebur128.log",
+  "contact_sheet": "export-contact-sheet.jpg",
+  "manual_visual_review": {
+    "scope": "13 representative frames plus 16 frames around renderer recapture warnings",
+    "result": "Reviewed: genuine source, diagrams and ending present; warning frames are short fade-ins, with content visible in adjacent frames. No composition edits made."
+  },
+  "blackdetect": "No intervals detected at pix_th=0.02, minimum duration 0.12s",
+  "encoded_audio_summary": "Summary:\n\n  Integrated loudness:\n    I:         -16.6 LUFS\n    Threshold: -27.0 LUFS\n\n  Loudness range:\n    LRA:         4.2 LU\n    Threshold: -37.0 LUFS\n    LRA low:   -19.2 LUFS\n    LRA high:  -15.0 LUFS\n\n  True peak:\n    Peak:       -1.9 dBFS"
+}

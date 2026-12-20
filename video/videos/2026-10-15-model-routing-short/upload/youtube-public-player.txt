@@ -1,0 +1,186 @@
+- banner:
+  - button "Guide" [pressed]:
+  - link "YouTube Home":
+    - /url: /
+  - generic: IN
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - search:
+    - combobox "Search" [expanded]
+    - button "Search":
+  - button "Search with your voice":
+  - tooltip "tooltip"
+  - button "Create":
+    - generic: Create
+  - button "Notifications":
+  - tooltip "tooltip"
+  - button "Account menu":
+    - img "Avatar image"
+- navigation:
+  - link "Home":
+    - /url: /
+    - link "Home":
+      - generic: Home
+  - link "Shorts":
+    - link "Shorts":
+      - generic: Shorts
+  - link "Subscriptions":
+    - /url: /feed/subscriptions
+    - link "Subscriptions":
+      - generic: Subscriptions
+  - link "How To Guys. Live streaming.":
+    - /url: /@HowToGuys
+    - link "How To Guys. Live streaming.":
+      - generic: How To Guys
+  - link "Jon Rettinger. New content available.":
+    - /url: /@jon4lakers
+    - link "Jon Rettinger. New content available.":
+      - generic: Jon Rettinger
+  - link "Gaurav Sen. New content available.":
+    - /url: /@gkcs
+    - link "Gaurav Sen. New content available.":
+      - generic: Gaurav Sen
+  - link "Google for Developers. New content available.":
+    - /url: /@GoogleDevelopers
+    - link "Google for Developers. New content available.":
+      - generic: Google for Developers
+  - link "Theo - t3․gg. New content available.":
+    - /url: /@t3dotgg
+    - link "Theo - t3․gg. New content available.":
+      - generic: Theo - t3․gg
+  - link "5-Minute Crafts. New content available.":
+    - /url: /@5MinuteCraftsYouTube
+    - link "5-Minute Crafts. New content available.":
+      - generic: 5-Minute Crafts
+  - link "Learn English | Let's Talk - Free English Lessons. New content available.":
+    - /url: /@letstalk
+    - link "Learn English | Let's Talk - Free English Lessons. New content available.":
+      - generic: Learn English | Let's Talk - Free English Lessons
+  - button "Show more":
+    - link "Show more":
+      - link "Show more":
+        - generic: Show more
+  - link "You":
+    - /url: /feed/you
+    - link "You":
+      - generic: You
+  - link "Your channel":
+    - /url: /@NeerajSSinghButola
+    - link "Your channel":
+      - generic: Your channel
+  - link "History":
+    - /url: /feed/history
+    - link "History":
+      - generic: History
+  - link "Playlists":
+    - /url: /feed/playlists
+    - link "Playlists":
+      - generic: Playlists
+  - link "Watch later":
+    - /url: /playlist?list=WL
+    - link "Watch later":
+      - generic: Watch later
+  - link "Liked videos":
+    - /url: /playlist?list=LL
+    - link "Liked videos":
+      - generic: Liked videos
+  - link "Your videos":
+    - /url: https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/content
+    - link "Your videos":
+      - generic: Your videos
+  - link "Downloads":
+    - /url: /feed/downloads
+    - link "Downloads":
+      - generic: Downloads
+  - button "Show more":
+    - link "Show more":
+      - link "Show more":
+        - generic: Show more
+  - heading "Explore" [level=3]:
+    - generic: Explore
+  - link "Music":
+    - /url: /channel/UC-9-kyTW8ZkZNDHQJ6FgpwQ
+    - link "Music":
+      - generic: Music
+  - link "Movies & TV":
+    - /url: /feed/storefront?bp=ogUCKAU%3D
+    - link "Movies & TV":
+      - generic: Movies & TV
+  - link "Hype":
+    - /url: /feed/hype
+    - link "Hype":
+      - generic: Hype
+  - button "Show more":
+    - link "Show more":
+      - link "Show more":
+        - generic: Show more
+  - heading "More from YouTube" [level=3]:
+    - generic: More from YouTube
+  - link "YouTube Premium":
+    - /url: /premium
+    - link "YouTube Premium":
+      - generic: YouTube Premium
+  - link "YouTube Music":
+    - /url: https://music.youtube.com/
+    - link "YouTube Music":
+      - generic: YouTube Music
+  - link "YouTube Kids":
+    - /url: https://www.youtubekids.com/?source=youtube_web
+    - link "YouTube Kids":
+      - generic: YouTube Kids
+  - link "Report history":
+    - /url: /reporthistory
+    - link "Report history":
+      - generic: Report history
+  - link "About":
+    - /url: https://www.youtube.com/about/
+  - link "Press":
+    - /url: https://www.youtube.com/about/press/
+  - link "Copyright":
+    - /url: https://www.youtube.com/about/copyright/
+  - link "Contact us":
+    - /url: /t/contact_us/
+  - link "Creators":
+    - /url: https://www.youtube.com/creators/
+  - link "Advertise":
+    - /url: https://www.youtube.com/ads/
+  - link "Developers":
+    - /url: https://developers.google.com/youtube
+  - link "Terms":
+    - /url: /t/terms
+  - link "Privacy":
+    - /url: /t/privacy
+  - link "Policy & Safety":
+    - /url: https://www.youtube.com/about/policies/
+  - link "How YouTube works":
+    - /url: https://www.youtube.com/howyoutubeworks?utm_campaign=ytgen&utm_source=ythp&utm_medium=LeftNav&utm_content=txt&u=https%3A%2F%2Fwww.youtube.com%2Fhowyoutubeworks%3Futm_source%3Dythp%26utm_medium%3DLeftNav%26utm_campaign%3Dytgen
+  - link "Test new features":
+    - /url: /new
+  - generic: © 2026 Google LLC
+- main:
+  - generic "YouTube Video Player"
+  - button "Play (k)" [active]:
+  - button "Mute (m)":
+    - img "Mute (m)":
+  - button "More actions":
+  - button "Enter Full Screen (f)":
+  - slider "Seek slider"
+  - button "Go to channel @NeerajSSinghButola"
+  - link "@NeerajSSinghButola":
+    - /url: /@NeerajSSinghButola/shorts
+  - 'link "LLM Model Routing: When to Use a Cheaper Model | Day 5"'
+  - 'link "Semantic Caching Explained: Fewer LLM Calls | Day 4"':
+    - /url: /shorts/o20J-96a9RY
+    - generic: "Semantic Caching Explained: Fewer LLM Calls | Day 4"
+  - button "like this video":
+  - generic: Like
+  - button "View comments":
+  - generic: "0"
+  - button "Share":
+  - generic: Share
+  - button "Remix":
+  - generic: Remix
+  - button "See more videos using this sound"
+  - button "Next video":
+  - tooltip "tooltip"
+- text: •

@@ -1,0 +1,14 @@
+{
+  "verifiedAt": "2026-10-15T01:26:09.839Z",
+  "links": {
+    "portfolio": "https://neerajbutola.in",
+    "github": "https://github.com/Frostdev7506",
+    "linkedin": "https://www.linkedin.com/in/neeraj-butola/",
+    "instagram": "https://www.instagram.com/jareenforthewin/"
+  },
+  "sources": {
+    "profiles": "https://www.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ",
+    "portfolio": "https://neerajbutola.in"
+  },
+  "observations": "Live public channel Links dialog matches GitHub, LinkedIn and Instagram. Live portfolio resolves as Neeraj Butola and links the same GitHub/LinkedIn. Channel website link still uses older Netlify hostname; description footer uses the current .in domain."
+}

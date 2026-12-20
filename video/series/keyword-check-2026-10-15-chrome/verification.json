@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-15",
+  "scope": "AI Engineering Shorts Days 1\u20135",
+  "googleAds": "Current Google Ads account-selection UI reported no Google Ads accounts. No account or campaign created; no Keyword Planner volumes obtained.",
+  "research": "YouTube Studio Trends searched kv cache, prompt caching, semantic caching, prefill vs decode, llm model routing. Many suggested top searches were unrelated and excluded. Semantic caching in llm was displayed as Medium volume; this is a Studio category, not a numeric volume. LLM router appeared in relevant watched-video titles, not as a measured high-volume query. Prefix caching is a relevant terminology alias, not a measured top search.",
+  "changes": [
+    {
+      "day": 3,
+      "videoId": "vNJjm7b1QDU",
+      "addedTag": "prefix caching",
+      "tagCount": 15,
+      "verifiedAt": "2026-10-15T10:50:34.652Z",
+      "titleUnchanged": true,
+      "descriptionUnchanged": true,
+      "publicVisibilityVerified": true,
+      "saveDisabledAfterReload": true
+    },
+    {
+      "day": 4,
+      "videoId": "o20J-96a9RY",
+      "addedTag": "semantic caching in llm",
+      "tagCount": 15,
+      "verifiedAt": "2026-10-15T10:51:29.403Z",
+      "titleUnchanged": true,
+      "descriptionUnchanged": true,
+      "publicVisibilityVerified": true,
+      "saveDisabledAfterReload": true
+    },
+    {
+      "day": 5,
+      "videoId": "vXV51kD1LW0",
+      "addedTag": "llm router",
+      "tagCount": 14,
+      "verifiedAt": "2026-10-15T10:52:30.741Z",
+      "titleUnchanged": true,
+      "descriptionUnchanged": true,
+      "publicVisibilityVerified": true,
+      "saveDisabledAfterReload": true
+    }
+  ],
+  "titles": "All five live titles retained because they already match their topics.",
+  "thumbnails": "No thumbnail uploaded. Existing Print collage option 3 recommended for Days 1\u20133; awaiting selection under prior user request to choose before upload.",
+  "limits": "No reach improvement, causal result, new video/audio edit, playback review or new analytics experiment established.",
+  "files": [
+    {
+      "file": "day3-after.json",
+      "sha256": "cf4c79b91e82adcb98702113831e26d92d89a112fe67f213b27488c11cfa53a4"
+    },
+    {
+      "file": "day3-before.json",
+      "sha256": "6e03737ebac303dd90f7b219edd4198ab8959244499355b093d3867863b77359"
+    },
+    {
+      "file": "day3-saved.jpg",
+      "sha256": "c3d83e475d205de5d1fcfa66568f409394aaae103d7d550a288421264799e309"
+    },
+    {
+      "file": "day4-after.json",
+      "sha256": "d67411a937093264cc1f6ee5286bd78aefb0eb84b16c2a8e6aa1237b46560287"
+    },
+    {
+      "file": "day4-before.json",
+      "sha256": "613d553abf9a22dba67328767a45aa675c6868ffbd8b5ca031007d2d41f2783a"
+    },
+    {
+      "file": "day4-saved.jpg",
+      "sha256": "ac5504278275ea0b68995dd0e542f6d46c7fcfc560b81c8bc8767cb51503e3a4"
+    },
+    {
+      "file": "day5-after.json",
+      "sha256": "e5b5df10d5fe46a9b1dab12ebbc7466fbb1ff7e2b50e1e45e564f8d22d7babac"
+    },
+    {
+      "file": "day5-before.json",
+      "sha256": "f085e911a985b90b4d123d75f7f0faaebca4cc52cfd806cef9e620741618439a"
+    },
+    {
+      "file": "day5-saved.jpg",
+      "sha256": "269d27bddee7131b61b65c96d9fd86e5207f5032918bf3330903fe09b5d1037d"
+    },
+    {
+      "file": "kv-cache-trends.txt",
+      "sha256": "75df07575974b9f782dbf0929656aab9d97e54560798d43271cf82d0983eba55"
+    },
+    {
+      "file": "model-routing-trends.txt",
+      "sha256": "49e75a261e23014c95a31d789d1b982ee6b7a0f629117393ab84857c67abc611"
+    },
+    {
+      "file": "prefill-decode-trends.txt",
+      "sha256": "f22023fb788d7db0072a57ae26fc99e62c93ae12eabd86d38be5ddaa277c46c3"
+    },
+    {
+      "file": "prompt-caching-trends.txt",
+      "sha256": "b0072fc79483e79688a238c352aacd288ccf59ab6f2a5e0b14bafd064ed06fc3"
+    },
+    {
+      "file": "semantic-caching-trends.txt",
+      "sha256": "fd06f6cc5d3dd35e189b21463c974b2361292280d7c2f2c9226a77b3ca8b2a5f"
+    },
+    {
+      "file": "shorts-before.txt",
+      "sha256": "9f8012697a20c3d6794642c92b5218081e68f1fe0ee72d197c43e25a26a76538"
+    }
+  ]
+}

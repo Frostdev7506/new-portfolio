@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-07",
+  "revision": "explainer-r6",
+  "article": "blog/posts/agent-browser-explained.md",
+  "sha256": "f32f9bd6101cbe7b72a5ed23fa6c07cc492b73abc3cb4d34cbd71a99cbec0047",
+  "word_count": 936,
+  "previous_word_count": 1823,
+  "reduction_percent": 49,
+  "headings": 10,
+  "draft": true,
+  "editorial_changes": [
+    "Cut repeated definitions, transitions, caveats and closing summaries.",
+    "Kept one form example, setup, uses, drawbacks and a shorter seven-row comparison.",
+    "Kept the scoped token benefit and added built-in page comparisons.",
+    "Added documented PostHog dual workflow, archived-project limit, Sentry public visual-QA skill and AOE MCP example."
+  ],
+  "checks": {
+    "parser": "passed; metadata, existing cover, draft and comparison rows checked",
+    "lint": "passed",
+    "build": "passed",
+    "preview": "CUA observed the revised opening, five-minute estimate and company section in the refreshed reader preview. Live preview retained.",
+    "tests": "Automated suite not rerun for this content-only change."
+  },
+  "http_checks": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/prefill-vs-decode-explained",
+      "status": 200
+    },
+    {
+      "route": "/api/hello",
+      "status": 200
+    },
+    {
+      "route": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    },
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200
+    }
+  ],
+  "research": "docs/research/agent-browser-company-workflows-2026-11-07.md",
+  "limits": [
+    "Contact-form example remains illustrative.",
+    "PostHog case is archived project evidence for agent-browser plus Playwright Test, not Playwright MCP.",
+    "Existing notebook cover remains temporary."
+  ]
+}

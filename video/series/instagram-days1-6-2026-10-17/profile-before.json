@@ -1,0 +1,19 @@
+{
+  "observed_date": "2026-10-17",
+  "profile": "https://www.instagram.com/jareenforthewin/",
+  "display_name": "Jareen",
+  "followers": 40,
+  "following": 322,
+  "posts": 1,
+  "bio": "💻 Tech without the jargon\n⚙️ Coding | AI | System Design\n📈 Learn something new every day\nhttps://neerajbutola.in/blog",
+  "links": [
+    {"title": "BLOG", "url": "https://neerajbutola.in/blog"},
+    {"title": "GitHub", "url": "https://github.com/Frostdev7506"},
+    {"title": "Blog", "url": "https://runora.netlify.app/blog"},
+    {"title": "Runora", "url": "https://runora.netlify.app"},
+    {"title": "Portfolio", "url": "https://neerajbutola.in"}
+  ],
+  "series_reels_existing": 0,
+  "privacy": "not yet verified",
+  "source": "Signed-in Instagram profile and Links dialog visible DOM. Tracking parameters omitted."
+}

@@ -1,0 +1,15 @@
+import { loadFont } from "@remotion/fonts";
+import { staticFile } from "remotion";
+
+await Promise.all([
+  loadFont({
+    family: "Archivo Black",
+    url: staticFile("fonts/archivo-black.woff2"),
+    weight: "400",
+  }),
+  loadFont({
+    family: "Inter",
+    url: staticFile("fonts/inter.woff2"),
+    weight: "100 900",
+  }),
+]);

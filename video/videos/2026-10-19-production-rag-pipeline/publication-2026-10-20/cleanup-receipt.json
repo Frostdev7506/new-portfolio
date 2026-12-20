@@ -1,0 +1,31 @@
+{
+  "completedAt": "2026-10-19T19:40:31.961214+00:00",
+  "allDestinationsVerifiedBeforeCleanup": true,
+  "initialRemovedFiles": 692,
+  "initialRemovedLogicalBytes": 412510124,
+  "validationGeneratedRemovedFiles": 92,
+  "validationGeneratedRemovedLogicalBytes": 119271991,
+  "totalRemovedFiles": 784,
+  "totalRemovedLogicalBytes": 531782115,
+  "retainedFilesUnchanged": 209,
+  "representativeFrameByteIdentical": true,
+  "checks": {
+    "lintTypecheck": 0,
+    "verifyCanonicalMediaAndProtectedHashes": 0,
+    "bundle": 0,
+    "cliStillFrame2700": 0,
+    "frameMatchesBeforeByteForByte": true,
+    "frameSha256": "e27dee25df3491a206d18469b379c6632136effa6e37e2ff786d049fe66607fa",
+    "retainedHashesMatch": 209,
+    "initialRepair": "Remotion bundle correctly refused an empty output directory left by per-file quarantine; removed only the empty candidate directories, then reran all checks successfully."
+  },
+  "uploadedExportNowHistorical": true,
+  "sharedDependenciesRetained": [
+    {
+      "path": "/Users/neeraj/.codex/visualizations/2026/10/19/01a15529-ed39-7523-ad13-0dda7aa53787/production-rag-remotion/node_modules",
+      "target": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/node_modules",
+      "resolved": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules"
+    }
+  ],
+  "freeDiskChangeMeasured": false
+}

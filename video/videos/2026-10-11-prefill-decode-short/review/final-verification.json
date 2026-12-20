@@ -1,0 +1,379 @@
+{
+  "verified_at": "2026-10-11T14:11:31.145056+00:00",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 3828,
+    "video_duration_seconds": 127.6,
+    "container_duration_seconds": 127.616,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "bytes": 9287126
+  },
+  "checks": {
+    "lint": "passed",
+    "remotion_bundle": "passed",
+    "full_ffmpeg_decode": "passed",
+    "blackdetect_events": [],
+    "audio_integrated_lufs": -18.3,
+    "audio_true_peak_dbfs": -4.4,
+    "frame_validation": {
+      "framesChecked": 3828,
+      "fps": 30,
+      "inspectedElements": 1357237,
+      "sourceAudioCuesMatchComposition": true,
+      "firstTokenPrecedesFirstDecodeInput": true,
+      "everyDecodeStepReadsThenAppendsThenEmits": true,
+      "cachePairsArePromptPlusProcessedReplyPositions": true,
+      "allAnimationValuesAndGeometryFinite": true,
+      "allOpacityValuesInRange": true,
+      "steps": [
+        {
+          "start": 44.114,
+          "reuse": 47.014,
+          "append": 51.584,
+          "emit": 52.234,
+          "index": 0
+        },
+        {
+          "start": 58.83,
+          "reuse": 59.16,
+          "append": 59.625,
+          "emit": 60.059999999999995,
+          "index": 1
+        },
+        {
+          "start": 60.33,
+          "reuse": 60.66,
+          "append": 61.125,
+          "emit": 61.559999999999995,
+          "index": 2
+        },
+        {
+          "start": 61.83,
+          "reuse": 62.16,
+          "append": 62.625,
+          "emit": 63.059999999999995,
+          "index": 3
+        },
+        {
+          "start": 63.33,
+          "reuse": 63.66,
+          "append": 64.125,
+          "emit": 64.56,
+          "index": 4
+        },
+        {
+          "start": 64.83,
+          "reuse": 65.16,
+          "append": 65.625,
+          "emit": 66.06,
+          "index": 5
+        }
+      ],
+      "snapshots": [
+        {
+          "seconds": 14,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 15,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 16,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 17,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 18,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 19,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 20,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 21,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 22,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 23,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 24,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 25,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 26,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 27,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 28,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 29,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 30,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 0
+        },
+        {
+          "seconds": 31,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 32,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 33,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 34,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 35,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 36,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 37,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 38,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 39,
+          "visibleReplyPieces": 0,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 40,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 41,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 42,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 43,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 44,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 45,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 46,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 47,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 48,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 49,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 50,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 51,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 5
+        },
+        {
+          "seconds": 52,
+          "visibleReplyPieces": 1,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 53,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 54,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 55,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 56,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 57,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 58,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 59,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 6
+        },
+        {
+          "seconds": 60,
+          "visibleReplyPieces": 2,
+          "visibleCachePairs": 7
+        },
+        {
+          "seconds": 61,
+          "visibleReplyPieces": 3,
+          "visibleCachePairs": 7
+        },
+        {
+          "seconds": 62,
+          "visibleReplyPieces": 4,
+          "visibleCachePairs": 8
+        },
+        {
+          "seconds": 63,
+          "visibleReplyPieces": 4,
+          "visibleCachePairs": 9
+        },
+        {
+          "seconds": 64,
+          "visibleReplyPieces": 5,
+          "visibleCachePairs": 9
+        },
+        {
+          "seconds": 65,
+          "visibleReplyPieces": 6,
+          "visibleCachePairs": 10
+        },
+        {
+          "seconds": 66,
+          "visibleReplyPieces": 6,
+          "visibleCachePairs": 11
+        },
+        {
+          "seconds": 67,
+          "visibleReplyPieces": 7,
+          "visibleCachePairs": 11
+        },
+        {
+          "seconds": 68,
+          "visibleReplyPieces": 7,
+          "visibleCachePairs": 11
+        }
+      ],
+      "limitations": [
+        "No browser pixels or subjective listening checked by this script. React element structure is inspected without mounting Remotion media hooks."
+      ]
+    }
+  },
+  "visual_review": {
+    "method": "Rendered contact sheets and frame sequences, including the decode loop and latency transition; reviewed muted for causal order, text overlap, fixed context and growing results cache.",
+    "evidence": [
+      "final-contact.jpg",
+      "final-decode-sequence.jpg",
+      "final-latency-transition.jpg"
+    ]
+  },
+  "audio_review": {
+    "method": "Local transcript/phrase alignment, edit mapping, sample preservation and loudness/peak checks.",
+    "subjective_listening_performed": false
+  },
+  "thumbnail": {
+    "dimensions": [
+      941,
+      1672
+    ],
+    "bytes": 1773163,
+    "mobile_width_check": 120,
+    "main_text": "FIRST TOKEN / NEXT TOKEN",
+    "readability": "main four-word headline readable at 120px width"
+  }
+}

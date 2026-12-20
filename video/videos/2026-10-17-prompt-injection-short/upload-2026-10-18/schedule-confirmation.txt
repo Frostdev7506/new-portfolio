@@ -1,0 +1,397 @@
+Browser tab: 643167464, Title: "Channel content - YouTube Studio", URL: "https://studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos/short?d=ud&filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D".
+0 AXWebArea Channel content - YouTube Studio, URL: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos/short?d=ud&filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D
+	1 container html-body
+		2 container
+			4 text All changes saved.
+			5 container main-container
+				6 container
+					7 button Collapse menu
+					8 link Description: YouTube Studio dashboard, Value: studio.youtube.com/channel/UCG1i2iE02xO84Hxy4dbPtAQ, ID: home-button
+					9 button Skip navigation
+						10 text Skip navigation
+					11 container search-layer
+						12 text field (settable) query-input
+					13 button Help
+					14 button Notifications
+					15 button Ask Studio
+						16 text Ask Studio
+					17 button Create
+						18 text Create
+					19 container Account
+						20 pop up button Description: Account, ID: avatar-btn
+				21 container
+					22 container left-nav
+						23 container
+							24 image Neeraj Butola
+							25 container entity-label-container
+								26 text Your channel
+								27 text Neeraj Butola
+						28 menu main-menu
+							408 text • 
+							30 Dashboard, ID: menu-item-0
+								31 container menu-paper-icon-item-0
+									32 text Dashboard
+							409 text • 
+							34 Content, ID: menu-item-1
+								35 container menu-paper-icon-item-1
+									36 text Content
+							410 text • 
+							38 Analytics, ID: menu-item-2
+								39 container menu-paper-icon-item-2
+									40 text Analytics
+							411 text • 
+							42 Community, ID: menu-item-3
+								43 container menu-paper-icon-item-3
+									44 text Community
+							412 text • 
+							46 Languages, ID: menu-item-4
+								47 container menu-paper-icon-item-4
+									48 text Languages
+							413 text • 
+							50 Content detection, ID: menu-item-5
+								51 container menu-paper-icon-item-5
+									52 text Content detection
+							414 text • 
+							54 Earn, ID: menu-item-6
+								55 container menu-paper-icon-item-6
+									56 text Earn
+							415 text • 
+							58 Customization, ID: menu-item-7
+								59 container menu-paper-icon-item-7
+									60 text Customization
+							416 text • 
+							62 Audio library, ID: menu-item-8
+								63 container menu-paper-icon-item-8
+									64 text Audio library
+						65 content list
+							66 button Settings, ID: settings-item
+								67 text Settings
+							68 button Send feedback, ID: send-feedback-item
+								69 text Send feedback
+					70 container main
+						71 container video-list
+							72 heading Channel content, Value: 1
+								73 text Channel content
+							74 tab group
+								75 container tabsContent
+									76 tab (selectable, settable, boolean) Videos, ID: video-list-uploads-tab, Value: 0
+Videos
+									77 tab (selected, settable, boolean) Shorts, ID: video-list-shorts-tab, Value: 1
+Shorts
+									78 tab (selectable, settable, boolean) Live, ID: video-list-live-tab, Value: 0
+Live
+									79 tab (selectable, settable, boolean) Posts, ID: content-list-post-tab, Value: 0
+Posts
+									80 tab (selectable, settable, boolean) Playlists, ID: playlist-list-tab, Value: 0
+Playlists
+									81 tab (selectable, settable, boolean) Podcasts, ID: podcast-list-tab, Value: 0
+Podcasts
+									82 tab (selectable, settable, boolean) Courses, ID: courses-list-tab, Value: 0
+Courses
+									83 tab (selectable, settable, boolean) Promotions, ID: content-list-promotions-tab, Value: 0
+Promotions
+									84 tab (selectable, settable, boolean) Collaborations, ID: video-list-collabs-tab, Value: 0
+Collaborations
+									85 tab (selectable, settable, boolean) Ideas, ID: inspiration-tab, Value: 0
+Ideas
+							86 table Video list
+								87 container header
+									88 container stuck-to-left-header
+										89 container filter-bar
+											90 text field (settable) text-input
+									91 row table-header
+										92 cell
+											93 container Description: Select all, ID: selection-checkbox
+												94 checkbox Description: Select all, Value: 0, ID: checkbox
+										95 cell
+											96 heading Description: Short, Value: 3, ID: short-header-name
+												97 text Short
+										98 cell
+											99 heading Description: Notices, Value: 3, ID: notices-header-name
+												100 text Notices
+										101 cell
+											102 heading Description: Visibility, Value: 3, ID: visibility-header-name
+												103 text Visibility
+										104 cell
+											105 heading Sort by Date, Value: 3
+												106 button Description: Sort by Date, ID: date-header-name
+													107 text Date
+										108 cell
+											109 heading Sort by Views, Value: 3
+												110 button Description: Sort by Views, ID: views-header-name
+										111 cell
+											112 heading Description: Comments, Value: 3, ID: comments-header-name
+												113 text Comments
+								114 row
+									115 container row-container
+										116 cell
+											117 container Select Context Engineering Explained: What the AI Sees | Day 6
+												118 checkbox Description: Select What Is AI Quantization? Smaller Models, Faster AI, Value: 0, ID: checkbox
+										119 cell
+											120 container
+												121 link Description: Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6 1:31, Value: studio.youtube.com/video/UjbE681aoXY/edit, ID: thumbnail-anchor
+												122 link Description: Context Engineering Explained: What the AI Sees | Day 6, Value: studio.youtube.com/video/UjbE681aoXY/edit, ID: video-title
+												123 text Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bigger context window does not guarantee a better answer. Previous lesson: Day 5 — LLM Model Routing https://youtube.com/shorts/vXV51kD1LW0 Use the relat
+										124 cell
+											125 text —
+										126 cell
+											127 text Public
+										128 cell
+											129 text Oct 17, 2026
+											130 text Published
+										131 cell
+											132 text 65
+										133 cell
+											134 link Description: Video has 0 comments. Video comments page, Value: studio.youtube.com/video/UjbE681aoXY/comments
+								135 row
+									136 container row-container
+										137 cell
+											138 container Select Context Engineering Explained: What the AI Sees | Day 6
+												139 checkbox Description: Select E2b Hakathon Submission- Polypath, Value: 0, ID: checkbox
+										140 cell
+											141 container
+												142 link Description: Video thumbnail: Context Engineering Explained: What the AI Sees | Day 6 1:11, Value: studio.youtube.com/video/uDV2LcIh6k8/edit, ID: thumbnail-anchor
+												143 link Description: Context Engineering Explained: What the AI Sees | Day 6, Value: studio.youtube.com/video/uDV2LcIh6k8/edit, ID: video-title
+												144 text Updated Day 6 with the expanded example and revised animation: https://youtube.com/shorts/UjbE681aoXY Use the related-video link in the Shorts player. Context engineering is choosing what information an AI model receives at each step. Your prompt is only part of that input. Day 6 of the AI Engineering Interview Series uses a fictional headphone return to show how chat history, order details, a return policy and tool results help an LLM answer. It also covers conversation summaries and why a bi
+										145 cell
+											146 text —
+										147 cell
+											148 text Unlisted
+										149 cell
+											150 text Oct 17, 2026
+											151 text Uploaded
+										152 cell
+											153 text 13
+										154 cell
+											155 link Description: Video has 0 comments. Video comments page, Value: studio.youtube.com/video/uDV2LcIh6k8/comments
+								156 row
+									157 container row-container
+										158 cell
+											159 container Select LLM Model Routing: When to Use a Cheaper Model | Day 5
+												160 checkbox Description: Select What is Owner Component in React, Value: 0, ID: checkbox
+										161 cell
+											162 container
+												163 link Description: Video thumbnail: LLM Model Routing: When to Use a Cheaper Model | Day 5 1:47, Value: studio.youtube.com/video/vXV51kD1LW0/edit, ID: thumbnail-anchor
+												164 link Description: LLM Model Routing: When to Use a Cheaper Model | Day 5, Value: studio.youtube.com/video/vXV51kD1LW0/edit, ID: video-title
+												165 text LLM model routing chooses a model for each request using the task and tested capability. Day 5 of the AI Engineering Interview Series compares a README typo with complex payment debugging. Two common designs: - Pre-call routing: choose before generating, using rules or a trained router. - Cascading: try a cheaper model, check its output, and escalate if that check fails. Evaluate on held-out production requests against a baseline that always uses the more capable model. Track answer quality, c
+										166 cell
+											167 text —
+										168 cell
+											169 text Public
+										170 cell
+											171 text Oct 15, 2026
+											172 text Published
+										173 cell
+											174 text 84
+										175 cell
+											176 link Description: Video has 0 comments. Video comments page, Value: studio.youtube.com/video/vXV51kD1LW0/comments
+								177 row
+									178 container row-container
+										179 cell
+											180 container Select Semantic Caching Explained: Fewer LLM Calls | Day 4
+												181 checkbox Description: Select Interactive Text Editing In Browser: The Cool Trick Every Web Developer Should Know!, Value: 0, ID: checkbox
+										182 cell
+											183 container
+												184 link Description: Video thumbnail: Semantic Caching Explained: Fewer LLM Calls | Day 4 2:55, Value: studio.youtube.com/video/o20J-96a9RY/edit, ID: thumbnail-anchor
+												185 link Description: Semantic Caching Explained: Fewer LLM Calls | Day 4, Value: studio.youtube.com/video/o20J-96a9RY/edit, ID: video-title
+												186 text Semantic caching can skip a new LLM call by reusing a suitable answer to a similar question. Learn how it works and how it differs from prompt caching. “What is binary search?” and “Explain binary search” use different words for a similar intent. This animated example follows the question through embeddings, cosine similarity and cached-answer retrieval. Day 4 of the AI Engineering Interview Series covers: • Semantic caching vs prompt caching • Similarity thresholds and approximate nearest-nei
+										187 cell
+											188 text —
+										189 cell
+											190 text Public
+										191 cell
+											192 text Oct 14, 2026
+											193 text Published
+										194 cell
+											195 text 101
+										196 cell
+											197 link Description: Video has 0 comments. Video comments page, Value: studio.youtube.com/video/o20J-96a9RY/comments
+								198 row
+									199 container row-container
+										200 cell
+											201 container Select Prompt Caching Explained: Same Context, Fresh Answers | Day 3
+												202 checkbox Description: Select Deepseek V3 : One of the best coding model! Now Better then Claude Sonnet 3.5!, Value: 0, ID: checkbox
+										203 cell
+											204 container
+												205 link Description: Video thumbnail: Prompt Caching Explained: Same Context, Fresh Answers | Day 3 1:39, Value: studio.youtube.com/video/vNJjm7b1QDU/edit, ID: thumbnail-anchor
+												206 link Description: Prompt Caching Explained: Same Context, Fresh Answers | Day 3, Value: studio.youtube.com/video/vNJjm7b1QDU/edit, ID: video-title
+												207 text Prompt caching reuses eligible work for an identical prompt beginning while generating a fresh answer to each question. Imagine reading the entire cookbook every time you bake a cake. Day 3 of the AI Engineering Interview Series explains prompt caching through one study-agent example: the same agent instructions and algorithms context, first asking “What is binary search?”, then “When would I use binary search?” The golden rule: shared content first. New questions last. Reuse requires an exac
+										208 cell
+											209 text —
+										210 cell
+											211 text Public
+										212 cell
+											213 text Oct 13, 2026
+											214 text Published
+										215 cell
+											216 text 91
+										217 cell
+											218 link Description: Video has 0 comments. Video comments page, Value: studio.youtube.com/video/vNJjm7b1QDU/comments
+								219 row
+									220 container row-container
+										221 cell
+											222 container Select Prefill vs Decode: How LLM Inference Works | Day 2
+												223 checkbox Description: Select Play 4K videos on your YouTube App!!, Value: 0, ID: checkbox
+										224 cell
+											225 container
+												226 link Description: Video thumbnail: Prefill vs Decode: How LLM Inference Works | Day 2 2:08, Value: studio.youtube.com/video/5rKn3R9MxU8/edit, ID: thumbnail-anchor
+												227 link Description: Prefill vs Decode: How LLM Inference Works | Day 2, Value: studio.youtube.com/video/5rKn3R9MxU8/edit, ID: video-title
+												228 text Prefill vs decode explained with an animated LLM email-reply example. Day 2 of the AI Engineering Interview Series covers how an LLM processes a prompt in parallel during prefill, then generates a reply one token at a time during decode while reusing the KV cache. Learn the interview essentials: • Prefill and time to first token (TTFT) • Decode and inter-token latency (ITL) • Compute-bound vs memory-bandwidth-bound work • Why a growing KV cache uses more GPU memory Prefill is often compute-bo
+										229 cell
+											230 text —
+										231 cell
+											232 text Public
+										233 cell
+											234 text Oct 12, 2026
+											235 text Published
+										236 cell
+											237 text 57
+										238 cell
+											239 link Description: Video has 3 comments. Video comments page, Value: studio.youtube.com/video/5rKn3R9MxU8/comments
+								240 row
+									241 container row-container
+										242 cell
+											243 container Select KV Cache Explained: How LLMs Avoid Repeated Work | Day 1
+												244 checkbox Description: Select How a Silver-noob plays[yes thats me], Value: 0, ID: checkbox
+										245 cell
+											246 container
+												247 link Description: Video thumbnail: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1 1:33, Value: studio.youtube.com/video/fdulpDUOA_E/edit, ID: thumbnail-anchor
+												248 link Description: KV Cache Explained: How LLMs Avoid Repeated Work | Day 1, Value: studio.youtube.com/video/fdulpDUOA_E/edit, ID: video-title
+												249 text KV cache explained with an animated LLM example: reuse earlier attention keys and values instead of recomputing them for every new token. Day 1 of the AI Engineering Interview Series follows a simple email reply to show how KV caching works during LLM inference. The cache saves computation while using memory that grows as more token positions are retained. The model still computes attention for each new step. Next: Prefill vs Decode — Day 2. Tap the related video in this Short to see how promp
+										250 cell
+											251 text —
+										252 cell
+											253 text Public
+										254 cell
+											255 text Oct 11, 2026
+											256 text Published
+										257 cell
+											258 text 135
+										259 cell
+											260 link Description: Video has 1 comment. Video comments page, Value: studio.youtube.com/video/fdulpDUOA_E/comments
+								261 row
+									262 container row-container
+										263 cell
+											264 container Select GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India)
+												265 checkbox Description: Select How to counter B Rush in Mirage(cs :GO), Value: 0, ID: checkbox
+										266 cell
+											267 container
+												268 link Description: Video thumbnail: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India) 0:46, Value: studio.youtube.com/video/U6Hxz7cQIY4/edit, ID: thumbnail-anchor
+												269 link Description: GoDaddy ₹99 Domain: How to Get the 1-Year Offer (India), Value: studio.youtube.com/video/U6Hxz7cQIY4/edit, ID: video-title
+												270 text Get an eligible .in or .co.in domain for ₹99 before tax for the first year with GoDaddy’s India offer. This quick tutorial shows the GOINDIA offer, a 1-year term and how to skip paid extras. OFFICIAL OFFER — copy this URL into your browser: https://www.godaddy.com/en-in/promos/flash-sale?isc=goindia Promo code shown in the video: GOINDIA YouTube Shorts description links are not clickable. HOW TO USE THE OFFER 1. Open the official offer page above and read the eligibility terms. 2. Search for t
+										271 cell
+											272 text —
+										273 cell
+											274 text Public
+										275 cell
+											276 text Oct 10, 2026
+											277 text Published
+										278 cell
+											279 text 301
+										280 cell
+											281 link Description: Video has 0 comments. Video comments page, Value: studio.youtube.com/video/U6Hxz7cQIY4/comments
+								282 container footer
+									283 container page-control-container
+										284 text Rows per page:
+										285 container Description: Menu for selecting the number of rows per page., ID: page-size
+											286 button 30
+												287 button 30
+													288 text 30
+										289 text 1–8 of 8
+										290 button (disabled) Description: Navigate to the first page, ID: navigate-first
+										291 button (disabled) Description: Navigate to the previous page, ID: navigate-before
+										292 button (disabled) Description: Navigate to the next page, ID: navigate-after
+										293 button (disabled) Description: Navigate to the last page, ID: navigate-last
+		294 container dialog
+			295 text Prompt Injection Explained: Direct vs Indirect Attacks | Day 7
+			297 button Send Feedback
+			298 button (disabled) Save and close
+			299 tab group
+				300 tab (selectable, settable, boolean) Details, ID: step-badge-0, Value: 0
+Details
+				301 tab (selectable, settable, boolean) Video elements, ID: step-badge-1, Value: 0
+Video elements
+				302 tab (selectable, settable, boolean) Initial check, ID: step-badge-2, Value: 0
+Initial check
+				303 tab (selected, settable, boolean) Visibility, ID: step-badge-3, Value: 1
+Visibility
+			304 container scrollable-content
+				338 heading Visibility, Value: 1
+					339 text Visibility
+				340 text Choose when to publish and who can see your video
+				341 container visibility-container
+					342 container first-container
+						343 text Save or publish
+						344 container
+							345 text Make your video  public ,  unlisted , or  private
+						390 button Description: Click to expand, ID: first-container-expand-button
+					356 container second-container
+						357 text Schedule
+						358 container
+							359 text Select a date to make your video  public .
+						391 container publish-from-private-non-sponsor
+							392 text Schedule as public
+							393 container publish-from-private-non-sponsor-selector
+								394 button Oct 18, 2026
+									395 button Oct 18, 2026
+										396 text Oct 18, 2026
+								397 container time-of-day-container
+									398 container container
+										399 text field (settable) 2:00 PM
+								405 button (GMT+05:30) Kolkata
+									406 button (GMT+05:30) Kolkata
+										407 text (GMT+05:30) Kolkata
+								403 container publishing-text
+									404 text Video will be  private  before publishing
+				361 heading Before you publish, check the following:, Value: 2
+					362 text Before you publish, check the following:
+				363 heading Do kids appear in this video?, Value: 3
+					364 text Do kids appear in this video?
+				365 container
+					366 text Make sure you follow our policies to protect minors from harm, exploitation, bullying, and violations of labor law.
+					367 link Description: Learn more, Value: support.google.com/youtube/answer/2801999?hl=en
+				368 heading Looking for overall content guidance?, Value: 3
+					369 text Looking for overall content guidance?
+				370 container
+					371 text Our Community Guidelines can help you avoid trouble and ensure that YouTube remains a safe and vibrant community.
+					372 link Description: Learn more, Value: youtube.com/yt/about/policies#community-guidelines
+				373 container
+					374 container
+						375 container Description: Video player, ID: video-container
+							376 container toolbar
+								377 container button-bar
+									378 button Description: Play, ID: play-button
+									379 container
+										380 button Description: Mute, ID: volume-icon-button
+										381 slider Description: volume, Value: 100, ID: volume-slider
+									382 text 0:00 / 1:07
+									383 button Description: Full screen, ID: fullscreen-icon-button
+					384 text Prompt Injection Explained: Direct vs Indirect Attacks | Day 7
+					385 text Video link
+					386 link Description: https://youtube.com/shorts/RYmhrVb4BZg, Value: youtube.com/shorts/RYmhrVb4BZg, ID: video-link
+					387 button Copy video link
+			333 container Description: Copyright check complete No issues found Community Guidelines check complete No issues found, ID: checks-badge
+			334 text Checks complete. No issues found.
+			335 button (disabled) Back
+				336 text Back
+			388 button (disabled) Schedule
+				389 text Schedule
+		417 container Description: Video scheduled, ID: dialog
+			418 container Video scheduled, ID: dialog
+				419 container
+					420 heading Video scheduled, Value: 1, ID: dialog-title
+						421 text Video scheduled
+					422 button Description: Close, ID: close-icon-button
+				423 container
+					424 text Your video will be set to  public  on  October 18, 2026 at 2:00 PM
+				425 container
+					426 text 1:07
+				427 text Prompt Injection Explained: Direct vs Indirect Attacks | Day 7
+				428 text Uploaded Oct 18, 2026
+				429 text Video link
+				430 link Description: https://youtube.com/shorts/RYmhrVb4BZg?feature=share, Value: youtube.com/shorts/RYmhrVb4BZg?feature=share, ID: share-url
+				431 button Copy video link
+				432 button Close
+					433 text Close
+
+The focused UI element is 418 container Video scheduled, ID: dialog

@@ -1,0 +1,22 @@
+{
+  "url": "https://trends.google.com/trends/explore?date=today%203-m&geo=IN&gprop=youtube&q=SSHhole,OpenSSH,Alpine%20Linux,SSH%20vulnerability,Linux%20vulnerability",
+  "geo": "India",
+  "window": "Past 90 days",
+  "property": "YouTube Search",
+  "categories": "All categories",
+  "kind": "Search terms",
+  "observedDate": "2026-11-06",
+  "data": {
+    "relatedQueries": [
+      {
+        "href": "/trends/explore?q=nessus+vulnerability+scanner&date=today+3-m&geo=IN",
+        "text": "1\nnessus vulnerability scanner\nBreakout"
+      }
+    ],
+    "tables": [
+      "x1\tSSHhole\tOpenSSH\tAlpine Linux\tSSH vulnerability\tLinux vulnerability\nAverage\t0\t0\t1\t0\t0",
+      "x\ty1\ty2\ty3\ty4\ty5\n‪Aug 6‬\t0\t0\t0\t0\t0\n‪Aug 7‬\t0\t0\t0\t0\t0\n‪Aug 8‬\t0\t0\t0\t0\t0\n‪Aug 9‬\t0\t0\t0\t0\t0\n‪Aug 10‬\t0\t0\t0\t0\t0\n‪Aug 11‬\t0\t0\t0\t0\t0\n‪Aug 12‬\t0\t0\t0\t0\t0\n‪Aug 13‬\t0\t0\t0\t0\t0\n‪Aug 14‬\t0\t0\t0\t0\t0\n‪Aug 15‬\t0\t0\t0\t0\t0\n‪Aug 16‬\t0\t0\t0\t0\t0\n‪Aug 17‬\t0\t0\t0\t0\t0\n‪Aug 18‬\t0\t0\t0\t0\t0\n‪Aug 19‬\t0\t0\t0\t0\t0\n‪Aug 20‬\t0\t0\t0\t0\t0\n‪Aug 21‬\t0\t0\t0\t0\t0\n‪Aug 22‬\t0\t0\t0\t0\t0\n‪Aug 23‬\t0\t0\t0\t0\t0\n‪Aug 24‬\t0\t0\t0\t0\t0\n‪Aug 25‬\t0\t0\t0\t0\t0\n‪Aug 26‬\t0\t0\t0\t0\t0\n‪Aug 27‬\t0\t0\t0\t0\t0\n‪Aug 28‬\t0\t0\t0\t0\t0\n‪Aug 29‬\t0\t0\t0\t0\t0\n‪Aug 30‬\t0\t0\t0\t0\t0\n‪Aug 31‬\t0\t0\t0\t0\t0\n‪Sep 1‬\t0\t0\t0\t0\t0\n‪Sep 2‬\t0\t0\t0\t0\t0\n‪Sep 3‬\t0\t0\t0\t0\t0\n‪Sep 4‬\t0\t0\t0\t0\t0\n‪Sep 5‬\t0\t0\t0\t0\t0\n‪Sep 6‬\t0\t0\t0\t0\t0\n‪Sep 7‬\t0\t0\t0\t0\t0\n‪Sep 8‬\t0\t0\t0\t0\t0\n‪Sep 9‬\t0\t0\t0\t0\t0\n‪Sep 10‬\t0\t0\t0\t0\t0\n‪Sep 11‬\t0\t0\t0\t0\t0\n‪Sep 12‬\t0\t0\t0\t0\t0\n‪Sep 13‬\t0\t0\t0\t0\t0\n‪Sep 14‬\t0\t0\t0\t0\t0\n‪Sep 15‬\t0\t0\t0\t0\t0\n‪Sep 16‬\t0\t0\t0\t0\t0\n‪Sep 17‬\t0\t0\t0\t0\t0\n‪Sep 18‬\t0\t0\t0\t0\t0\n‪Sep 19‬\t0\t0\t0\t0\t0\n‪Sep 20‬\t0\t0\t0\t0\t0\n‪Sep 21‬\t0\t0\t0\t0\t0\n‪Sep 22‬\t0\t0\t0\t0\t0\n‪Sep 23‬\t0\t0\t0\t0\t0\n‪Sep 24‬\t0\t0\t0\t0\t0\n‪Sep 25‬\t0\t0\t0\t0\t0\n‪Sep 26‬\t0\t0\t0\t0\t0\n‪Sep 27‬\t0\t0\t0\t0\t0\n‪Sep 28‬\t0\t0\t0\t0\t0\n‪Sep 29‬\t0\t0\t0\t0\t0\n‪Sep 30‬\t0\t0\t0\t0\t0\n‪Oct 1‬\t0\t0\t0\t0\t0\n‪Oct 2‬\t0\t0\t0\t0\t0\n‪Oct 3‬\t0\t0\t0\t0\t0\n‪Oct 4‬\t0\t0\t0\t0\t0\n‪Oct 5‬\t0\t0\t0\t0\t0\n‪Oct 6‬\t0\t0\t0\t0\t0\n‪Oct 7‬\t0\t0\t0\t0\t0\n‪Oct 8‬\t0\t0\t0\t0\t0\n‪Oct 9‬\t0\t0\t0\t0\t0\n‪Oct 10‬\t0\t0\t0\t0\t0\n‪Oct 11‬\t0\t0\t0\t0\t0\n‪Oct 12‬\t0\t0\t0\t0\t0\n‪Oct 13‬\t0\t0\t0\t0\t0\n‪Oct 14‬\t0\t0\t0\t0\t0\n‪Oct 15‬\t0\t0\t0\t0\t0\n‪Oct 16‬\t0\t0\t0\t0\t0\n‪Oct 17‬\t0\t0\t0\t0\t0\n‪Oct 18‬\t0\t0\t0\t0\t0\n‪Oct 19‬\t0\t0\t0\t0\t0\n‪Oct 20‬\t0\t0\t0\t0\t0\n‪Oct 21‬\t0\t0\t0\t0\t0\n‪Oct 22‬\t0\t0\t0\t0\t0\n‪Oct 23‬\t0\t0\t0\t0\t0\n‪Oct 24‬\t0\t0\t0\t0\t0\n‪Oct 25‬\t0\t0\t0\t0\t0\n‪Oct 26‬\t0\t0\t0\t0\t0\n‪Oct 27‬\t0\t0\t0\t0\t0\n‪Oct 28‬\t0\t0\t0\t0\t0\n‪Oct 29‬\t0\t0\t0\t0\t0\n‪Oct 30‬\t0\t0\t0\t0\t0\n‪Oct 31‬\t0\t0\t0\t0\t0\n‪Nov 1‬\t0\t0\t0\t0\t0\n‪Nov 2‬\t0\t0\t0\t0\t0\n‪Nov 3‬\t0\t0\t0\t0\t0\n‪Nov 4‬\t0\t0\t0\t0\t0\n‪Nov 5‬\t0\t0\t0\t0\t0\n‪Nov 6‬\t0\t0\t100\t0\t0",
+      "TermValueSSHhole0OpenSSH0Alpine Linux100SSH vulnerability0Linux vulnerability0"
+    ]
+  }
+}

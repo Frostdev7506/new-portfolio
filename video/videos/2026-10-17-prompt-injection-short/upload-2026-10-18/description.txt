@@ -1,0 +1,18 @@
+Prompt injection happens when untrusted text tries to override an AI application's real instructions.
+
+Day 7 of the AI Engineering Interview Series explains direct and indirect prompt injection using a poisoned PDF. The model may request an action, but application code must enforce permission gates. A second model can miss attacks, human approval still matters for sensitive actions, and valid JSON does not make untrusted instructions safe. Test that blocked actions stay blocked.
+
+Previous lesson: Day 6 — Context Engineering
+https://youtube.com/shorts/UjbE681aoXY
+
+Music: “Sleepy Cat” — Alejandro Magaña (A. M.), Mixkit.
+B-roll: “Working on a Macbook Pro” — Mixkit 41183.
+https://mixkit.co/free-stock-video/working-on-a-macbook-pro-41183/
+
+Find my work and profiles:
+Portfolio: https://neerajbutola.in
+LinkedIn: https://www.linkedin.com/in/neeraj-butola/
+
+Follow for Day 8.
+
+#PromptInjection #AIEngineering #LLMSecurity

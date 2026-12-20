@@ -1,0 +1,164 @@
+{
+  "date": "2026-10-24",
+  "channel": "https://www.youtube.com/@NeerajSSinghButola",
+  "scope": "Existing YouTube metadata and channel organization only; no media production or export",
+  "playlist": {
+    "url": "https://www.youtube.com/playlist?list=PLcsCHuvwFnXw",
+    "title": "AI Engineering Fundamentals | Start Here",
+    "addedExistingVideo": "5rKn3R9MxU8",
+    "count": 9,
+    "daysInOrder": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "orderVerifiedAfterReload": true
+  },
+  "homepage": {
+    "sections": [
+      "Shorts",
+      "AI Engineering Fundamentals | Start Here",
+      "Posts"
+    ],
+    "publicSnapshot": "public-home.txt",
+    "studioScreenshot": "homepage-layout.png",
+    "verifiedAfterReload": true
+  },
+  "links": [
+    {
+      "label": "Read the full breakdown — Blog",
+      "url": "https://neerajbutola.in/blog"
+    },
+    {
+      "label": "Explore the code — GitHub",
+      "url": "https://github.com/Frostdev7506"
+    },
+    {
+      "label": "Connect on LinkedIn",
+      "url": "https://www.linkedin.com/in/neeraj-butola"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/jareenforthewin/"
+    }
+  ],
+  "relatedLessons": [
+    {
+      "day": 1,
+      "target": 2,
+      "action": "retained",
+      "reason": "Inference phases build on KV caching"
+    },
+    {
+      "day": 2,
+      "target": 3,
+      "action": "retained",
+      "reason": "Prompt caching builds on prefill"
+    },
+    {
+      "day": 3,
+      "target": 4,
+      "action": "retained",
+      "reason": "Compare prompt and semantic caching"
+    },
+    {
+      "day": 4,
+      "target": 3,
+      "action": "retained",
+      "reason": "Clarify reused prompt work versus reused answers"
+    },
+    {
+      "day": 5,
+      "target": 4,
+      "action": "retained",
+      "reason": "Complementary way to reduce unnecessary model work"
+    },
+    {
+      "day": 6,
+      "target": 7,
+      "action": "updated",
+      "reason": "Show how untrusted context can redirect an application"
+    },
+    {
+      "day": 7,
+      "target": 6,
+      "action": "retained",
+      "reason": "Review how documents and tool results reach the model"
+    },
+    {
+      "day": 8,
+      "target": 9,
+      "action": "updated",
+      "reason": "Choose standard versus agentic retrieval after understanding the pipeline"
+    },
+    {
+      "day": 9,
+      "target": 8,
+      "action": "retained",
+      "reason": "Review the underlying production RAG pipeline"
+    }
+  ],
+  "relatedLessonReopenChecks": [
+    {
+      "day": 6,
+      "target": 7,
+      "descriptionMatches": true,
+      "saveDisabled": true,
+      "related": "- button \"Related video Guide your audience to a piece of your content related to this video. What Is Prompt Injection? Direct vs Indirect Attacks | Day 7\":"
+    },
+    {
+      "day": 8,
+      "target": 9,
+      "descriptionMatches": true,
+      "saveDisabled": true,
+      "related": "- 'button \"Related video Guide your audience to a piece of your content related to this video. RAG vs Agentic RAG: When to Use Each | Day 9\"':"
+    }
+  ],
+  "deepseek": {
+    "url": "https://www.youtube.com/watch?v=H9U-9s34llE",
+    "beforeTitle": "Deepseek V3 : One of the best coding model! Now Better then Claude Sonnet 3.5!",
+    "title": "Deepseek V3 : One of the best coding model! Now Better than Claude Sonnet 3.5!",
+    "description": "A quick look at DeepSeek-V3’s coding performance and how it compared with Claude 3.5 Sonnet at launch, including the Aider polyglot benchmark shown in the video.\n\nRecorded on 26 December 2024. The comparisons reflect the models and results available at that time. Benchmark scores depend on the task and evaluation setup; they do not establish that one model is better for every coding task.\n\nSources and further reading:\nDeepSeek-V3 — official model details and evaluation results:\nhttps://github.com/deepseek-ai/DeepSeek-V3\n\nClaude 3.5 Sonnet — Anthropic’s October 2024 release:\nhttps://www.anthropic.com/news/3-5-models-and-computer-use\n\nMore practical AI breakdowns:\nhttps://neerajbutola.in/blog",
+    "audience": "not made for kids",
+    "audienceAuthorization": "User confirmed made-for-kids was accidental and requested developer audience and enabled comments",
+    "comments": "On",
+    "moderation": "Basic",
+    "whoCanComment": "Anyone",
+    "publicCommentBoxVerified": true,
+    "descriptionVerifiedAfterReload": true,
+    "sources": [
+      "https://github.com/deepseek-ai/DeepSeek-V3",
+      "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    ]
+  },
+  "recentSeriesTitles": "Preserved all existing topic titles and Day N suffixes",
+  "trailer": "No trailer added, as requested",
+  "defaultsCheck": {
+    "captions": "not applicable — metadata only",
+    "soundtrack": "not applicable — metadata only",
+    "voiceAndTiming": "not applicable — metadata only",
+    "motionAndAssets": "not applicable — metadata only",
+    "previewBeforeRender": "not applicable — no media edits or render",
+    "seriesEnding": "not applicable — metadata only",
+    "shortsOpening": "not applicable — existing videos unchanged",
+    "thumbnail": "not applicable — covers unchanged",
+    "postUploadCleanup": "not applicable — no uploads"
+  },
+  "evidence": [
+    "homepage-layout.png",
+    "profile-links.png",
+    "playlist.png",
+    "deepseek-public.png",
+    "public-home.txt",
+    "playlist.txt",
+    "deepseek-studio.txt",
+    "day6-studio.txt",
+    "day8-studio.txt"
+  ]
+}

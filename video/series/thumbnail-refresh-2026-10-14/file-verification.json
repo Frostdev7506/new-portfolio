@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-10-14T02:35:44.025Z",
+  "records": [
+    {
+      "round": 1,
+      "day": 1,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 309108,
+      "sha256": "16bb0020e4014a67ee8f1a35e062e78def0c8141b1104eb067ae2e9e1021e9c2"
+    },
+    {
+      "round": 1,
+      "day": 2,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 282925,
+      "sha256": "ce8572a0513dc3f47a2950107fb92f902dfdc5967a41d32c7bf5cb846bc6a699"
+    },
+    {
+      "round": 1,
+      "day": 3,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 317802,
+      "sha256": "b37707a73b165ca44a1de4481dd170c5bd94da1aa50a244f4dbc72f49f0833e5"
+    },
+    {
+      "round": 2,
+      "day": 1,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 302081,
+      "sha256": "32e69fb1c555208c57ea65ae69669d65425c5453370c2d9df581ecdebfdd347f"
+    },
+    {
+      "round": 2,
+      "day": 2,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 263060,
+      "sha256": "faf4998d7e9e1b4e1eb753eefbfa5c36f8e8620a1485876ab46545589238b4f4"
+    },
+    {
+      "round": 2,
+      "day": 3,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 300280,
+      "sha256": "93569e37ae3c29a2e2257dc8a596f80bf799aff42febdbce3bdac4404ee4dcfc"
+    },
+    {
+      "round": 3,
+      "day": 1,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 313754,
+      "sha256": "490629fd57caf66d80067deafca5fc0b3c3b4c693defa6b1233661f7dcc51b3c"
+    },
+    {
+      "round": 3,
+      "day": 2,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 275445,
+      "sha256": "62ee21a36aca2af46cd747ab4c0d509bd68088d55b7055e05f3e24f6ac8875c8"
+    },
+    {
+      "round": 3,
+      "day": 3,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 316016,
+      "sha256": "1875762b21bcd205eebe44f2dc8b0aeda00083b8e00fa057655efbc282f4bf2e"
+    },
+    {
+      "round": 4,
+      "day": 1,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 312440,
+      "sha256": "d994dd78e1d9392ed47bb6236c6c6aafc497e09b93ba9fd72979e391f285a036"
+    },
+    {
+      "round": 4,
+      "day": 2,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 274992,
+      "sha256": "4f78fb1aef5ac0c893f8cb36d798a04e9d272b10f34041a7fdabee1fa3a4055a"
+    },
+    {
+      "round": 4,
+      "day": 3,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 312667,
+      "sha256": "6a4aa64ceb1abc2ac38124cc16964fdb4fd0ba04862a0c3d05f92b3ed8a20963"
+    },
+    {
+      "round": 5,
+      "day": 1,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 312440,
+      "sha256": "d994dd78e1d9392ed47bb6236c6c6aafc497e09b93ba9fd72979e391f285a036"
+    },
+    {
+      "round": 5,
+      "day": 2,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 275445,
+      "sha256": "e49beaa4775f5efb9f1ee55431bdbe4267de1ec3e110143fd37566039fb3848e"
+    },
+    {
+      "round": 5,
+      "day": 3,
+      "width": 2160,
+      "height": 3840,
+      "bytes": 312667,
+      "sha256": "6a4aa64ceb1abc2ac38124cc16964fdb4fd0ba04862a0c3d05f92b3ed8a20963"
+    }
+  ],
+  "distinctRoundHashes": [
+    4,
+    5,
+    4
+  ],
+  "qa": "Dimensions, PNG format, size, five materially different sets and expected text checked; readability and technical correctness separately reviewed. Round 5 only Day 2 needed an edit; Day 1 and Day 3 retained the reviewed Round 4 designs."
+}

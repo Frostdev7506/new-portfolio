@@ -1,0 +1,81 @@
+{
+  "verifiedAt": "2026-10-18T07:31:29.288Z",
+  "sourceExport": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day7-prompt-injection-remotion/output/day7-prompt-injection-instagram.mp4",
+  "sha256": "65742749b31ce1a93f8e7e96605f31e134e1ce60d962ce034d518fc5d367534a",
+  "instagram": {
+    "status": "published and verified after profile reload and permalink navigation",
+    "url": "https://www.instagram.com/jareenforthewin/reel/DeoIW-VAwyX/",
+    "captionFile": "instagram-caption.txt",
+    "portraitCrop": "9:16",
+    "sound": true,
+    "autoCaptions": false,
+    "facebookCrosspost": false,
+    "comments": true,
+    "hideCounts": false,
+    "video": [
+      {
+        "currentTime": 14.706403,
+        "duration": 66.73333333333333,
+        "height": 1280,
+        "paused": false,
+        "readyState": 4,
+        "width": 720
+      }
+    ],
+    "screenshots": [
+      "instagram-profile.png",
+      "instagram-published.png"
+    ]
+  },
+  "linkedin": {
+    "status": "published, success toast and reloaded permalink verified",
+    "captionFile": "linkedin-post.txt",
+    "visibility": "Anyone; saved post public globe and Posted to Anyone observed",
+    "comments": "Anyone",
+    "autoCaptions": "Composer toggled off; final platform reported available auto-caption track, observed player had it off (Turn closed captions on).",
+    "customCover": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-17-prompt-injection-short/upload-2026-10-18/thumbnail/day7-prompt-injection-cover.png",
+    "composerVideo": {
+      "duration": 66.752,
+      "width": 1080,
+      "height": 1920
+    },
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7517486954079461376/",
+    "video": [
+      {
+        "currentTime": 0.871627,
+        "duration": 66.733,
+        "height": 1280,
+        "muted": false,
+        "paused": true,
+        "readyState": 4,
+        "width": 720
+      },
+      {
+        "currentTime": 4.465847,
+        "duration": 66.733,
+        "height": 1280,
+        "muted": true,
+        "paused": true,
+        "readyState": 4,
+        "width": 720
+      }
+    ],
+    "finalTextFile": "linkedin-published-text.txt",
+    "userSavedEdit": "Optional music/B-roll credit lines removed independently after publication; preserved.",
+    "retry": "One retry after unconfirmed first submission; kept feed page open through64% and69% transfer to Post successful.",
+    "duplicateCheck": "Native video activity showed one Day7 entry.",
+    "screenshots": [
+      "linkedin-published.png",
+      "linkedin-video-grid.png",
+      "linkedin-upload-progress.png"
+    ]
+  },
+  "reviewLimits": "Prior approved revision 4 visual/audio review inherited. This upload verifies composer and rendered playback, not a new complete subjective audiovisual review.",
+  "cleanup": {
+    "status": "complete",
+    "sourceExportPath": "historical; removed after both posts verified",
+    "receipt": "cleanup-receipt.json",
+    "manifest": "cleanup-manifest.json",
+    "editableProjectRetained": true
+  }
+}

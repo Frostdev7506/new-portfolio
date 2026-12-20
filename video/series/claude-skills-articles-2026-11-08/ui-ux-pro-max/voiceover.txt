@@ -1,0 +1,15 @@
+Imagine a dashboard where every card has its own shade of purple. Even the export button has started its own brand.
+
+You ask Claude to make it consistent. UI/UX Pro Max gives it a reusable workflow backed by searchable design data and Python scripts.
+
+For this fictional revenue dashboard, you'd describe the audience and the job: compare monthly revenue, check refunds, inspect transactions.
+
+The skill can search for relevant styles, colors and typography, then assemble design recommendations.
+
+You'd review those suggestions and agree on rules: one action color, a shared type hierarchy and consistent spacing. Claude would then apply them through the app's existing components and theme tokens.
+
+That's the proposed workflow. We haven't run this redesign, and a recommendation doesn't prove the page is accessible.
+
+You still need to open the dashboard, try the filters with a keyboard and check that the chart makes sense without color alone.
+
+Follow for the next Claude skill.

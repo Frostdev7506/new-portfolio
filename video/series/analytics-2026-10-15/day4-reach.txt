@@ -1,0 +1,203 @@
+Captured 2026-10-15T01:04:47.173Z
+URL https://studio.youtube.com/video/o20J-96a9RY/analytics/tab-reach_viewers/period-default
+- generic: Video analytics
+- banner:
+  - button "Collapse menu":
+  - link "YouTube Studio dashboard":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ
+    - img "YouTube Studio dashboard"
+  - button "Skip navigation":
+    - generic: Skip navigation
+  - textbox "Search across your channel"
+  - button "Help":
+  - button "Notifications":
+  - button "Ask Studio":
+    - generic: Ask Studio
+  - button "Create":
+    - generic: Create
+  - generic "Account":
+    - button "Account"
+- navigation:
+  - link "Channel content":
+    - /url: /channel/UCG1i2iE02xO84Hxy4dbPtAQ/videos/short?filter=%5B%5D&sort=%7B%22columnType%22%3A%22date%22%2C%22sortOrder%22%3A%22DESCENDING%22%7D
+    - generic: Channel content
+  - 'img "Video thumbnail: Semantic Caching Explained: Fewer LLM Calls | Day 4"'
+  - generic: 2:55
+  - generic: Your video
+  - generic: "Semantic Caching Explained: Fewer LLM Calls | Day 4"
+  - menu:
+    - menuitem "Details":
+      - generic: Details
+    - menuitem "Analytics":
+      - generic: Analytics
+    - menuitem "Editor":
+      - generic: Editor
+    - menuitem "Comments":
+      - generic: Comments
+    - menuitem "Languages":
+      - generic: Languages
+    - menuitem "Claims":
+      - generic: Claims
+    - menuitem "Clips and Shorts":
+      - generic: Clips and Shorts
+  - list:
+    - button "Settings":
+      - generic: Settings
+    - button "Send feedback":
+      - generic: Send feedback
+- main:
+  - heading "Video analytics" [level=1]
+  - link "Advanced mode":
+    - /url: /video/o20J-96a9RY/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&time_period=4_weeks&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=EXTERNAL_WATCH_TIME&t_metrics=SUBSCRIBERS_NET_CHANGE&t_metrics=TOTAL_ESTIMATED_EARNINGS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - button "Advanced mode":
+      - generic: Advanced mode
+  - tablist:
+    - tab "Overview":
+      - generic: Overview
+    - tab "Reach" [active] [selected]:
+      - generic: Reach
+    - tab "Engagement":
+      - generic: Engagement
+    - tab "Audience":
+      - generic: Audience
+  - button "Oct 14, 2026 — Now Since published":
+    - button "Oct 14, 2026 — Now Since published":
+      - generic: Oct 14, 2026 — Now
+      - generic: Since published
+  - generic: Views
+  - listbox:
+    - option "Views 83 Total views since the video was published." [disabled] [selected]:
+      - generic: Views
+      - generic: "83"
+      - generic: Total views since the video was published.
+  - generic: Views
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&time_period=since_publish&explore_type=TABLE_AND_CHART&metrics_computation_type=DELTA&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&v_metrics=EXTERNAL_VIEWS&dimension=VIDEO&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "How viewers find this Short" [level=2]
+  - generic: Views · Since published
+  - generic: Traffic Sources
+  - table:
+    - rowgroup:
+      - row "Shorts feed 80.7%":
+        - cell
+        - cell "Shorts feed":
+          - generic: Shorts feed
+        - cell
+        - cell "80.7%":
+          - generic: 80.7%
+      - row "YouTube search 7.2%":
+        - cell
+        - cell "YouTube search":
+          - generic: YouTube search
+        - cell
+        - cell "7.2%":
+          - generic: 7.2%
+      - row "External 4.8%":
+        - cell
+        - cell "External":
+          - generic: External
+        - cell
+        - cell "4.8%":
+          - generic: 4.8%
+      - row "Browse features 2.4%":
+        - cell
+        - cell "Browse features":
+          - generic: Browse features
+        - cell
+        - cell "2.4%":
+          - generic: 2.4%
+      - row "Other YouTube features 2.4%":
+        - cell
+        - cell "Other YouTube features":
+          - generic: Other YouTube features
+        - cell
+        - cell "2.4%":
+          - generic: 2.4%
+      - row "Others 2.4%":
+        - cell
+        - cell "Others":
+          - generic: Others
+        - cell
+        - cell "2.4%":
+          - generic: 2.4%
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&time_period=since_publish&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_TYPE&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "External sites or apps" [level=2]
+  - generic: Views · Since published
+  - paragraph: "Proportion of your total traffic:"
+  - paragraph: 4.8%
+  - table:
+    - rowgroup:
+      - row "WhatsApp 75.0%":
+        - cell
+        - cell "WhatsApp":
+          - generic: WhatsApp
+        - cell
+        - cell "75.0%":
+          - generic: 75.0%
+      - row "linkedin.com 25.0%":
+        - cell
+        - cell "linkedin.com":
+          - generic: linkedin.com
+        - cell
+        - cell "25.0%":
+          - generic: 25.0%
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=EXT_URL&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Content suggesting this Short" [level=2]
+  - generic: Views · Since published
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_RELATED&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Playlists featuring this Short" [level=2]
+  - generic: Views · Since published
+  - generic: Not enough traffic data to show this report
+  - table:
+    - rowgroup
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=PLAYLIST&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS&t_metrics=VIDEO_THUMBNAIL_IMPRESSIONS_VTR&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more
+  - heading "Bell notifications sent" [level=2]
+  - generic: Since published
+  - generic: Mobile push notifications
+  - generic: Excluding inbox delivery
+  - generic "Before your video was published, 0 (0%) of your subscribers had \"All notifications\" turned on and had enabled YouTube notifications on their device. Notifications can't reach subscribers who disabled notifications on the YouTube app or signed out. Please press L to learn more.":
+  - generic: Notification click-through rate
+  - generic: "Typical on YouTube: 0.5% — 2.5%"
+  - generic: 0%
+  - generic: Views from bell notifications
+  - generic: "0"
+  - heading "YouTube search terms" [level=2]
+  - generic: Views · Since published
+  - paragraph: "Proportion of your total traffic:"
+  - paragraph: 7.2%
+  - table:
+    - rowgroup:
+      - row "phir wohi mohabbat episode 1 16.7%":
+        - cell
+        - cell "phir wohi mohabbat episode 1":
+          - generic: phir wohi mohabbat episode 1
+        - cell
+        - cell "16.7%":
+          - generic: 16.7%
+  - link "See more":
+    - /url: /video/o20J-96a9RY/analytics/tab-reach_viewers/period-default/explore?entity_type=VIDEO&entity_id=o20J-96a9RY&ddr_dimension=TRAFFIC_SOURCE_TYPE&ddr_value=YT_SEARCH&time_period=lifetime&explore_type=TABLE_AND_CHART&metric=EXTERNAL_VIEWS&granularity=DAY&t_metrics=EXTERNAL_VIEWS&t_metrics=AVERAGE_WATCH_TIME&t_metrics=AVERAGE_WATCH_PERCENTAGE&t_metrics=EXTERNAL_WATCH_TIME&dimension=TRAFFIC_SOURCE_DETAIL&o_column=EXTERNAL_VIEWS&o_direction=ANALYTICS_ORDER_DIRECTION_DESC
+    - generic "See more":
+      - button "See more":
+        - generic: See more

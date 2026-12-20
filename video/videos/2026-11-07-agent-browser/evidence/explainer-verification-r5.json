@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-07",
+  "revision": "explainer-r5",
+  "article": "blog/posts/agent-browser-explained.md",
+  "sha256": "aaba2946e61934b98a1b0be6dbd321635a76a439dcf7d1cb75412cc3c7c313ae",
+  "word_count": 1823,
+  "headings": 10,
+  "draft": true,
+  "comparison_rows": 7,
+  "editorial_changes": [
+    "Added token/context efficiency to the existing comparison table.",
+    "Restored the benefit with the documented compact-text versus full-DOM baseline; explicitly separated it from a measured Playwright comparison and total task cost."
+  ],
+  "checks": {
+    "parser": "passed; draft status, cover and seven comparison rows checked",
+    "lint": "passed",
+    "build": "passed",
+    "preview": "CUA observed the token row and cited explanation with its full-DOM baseline and completed-task limits; refreshed preview retained.",
+    "tests": "Automated suite not rerun for this editorial-only change."
+  },
+  "http_checks": [
+    {
+      "route": "/",
+      "status": 200
+    },
+    {
+      "route": "/blog",
+      "status": 200
+    },
+    {
+      "route": "/blog/prefill-vs-decode-explained",
+      "status": 200
+    },
+    {
+      "route": "/api/hello",
+      "status": 200
+    },
+    {
+      "route": "/api/github-repos",
+      "status": 200
+    },
+    {
+      "route": "/blog/agent-browser-explained",
+      "status": 404
+    },
+    {
+      "route": "/api/dev/blog/agent-browser-explained",
+      "status": 200
+    }
+  ],
+  "research": "docs/research/agent-browser-token-claim-2026-11-07.md",
+  "limits": [
+    "No local token benchmark run.",
+    "Official approximate output counts have no stated measurement protocol in the cited introduction."
+  ]
+}

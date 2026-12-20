@@ -1,0 +1,152 @@
+
+> new-portfolio@0.1.0 test
+> node --test src/lib/*.test.mjs
+
+(node:23158) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/data/site.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ index and full bundle omit drafts and retain public profile, projects, and articles (6.959167ms)
+✔ aggregates respect canonical, indexing, following, and preview restrictions (38.89775ms)
+✔ canonical overrides affect citation metadata while source links retain their local origin (10.511292ms)
+✔ video articles expose the matching YouTube link and text articles omit it (5.533292ms)
+✔ exported links stay absolute when the configured website URL has a trailing slash (53.50175ms)
+✔ relative links, images, and references resolve against canonical HTML while code stays exact (19.483959ms)
+✔ Markdown punctuation in article titles stays literal in headings and index labels (5.992ms)
+✔ all existing article code and diagram blocks survive the complete bundle (306.059458ms)
+(node:23159) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/article-content.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ TOC IDs match rendered Markdown including repeated, formatted, and Unicode headings (35.553708ms)
+✔ reading time follows content length and diagram prose, not frontmatter estimates (9.395209ms)
+✔ diagrams accept optional input/output nodes and count their readable text (28.115417ms)
+✔ supplied diagram input/output nodes must be objects with nonempty label and detail strings (0.459417ms)
+✔ bad dates, absent metadata, external covers, and broken diagrams fail early (0.785541ms)
+✔ nested Markdown validates diagram data and H1 headings before rendering (50.350416ms)
+✔ nested headings keep renderer IDs and nested diagrams count their prose once (11.594834ms)
+✔ article images accept local assets and HTTPS sources without unsafe URL forms (0.400167ms)
+✔ optional YouTube IDs accept the four series videos and reject unsafe values (16.909292ms)
+✔ optional SEO titles are trimmed and reject blank or non-string overrides (2.675ms)
+✔ cover dimensions are omitted for older posts and retained as a positive integer pair (2.014041ms)
+✔ cover dimensions reject lone values, non-numbers, and invalid integers (7.767583ms)
+✔ SEO description and social text overrides are optional, trimmed, and strictly text (11.354959ms)
+✔ canonical URLs require absolute HTTPS without credentials, fragments, or embedded whitespace (11.106083ms)
+✔ custom social images use local illustrations and require their own alternative text (1.83075ms)
+✔ noindex defaults to false and accepts only explicit booleans (2.861ms)
+✔ client-safe SEO validators reject incomplete preview values using save validation (0.430625ms)
+✔ related articles favor shared topics and exclude current article and drafts (0.130458ms)
+✔ RSS escapes user-visible text, uses stable permalinks, and omits drafts (0.23875ms)
+✔ advanced SEO frontmatter keeps optional values typed and rejects invalid values (15.679875ms)
+✔ both social image validators require safe raster paths and matching alternative text (10.907958ms)
+(node:23160) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/blog-editor-export.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ cleared optional settings export valid article frontmatter without changing the draft (14.029333ms)
+✔ exports preserve false, zero, numeric directives, and escaped scalar text (0.951708ms)
+✔ exports preserve body boundaries, leading thematic breaks, and trailing whitespace (6.076541ms)
+✔ required blank values are preserved for validation rather than silently omitted (0.466125ms)
+✔ cover dimensions survive Markdown export and can be removed (1.882292ms)
+(node:23161) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/blog-editor-recovery.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ clean tabs and stale recovery actions preserve another tab's unsaved edits (5.116375ms)
+(node:23162) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/blog-editor.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ editor reads, writes, uploads and request gates all fail closed outside development (50.991875ms)
+✔ requests require a loopback host and mutations require the exact origin (2.388125ms)
+✔ Next's internal URL can differ from the validated browser Host without weakening origin checks (1.24275ms)
+✔ index includes drafts and local covers; a no-op keeps every original byte (94.411042ms)
+✔ an unfinished draft does not block valid articles or change any files (41.6625ms)
+✔ every existing article opens and saves without changing its original bytes (440.369042ms)
+✔ saving edits the full body and known settings while preserving unknown YAML and Markdown (21.844166ms)
+✔ save retry handles the serializer's trailing newline and optional blank fields (9.118083ms)
+✔ SEO overrides and noindex round-trip, normalize, and reset without losing article content (26.841416ms)
+✔ invalid SEO, canonical, robots, and social image settings leave article bytes unchanged (26.098ms)
+✔ a body starting with a Markdown thematic break is never parsed as frontmatter (13.605625ms)
+✔ invalid metadata, headings, diagrams, covers and oversized saves leave the article untouched (62.36025ms)
+✔ stale or simultaneous saves cannot overwrite a newer article (9.072708ms)
+✔ path traversal and symlinked posts, covers and upload directories are rejected (11.455209ms)
+✔ JSON and streamed request size validation rejects malformed or oversized input (0.892959ms)
+✔ image uploads verify signature, ignore user filenames and reject SVG or oversized images (10.733458ms)
+✔ advanced robots and X card settings round-trip and can be cleared without adding defaults (37.632208ms)
+✔ X image saves require existing regular raster assets and keep bytes unchanged on failure (11.867542ms)
+✔ cover dimensions round-trip, update and clear without dropping other frontmatter (17.875209ms)
+✔ invalid cover dimensions cannot modify the saved file (9.46475ms)
+(node:23163) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/blog-seo-checks.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ checks well-formed content with shared word counts, repeated heading IDs, images and local links (12.654833ms)
+✔ invalid content and diagrams are reported without crashing the SEO UI (15.223542ms)
+✔ image checks match discarded renderer sources and distinguish decorative alt warnings (22.493875ms)
+✔ resolved references are audited and explicit missing references are detected without inspecting code (16.371958ms)
+✔ local link checks handle relative paths and encoded anchors but skip external targets (15.27075ms)
+✔ duplicates compare effective overrides and normalized whitespace without matching the current article (1.710208ms)
+✔ long titles and descriptions are editorial warnings, while SVG fallbacks advise a raster social override (0.587917ms)
+✔ local links distinguish drafts from unknown URLs that may have redirects (2.972458ms)
+✔ social image checks evaluate separate X images and inherit the Open Graph fallback (3.138ms)
+(node:23164) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/blog-seo.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ default SEO preserves the title template and resolves absolute canonical and social URLs (6.615125ms)
+✔ search overrides and social overrides remain independent of visible article content (0.600375ms)
+✔ unset social fields inherit search overrides and blank previews use article fallbacks (0.416875ms)
+✔ structured data describes the article, author, dates and breadcrumb trail (0.414792ms)
+✔ JSON-LD serialization cannot terminate its script and preserves the original text (0.501709ms)
+✔ drafts and noindex articles produce noindex while keeping links followable (0.687792ms)
+✔ sitemap includes self-canonical articles after URL normalization and excludes other canonicals (0.647ms)
+✔ X card overrides are independent and otherwise inherit Open Graph settings (0.228833ms)
+✔ appearance can render independently of malformed dates, body, and canonical settings (0.099667ms)
+✔ robots directives preserve zero and unlimited limits and match the public metadata (1.020959ms)
+✔ nosnippet takes precedence over snippet and video limits without hiding image limits (0.430792ms)
+✔ cover dimensions describe only the cover when social overrides use other images (1.381542ms)
+✔ X creator attribution comes only from the configured Twitter or X profile (1.783333ms)
+(node:23165) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/contact.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ accepts a valid enquiry, including surrounding whitespace (1.544042ms)
+✔ rejects empty, whitespace-only, short and malformed input (2.428167ms)
+✔ email fallback preserves user text without creating extra mail headers (0.700875ms)
+(node:23166) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/newsletter.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ accepts a public HTTPS signup URL and trims configuration whitespace (0.387958ms)
+✔ keeps email signup disabled for missing or unsafe configuration (0.117792ms)
+(node:23167) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/post-content.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ series URLs redirect permanently to articles with the matching video and short SEO title (1.326916ms)
+✔ the published collection has ten LinkedIn expansions plus the revised rendering article (95.4745ms)
+✔ the published token-cost example computes its stated result (0.937292ms)
+(node:23168) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/data/site.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ article metadata and structured data agree with published content and real images (81.040292ms)
+✔ the site, profile, blog and articles refer to the same author and canonical entities (0.593875ms)
+✔ JSON-LD cannot terminate its script element through article text (0.147792ms)
+✔ site configuration normalizes whitespace and trailing slashes before metadata consumes it (97.160583ms)
+✔ unset or blank site configuration uses the production canonical domain (268.2515ms)
+(node:23170) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/src/lib/utils.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/neeraj/.codex/worktrees/rag-pipeline-blog/Porfolio_blog_Site/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ article dates display the same calendar day across server and browser time zones (21.298542ms)
+✔ invalid or incomplete dates remain safe while editing an article (0.648041ms)
+ℹ tests 92
+ℹ suites 0
+ℹ pass 92
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1161.457458

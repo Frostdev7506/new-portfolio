@@ -1,0 +1,26 @@
+How do you give an AI agent access to a browser with your user session?
+
+Vercel built a tool and a companion skill for exactly that.
+
+This week's Claude skill is agent-browser.
+
+First, install the browser tool:
+`npm install -g agent-browser`
+
+Then install Chrome:
+`agent-browser install`
+
+Now install the skill for Claude Code:
+`npx skills add vercel-labs/agent-browser`
+
+The agent-browser tool controls Chrome. The companion skill teaches Claude how to use it.
+
+Now tell Claude: check that invalid emails are rejected, then submit a valid email.
+
+Claude opens the page and takes a text snapshot. It sees references for the email field, message field, and Send button. It fills in the form, clicks Send, and checks the confirmation.
+
+For larger tasks, give agent-browser to a subagent. It handles the browser work and returns a short report.
+
+If several helpers are working at once, give each one a named browser session so they do not interfere with each other's pages.
+
+Follow for the next Claude skill.

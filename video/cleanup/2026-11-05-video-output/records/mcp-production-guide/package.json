@@ -1,0 +1,17 @@
+{
+  "name": "mcp-production-guide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.8.197 preview",
+    "check": "npx --yes hyperframes@0.8.197 check",
+    "render": "npx --yes hyperframes@0.8.197 render",
+    "publish": "npx --yes hyperframes@0.8.197 publish"
+  },
+  "devDependencies": {
+    "asciinema-player": "3.6.3"
+  },
+  "dependencies": {
+    "gsap": "3.14.2"
+  }
+}

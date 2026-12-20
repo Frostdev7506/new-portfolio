@@ -1,0 +1,37 @@
+You type one sentence into ChatGPT or Claude. Is that all the AI sees?
+
+The app can add instructions, earlier messages, relevant facts and tools around your message. Choosing what the model receives at each step is context engineering.
+
+Day 6 of the AI Engineering Interview Series covers this with a simple customer-support example.
+
+
+
+A customer asks: “Can I return it?”
+
+That question alone doesn't identify the order. Your app brings in the earlier message about unopened headphones, the matching order delivered 10 days ago, and the applicable 30-day return policy.
+
+
+
+Now there is enough information to explain eligibility. Promotions and unrelated orders add no value to that answer.As the conversation grows, summarize older messages while preserving details that still matter. When a fact is missing, a tool can fetch it and the app can include the result in the next model call.
+
+
+
+Thought a bigger context window gives you more room. You still need to test whether the model uses the information correctly.For an AI engineering interview, explain what you include, what you leave out, and how you check the result.
+
+
+Your app has some information already. The login identifies the customer. If they opened chat from an order page, the app also knows the order ID.
+
+You give the model instructions and tools. For example: “Before answering a return question, check the order and applicable policy.” A tool called get_return_details is described as providing those facts.
+
+The model can request that tool:
+get_return_details(order_id="123")
+
+Your backend runs the lookup. It checks that the order belongs to this customer, queries the database and retrieves the applicable policy. It returns the delivery date, product category and return conditions.
+
+Your app sends another model request, including the conversation and those tool results. The model now has evidence to answer. That request → execution → result → next request is the standard client-tool loop.
+
+
+
+Watch Day 6: https://lnkd.in/dd3M_Q9h
+
+#AIEngineering #ContextEngineering #LLM

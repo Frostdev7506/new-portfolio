@@ -1,0 +1,428 @@
+{
+  "date": "2026-10-17",
+  "scope": "Unchanged published Remotion edits re-encoded for authorized Instagram upload. No publishing by this render subagent.",
+  "outputRoot": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6",
+  "sourceEdits": "none",
+  "sourcePreservationAudit": {
+    "2026-10-14-semantic-caching-short": {
+      "checked": 227,
+      "mismatches": []
+    },
+    "2026-10-15-model-routing-short": {
+      "checked": 203,
+      "mismatches": []
+    },
+    "2026-10-16-context-engineering-short": {
+      "checked": 399,
+      "mismatches": []
+    }
+  },
+  "concurrency": 1,
+  "browser": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+  "cleanup": {
+    "status": "complete",
+    "manifest": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/cleanup-days4-6.json",
+    "deletedFiles": 279,
+    "deletedLogicalBytes": 429924892,
+    "postPurgeAudit": {
+      "checkedUtc": "2026-10-17T13:02:10.300429+00:00",
+      "retainedHashesMatched": 829,
+      "proofHashesMatched": 3,
+      "allDeletedPathsAbsent": true,
+      "scopeDirectoryRemoved": true,
+      "stagingAbsent": true,
+      "verificationDirectoriesAbsent": true,
+      "leftovers": []
+    }
+  },
+  "reviewLimit": "Signal comparison and sampled encoded frames only; no continuous audiovisual watch-through or reach improvement claimed.",
+  "days": [
+    {
+      "day": 4,
+      "revision": "revision5",
+      "project": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/semantic-caching-remotion",
+      "composition": "Day4SemanticCaching",
+      "frames": 5228,
+      "fps": 30,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "cover": {
+        "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-4-clean-thumbnail.png",
+        "bytes": 1338072,
+        "sha256": "f7c72045cb9b851dd8dd1b72d72746c50a397da0a18c23d82857ad6cc5ddcc1b",
+        "dimensions": [
+          940,
+          1672
+        ]
+      },
+      "captions": {
+        "srt": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/semantic-caching-remotion/out/captions-v3.srt",
+        "srtSha256": "419a8ddfc2e92011f65c8d2d7e220718a891b1c94a154fba5b690f68b63b6119",
+        "sourceCaptionPages": 89,
+        "srtCues": 89,
+        "allWordsEqual": true,
+        "srtWordCount": 340,
+        "sourceWordCount": 340
+      },
+      "render": {
+        "day": 4,
+        "project": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/semantic-caching-remotion",
+        "composition": "Day4SemanticCaching",
+        "durationInFrames": 5228,
+        "status": "uploaded source removed after parent-verified Instagram publication",
+        "started": 1792239664.535038,
+        "command": [
+          "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/semantic-caching-remotion/node_modules/.bin/remotion",
+          "render",
+          "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/bundle",
+          "Day4SemanticCaching",
+          "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/day4-instagram.mp4",
+          "--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "--concurrency=1",
+          "--codec=h264",
+          "--crf=18",
+          "--audio-codec=aac",
+          "--audio-bitrate=320k",
+          "--image-format=jpeg",
+          "--pixel-format=yuv420p"
+        ],
+        "video": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day4/day4-instagram.mp4",
+        "bytes": 22930383,
+        "sha256": "cb41751f223aa65b55ee48f6b86c643fbd7de0c3cf75bed6938c0d7e43b5467b",
+        "videoDuration": "174.266667",
+        "containerDuration": "174.272000",
+        "pixelFormat": "yuvj420p",
+        "audioChannels": 2,
+        "protectedFiles": 227,
+        "protectedHashesUnchanged": true,
+        "fullDecodePassed": true,
+        "completed": 1792240226.157544
+      },
+      "mediaChecks": {
+        "day": 4,
+        "audio": {
+          "expectedStems": [
+            [
+              "day4_semantic_caching_voiceover_clean.wav",
+              0.7079457843841379
+            ],
+            [
+              "day4-bgm.wav",
+              1
+            ],
+            [
+              "day4-sfx.wav",
+              0.31622776601683794
+            ]
+          ],
+          "sampleRateForAlignment": 16000,
+          "zeroLagCorrelation": 0.9999576877008254,
+          "linearGainDb": -0.013459867918737937,
+          "bestLagSamplesWithin50ms": 0,
+          "clippedDecodedSamples": 0,
+          "decodedPeak": 0.43595415353775024,
+          "limits": "Objective signal comparison, not a subjective listening or voice-likeness assessment."
+        },
+        "captions": {
+          "source": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/semantic-caching-remotion/out/captions-v3.srt",
+          "srtCueCount": 89,
+          "sourcePageCount": 89,
+          "unchangedProtectedHashes": true
+        },
+        "sampledEncodedSeconds": [
+          1,
+          8,
+          20,
+          45,
+          70,
+          95,
+          120,
+          150,
+          173.5
+        ],
+        "contactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-day4-contact.jpg",
+        "visualStatus": "passed sampled encoded visual review",
+        "reviewLimit": "Nine encoded poses, not a continuous watch-through. Approved motion/source/caption timing unchanged."
+      },
+      "visualReview": {
+        "status": "passed sampled encoded visual review",
+        "frames": 9,
+        "observations": [
+          "Opening B-roll and caption present.",
+          "Original question/cache/matching/comparison assets visible.",
+          "Caption lines clear of primary graphic in sampled poses.",
+          "Final Source14/Reply14/invalid30 state and Day5 CTA retained.",
+          "No blank, missing asset or clipped text found in sampled poses."
+        ],
+        "limits": "Sampled nine encoded frames only; no new creative or technical claims approved."
+      },
+      "encodedLoudness": {
+        "integratedLUFS": -22.9,
+        "truePeakDbTP": -7.2
+      }
+    },
+    {
+      "day": 5,
+      "revision": "revision4",
+      "project": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/day5-model-routing-remotion",
+      "composition": "Day5ModelRouting",
+      "frames": 3191,
+      "fps": 30,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "cover": {
+        "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/thumbnail-clean-2026-10-15/day-5-clean-thumbnail.png",
+        "bytes": 1247348,
+        "sha256": "49b49383b0ead09156f65fd5eb87c2eb30551e4228bf8c4c8a99a624b79564a3",
+        "dimensions": [
+          941,
+          1672
+        ]
+      },
+      "captions": {
+        "srt": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/day5-model-routing-remotion/out/day5-captions.srt",
+        "srtSha256": "59e9fdaaa865b0daa0bacceadc35287103b7dff6cc9ffc28315c6a884bc49b25",
+        "sourceCaptionPages": 55,
+        "srtCues": 54,
+        "allWordsEqual": false,
+        "srtWordCount": 209,
+        "sourceWordCount": 213,
+        "allSpokenWordsEqual": true,
+        "spokenCaptionPages": 54,
+        "visualOnlyPages": [
+          "Follow for Day 6."
+        ],
+        "note": "SRT correctly excludes the unvoiced Follow for Day 6 end-card text."
+      },
+      "render": {
+        "day": 5,
+        "project": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/day5-model-routing-remotion",
+        "composition": "Day5ModelRouting",
+        "durationInFrames": 3191,
+        "status": "uploaded source removed after parent-verified Instagram publication",
+        "started": 1792240226.158217,
+        "command": [
+          "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/day5-model-routing-remotion/node_modules/.bin/remotion",
+          "render",
+          "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/bundle",
+          "Day5ModelRouting",
+          "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/day5-instagram.mp4",
+          "--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "--concurrency=1",
+          "--codec=h264",
+          "--crf=18",
+          "--audio-codec=aac",
+          "--audio-bitrate=256k",
+          "--image-format=jpeg"
+        ],
+        "video": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day5/day5-instagram.mp4",
+        "bytes": 14356268,
+        "sha256": "a1fc48548765ec360ffd24b1f0649fc1eeaf3051fcd83c03f965ac7de1bfdc96",
+        "videoDuration": "106.366667",
+        "containerDuration": "106.368000",
+        "pixelFormat": "yuvj420p",
+        "audioChannels": 2,
+        "protectedFiles": 203,
+        "protectedHashesUnchanged": true,
+        "fullDecodePassed": true,
+        "completed": 1792240581.522155
+      },
+      "mediaChecks": {
+        "day": 5,
+        "audio": {
+          "expectedStems": [
+            [
+              "day5-mix.wav",
+              1
+            ]
+          ],
+          "sampleRateForAlignment": 16000,
+          "zeroLagCorrelation": 0.9999657095801304,
+          "linearGainDb": -0.011041889073111835,
+          "bestLagSamplesWithin50ms": 0,
+          "clippedDecodedSamples": 0,
+          "decodedPeak": 0.8585839867591858,
+          "limits": "Objective signal comparison, not a subjective listening or voice-likeness assessment."
+        },
+        "captions": {
+          "source": "/Users/neeraj/.codex/visualizations/2026/10/14/01a1388f-6a8a-7083-8a05-4253e5eee10a/day5-model-routing-remotion/out/day5-captions.srt",
+          "srtCueCount": 54,
+          "sourcePageCount": 55,
+          "unchangedProtectedHashes": true
+        },
+        "sampledEncodedSeconds": [
+          1,
+          8,
+          20,
+          35,
+          50,
+          65,
+          80,
+          99,
+          105.8
+        ],
+        "contactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-day5-contact.jpg",
+        "visualStatus": "passed sampled encoded visual review",
+        "reviewLimit": "Nine encoded poses, not a continuous watch-through. Approved motion/source/caption timing unchanged."
+      },
+      "visualReview": {
+        "status": "passed sampled encoded visual review",
+        "frames": 9,
+        "observations": [
+          "Burning-cash opening and narrated captions present.",
+          "Model routing identity, request lanes, A/B comparison and payment test assets present.",
+          "Captions clear of primary graphics in sampled poses.",
+          "Separate visual-only Day6 end card retained without duplicate caption.",
+          "No blank, missing asset or clipped text found in sampled poses."
+        ],
+        "limits": "Nine encoded poses only; no continuous watch-through or creative edits."
+      },
+      "encodedLoudness": {
+        "integratedLUFS": -17.3,
+        "truePeakDbTP": -1.3
+      }
+    },
+    {
+      "day": 6,
+      "revision": "v5",
+      "project": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion",
+      "composition": "Day6ContextEngineering",
+      "frames": 2702,
+      "fps": 30,
+      "dimensions": [
+        1080,
+        1920
+      ],
+      "cover": {
+        "path": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/videos/2026-10-16-context-engineering-short/upload/day6-thumbnail.png",
+        "bytes": 1282747,
+        "sha256": "0a19855c32a30d8de35bb5871f802c7789e83c7f3eb9971db81976adf82a8b60",
+        "dimensions": [
+          940,
+          1673
+        ]
+      },
+      "captions": {
+        "srt": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/metadata/day6-context-engineering-v4.en.srt",
+        "srtSha256": "355a27f250cbd4c04b6712f22291ca05e285fe2bb64c5e777de112ff38a31ad2",
+        "sourceCaptionPages": 52,
+        "srtCues": 52,
+        "allWordsEqual": true,
+        "srtWordCount": 224,
+        "sourceWordCount": 224
+      },
+      "render": {
+        "day": 6,
+        "project": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion",
+        "composition": "Day6ContextEngineering",
+        "durationInFrames": 2702,
+        "status": "uploaded source removed after parent-verified Instagram publication",
+        "started": 1792241159.465353,
+        "command": [
+          "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/node_modules/.bin/remotion",
+          "render",
+          "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/bundle",
+          "Day6ContextEngineering",
+          "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/day6-instagram.mp4",
+          "--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+          "--concurrency=1",
+          "--codec=h264",
+          "--crf=18",
+          "--audio-codec=aac",
+          "--audio-bitrate=192k",
+          "--image-format=jpeg",
+          "--gl=angle"
+        ],
+        "video": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/instagram-days1-6/day4-6/day6/day6-instagram.mp4",
+        "bytes": 10265448,
+        "sha256": "35a6248efd38111dd9c9fd02c8d2472ca95676cf00242224a8e5b21725a5a0a2",
+        "videoDuration": "90.066667",
+        "containerDuration": "90.069000",
+        "pixelFormat": "yuvj420p",
+        "audioChannels": 2,
+        "protectedFiles": 243,
+        "protectedHashesUnchanged": true,
+        "fullDecodePassed": true,
+        "completed": 1792241343.870204
+      },
+      "mediaChecks": {
+        "day": 6,
+        "audio": {
+          "expectedStems": [
+            [
+              "day6-narration-v4.wav",
+              1
+            ],
+            [
+              "day6-bgm-v4.wav",
+              1
+            ]
+          ],
+          "sampleRateForAlignment": 16000,
+          "zeroLagCorrelation": 0.9982330516700808,
+          "linearGainDb": -0.049418865600457926,
+          "bestLagSamplesWithin50ms": 0,
+          "clippedDecodedSamples": 0,
+          "decodedPeak": 0.8993545770645142,
+          "referenceMixing": "Day6 mono narration is duplicated at unity to L/R in the renderer; sqrt(2) compensates only the diagnostic stereo-to-mono downmix. Source/composition volume remains 1.",
+          "limits": "Objective signal comparison, not a subjective listening or voice-likeness assessment."
+        },
+        "captions": {
+          "source": "/Users/neeraj/.codex/visualizations/2026/10/16/01a142b5-25d3-71f0-89e0-87eb09f610f6/day6-context-remotion/metadata/day6-context-engineering-v4.en.srt",
+          "srtCueCount": 52,
+          "sourcePageCount": 52,
+          "unchangedProtectedHashes": true
+        },
+        "sampledEncodedSeconds": [
+          1,
+          8,
+          18,
+          29,
+          40,
+          50,
+          62,
+          76,
+          89.5
+        ],
+        "contactSheet": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/video/series/instagram-days1-6-2026-10-17/render-day6-contact.jpg",
+        "visualStatus": "passed sampled encoded visual review",
+        "reviewLimit": "Nine encoded poses, not a continuous watch-through. Approved motion/source/caption timing unchanged.",
+        "musicOnlyEnding": {
+          "window": [
+            88.6,
+            89.8
+          ],
+          "correlation": 0.9997687837339726,
+          "linearGainDb": -0.024648424208319825
+        },
+        "rendererRecovery": {
+          "firstAttempt": "Chrome tab crashed at frame1432; internal retry stalled",
+          "probe": "Fresh exact-frame1432 still completed in5.414s and was visually inspected",
+          "resolution": "Full retry with identical source/settings/concurrency1 completed. No partial splice or media modification.",
+          "reference": "https://www.remotion.dev/docs/target-closed",
+          "cause": "Transient browser failure observed; underlying cause not established"
+        }
+      },
+      "visualReview": {
+        "status": "passed sampled encoded visual review",
+        "frames": 9,
+        "observations": [
+          "Typing B-roll/banner and narration captions present.",
+          "Persistent headphone/order/support-case assets visible through backend and results.",
+          "Dates/policy/unopened facts visible without new connectors.",
+          "Separate Day7 end card retained.",
+          "No blank, missing 3D layer or clipped text in sampled poses."
+        ],
+        "limits": "Nine encoded poses plus diagnostic frame1432 only; unchanged creative source and timing."
+      },
+      "encodedLoudness": {
+        "integratedLUFS": -18.0,
+        "truePeakDbTP": -0.9
+      }
+    }
+  ]
+}

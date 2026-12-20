@@ -1,0 +1,325 @@
+{
+  "title": "AI Engineering Interview Series — Day 1: KV caching",
+  "episode": 1,
+  "date": "2026-10-10",
+  "status": "v3_75_second_draft_technical_visual_checks_passed_user_review_pending",
+  "tool_requested": "Remotion",
+  "confirmed": {
+    "topic": "KV cache",
+    "narrator": "user",
+    "language": "English",
+    "series_intro": "Identify AI Engineering Interview Series, Day 1, and KV caching.",
+    "tone": "Direct, intuitive, plain English; avoid bookish definitions.",
+    "motion_method": "Preserve the latest GoDaddy video’s physical object choreography and causal transformations. That reference used HyperFrames + GSAP; the current implementation trial uses Remotion.",
+    "background": "Dark, for a developer audience; exact colors are not confirmed.",
+    "text_treatment": "Concise explanations tied to visible actions; no competing diagrams, numeric grids, machines or token tiles. No synchronized subtitle overlay.",
+    "audio_bed": "Very quiet instrumental music with subtle sound cues.",
+    "implementation_framework": "Remotion, explicitly requested for setup and trial.",
+    "duration_range_seconds": [
+      75,
+      90
+    ],
+    "explanation_priority": "One continuous email example understandable without audio: Can we meet tomorrow? A growing Saved work strip demonstrates repeated calculation and reuse in the same framing."
+  },
+  "proposal": {
+    "approved": false,
+    "concept": "One fixed email/reply stage: initial calculation, no-cache repeat, replay of the same moment, cached reuse with growing Saved work, then rename the strip KV cache and explain work/memory.",
+    "audience": "developers learning AI fundamentals",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 75,
+    "palette": {
+      "charcoal": "#15171C",
+      "warm_white": "#F2F0E9",
+      "orange": "#F08B50"
+    },
+    "motion": "Keep email and stage fixed. Use the same calculation motion before and during the no-cache repeat. Persist/reuse/append the same Saved work strip in the cached replay. Name the mechanism only after it is visible.",
+    "music_and_sound": "Confirmed very quiet instrumental music and subtle sound cues; exact track, licensing and mix pending.",
+    "approximate_duration_range_seconds": [
+      75,
+      90
+    ],
+    "palette_status": "Recommended exact colors for the confirmed dark treatment; color-pair contrast calculated, not an exported-video audit.",
+    "fonts": [
+      "Archivo Black",
+      "Inter"
+    ],
+    "font_status": "Recommended pairing inherited from the GoDaddy source; not separately user-confirmed.",
+    "palette_contrast": {
+      "method": "WCAG sRGB relative luminance ratio",
+      "warm_white_on_charcoal": 15.72,
+      "orange_on_charcoal": 7.27,
+      "charcoal_on_orange": 7.27,
+      "scope": "Color-pair calculations only; no exported-video audit exists."
+    },
+    "examples": [
+      {
+        "kind": "email_reply",
+        "input": "Can we meet tomorrow?",
+        "reply_progression": [
+          "Yes",
+          "tomorrow",
+          "works",
+          "for me"
+        ],
+        "comparison": "Replay the same moment and same beginning of the reply; demonstrate retained calculations, not different answers or a speed benchmark."
+      }
+    ]
+  },
+  "timing": {
+    "basis": "Draft windows and named visual actions only; no recorded speech or ASR timing.",
+    "recording_received": false,
+    "recording_path": null,
+    "recording_sha256": null,
+    "measured_audio_duration_seconds": null,
+    "final_video_duration_seconds": null,
+    "word_count_method": "whitespace-separated words",
+    "narration_word_count": 87,
+    "final_sync_verified": false,
+    "next_step": "Review the single-email v3 draft, receive the user’s natural English recording, measure speech and retime the actions without changing their causal order."
+  },
+  "source": {
+    "title": "Hugging Face: Caching",
+    "url": "https://huggingface.co/docs/transformers/main/cache_explanation",
+    "checked_on": "2026-10-10"
+  },
+  "illustration_limits": [
+    "The Saved work strip symbolizes computed per-layer key/value results, not the email text, a completed answer, queries or literal tensor sizes.",
+    "Both versions still use the earlier text. Cached reuse does not remove attention or every calculation.",
+    "The current reply piece is generated before its results are appended for use in a later step.",
+    "No-cache and cached passes replay the same reply beginning in the same framing; timings demonstrate actions, not measured speedup.",
+    "The visible phrase chunks are illustrative, not literal tokenizer boundaries.",
+    "The growing strip is a conceptual memory cost for a growing full-attention cache; no byte counts or bounded-cache claims."
+  ],
+  "scenes": [
+    {
+      "id": "series_intro",
+      "proposed_start_seconds": 0,
+      "proposed_end_seconds": 4,
+      "narration": "AI engineering interview series. Day one: KV caching.",
+      "word_count": 8,
+      "visual": "Introduce AI Engineering Interview Series, Day 1 and KV caching on the same dark stage."
+    },
+    {
+      "id": "reply_in_pieces",
+      "proposed_start_seconds": 4,
+      "proposed_end_seconds": 9,
+      "narration": "An AI writes its reply a small piece at a time.",
+      "word_count": 11,
+      "visual": "Establish one email: Can we meet tomorrow? Keep the email and reply area fixed; explain that replies form a small piece at a time."
+    },
+    {
+      "id": "initial_calculation",
+      "proposed_start_seconds": 9,
+      "proposed_end_seconds": 18,
+      "narration": "First, it does calculations using the email.",
+      "word_count": 7,
+      "visual": "Calculate from the email during 9–13s, leaving a baseline Saved work strip. Yes appears at 14s. The strip means calculation results, not a stored answer."
+    },
+    {
+      "id": "without_cache",
+      "proposed_start_seconds": 18,
+      "proposed_end_seconds": 32,
+      "narration": "Without caching, it repeats earlier calculations.",
+      "word_count": 6,
+      "visual": "Discard prior results at 20–20.8s. Repeat the same email calculation at 22–26s, calculate the already-generated Yes at 26.5–28s, then show tomorrow at 28.5s."
+    },
+    {
+      "id": "replay",
+      "proposed_start_seconds": 32,
+      "proposed_end_seconds": 35,
+      "narration": "Let’s replay that same moment.",
+      "word_count": 5,
+      "visual": "Replay that same moment: reset the reply to Yes and restore only the baseline email Saved work strip. Preserve the framing."
+    },
+    {
+      "id": "with_cache",
+      "proposed_start_seconds": 35,
+      "proposed_end_seconds": 52,
+      "narration": "With caching, it keeps those results and uses them again. Only the new piece adds new results. Both versions still use the earlier text.",
+      "word_count": 24,
+      "visual": "Keep prior results visible. Reuse at 37–38.3s, append results for Yes at 38.5–40s, and generate tomorrow at 40.5s. Reuse at 42–43.3s, append tomorrow results at 43.5–44.5s, and generate works at 44.5s. Reuse at 46–47.3s, append works results at 47.5–48.5s, and generate for me at 49s. Caption: both versions still use earlier text."
+    },
+    {
+      "id": "name_saved_work",
+      "proposed_start_seconds": 52,
+      "proposed_end_seconds": 63,
+      "narration": "Those saved results are called keys and values. Keeping them is KV caching.",
+      "word_count": 13,
+      "visual": "Name the retained results keys and values. At 54s, change the label Saved work to KV cache on the same strip; introduce no new diagram."
+    },
+    {
+      "id": "tradeoff",
+      "proposed_start_seconds": 63,
+      "proposed_end_seconds": 75,
+      "narration": "Less repeated calculation helps generate replies faster. But storing those results uses memory.",
+      "word_count": 13,
+      "visual": "Use the same stage to show Less work at 63–69s, then More memory at 69–75s. Keep the stored strip visible so the tradeoff follows from the demonstrated action."
+    }
+  ],
+  "narration_notes": {
+    "pronunciation": "K V = kay vee",
+    "read_aloud": "Read only narration.txt; do not read stage labels or time ranges."
+  },
+  "motion_reference": {
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short",
+    "entrypoint": "index.html",
+    "active_compositions": [
+      "compositions/one-rupee-catch-v7.html",
+      "compositions/price-tag-intro-v7.html",
+      "compositions/price-tag-outro-v7.html"
+    ],
+    "method": "Local CSS/SVG/font objects animated through paused registered GSAP timelines, precisely timed to recorded voice.",
+    "verified_mechanisms": [
+      "Opener: advert tilts and shrinks up, three calendar leaves fan with 0.085s stagger, converge into a receipt, receive a SKIP stamp, then the group sweeps away.",
+      "Price intro: tag drops 290px, swing settles through -19, 8, -5, 2.2, -2 degrees; masked price reveal, SVG strokeDashoffset drawing, small back.out(1.05) calendar settle.",
+      "Outro: tag settles once, calendar and cart enter from opposite sides, SVG lines trace; no perpetual decorative bounce."
+    ],
+    "adaptation": "Apply meaningful object continuity to the single fixed email/reply stage; the same Saved work strip is discarded/rebuilt or retained/reused, then renamed. Do not reintroduce competing diagrams or numeric grids.",
+    "source_structure_limit": "The reference film has distinct compositions and cuts; it is not one continuous shot.",
+    "registry_use": "Active source scenes directly adapt registry-inspired techniques; they do not mount complete registry template scenes.",
+    "historical_palette": [
+      "#F6F0E6",
+      "#24211D",
+      "#BB3E13"
+    ],
+    "palette_adaptation": "Same animation method, different dark palette requested for this episode."
+  },
+  "superseded_visual_direction": {
+    "artifact": "static wireframe, 14-second abstract packet study, and 86-second two-example numeric-grid draft",
+    "reason": "The latest instruction replaces them with one continuous email and a growing Saved work strip.",
+    "status": "superseded; retain only as history"
+  },
+  "next_visual_review": {
+    "artifact": "75-second silent Remotion single-email draft",
+    "status": "v3_ready_user_clarity_review_pending",
+    "purpose": "Check that viewers understand repeated calculation, saved results and memory cost from one continuous example without audio.",
+    "audio_scope": "This preliminary study is silent. The final Short retains the user’s English voice, very quiet instrumental music and subtle sound cues.",
+    "preview_url": "http://localhost:3110/KVCacheMotion"
+  },
+  "framework_history": [
+    {
+      "framework": "HyperFrames by HeyGen",
+      "status": "initial request; remains the framework of the GoDaddy visual reference"
+    },
+    {
+      "framework": "Remotion",
+      "url": "https://www.remotion.dev/",
+      "status": "current implementation framework; user explicitly requested setup and trial"
+    }
+  ],
+  "implementation": {
+    "framework": "Remotion",
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion",
+    "setup_status": "complete",
+    "render_verified": false,
+    "render_path": null,
+    "reference_adaptation": "Reproduce the reference’s physical object choreography using Remotion; the source’s GSAP runtime is historical rather than required for this trial.",
+    "preview_status": "v3_technical_visual_checks_passed_user_review_pending",
+    "preview_url": "http://localhost:3110/KVCacheMotion",
+    "project_readme": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/README.md",
+    "versions": {
+      "remotion": "4.0.534",
+      "@remotion/cli": "4.0.534",
+      "@remotion/fonts": "4.0.534",
+      "react": "19.2.3"
+    },
+    "render_kind": "MP4 export",
+    "verification": {
+      "status": "v3_technical_visual_checks_passed",
+      "record_path": "verification.json",
+      "lint": "ESLint and TypeScript passed",
+      "build": "passed",
+      "studio": "01:15.00, 1080x1920, 30fps; 30fps playback observed",
+      "current_reload_errors_or_warnings": [],
+      "diagnostic_frames": [
+        330,
+        510,
+        630,
+        720,
+        990,
+        1125,
+        1185,
+        1530,
+        1680,
+        2160
+      ],
+      "diagnostic_directory": "out/v3-frames",
+      "visual_review": "Ten full-resolution frames inspected; no observed overlap or clipping.",
+      "pixel_checks": [
+        "Initial calculation crop frame330 equals repeated calculation crop frame720.",
+        "Entire email/strip/reply crop frame510 equals replay crop frame990.",
+        "No-cache strip empty at630.",
+        "Old cached strip persists and extends at1185/1530."
+      ],
+      "technical_review": "no blockers",
+      "screenshots": [
+        "out/studio-preview-v3.jpg",
+        "out/studio-full-preview-v3.jpg"
+      ],
+      "user_clarity_review": "pending",
+      "scope": "V3 source, playback, visual and pixel-state checks only; no voice synchronization or MP4 export verified."
+    },
+    "draft": {
+      "composition": "KVCacheMotion",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_frames": 2250,
+      "duration_seconds": 75,
+      "audio": "silent draft; own English recording and mix pending",
+      "status": "technical_visual_checks_passed_user_review_pending"
+    }
+  },
+  "revision": 3,
+  "previous_versions": [
+    {
+      "revision": 1,
+      "narration_path": "narration-v1.txt",
+      "storyboard_path": "previousstoryboard-v1.json",
+      "narration_word_count": 92,
+      "planned_duration_range_seconds": [
+        50,
+        55
+      ],
+      "preview_duration_seconds": 14,
+      "status": "rejected/superseded; earlier technical checks do not validate v2"
+    },
+    {
+      "revision": 2,
+      "narration_path": "narration-v2.txt",
+      "storyboard_path": "previousstoryboard-v2.json",
+      "plan_path": "previous-plan-v2.md",
+      "narration_word_count": 156,
+      "preview_duration_seconds": 86,
+      "status": "superseded by the single-email v3 direction; historical verification only"
+    }
+  ],
+  "audio_preparation": {
+    "status": "v3_visual_anchors_prepared_pending_user_recording",
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion",
+    "recording_guide": "recording-guide.md",
+    "handoff": "audio-prep/README.md",
+    "audio_plan": "audio-prep/audio-plan.json",
+    "music_metadata": "audio-prep/music-asset.json",
+    "sfx_metadata": "audio-prep/sfx-assets.json",
+    "candidate_directory": "audio-prep/candidates",
+    "provenance_directory": "audio-prep/provenance",
+    "music_candidate": {
+      "title": "Digital Clouds",
+      "provider": "Mixkit",
+      "duration_seconds": 101.0155,
+      "reuse": "Identical hash to the previous GoDaddy source; license/source provenance retained."
+    },
+    "sfx_candidates": [
+      "click-soft",
+      "key-press"
+    ],
+    "placement": "Outside public; not mounted in the silent composition.",
+    "provisional_visual_cue_count": 7,
+    "measured_speech_times": null,
+    "final_gains": null,
+    "next_step": "Receive the user’s own English recording, measure speech, retime v3 actions and selected cues, audition candidates, then mix and verify the encoded export.",
+    "user_clarity_acceptance": "pending",
+    "final_sync_verified": false
+  }
+}

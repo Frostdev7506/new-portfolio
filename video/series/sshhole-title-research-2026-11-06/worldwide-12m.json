@@ -1,0 +1,49 @@
+{
+  "url": "https://trends.google.com/trends/explore?gprop=youtube&q=SSHhole,OpenSSH,Alpine%20Linux,SSH%20vulnerability,Linux%20vulnerability",
+  "geo": "Worldwide",
+  "window": "Past 12 months",
+  "property": "YouTube Search",
+  "categories": "All categories",
+  "kind": "Search terms",
+  "observedDate": "2026-11-06",
+  "data": {
+    "relatedQueries": [
+      {
+        "href": "/trends/explore?q=mx+linux&date=today+12-m",
+        "text": "1\nmx linux\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=bodhi+linux&date=today+12-m",
+        "text": "3\nbodhi linux\n+600%"
+      },
+      {
+        "href": "/trends/explore?q=postmarketos&date=today+12-m",
+        "text": "4\npostmarketos\n+400%"
+      },
+      {
+        "href": "/trends/explore?q=antix+linux&date=today+12-m",
+        "text": "5\nantix linux\n+200%"
+      },
+      {
+        "href": "/trends/explore?q=tailscale+ssh+vulnerability&date=today+12-m",
+        "text": "1\ntailscale ssh vulnerability\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=linux+kernel&date=today+12-m",
+        "text": "1\nlinux kernel\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=linux+kernel+vulnerability&date=today+12-m",
+        "text": "2\nlinux kernel vulnerability\nBreakout"
+      },
+      {
+        "href": "/trends/explore?q=php+vulnerability+2026&date=today+12-m",
+        "text": "3\nphp vulnerability 2026\nBreakout"
+      }
+    ],
+    "tables": [
+      "x1\tSSHhole\tOpenSSH\tAlpine Linux\tSSH vulnerability\tLinux vulnerability\nAverage\t0\t24\t65\t0\t5",
+      "x\ty1\ty2\ty3\ty4\ty5\n‪Nov 2, 2025‬\t0\t0\t48\t0\t0\n‪Nov 9, 2025‬\t0\t30\t63\t0\t0\n‪Nov 16, 2025‬\t0\t20\t52\t0\t0\n‪Nov 23, 2025‬\t0\t21\t51\t0\t0\n‪Nov 30, 2025‬\t0\t41\t59\t0\t20\n‪Dec 7, 2025‬\t0\t30\t78\t0\t0\n‪Dec 14, 2025‬\t0\t38\t81\t0\t0\n‪Dec 21, 2025‬\t0\t0\t59\t0\t0\n‪Dec 28, 2025‬\t0\t24\t68\t0\t0\n‪Jan 4, 2026‬\t0\t26\t89\t0\t0\n‪Jan 11, 2026‬\t0\t23\t60\t0\t0\n‪Jan 18, 2026‬\t0\t20\t80\t0\t0\n‪Jan 25, 2026‬\t0\t0\t60\t0\t0\n‪Feb 1, 2026‬\t0\t27\t73\t0\t0\n‪Feb 8, 2026‬\t0\t43\t26\t0\t0\n‪Feb 15, 2026‬\t0\t26\t49\t0\t0\n‪Feb 22, 2026‬\t0\t32\t57\t0\t0\n‪Mar 1, 2026‬\t0\t27\t43\t0\t0\n‪Mar 8, 2026‬\t0\t23\t60\t0\t0\n‪Mar 15, 2026‬\t0\t18\t69\t0\t0\n‪Mar 22, 2026‬\t0\t0\t62\t0\t0\n‪Mar 29, 2026‬\t0\t24\t54\t0\t0\n‪Apr 5, 2026‬\t0\t28\t59\t0\t0\n‪Apr 12, 2026‬\t0\t0\t76\t0\t0\n‪Apr 19, 2026‬\t0\t23\t71\t0\t0\n‪Apr 26, 2026‬\t0\t0\t62\t0\t33\n‪May 3, 2026‬\t0\t0\t22\t0\t40\n‪May 10, 2026‬\t0\t0\t67\t0\t31\n‪May 17, 2026‬\t0\t24\t64\t0\t0\n‪May 24, 2026‬\t0\t22\t46\t0\t0\n‪May 31, 2026‬\t0\t26\t78\t0\t18\n‪Jun 7, 2026‬\t0\t31\t83\t0\t0\n‪Jun 14, 2026‬\t0\t26\t70\t0\t0\n‪Jun 21, 2026‬\t0\t37\t96\t0\t0\n‪Jun 28, 2026‬\t0\t55\t82\t0\t0\n‪Jul 5, 2026‬\t0\t46\t81\t0\t0\n‪Jul 12, 2026‬\t0\t54\t86\t0\t0\n‪Jul 19, 2026‬\t0\t43\t100\t0\t0\n‪Jul 26, 2026‬\t0\t39\t62\t0\t0\n‪Aug 2, 2026‬\t0\t28\t84\t0\t0\n‪Aug 9, 2026‬\t0\t23\t60\t0\t0\n‪Aug 16, 2026‬\t0\t32\t60\t0\t0\n‪Aug 23, 2026‬\t0\t0\t69\t0\t0\n‪Aug 30, 2026‬\t0\t0\t58\t0\t18\n‪Sep 6, 2026‬\t0\t21\t71\t0\t20\n‪Sep 13, 2026‬\t0\t31\t58\t0\t0\n‪Sep 20, 2026‬\t0\t22\t68\t0\t21\n‪Sep 27, 2026‬\t0\t30\t90\t0\t20\n‪Oct 4, 2026‬\t0\t27\t76\t0\t0\n‪Oct 11, 2026‬\t0\t22\t58\t0\t0\n‪Oct 18, 2026‬\t0\t34\t50\t0\t5\n‪Oct 25, 2026‬\t0\t24\t50\t2\t13\n‪Nov 1, 2026‬\t7\t36\t59\t2\t14"
+    ]
+  }
+}

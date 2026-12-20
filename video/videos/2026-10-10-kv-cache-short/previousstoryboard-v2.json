@@ -1,0 +1,309 @@
+{
+  "title": "AI Engineering Interview Series — Day 1: KV caching",
+  "episode": 1,
+  "date": "2026-10-10",
+  "status": "v2_playable_draft_technical_visual_checks_verified_user_clarity_review_pending",
+  "tool_requested": "Remotion",
+  "confirmed": {
+    "topic": "KV cache",
+    "narrator": "user",
+    "language": "English",
+    "series_intro": "Identify AI Engineering Interview Series, Day 1, and KV caching.",
+    "tone": "Direct, intuitive, plain English; avoid bookish definitions.",
+    "motion_method": "Preserve the latest GoDaddy video’s physical object choreography and causal transformations. That reference used HyperFrames + GSAP; the current implementation trial uses Remotion.",
+    "background": "Dark, for a developer audience; exact colors are not confirmed.",
+    "text_treatment": "Use enough concise on-screen explanation to make the story understandable without audio; no synchronized subtitle overlay.",
+    "audio_bed": "Very quiet instrumental music with subtle sound cues.",
+    "implementation_framework": "Remotion, explicitly requested for setup and trial.",
+    "duration_range_seconds": [
+      75,
+      90
+    ],
+    "explanation_priority": "Self-explanatory without audio, with deeper explanation and one or two real-world examples."
+  },
+  "proposal": {
+    "approved": false,
+    "concept": "Explain calculation reuse through two real-world examples: a customer email plus refund policy, then a checkout-code fix. Name keys and values after the first mechanism is visible.",
+    "audience": "developers learning AI fundamentals",
+    "aspect_ratio": "9:16",
+    "target_duration_seconds": 86,
+    "palette": {
+      "charcoal": "#15171C",
+      "warm_white": "#F2F0E9",
+      "orange": "#F08B50"
+    },
+    "motion": "Keep readable input, generated output and computed data visible. Show discard/rebuild versus persist/reuse/append with causal object transformations and enough reading time. The same output appears in both lanes; the comparison is by generation step, not wall-clock speed.",
+    "music_and_sound": "Confirmed very quiet instrumental music and subtle sound cues; exact track, licensing and mix pending.",
+    "approximate_duration_range_seconds": [
+      75,
+      90
+    ],
+    "palette_status": "Recommended exact colors for the confirmed dark treatment; color-pair contrast calculated, not an exported-video audit.",
+    "fonts": [
+      "Archivo Black",
+      "Inter"
+    ],
+    "font_status": "Recommended pairing inherited from the GoDaddy source; not separately user-confirmed.",
+    "palette_contrast": {
+      "method": "WCAG sRGB relative luminance ratio",
+      "warm_white_on_charcoal": 15.72,
+      "orange_on_charcoal": 7.27,
+      "charcoal_on_orange": 7.27,
+      "scope": "Color-pair calculations only; no exported-video audit exists."
+    },
+    "examples": [
+      {
+        "kind": "customer_support",
+        "input": "Sam reports a damaged item; the policy allows a refund or replacement.",
+        "output": "A reply using the email and policy. Both comparison lanes generate the same reply.",
+        "role": "Show why each next generated piece needs earlier context and how calculated numeric representations can be reused."
+      },
+      {
+        "kind": "coding",
+        "input": "def line_total(price, qty): return price",
+        "test": "price ₹100, quantity 3; expected ₹300",
+        "fix": "return price * qty",
+        "output": "Both comparison lanes generate the same corrected function.",
+        "role": "Show repeated use of file, test and patch context while the fix is generated."
+      }
+    ]
+  },
+  "timing": {
+    "basis": "provisional estimates, not measured speech cues",
+    "recording_received": false,
+    "recording_path": null,
+    "recording_sha256": null,
+    "measured_audio_duration_seconds": null,
+    "final_video_duration_seconds": null,
+    "word_count_method": "whitespace-separated words",
+    "narration_word_count": 156,
+    "final_sync_verified": false,
+    "next_step": "Review the self-explanatory v2 draft, receive the user’s natural English recording, measure sentence boundaries, and retime the full video to the audio."
+  },
+  "source": {
+    "title": "Hugging Face: Caching",
+    "url": "https://huggingface.co/docs/transformers/main/cache_explanation",
+    "checked_on": "2026-10-10"
+  },
+  "illustration_limits": [
+    "Simplified causal transformer with a growing full-attention KV cache; bounded cache strategies are outside this example.",
+    "Keys and values are computed numeric representations at individual attention layers, not stored text, answers, queries or literal tensor dimensions.",
+    "Without cache, earlier calculations are discarded and rebuilt at subsequent generation steps; with cache, earlier computed K/V persist, are reused and new K/V are appended.",
+    "Earlier context remains in use with a cache; caching does not remove every calculation or pre-generate the answer.",
+    "Both lanes produce the same output. Their alignment demonstrates generation steps, not a measured speedup or latency benchmark.",
+    "Token or text-piece boundaries are illustrative, not verified tokenizer output.",
+    "A predicted next piece is distinct from the current piece being processed into cached data.",
+    "Memory growth is conceptual; no invented byte counts or speed figures."
+  ],
+  "scenes": [
+    {
+      "id": "series_intro",
+      "proposed_start_seconds": 0,
+      "proposed_end_seconds": 5,
+      "narration": "AI engineering interview series. Day one: KV caching.",
+      "word_count": 8,
+      "visual": "Identify AI Engineering Interview Series, Day 1 and KV caching. Establish that the topic is reusing calculation work while generating a reply."
+    },
+    {
+      "id": "email_policy_example",
+      "proposed_start_seconds": 5,
+      "proposed_end_seconds": 42,
+      "narration": "Say an AI is replying to a customer using your refund policy.\nIt writes in small pieces called tokens.\nEvery next piece needs the email, the policy, and the reply so far.\nWithout a cache, it repeats some calculations for that earlier text.\nWith a cache, it keeps those numbers, reuses them, and adds new ones as the reply grows.\nIt still uses the earlier context.",
+      "word_count": 66,
+      "visual": "Show Sam’s damaged-item email and a refund/replacement policy. Build the same reply in two aligned lanes: without cache, earlier calculation blocks are discarded and rebuilt at the next generation step; with cache, computed numeric blocks persist, are accessed and gain new blocks. Keep the input text and growing output readable so the demonstration is understandable without audio."
+    },
+    {
+      "id": "name_keys_values",
+      "proposed_start_seconds": 42,
+      "proposed_end_seconds": 53,
+      "narration": "These saved numbers are the keys and values.\nKeys help find relevant context; values carry its information.\nThat's your KV cache.",
+      "word_count": 21,
+      "visual": "Name the already-visible computed representations keys and values. Explain on screen: keys help find relevant context; values carry its information. Show that these are numbers, not stored text or finished answers."
+    },
+    {
+      "id": "checkout_code_example",
+      "proposed_start_seconds": 53,
+      "proposed_end_seconds": 77,
+      "narration": "Now a coding assistant is fixing this checkout function.\nA hundred times three should be three hundred.\nWhile it writes the fix, it reuses calculations for the file, the test, and the patch so far.\nThe answer is still being generated, piece by piece.",
+      "word_count": 44,
+      "visual": "Show def line_total(price, qty): return price and the test price ₹100 × qty 3 → expected ₹300. The assistant generates return price * qty. Compare the same patch output: prior file/test/patch calculations are rebuilt without cache, while earlier numeric K/V persist and are reused with new data appended. Step through generation, not a speed race."
+    },
+    {
+      "id": "memory_tradeoff",
+      "proposed_start_seconds": 77,
+      "proposed_end_seconds": 86,
+      "narration": "The tradeoff? Longer histories store more numbers, using more memory.\nKV caching: less repeated work, more memory.",
+      "word_count": 17,
+      "visual": "Extend a visible history and its stored numeric data to show the memory cost of a growing cache. Resolve to Less repeated work / More memory, keeping the meaning readable without audio."
+    }
+  ],
+  "narration_notes": {
+    "pronunciation": "K V = kay vee",
+    "read_aloud": "Read only narration.txt; do not read stage labels or time ranges."
+  },
+  "motion_reference": {
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a123e5-2783-79d1-bbf3-7fba3adfc21f/godaddy-domain-short",
+    "entrypoint": "index.html",
+    "active_compositions": [
+      "compositions/one-rupee-catch-v7.html",
+      "compositions/price-tag-intro-v7.html",
+      "compositions/price-tag-outro-v7.html"
+    ],
+    "method": "Local CSS/SVG/font objects animated through paused registered GSAP timelines, precisely timed to recorded voice.",
+    "verified_mechanisms": [
+      "Opener: advert tilts and shrinks up, three calendar leaves fan with 0.085s stagger, converge into a receipt, receive a SKIP stamp, then the group sweeps away.",
+      "Price intro: tag drops 290px, swing settles through -19, 8, -5, 2.2, -2 degrees; masked price reveal, SVG strokeDashoffset drawing, small back.out(1.05) calendar settle.",
+      "Outro: tag settles once, calendar and cart enter from opposite sides, SVG lines trace; no perpetual decorative bounce."
+    ],
+    "adaptation": "Adapt causal object transformations to the email/policy comparison and checkout-code comparison, with enough concise on-screen explanation and reading time. Do not force price-number reels or the rejected abstract packet-only scene into the new story.",
+    "source_structure_limit": "The reference film has distinct compositions and cuts; it is not one continuous shot.",
+    "registry_use": "Active source scenes directly adapt registry-inspired techniques; they do not mount complete registry template scenes.",
+    "historical_palette": [
+      "#F6F0E6",
+      "#24211D",
+      "#BB3E13"
+    ],
+    "palette_adaptation": "Same animation method, different dark palette requested for this episode."
+  },
+  "superseded_visual_direction": {
+    "artifact": "static inline wireframe and 14-second abstract KV-packet preview",
+    "reason": "User found the preview confusing and requested a deeper explanation understandable without audio, with one or two real-world examples.",
+    "status": "rejected and superseded"
+  },
+  "next_visual_review": {
+    "artifact": "86-second silent Remotion draft with email/policy and checkout-code examples",
+    "status": "playable_draft_ready_user_clarity_review_pending",
+    "purpose": "Check that the story explains KV caching without audio before recording and final synchronization.",
+    "audio_scope": "This preliminary study is silent. The final Short retains the user’s English voice, very quiet instrumental music and subtle sound cues.",
+    "preview_url": "http://localhost:3110/KVCacheMotion"
+  },
+  "framework_history": [
+    {
+      "framework": "HyperFrames by HeyGen",
+      "status": "initial request; remains the framework of the GoDaddy visual reference"
+    },
+    {
+      "framework": "Remotion",
+      "url": "https://www.remotion.dev/",
+      "status": "current implementation framework; user explicitly requested setup and trial"
+    }
+  ],
+  "implementation": {
+    "framework": "Remotion",
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion",
+    "setup_status": "complete",
+    "render_verified": false,
+    "render_path": null,
+    "reference_adaptation": "Reproduce the reference’s physical object choreography using Remotion; the source’s GSAP runtime is historical rather than required for this trial.",
+    "preview_status": "v2_playable_technical_visual_checks_verified_user_review_pending",
+    "preview_url": "http://localhost:3110/KVCacheMotion",
+    "project_readme": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion/README.md",
+    "versions": {
+      "remotion": "4.0.534",
+      "@remotion/cli": "4.0.534",
+      "@remotion/fonts": "4.0.534",
+      "react": "19.2.3"
+    },
+    "render_kind": "MP4 export",
+    "verification": {
+      "status": "v2_technical_visual_checks_verified",
+      "record_path": "verification.json",
+      "checks": {
+        "lint": "ESLint and TypeScript passed",
+        "build": "Remotion bundle passed",
+        "studio": "01:26.00,1080x1920,30fps; approximately30fps playback observed",
+        "preview_console_errors_or_warnings": [],
+        "visual_review": "Six full-resolution frames reviewed: opening, active rebuild/reuse, email reply complete, keys/values, checkout fix, memory tradeoff. No observed clipping or overlapping text.",
+        "technical_review": "No conceptual blockers: retained K/V distinct from answer, current pieces processed only after generated, prior context consulted, new state appended."
+      },
+      "diagnostic_stills": [
+        {
+          "frame": 90,
+          "path": "out/v2-frames/element-0090.png",
+          "sha256": "c56e55241350bc0417c99f230644463550fe4e7b72dd108a23c98025cdc1ac4e"
+        },
+        {
+          "frame": 612,
+          "path": "out/v2-frames/element-0612.png",
+          "sha256": "148b4e4310bb78742fcf82cd4de9678afcc695613a4d1a7c503198b3e2dc2c43"
+        },
+        {
+          "frame": 1230,
+          "path": "out/v2-frames/element-1230.png",
+          "sha256": "ca593462af2e09b6666d92fc0154171bf3f76189115098526d64315a189375c2"
+        },
+        {
+          "frame": 1500,
+          "path": "out/v2-frames/element-1500.png",
+          "sha256": "6358f806ebb4d8cd69efee0877131eb6248b5980ef703960ceb4b6102191cc03"
+        },
+        {
+          "frame": 2250,
+          "path": "out/v2-frames/element-2250.png",
+          "sha256": "cef82fd56c943ed5a3ee45ed5a1ab9cf8e847e2f1b003e9e123d8a3a6475da2a"
+        },
+        {
+          "frame": 2520,
+          "path": "out/v2-frames/element-2520.png",
+          "sha256": "751dd03553a9a3b0ec3b4f3990fe8f6df2f217b0c92058c52c50d23df87dd00a"
+        }
+      ],
+      "studio_screenshot": "out/studio-preview-v2.jpg",
+      "user_clarity_review": "pending",
+      "scope": "Current v2 source, Studio playback and six diagnostic stills; no MP4 or final voice/video synchronization verified."
+    },
+    "draft": {
+      "composition": "KVCacheMotion",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "duration_frames": 2580,
+      "duration_seconds": 86,
+      "audio": "silent draft; own English narration and quiet music/cues pending",
+      "status": "playable_technical_visual_checks_verified_user_clarity_review_pending"
+    }
+  },
+  "revision": 2,
+  "previous_versions": [
+    {
+      "revision": 1,
+      "narration_path": "narration-v1.txt",
+      "storyboard_path": "previousstoryboard-v1.json",
+      "narration_word_count": 92,
+      "planned_duration_range_seconds": [
+        50,
+        55
+      ],
+      "preview_duration_seconds": 14,
+      "status": "rejected/superseded; earlier technical checks do not validate v2"
+    }
+  ],
+  "audio_preparation": {
+    "status": "unmixed_candidates_prepared_pending_user_recording",
+    "project_root": "/Users/neeraj/.codex/visualizations/2026/10/10/01a12670-f183-7291-9b30-fdba8c0caee3/kv-cache-remotion",
+    "recording_guide": "recording-guide.md",
+    "handoff": "audio-prep/README.md",
+    "audio_plan": "audio-prep/audio-plan.json",
+    "music_metadata": "audio-prep/music-asset.json",
+    "sfx_metadata": "audio-prep/sfx-assets.json",
+    "candidate_directory": "audio-prep/candidates",
+    "provenance_directory": "audio-prep/provenance",
+    "music_candidate": {
+      "title": "Digital Clouds",
+      "provider": "Mixkit",
+      "duration_seconds": 101.0155,
+      "reuse": "Identical hash to the previous GoDaddy source; license/source provenance retained."
+    },
+    "sfx_candidates": [
+      "click-soft",
+      "key-press"
+    ],
+    "placement": "Outside public; not mounted in the silent composition.",
+    "provisional_visual_cue_count": 6,
+    "measured_speech_times": null,
+    "final_gains": null,
+    "next_step": "Receive and preserve the user’s own English recording, measure speech, retime scenes and cues, audition candidates, then mix and verify the encoded export.",
+    "user_clarity_acceptance": "pending",
+    "final_sync_verified": false
+  }
+}

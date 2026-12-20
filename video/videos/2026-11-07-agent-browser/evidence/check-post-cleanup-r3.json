@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 28
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 55.266666666666666,
+    "samples": [
+      3.07,
+      9.211,
+      15.352,
+      21.493,
+      27.633,
+      33.774,
+      39.915,
+      46.056,
+      52.196
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.07,
+      15.352,
+      27.633,
+      39.915,
+      52.196
+    ],
+    "checked": 28,
+    "passed": 28
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 443
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "9c7291ff-7710-4901-b6eb-c84b91270ec6",
+    "revision": null,
+    "report": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/.hyperframes/artifacts/checks/9c7291ff-7710-4901-b6eb-c84b91270ec6.json",
+    "attribution": "inputs-changed"
+  },
+  "_meta": {
+    "version": "0.9.20",
+    "latestVersion": "0.9.20",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-07T12:26:37.059Z",
+    "skillsOutdated": 3,
+    "skillsMissing": 0
+  }
+}

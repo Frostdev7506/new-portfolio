@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<rect width="1080" height="1920" fill="#101820"/>
+<g font-family="Arial, sans-serif" fill="#F5F5F0">
+<text x="954" y="190" text-anchor="end" font-size="45" font-weight="700">DAY 9</text>
+<text x="96" y="390" font-family="Arial Black, sans-serif" font-size="148" font-weight="900">AGENTIC</text>
+<text x="90" y="640" font-family="Arial Black, sans-serif" font-size="254" font-weight="900" fill="#48D7E8">RAG</text>
+<text x="100" y="740" font-size="58" font-weight="700">When should AI search again?</text>
+<g transform="translate(118 890)">
+<rect width="844" height="267" rx="24" fill="#F5F5F0"/>
+<text x="42" y="65" fill="#101820" font-size="33" font-weight="700">STANDARD RAG</text>
+<text x="42" y="127" fill="#596A73" font-size="29">Application-defined path</text>
+<rect x="42" y="162" width="300" height="65" rx="12" fill="#DCE6E7"/>
+<text x="192" y="206" text-anchor="middle" fill="#101820" font-size="38" font-weight="700">Search</text>
+<path d="M370 195H448m-19-19 19 19-19 19" stroke="#087E92" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="484" y="162" width="318" height="65" rx="12" fill="#DCE6E7"/>
+<text x="643" y="206" text-anchor="middle" fill="#101820" font-size="38" font-weight="700">Answer</text>
+</g>
+<g transform="translate(118 1225)">
+<rect width="844" height="356" rx="24" fill="#48D7E8"/>
+<text x="42" y="65" fill="#101820" font-size="33" font-weight="700">AGENTIC RAG</text>
+<text x="42" y="127" fill="#101820" font-size="29">Model chooses the next lookup</text>
+<g font-size="36" font-weight="700" fill="#101820">
+<rect x="42" y="168" width="202" height="80" rx="12" fill="#F5F5F0"/><text x="143" y="219" text-anchor="middle">Search</text>
+<rect x="321" y="168" width="202" height="80" rx="12" fill="#F5F5F0"/><text x="422" y="219" text-anchor="middle">Read</text>
+<rect x="600" y="168" width="202" height="80" rx="12" fill="#F5F5F0"/><text x="701" y="219" text-anchor="middle">Decide</text>
+</g>
+<path d="M260 208H302m-14-14 14 14-14 14M539 208H581m-14-14 14 14-14 14M702 265v35H144v-35m-14 14 14-14 14 14" stroke="#101820" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>

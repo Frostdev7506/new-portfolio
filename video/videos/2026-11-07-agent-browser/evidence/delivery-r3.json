@@ -1,0 +1,18 @@
+{
+  "project_export": "/Users/neeraj/neeraj/projects/Porfolio_blog_Site/output/agent-browser-short/renders/claude-skill-of-the-week-01-agent-browser.mp4",
+  "downloads_copy": "/Users/neeraj/Downloads/claude-skill-of-the-week-01-agent-browser.mp4",
+  "sha256": "a485e62ab3f74afcf49d9f55b0bae4f05cd90b9e2f7ac44c1069e8a8be19c7a1",
+  "bytes": 6244429,
+  "duration": 55.266667,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "full_decode": "passed",
+  "approved_revision": 3,
+  "schedule": "2026-11-08T12:00:00+05:30",
+  "project_export_status": "Removed redundant project copy after verified upload; use downloads_copy.",
+  "youtube_url": "https://youtube.com/shorts/Y1sdih8Ay3M",
+  "youtube_status": "Scheduled"
+}
