@@ -1,22 +1,23 @@
 import type { Metadata } from "next";
-import { DM_Sans, Newsreader } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SiteHeader } from "@/components/layout/site-header";
 import { Footer } from "@/components/layout/footer";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { baseMetadata, personJsonLd, serializeJsonLd, websiteJsonLd } from "@/lib/seo";
 
-const bodyFont = DM_Sans({
-  subsets: ["latin"],
+const bodyFont = localFont({
+  src: "./fonts/dm-sans-latin-variable.woff2",
   variable: "--font-body",
   display: "swap",
+  weight: "100 1000",
 });
 
-const editorialFont = Newsreader({
-  subsets: ["latin"],
+const editorialFont = localFont({
+  src: "./fonts/newsreader-latin-variable.woff2",
   variable: "--font-editorial",
   display: "swap",
-  weight: ["400", "500"],
+  weight: "400 500",
 });
 
 export const metadata: Metadata = baseMetadata();
