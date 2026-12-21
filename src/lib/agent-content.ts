@@ -133,6 +133,7 @@ export function buildAgentIndex(posts: PostSummary[]): string {
       `- ${link("About", siteUrl("/about"))}: Background, experience, education, certifications, and toolkit.`,
       `- ${link("Projects", siteUrl("/projects"))}: ${text(notebook.projectsDescription)}`,
       `- ${link("Contact", siteUrl("/contact"))}: Public email and social profiles.`,
+      `- ${link("Socials", siteUrl("/socials"))}: Every profile link with a QR code for each.`,
       `- ${link("Blog", siteUrl("/blog"))}: ${text(notebook.blogDescription)}`,
     ].join("\n"),
     "## Articles",
