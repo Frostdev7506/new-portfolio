@@ -1,0 +1,422 @@
+.socials-page {
+  padding-bottom: 48px;
+}
+.socials-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(48px, 8vw, 112px);
+  padding: 32px 0 48px;
+}
+.socials-intro {
+  min-width: 0;
+}
+@media (min-width: 901px) {
+  .socials-intro {
+    position: sticky;
+    top: 32px;
+  }
+}
+.socials-portrait {
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin-bottom: 28px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #ffffff;
+  object-fit: cover;
+  object-position: 25% center;
+}
+.socials-intro h1 {
+  font-family: var(--font-editorial), Georgia, serif;
+  font-size: clamp(2.75rem, 4.2vw, 4rem);
+  font-weight: 400;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+.socials-role {
+  margin-top: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.socials-bio {
+  max-width: 34ch;
+  margin-top: 20px;
+  color: var(--text-muted);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+.socials-location {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.socials-location svg {
+  flex-shrink: 0;
+}
+.socials-home {
+  display: flex;
+  width: fit-content;
+  margin-top: 24px;
+  font-size: var(--text-action);
+}
+.socials-links {
+  min-width: 0;
+}
+.socials-links .eyebrow {
+  margin-bottom: 16px;
+}
+.socials-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.social-row {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  transition: border-color 160ms ease;
+}
+.social-row:hover,
+.social-row:focus-within {
+  border-color: color-mix(in srgb, var(--brand-700) 50%, var(--border));
+}
+.social-link {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  min-height: 74px;
+  padding: 12px 12px 12px 16px;
+}
+.social-link:focus-visible,
+.social-qr-button:focus-visible {
+  outline: 2px solid var(--brand-700);
+  outline-offset: -4px;
+}
+.social-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+  color: var(--text);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.social-row:hover .social-icon {
+  background: var(--brand-100);
+  color: var(--brand-900);
+}
+.social-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.social-label {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.social-handle {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.social-arrow {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: var(--text-muted);
+  transition: transform 160ms ease, color 160ms ease;
+}
+.social-row:hover .social-arrow {
+  color: var(--brand-900);
+  transform: translate(2px, -2px);
+}
+.social-qr-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  flex: 0 0 auto;
+  width: 58px;
+  border: 0;
+  border-left: 1px solid var(--border);
+  background: transparent;
+  color: var(--text-muted);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.social-qr-button:hover {
+  background: var(--surface-soft);
+  color: var(--text);
+}
+.social-qr-label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+.socials-hint {
+  max-width: 42ch;
+  margin-top: 18px;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+
+/* QR sheet */
+.social-qr-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(22, 28, 25, 0.46);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  animation: social-qr-fade 160ms ease-out;
+}
+.social-qr-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: 61;
+  display: flex;
+  flex-direction: column;
+  width: min(92vw, 380px);
+  max-height: calc(100dvh - 24px);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 28px 80px rgba(18, 24, 21, 0.28);
+  transform: translate(-50%, -50%);
+  animation: social-qr-in 180ms cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+.social-qr-dialog:focus {
+  outline: none;
+}
+.social-qr-body {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 26px;
+}
+.social-qr-title {
+  padding-right: 44px;
+  font-family: var(--font-editorial), Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.social-qr-description {
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.55;
+}
+.social-qr-art {
+  width: min(100%, 232px);
+  margin: 20px auto 14px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #ffffff;
+}
+.social-qr-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.social-qr-url {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.social-qr-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 20px;
+}
+.social-qr-copy,
+.social-qr-open {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 12px;
+  border-radius: var(--radius-control);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.2;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+.social-qr-copy {
+  border: 0;
+  background: var(--brand-900);
+  color: var(--page-bg);
+}
+.social-qr-copy:hover {
+  background: var(--text);
+  color: var(--page-bg);
+}
+.social-qr-open {
+  border: 1px solid var(--input-border);
+  color: var(--text);
+}
+.social-qr-open:hover {
+  border-color: var(--brand-700);
+  color: var(--brand-900);
+}
+.social-qr-copy:focus-visible,
+.social-qr-open:focus-visible {
+  outline: 2px solid var(--brand-700);
+  outline-offset: 3px;
+}
+.social-qr-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.social-qr-close:hover {
+  background: var(--surface-soft);
+  color: var(--text);
+}
+@keyframes social-qr-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes social-qr-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -47%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+@keyframes social-qr-sheet {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .socials-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding-top: 16px;
+  }
+}
+@media (max-width: 700px) {
+  .socials-page {
+    padding-bottom: 24px;
+  }
+  .socials-layout {
+    gap: 28px;
+    padding: 8px 0 32px;
+  }
+  .socials-portrait {
+    width: 72px;
+    height: 72px;
+    margin-bottom: 16px;
+  }
+  .socials-intro h1 {
+    font-size: clamp(2.125rem, 9.5vw, 2.75rem);
+  }
+  .socials-bio {
+    margin-top: 12px;
+    font-size: 1rem;
+  }
+  .socials-location {
+    margin-top: 12px;
+  }
+  .socials-home {
+    display: none;
+  }
+  .socials-links .eyebrow {
+    margin-bottom: 12px;
+  }
+  .social-link {
+    gap: 12px;
+    padding: 12px 10px 12px 14px;
+  }
+  .social-icon {
+    width: 40px;
+    height: 40px;
+  }
+  .social-qr-button {
+    width: 54px;
+  }
+  .social-qr-dialog {
+    top: auto;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    max-height: calc(100dvh - 16px);
+    border-radius: 20px 20px 0 0;
+    transform: none;
+    animation: social-qr-sheet 220ms cubic-bezier(0.2, 0.8, 0.3, 1);
+  }
+  .social-qr-body {
+    padding: 22px 20px calc(22px + env(safe-area-inset-bottom));
+  }
+  .social-qr-art {
+    width: min(100%, 216px);
+    margin-top: 18px;
+  }
+}
+@media (max-width: 380px) {
+  .social-handle {
+    font-size: 0.75rem;
+  }
+  .social-link {
+    padding-left: 12px;
+  }
+  .social-qr-button {
+    width: 50px;
+  }
+}

@@ -40,6 +40,7 @@ export function Footer() {
           </a>
         </div>
         <div className="footer-legal">
+          <Link href="/socials">All links</Link>
           <Link href="/privacy">Privacy</Link>
           <Link href="/editorial-policy">Editorial policy</Link>
         </div>

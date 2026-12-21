@@ -220,3 +220,20 @@ export function profilePageJsonLd() {
     mainEntity: author,
   };
 }
+
+export function socialsJsonLd(links: readonly { url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "@id": fullUrl("/socials#profile"),
+    url: fullUrl("/socials"),
+    name: `Links to ${siteConfig.name}`,
+    isPartOf: { "@id": fullUrl("/#website") },
+    mainEntity: {
+      ...author,
+      sameAs: links
+        .map((link) => link.url)
+        .filter((url) => Object.values(siteConfig.social).includes(url)),
+    },
+  };
+}
