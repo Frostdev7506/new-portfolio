@@ -8,7 +8,10 @@
     "start": "next start",
     "lint": "eslint",
     "test": "node --test src/lib/*.test.mjs",
-    "test:editor-production": "node scripts/check-blog-editor-production.mjs"
+    "test:editor-production": "node scripts/check-blog-editor-production.mjs",
+    "test:blog": "node --test blog/pipeline/lib/*.test.mjs",
+    "blog": "node blog/pipeline/blog.mjs",
+    "blog:mcp": "node blog/pipeline/mcp.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

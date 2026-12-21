@@ -1,0 +1,15 @@
+# One item per line. Lines starting with # are skipped.
+#
+# New post (slug is made from the topic):
+#   write How KV cache works
+#
+# New post with a chosen slug:
+#   write custom-slug | A topic with a chosen slug
+#
+# Repair an existing post:
+#   rewrite choosing-an-llm
+#
+# Example queue - remove the # to use it:
+# write How prompt caching works in practice
+# write rag-evaluation | How to evaluate a RAG pipeline
+# rewrite choosing-an-llm
